@@ -39,17 +39,17 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    IN["IN · D1 delimitar e decidir<br/>D2 partes interessadas e titulares"] --> G1{{"G1 vale iniciar?"}}
-    G1 --> PL["PL · D3 escopo · D4 privacidade e impacto<br/>D5 prazo, custo, recursos<br/>D6 riscos · D7 comunicação"]
-    PL --> G2{{"G2 dados pessoais / câmera?"}}
-    G2 --> EX["EX · D8 executar, qualidade, direitos"]
-    EX --> MC["MC · D9 monitorar, mudar, avançar"]
-    MC --> G3{{"G3 avançar de DSQ?"}}
-    G3 --> CL["CL · D10 transitar e encerrar"]
-    MC -. mudança relevante .-> PL
+    IN["IN · D1–D2<br/>iniciar e identificar"] --> G1{{"G1 vale iniciar?"}}
+    G1 --> PL["PL · D3–D7<br/>planejar"]
+    PL --> G2{{"G2 dados ou câmera?"}}
+    G2 --> EX["EX · D8<br/>executar"]
+    EX --> MC["MC · D9<br/>monitorar e mudar"]
+    MC --> G3{{"G3 avançar?"}}
+    G3 --> CL["CL · D10<br/>transitar e encerrar"]
+    MC -. replanejar .-> PL
 ```
 
-Cada decisão tem ficha: objetivo, quando, responsável, entradas, ações, saídas, critério e motivo da adaptação. **17 escolhas** de adaptação cobrem as cinco operações do PMBOK 8.
+Cada decisão tem ficha: objetivo, quando, responsável, entradas, ações, saídas, critério e motivo da adaptação. Mudanças relevantes retornam ao planejamento. **17 escolhas** de adaptação cobrem as cinco operações do PMBOK 8.
 
 ## 4. SIPA no R3
 

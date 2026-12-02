@@ -107,17 +107,17 @@ Imagem e dados de produção são risco à pessoa & \textbf{RIPD antes da câmer
 
 \begin{center}\begin{adjustbox}{width=\linewidth}
 \begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
-\node[box,text width=3.3cm](IN){IN · D1 delimitar e decidir\\ D2 partes interessadas e titulares};
+\node[box,text width=3.3cm](IN){IN · D1–D2\\ iniciar e identificar};
 \node[gate,right=5mm of IN](G1){G1};
 \node[above=1mm of G1,font=\sffamily\scriptsize,text width=2.4cm,align=center]{vale iniciar?};
-\node[box,text width=3.3cm,right=5mm of G1](PL){PL · D3 escopo · D4 privacidade e impacto\\ D5 prazo, custo, recursos\\ D6 riscos · D7 comunicação};
+\node[box,text width=3.3cm,right=5mm of G1](PL){PL · D3–D7\\ planejar};
 \node[gate,right=5mm of PL](G2){G2};
-\node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{dados pessoais / câmera?};
-\node[box,text width=3.3cm,anchor=north,at={($(G2 |- PL.south)+(0,-17mm)$)}](EX){EX · D8 executar, qualidade, direitos};
-\node[box,text width=3.3cm,left=5mm of EX](MC){MC · D9 monitorar, mudar, avançar};
+\node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{dados ou câmera?};
+\node[box,text width=3.3cm,anchor=north,at={($(G2 |- PL.south)+(0,-17mm)$)}](EX){EX · D8\\ executar};
+\node[box,text width=3.3cm,left=5mm of EX](MC){MC · D9\\ monitorar e mudar};
 \node[gate,left=5mm of MC](G3){G3};
-\node[above=1mm of G3,font=\sffamily\scriptsize,text width=2.4cm,align=center]{avançar de DSQ?};
-\node[box,text width=3.3cm,left=5mm of G3](CL){CL · D10 transitar e encerrar};
+\node[above=1mm of G3,font=\sffamily\scriptsize,text width=2.4cm,align=center]{avançar?};
+\node[box,text width=3.3cm,left=5mm of G3](CL){CL · D10\\ transitar e encerrar};
 \draw[mat](IN) -- (G1);
 \draw[mat](G1) -- (PL);
 \draw[mat](PL) -- (G2);
@@ -125,10 +125,9 @@ Imagem e dados de produção são risco à pessoa & \textbf{RIPD antes da câmer
 \draw[mat](EX) -- (MC);
 \draw[mat](MC) -- (G3);
 \draw[mat](G3) -- (CL);
-\draw[inf](MC.north) -- ++(0,6mm) -| (PL.south);
-\node[font=\sffamily\scriptsize,anchor=north east] at ($(PL.south)+(-1.5mm,-1mm)$){mudança relevante};
+\draw[inf](MC.north) to[out=90,in=270,looseness=1.1] node[midway,left,font=\sffamily\scriptsize,fill=white,inner sep=1pt]{replanejar} (PL.south);
 \end{tikzpicture}\end{adjustbox}\end{center}
-Cada decisão tem ficha: objetivo, quando, responsável, entradas, ações, saídas, critério e motivo da adaptação. \textbf{17 escolhas} de adaptação cobrem as cinco operações do PMBOK 8.
+Cada decisão tem ficha: objetivo, quando, responsável, entradas, ações, saídas, critério e motivo da adaptação. Mudanças relevantes retornam ao planejamento. \textbf{17 escolhas} de adaptação cobrem as cinco operações do PMBOK 8.
 
 \vspace{0.3cm}
 \LHead{5. Exemplo percorrido (cenário hipotético)}

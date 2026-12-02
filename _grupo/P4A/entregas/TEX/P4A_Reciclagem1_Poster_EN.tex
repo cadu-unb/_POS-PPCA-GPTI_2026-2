@@ -107,17 +107,17 @@ Images and production data are a risk to the person & \textbf{DPIA (RIPD) before
 
 \begin{center}\begin{adjustbox}{width=\linewidth}
 \begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
-\node[box,text width=3.3cm](IN){IN · D1 delimit and decide\\ D2 stakeholders and data subjects};
+\node[box,text width=3.3cm](IN){IN · D1–D2\\ initiate and identify};
 \node[gate,right=5mm of IN](G1){G1};
 \node[above=1mm of G1,font=\sffamily\scriptsize,text width=2.4cm,align=center]{worth starting?};
-\node[box,text width=3.3cm,right=5mm of G1](PL){PL · D3 scope · D4 privacy and impact\\ D5 schedule, cost, resources\\ D6 risks · D7 communication};
+\node[box,text width=3.3cm,right=5mm of G1](PL){PL · D3–D7\\ plan};
 \node[gate,right=5mm of PL](G2){G2};
-\node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{personal data / camera?};
-\node[box,text width=3.3cm,anchor=north,at={($(G2 |- PL.south)+(0,-17mm)$)}](EX){EX · D8 execute, quality, rights};
-\node[box,text width=3.3cm,left=5mm of EX](MC){MC · D9 monitor, change, advance};
+\node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{data or camera?};
+\node[box,text width=3.3cm,anchor=north,at={($(G2 |- PL.south)+(0,-17mm)$)}](EX){EX · D8\\ execute};
+\node[box,text width=3.3cm,left=5mm of EX](MC){MC · D9\\ monitor and change};
 \node[gate,left=5mm of MC](G3){G3};
-\node[above=1mm of G3,font=\sffamily\scriptsize,text width=2.4cm,align=center]{advance from DSQ?};
-\node[box,text width=3.3cm,left=5mm of G3](CL){CL · D10 transition and close};
+\node[above=1mm of G3,font=\sffamily\scriptsize,text width=2.4cm,align=center]{advance?};
+\node[box,text width=3.3cm,left=5mm of G3](CL){CL · D10\\ transition and close};
 \draw[mat](IN) -- (G1);
 \draw[mat](G1) -- (PL);
 \draw[mat](PL) -- (G2);
@@ -125,10 +125,9 @@ Images and production data are a risk to the person & \textbf{DPIA (RIPD) before
 \draw[mat](EX) -- (MC);
 \draw[mat](MC) -- (G3);
 \draw[mat](G3) -- (CL);
-\draw[inf](MC.north) -- ++(0,6mm) -| (PL.south);
-\node[font=\sffamily\scriptsize,anchor=north east] at ($(PL.south)+(-1.5mm,-1mm)$){relevant change};
+\draw[inf](MC.north) to[out=90,in=270,looseness=1.1] node[midway,left,font=\sffamily\scriptsize,fill=white,inner sep=1pt]{replan} (PL.south);
 \end{tikzpicture}\end{adjustbox}\end{center}
-Each decision has a sheet: objective, when, owner, inputs, actions, outputs, criterion and reason for the adaptation. \textbf{17 adaptation choices} cover the five PMBOK 8 operations.
+Each decision has a sheet: objective, when, owner, inputs, actions, outputs, criterion and reason for the adaptation. Relevant changes return to planning. \textbf{17 adaptation choices} cover the five PMBOK 8 operations.
 
 \vspace{0.3cm}
 \LHead{5. Worked example (hypothetical scenario)}

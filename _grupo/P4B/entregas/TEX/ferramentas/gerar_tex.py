@@ -447,8 +447,11 @@ def fig_tikz(code: str, fs: str, up: bool = False):
                 t.append(r"\draw[mat](G2.south) -- (EX.north);")
             else:
                 t.append(r"\draw[mat](%s) -- (%s);" % (a_, b_))
-        t.append(r"\draw[inf](MC.north) -- ++(0,6mm) -| (PL.south);")
-        t.append(r"\node[font=\sffamily\scriptsize,anchor=north east] at ($(PL.south)+(-1.5mm,-1mm)$){%s};" % lab(dashed[0]))
+        if up:
+            t.append(r"\draw[inf](MC.north) to[out=90,in=270,looseness=1.1] node[midway,left,font=\sffamily\scriptsize,fill=white,inner sep=1pt]{%s} (PL.south);" % lab(dashed[0]))
+        else:
+            t.append(r"\draw[inf](MC.north) -- ++(0,6mm) -| (PL.south);")
+            t.append(r"\node[font=\sffamily\scriptsize,anchor=north east] at ($(PL.south)+(-1.5mm,-1mm)$){%s};" % lab(dashed[0]))
         t.append(r"\end{tikzpicture}\end{adjustbox}")
         return "\n".join(t)
     if "T" in nodes and "C" in nodes and "D" in nodes:  # características -> tailoring -> decisões
