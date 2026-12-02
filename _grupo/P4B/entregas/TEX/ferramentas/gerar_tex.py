@@ -32,9 +32,9 @@ AUTORES = [
     ("Carlos Eduardo da Silva Papa", "261107680"),
 ]
 
-POSTER_FONT = {"P4A": (25, 30), "P4B": (23, 28)}   # corpo/entrelinha do pôster (ajustar para caber em uma página)
+POSTER_FONT = {"P4A": (28, 33), "P4B": (23, 28)}   # corpo/entrelinha do pôster (ajustar para caber em uma página)
 
-POSTER_SPLIT = {"P4A": 5}   # nº de blocos (incl. a ideia central) na coluna esquerda; vazio = automático
+POSTER_SPLIT = {"P4A": 6}   # nº de blocos (incl. a ideia central) na coluna esquerda; vazio = automático
 
 KINDS = {  # tipo -> (arquivo MD, idioma)
     "Relatorio_PT": "pt", "Report_EN": "en",
@@ -428,8 +428,10 @@ def fig_tikz(code: str, fs: str, up: bool = False):
         for idx, k in enumerate(order):
             if idx == 0:
                 pos = ""
-            elif idx == 4:
-                pos = ",below=27mm of IN"
+            elif idx == 4:  # segunda linha em serpente: EX sob G2, fluxo para a esquerda
+                pos = ",anchor=north,at={($(G2 |- PL.south)+(0,-17mm)$)}"
+            elif idx > 4:
+                pos = ",left=5mm of %s" % order[idx - 1]
             else:
                 pos = ",right=5mm of %s" % order[idx - 1]
             if k.startswith("G"):
@@ -440,11 +442,11 @@ def fig_tikz(code: str, fs: str, up: bool = False):
                 t.append(r"\node[box,text width=3.3cm%s](%s){%s};" % (pos, k, lab(nodes[k])))
         for a_, b_ in zip(order, order[1:]):
             if a_ == "G2":
-                t.append(r"\draw[mat](G2.south) -- ++(0,-8mm) -| (EX.north);")
+                t.append(r"\draw[mat](G2.south) -- (EX.north);")
             else:
                 t.append(r"\draw[mat](%s) -- (%s);" % (a_, b_))
         t.append(r"\draw[inf](MC.north) -- ++(0,6mm) -| (PL.south);")
-        t.append(r"\node[font=\sffamily\scriptsize,anchor=south east] at ($(MC.north)+(-1mm,6mm)$){%s};" % lab(dashed[0]))
+        t.append(r"\node[font=\sffamily\scriptsize,anchor=north east] at ($(PL.south)+(-1.5mm,-1mm)$){%s};" % lab(dashed[0]))
         t.append(r"\end{tikzpicture}\end{adjustbox}")
         return "\n".join(t)
     if "T" in nodes and "C" in nodes and "D" in nodes:  # características -> tailoring -> decisões
@@ -799,7 +801,9 @@ def build_poster(lang):
                 cur = {"head": None, "items": []}
                 secs.append(cur)
             cur["items"].append(b)
-    # figuras: pega os blocos code e associa
+    # P4A: a seção 4 sobe para a coluna esquerda (antes da Figura P2), equilibrando as colunas
+    if PROJ == "P4A" and len(secs) > 6:
+        secs[5], secs[6] = secs[6], secs[5]
     def sec_height(s):
         return (3 if s["head"] else 0) + sum(est_height(b) for b in s["items"])
     hs = [sec_height(s) for s in secs]

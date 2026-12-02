@@ -25,7 +25,7 @@
 \definecolor{bandaValor}{RGB}{238,242,245}
 
 
-\newcommand{\corpo}{\fontsize{25}{30}\selectfont}
+\newcommand{\corpo}{\fontsize{28}{33}\selectfont}
 \def\LHead#1{\noindent{\LARGE\color{DarkBlue} #1}\smallskip}
 \newcommand{\quiteHuge}{\fontsize{50}{62}\selectfont}
 \def\Title#1{\begin{center}\noindent{\quiteHuge\color{DarkGreen}#1}\end{center}}
@@ -94,6 +94,11 @@ Productive inclusion is a project filter & Scope with exclusions: \textbf{no ran
 Images and production data are a risk to the person & \textbf{DPIA (RIPD) before the camera} (DSQ2); aggregation per workstation; local processing & P1–P8 [P3A] & Inventory; DPIA; controls plan\\
 \hline\end{tabular}\par}
 \vspace{0.3cm}
+\LHead{4. SIPA in R3}
+
+\textbf{S} landfill diversion and income indicators in the acceptance criterion · \textbf{I} technological readiness per DSQ (camera < record) · \textbf{P} processes P1–P8, inventory, DPIA · \textbf{A} gates with risk and benefit criterion. Privacy has its own processes; S, I and A enter as lenses until the P3C.
+
+\vspace{0.3cm}
 
 \end{textblock}
 
@@ -108,27 +113,22 @@ Images and production data are a risk to the person & \textbf{DPIA (RIPD) before
 \node[box,text width=3.3cm,right=5mm of G1](PL){PL · D3 scope · D4 privacy and impact\\ D5 schedule, cost, resources\\ D6 risks · D7 communication};
 \node[gate,right=5mm of PL](G2){G2};
 \node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{may collect data / instrument?};
-\node[box,text width=3.3cm,below=27mm of IN](EX){EX · D8 execute, quality, rights};
-\node[box,text width=3.3cm,right=5mm of EX](MC){MC · D9 monitor, change, advance};
-\node[gate,right=5mm of MC](G3){G3};
+\node[box,text width=3.3cm,anchor=north,at={($(G2 |- PL.south)+(0,-17mm)$)}](EX){EX · D8 execute, quality, rights};
+\node[box,text width=3.3cm,left=5mm of EX](MC){MC · D9 monitor, change, advance};
+\node[gate,left=5mm of MC](G3){G3};
 \node[above=1mm of G3,font=\sffamily\scriptsize,text width=2.4cm,align=center]{advance from DSQ?};
-\node[box,text width=3.3cm,right=5mm of G3](CL){CL · D10 transition and close};
+\node[box,text width=3.3cm,left=5mm of G3](CL){CL · D10 transition and close};
 \draw[mat](IN) -- (G1);
 \draw[mat](G1) -- (PL);
 \draw[mat](PL) -- (G2);
-\draw[mat](G2.south) -- ++(0,-8mm) -| (EX.north);
+\draw[mat](G2.south) -- (EX.north);
 \draw[mat](EX) -- (MC);
 \draw[mat](MC) -- (G3);
 \draw[mat](G3) -- (CL);
 \draw[inf](MC.north) -- ++(0,6mm) -| (PL.south);
-\node[font=\sffamily\scriptsize,anchor=south east] at ($(MC.north)+(-1mm,6mm)$){relevant change};
+\node[font=\sffamily\scriptsize,anchor=north east] at ($(PL.south)+(-1.5mm,-1mm)$){relevant change};
 \end{tikzpicture}\end{adjustbox}\end{center}
 Each decision has a sheet: objective, when, owner, inputs, actions, outputs, criterion and reason for the adaptation. \textbf{17 adaptation choices} cover the five PMBOK 8 operations.
-
-\vspace{0.3cm}
-\LHead{4. SIPA in R3}
-
-\textbf{S} landfill diversion and income indicators in the acceptance criterion · \textbf{I} technological readiness per DSQ (camera < record) · \textbf{P} processes P1–P8, inventory, DPIA · \textbf{A} gates with risk and benefit criterion. Privacy has its own processes; S, I and A enter as lenses until the P3C.
 
 \vspace{0.3cm}
 \LHead{5. Worked example (hypothetical scenario)}

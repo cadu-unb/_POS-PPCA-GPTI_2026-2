@@ -431,20 +431,20 @@ Each decision is a \textbf{card}: objective, when it applies, owner, inputs, act
 \node[box,text width=3.3cm,right=5mm of G1](PL){PL · D3 scope · D4 privacy and impact\\ D5 schedule, cost, resources\\ D6 risks · D7 communication};
 \node[gate,right=5mm of PL](G2){G2};
 \node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{may collect data / instrument?};
-\node[box,text width=3.3cm,below=27mm of IN](EX){EX · D8 execute, quality, rights};
-\node[box,text width=3.3cm,right=5mm of EX](MC){MC · D9 monitor, change, advance};
-\node[gate,right=5mm of MC](G3){G3};
+\node[box,text width=3.3cm,anchor=north,at={($(G2 |- PL.south)+(0,-17mm)$)}](EX){EX · D8 execute, quality, rights};
+\node[box,text width=3.3cm,left=5mm of EX](MC){MC · D9 monitor, change, advance};
+\node[gate,left=5mm of MC](G3){G3};
 \node[above=1mm of G3,font=\sffamily\scriptsize,text width=2.4cm,align=center]{advance from DSQ?};
-\node[box,text width=3.3cm,right=5mm of G3](CL){CL · D10 transition and close};
+\node[box,text width=3.3cm,left=5mm of G3](CL){CL · D10 transition and close};
 \draw[mat](IN) -- (G1);
 \draw[mat](G1) -- (PL);
 \draw[mat](PL) -- (G2);
-\draw[mat](G2.south) -- ++(0,-8mm) -| (EX.north);
+\draw[mat](G2.south) -- (EX.north);
 \draw[mat](EX) -- (MC);
 \draw[mat](MC) -- (G3);
 \draw[mat](G3) -- (CL);
 \draw[inf](MC.north) -- ++(0,6mm) -| (PL.south);
-\node[font=\sffamily\scriptsize,anchor=south east] at ($(MC.north)+(-1mm,6mm)$){relevant change};
+\node[font=\sffamily\scriptsize,anchor=north east] at ($(PL.south)+(-1.5mm,-1mm)$){relevant change};
 \end{tikzpicture}\end{adjustbox}
 \setcounter{figure}{1}
 \caption{The ten decisions and the five focus areas, with the gates}\label{fig:2}
