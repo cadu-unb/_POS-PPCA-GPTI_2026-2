@@ -34,6 +34,8 @@ Nas atividades **de colégio** (grupo de grupos, como o professor definiu), pode
 | `P2B/` | Consolidação dos três segmentos (Mobilizador Digital, Reciclagem, Aterro) |
 | `P3A/` | Privacidade como domínio de desempenho proposto para o PMBOK 8 |
 | `P3D/` | Síntese do PMBOK 8: princípios, áreas de foco, domínios e adaptação sob medida |
+| `P4A/` | Guia de gestão sob medida para o gêmeo digital do componente Reciclagem 1, a partir da P3C |
+| `P4B/` | Marcos iniciais do projeto R3: pré-projeto, termo de abertura e plano de gestão |
 
 Em `P3A/` e `P3D/`: `enunciado.md`, `plano-abordagem.md`, `plano-melhorias.md` e `entregas/` (`MD/` com o conteúdo e `TEX/` com o LaTeX; ver `entregas/TEX/README.md`).
 

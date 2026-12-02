@@ -6,7 +6,7 @@ Material, pesquisa bibliográfica e entregas do grupo na disciplina PPCA0006. O 
 
 | Pasta | Conteúdo |
 | --- | --- |
-| `_grupo/` | Entregas por grupo: `P2A`, `P2B`, `P3A`, `P3D`; o resumo da página do curso (`_aprender3/`); `GptiGrupos2026SR.docx` |
+| `_grupo/` | Entregas por grupo: `P2A`, `P2B`, `P3A`, `P3D`, `P4A`, `P4B`; o resumo da página do curso (`_aprender3/`); `GptiGrupos2026SR.docx` |
 | `_wos/` | Pesquisa na Web of Science: buscas (`tentativa1` a `tentativa3`), fichas dos artigos (`Manual 1` a `Manual 3`), referências (`referencias.bib`, `referencias-abnt.md`) |
 | `documentos/` | Material de apoio da disciplina e normas (PMBOK 8, SIPA, SRS, Manual Oslo, Agenda 2030, CMMI, PAEE/ALE) |
 | `perguntas/` | Questionários e respostas (`parte1`, `parte2`) |
