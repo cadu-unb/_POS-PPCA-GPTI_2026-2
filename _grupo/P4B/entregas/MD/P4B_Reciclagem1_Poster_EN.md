@@ -1,0 +1,75 @@
+# Early milestones of the Reciclagem 1 digital twin project: from the need to the management plan
+
+**SIPA Privacy 2 Group · R3 Component (RSRSR3-CC / DSRSR3-CC) · Code 3p2 / 3R31**  
+**Members:** Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva and Carlos Eduardo da Silva Papa · **Professors:** Dr. João Mello da Silva and Dr. Edison Ishikawa · PPCA/UnB, IT Project Management
+
+**Central idea:** a small, well-delimited project with decision gates: **deploy the DSQ1 configuration (recording and visibility) of the digital twin in a pilot cooperative**. Five chained documents, guided by PMBOK 8 and by the P4A guide [1, 2]. **Academic proposal: there is no real sponsor, budget, measurement or authorization.**
+
+## Figure P1 — The chain of the five milestones
+
+<!-- Future layout: five blocks in sequence with arrows: Needs and gaps → Business case → Benefits plan → Project charter → Management plan. Below the blocks, a band with gate G1 (worth starting) between the business case and the charter; G2 and G3 in the plan. Dark blue = documents; turquoise = gates. Alt text: chain of five documents with three gates. -->
+
+```mermaid
+flowchart LR
+    N["1 Needs<br/>and gaps"] --> B["2 Business case<br/>G1: worth starting?"] --> P["3 Benefits<br/>plan"] --> T["4 Project<br/>charter"] --> G["5 Management plan<br/>G2 · G3"]
+    classDef doc fill:#e8f1fa,stroke:#17365d,stroke-width:2px,color:#17365d
+    class N,B,P,T,G doc
+```
+
+## 1. Need
+
+In manual sorting, the cooperative generally knows only the **total weight of the day**; production only appears when bales are weighed, and sales are not linked to what came in. The 2023 decrees make traceable proof of masses a concrete need [3, 4]. **Gap:** a record that is verifiable, visible and privacy-preserving. The situation of the pilot cooperative is a **hypothesis** to be confirmed at the warehouse.
+
+## 2. *Business case*: decision
+
+| Alternative | Assessment |
+| --- | --- |
+| A0 do nothing | Does not meet the needs |
+| A1 improve the manual process | Cheap and safe; no database; **contingency** |
+| **A2 minimal digital record (DSQ1)** | **Recommended:** balances fit, risk, cost and readiness |
+| A3 camera on the conveyor belt (DSQ2) from the start | Higher risk to the person and higher cost; requires a DPIA (RIPD) first |
+| A4 third-party solution | Unknown; not researched |
+
+**Worth starting (G1)** if: the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources · the need was verified at the cooperative · no images or individual data · residual risk accepted.
+
+## 3. Benefits (illustrative targets, to be calibrated with the baseline)
+
+| Benefit | Indicator | Owner |
+| --- | --- | --- |
+| B1 visibility | ≥ 90% of lots and bales recorded on the same day | Focal point |
+| B2 traceability | Discrepancy between input × bales × sales explained | Cooperative quality |
+| B3 transparency | ≥ 80% of cooperative members explain what is recorded | Coordination |
+| B4 basis for DSQ2 | Advancement criteria met | Manager; assembly |
+| B5 privacy | 100% of flows with purpose and legal basis before operating; zero punitive use | Data protection officer (encarregado) |
+| B6 income and landfill diversion | **Future benefit**; no target in DSQ1 | Coordination |
+
+**Baseline to be obtained:** four weeks of observation of the current process. After delivery: weekly dashboard, monthly reconciliation, quarterly survey and privacy review.
+
+## 4. Project charter (**unsigned** proposal)
+
+**Purpose:** to give the cooperative a verifiable and visible record, with privacy by design. **Deliverables:** inventory and privacy decision · data model · offline recording tool · aggregate dashboard · reconciliation report · training · transition. **Out of scope:** camera, biometrics, ranking, individual monitoring, A3/A4 agents, integration with residents. **Proposed sponsor:** cooperative coordination, together with the assembly. **Approval: NOT OBTAINED.**
+
+## 5. Management plan: three gates in 12 weeks (hypothesis)
+
+| Week | Milestone |
+| --- | --- |
+| 2 | **G1** worth starting |
+| 5 | **G2** may collect data (impact assessment, controls) |
+| 6 | Data model validated in assembly |
+| 7–10 | Operation in parallel with the current process |
+| 11 | **G3** advance or repeat; measure B1–B5 |
+| 12 | Transition and fate of the data |
+
+**P4A guide rules:** recording by shift and material, **not by person**; human decision on changes; any request for a camera, ranking or new data goes back to privacy planning; budget with privacy cost; lean plan.
+
+**Main risks:** unconfirmed cooperative · insufficient resources · perception of surveillance · punitive use of data · no one responsible after the project.
+
+## 6. Limits
+
+Hypothetical project (fictitious cooperative CH-1); deadlines, effort and targets are hypotheses; no costs or baseline; P4A guide not compared with P3C; legal bases to be validated with the data protection officer (encarregado).
+
+**References:** [1] PMI. *PMBOK Guide*, 8th ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P4A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Brasil. Decretos 11.413 and 11.414, 2023.
+
+<!-- AVISO-IA:INICIO -->
+*Use of AI: generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (COPE, 2023).*
+<!-- AVISO-IA:FIM -->
