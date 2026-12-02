@@ -27,5 +27,5 @@ Testaríamos o guia em dois projetos de perfis diferentes (pouco dado pessoal; i
 **Limite deste trabalho:** é proposta acadêmica documental, não extensão oficial do PMI, auditoria jurídica nem validação empírica.
 
 <!-- AVISO-IA:INICIO -->
-*Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou leitura de fontes, estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (COPE, 2023).*
+*Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou leitura de fontes, estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (CNPq, 2026).*
 <!-- AVISO-IA:FIM -->

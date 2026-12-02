@@ -477,11 +477,11 @@ Revisar (i) quando a P3C for obtida (Tabela 3 e §3.3); (ii) após o primeiro us
 <!-- AVISO-IA:INICIO (subseção final; apagar tudo entre os marcadores a remove) -->
 ### 10.1 Uso de inteligência artificial
 
-Este trabalho usou IA generativa (Claude Sonnet 5.5, por meio do Claude Code) como apoio à leitura das entregas anteriores do grupo e do PMBOK 8, à estruturação, à redação de tabelas e à tradução. Seguimos a posição do COPE sobre autoria e ferramentas de IA (COPE, 2023), que pede declarar o uso e manter a responsabilidade com os autores.
+Este trabalho usou IA generativa (Claude Sonnet 5.5, por meio do Claude Code) como apoio à leitura das entregas anteriores do grupo e do PMBOK 8, à estruturação, à redação de tabelas e à tradução. Seguimos, no que couber, a Portaria CNPq nº 3.004/2026 (CNPq, 2026), que pede declarar a ferramenta e sua versão (Claude Sonnet 5.5), a fase da pesquisa (elaboração dos documentos) e a finalidade do uso (leitura de fontes, estruturação, tabelas e tradução), e atribui aos autores a responsabilidade integral e a validação final do conteúdo (arts. 4º e 6º).
 
 **A IA não é autora nem fonte.** Afirmações sobre o PMBOK 8, a LGPD ou o componente R3 indicam a fonte para conferência. **Riscos conhecidos:** invenção de referências, troca de números, nomes de processos e tradução entre português e inglês; por isso, contagens, nomes de processos e referências devem ser conferidos contra as fontes. **Responsabilidade:** o grupo responde pelo conteúdo. A declaração descreve categorias de uso, não registra cada interação. O cenário é hipotético; não houve coleta de dados pessoais de terceiros.
 
-COMMITTEE ON PUBLICATION ETHICS (COPE). *Authorship and AI tools: COPE position statement*. 13 fev. 2023. Disponível em: <https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools>.
+CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). *Portaria CNPq nº 3.004, de 16 de novembro de 2026*: institui diretrizes para o uso de modelos de Inteligência Artificial Generativa (IAG) e Inteligência Preditiva (IAP) na pesquisa científica apoiada pelo CNPq. Diário Oficial da União, Brasília, DF, seção 1, extra A, ed. 217-A, p. 1, 18 nov. 2026. Disponível em: <https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>.
 <!-- AVISO-IA:FIM -->
 
 ## 11. Relatório final do trabalho

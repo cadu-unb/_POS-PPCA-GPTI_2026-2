@@ -71,5 +71,5 @@ Hypothetical project (fictitious cooperative CH-1); deadlines, effort and target
 **References:** [1] PMI. *PMBOK Guide*, 8th ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P4A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Brasil. Decretos 11.413 and 11.414, 2023.
 
 <!-- AVISO-IA:INICIO -->
-*Use of AI: generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (COPE, 2023).*
+*Use of AI: generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (CNPq, 2026).*
 <!-- AVISO-IA:FIM -->

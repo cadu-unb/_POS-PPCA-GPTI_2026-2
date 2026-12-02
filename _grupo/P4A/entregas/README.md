@@ -8,7 +8,7 @@ Seis arquivos exigidos, em `MD/`: relatório, pôster e lições, em português 
 | Pôster (1 página) | `MD/P4A_Reciclagem1_Poster_PT.md` | `MD/P4A_Reciclagem1_Poster_EN.md` |
 | Lições aprendidas (1–2 páginas) | `MD/P4A_Reciclagem1_Licoes_PT.md` | `MD/P4A_Reciclagem1_Lessons_EN.md` |
 
-**Estado:** conteúdo escrito em `MD/` e versão LaTeX em `TEX/` (estilo `style2` da P3D: relatório A4 em Times com capa da UnB; pôster `a0poster` A1 retrato em duas colunas). Os seis `.tex` **compilam sem erro** (pdflatex, WSL) e os PDFs estão em `TEX/out/`: relatório com 26 (PT) e 25 (EN) páginas, pôster e lições com 1 página cada. A versão EN foi traduzida com apoio de IA e **não foi revisada** por humano.
+**Estado:** conteúdo escrito em `MD/` e versão LaTeX em `TEX/` (estilo `style2` da P3D: relatório A4 em Times com capa da UnB; pôster `a0poster` A1 retrato em duas colunas). Os seis `.tex` **compilam sem erro** (pdflatex, WSL) e os PDFs estão em `TEX/out/`: relatório com 26 (PT) e 26 (EN) páginas, pôster e lições com 1 página cada. A versão EN foi traduzida com apoio de IA e **não foi revisada** por humano.
 
 **Pendências:** (1) obter a P3C e revisar a Tabela 3 e §3.3 do relatório; (2) revisão cruzada pelos quatro integrantes; (3) conferir nomes de processos, contagens, referências e equivalência PT/EN; (4) conferir autoria se a entrega for de colégio SRS; (5) conferir visualmente os PDFs (figuras em TikZ redesenhadas a partir dos esboços Mermaid; tabelas com larguras automáticas).
 
