@@ -80,7 +80,7 @@ PMBOK 8 (7 domains, 40 processes, 6 principles, 5 focus areas, \textit{tailoring
 \begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
 \node[ext,text width=5.4cm](C){R3 characteristics\\ self-management · productive inclusion\\ personal data · network · DSQ};
 \node[core,right=9mm of C](T){TAILORING\\ A · M · R · B · L};
-\node[box,text width=5.0cm,right=9mm of T](D){10 decisions D1–D10\\ G1 worth starting · G2 may collect · G3 advance};
+\node[box,text width=5.0cm,right=9mm of T](D){10 decisions D1–D10\\ G1 start · G2 personal data/camera · G3 advance};
 \draw[mat](C)--(T); \draw[mat](T)--(D);
 \end{tikzpicture}\end{adjustbox}\end{center}
 \vspace{0.3cm}
@@ -112,7 +112,7 @@ Images and production data are a risk to the person & \textbf{DPIA (RIPD) before
 \node[above=1mm of G1,font=\sffamily\scriptsize,text width=2.4cm,align=center]{worth starting?};
 \node[box,text width=3.3cm,right=5mm of G1](PL){PL · D3 scope · D4 privacy and impact\\ D5 schedule, cost, resources\\ D6 risks · D7 communication};
 \node[gate,right=5mm of PL](G2){G2};
-\node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{may collect data / instrument?};
+\node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{personal data / camera?};
 \node[box,text width=3.3cm,anchor=north,at={($(G2 |- PL.south)+(0,-17mm)$)}](EX){EX · D8 execute, quality, rights};
 \node[box,text width=3.3cm,left=5mm of EX](MC){MC · D9 monitor, change, advance};
 \node[gate,left=5mm of MC](G3){G3};
@@ -138,9 +138,9 @@ The fictitious cooperative CH-1 assesses moving from record (DSQ1) to \textbf{in
 \vspace{0.3cm}
 \LHead{6. What comes next}
 
-The example indicates the candidate project for the initial milestones of the next deliverable: deploy a DSQ in a pilot cooperative (need, \textit{business case}, benefits, project charter, management plan).
+The DSQ2 example shows why \textbf{DSQ1 (recording and visibility)} should be assessed first as a candidate project in a pilot cooperative. The next deliverable sets out the need, \textit{business case}, benefits, project charter and management plan.
 
-\textbf{Limits:} documentary guide; not applied in the field; without the P3C; legal bases and the need for a DPIA depend on legal analysis; not an official PMI extension.
+\textbf{Limits:} documentary guide; not applied in the field; without the P3C; legal bases and the legal requirement for a DPIA (RIPD) depend on the case; the guide requires a DPIA (RIPD) for DSQ2 with a camera; not an official PMI extension.
 
 \textbf{References:} [1] PMI. \textit{PMBOK Guide}, 8th ed., 2025. [2] Reciclagem 1 / Privacy 2 Group. P2A, 2026. [3] Reciclagem 1 / Privacy 2 Group. P2B, 2026. [4] Privacy 2 Group. P3A, 2026.
 
@@ -150,7 +150,7 @@ The example indicates the candidate project for the initial milestones of the ne
 
 % AVISO-IA:INICIO
 \begin{textblock}{23}(0,11.85)
-{\small\noindent \textit{AI use: Generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (CNPq, 2026). Additionally, OpenAI Codex (GPT-6 model) supported visual review of the diagrams, LaTeX adjustments and verification of this deliverable's PDFs.}\par}
+{\small\noindent \textit{AI use: Claude Sonnet 5.5 and OpenAI Codex (GPT-6) supported the preparation and review of this deliverable; the group is responsible for its content (CNPq, 2026).}\par}
 \end{textblock}
 % AVISO-IA:FIM
 

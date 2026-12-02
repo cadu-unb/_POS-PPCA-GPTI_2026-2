@@ -189,7 +189,7 @@ O R3 pertence ao sistema de resíduos sólidos (SRS), que compõe o programa P3R
 \subsection{Função, estrutura, processo e contexto (FSPC)}
 \begingroup\SingleSpacing\small
 \setcounter{table}{1}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*453/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*422/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*454/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*421/1000\relax}@{}}
 \caption[{Quadro do componente R3: gêmeo real e gêmeo digital}]{Quadro do componente R3: gêmeo real e gêmeo digital}\\
 \toprule
 \textbf{Dimensão} & \textbf{Gêmeo real (RSRSR3-CC)} & \textbf{Gêmeo digital (DSRSR3-CC)}\\
@@ -206,7 +206,7 @@ O R3 pertence ao sistema de resíduos sólidos (SRS), que compõe o programa P3R
 \textbf{Função} & Reciclar resíduos secos via cooperativas em quatro grupos funcionais: C1 coleta seletiva, T1 triagem, T2 transformação (organizacional e material) e C2 comercialização. Resultados: desvio de aterro, trabalho e renda, retorno de materiais à cadeia, educação ambiental. & Monitorar, prever, simular, recomendar e comprovar o desempenho de C1 a C2; gerar e atualizar as configurações de referência DSQ(k).\\[3pt]
 \textbf{Estrutura} & Cooperativas, galpões, esteiras, prensas, balanças, veículos, equipamentos de proteção, estatuto e assembleias, regras de rateio, contratos com o SLU, compradores, indústria, geradores, universidade. & Dados de pesagem, fluxo, composição, ambiente e mercado (balança conectada, sensor, \textit{encoder}, câmera da esteira, celulares); ontologia de materiais, regras de negócio, modelos de simulação; quatro agentes de IA (A1–A4); APIs e acordos de dados com SLU, Sinir, compradores e outros gêmeos.\\[3pt]
 \textbf{Processo} & Sequência C1 \ensuremath{\rightarrow} T1 \ensuremath{\rightarrow} T2 \ensuremath{\rightarrow} C2, com fluxos de material, informação e dinheiro. Perda de informação nas passagens: o que chega é conhecido só no agregado; a produção da triagem só aparece na pesagem de fardos; a venda é registrada sem ligação com a composição de entrada. & Ciclo perceber \ensuremath{\rightarrow} compreender \ensuremath{\rightarrow} decidir \ensuremath{\rightarrow} agir \ensuremath{\rightarrow} aprender, sincronizado com o real na frequência que cada decisão exige; evolução por cadeia de configurações DSQ1, DSQ2, DSQ3, DSQn (tabela de configurações abaixo).\\[3pt]
-\textbf{Contexto} & Recuperação de resíduos via cooperativas (C0); SRS (C1); programa P3RD (C2); portfólio AEDR (C3). PNRS, Decreto 10.936/2022, Decretos 11.413 e 11.414/2023 (certificados de crédito de reciclagem; catadores no centro do componente) [9]. & Mesmo contexto, com a LGPD limitando a estrutura de dados, conectividade e energia limitadas no galpão, e dados que pertencem à cooperativa.\\[3pt]
+\textbf{Contexto} & Recuperação de resíduos via cooperativas (C0); SRS (C1); programa P3RD (C2); portfólio AEDR (C3). PNRS, Decreto 10.936/2022, Decreto 11.413/2023 (certificados no âmbito da logística reversa) e Decreto 11.414/2023 (Programa Pró-Catadoras e Pró-Catadores) [9]. & Mesmo contexto, com a LGPD condicionando o tratamento de dados pessoais, conectividade e energia limitadas no galpão, e governança dos dados pela cooperativa.\\[3pt]
 \end{longtable}
 \endgroup
 \fontetab{\textit{Fonte: P2A e P2B [2, 3], condensado.}}
@@ -274,12 +274,14 @@ ANPD e encarregado de dados & Autoridade e função de privacidade & Parte inter
 \node[box,right=7mm of T1](T2){T2 transformação};
 \node[box,right=7mm of T2](C2){C2 comercialização};
 \begin{scope}[on background layer]\node[draw=exLine,rounded corners=4pt,fill=bandaResp!35,fit=(C1)(C2),inner sep=8pt,label={[font=\sffamily\bfseries\footnotesize]above:R3 · cooperativa}](R3){};\end{scope}
-\node[ext,left=27mm of R3.west,yshift=0mm](DM){DM · Mobilizador\\ cadastro, rota};
+\node[ext,left=30mm of R3.west,yshift=12mm](DM){DM · Mobilizador\\ cadastro, rota};
+\node[ext,left=30mm of R3.west,yshift=-12mm](G){Geradores / moradores};
 \node[ext,below=17mm of T1](D){D · Aterro};
 \node[ext,below=17mm of T2](SLU){SLU};
 \node[ext,below=17mm of C2](B){Compradores};
-\draw[mat]([yshift=2mm]DM.east) -- node[above,font=\sffamily\scriptsize,align=center]{material separado} ([yshift=2mm]R3.west);
-\draw[inf]([yshift=-2mm]R3.west) -- node[below,font=\sffamily\scriptsize,align=center]{qualidade por rota} ([yshift=-2mm]DM.east);
+\draw[mat](G.east) -- node[below,font=\sffamily\scriptsize,align=center]{material separado} ([yshift=-5mm]R3.west);
+\draw[inf](DM.east) -- node[below,font=\sffamily\scriptsize,align=center]{cadastro e rota} ([yshift=5mm]R3.west);
+\draw[inf]([yshift=11mm]R3.west) -- node[above,font=\sffamily\scriptsize,align=center]{qualidade por rota} ([yshift=3mm]DM.east);
 \draw[mat](T1.south) -- node[right,font=\sffamily\scriptsize]{rejeito} (D.north);
 \draw[inf](T2.south) -- node[right,font=\sffamily\scriptsize]{prestação de contas} (SLU.north);
 \draw[inf](C2.south) -- node[right,font=\sffamily\scriptsize]{registros de venda} (B.north);
@@ -289,7 +291,7 @@ ANPD e encarregado de dados & Autoridade e função de privacidade & Parte inter
 \end{tikzpicture}\end{adjustbox}
 \setcounter{figure}{0}
 \caption{Fluxos do R3 e interfaces com DM e D}\label{fig:1}
-\par{\small Setas contínuas: material. Setas tracejadas: informação. Cenário de gestão, não fluxo auditado. \textit{Elaboração própria com base em [2, 3].}\par}
+\par{\small Setas contínuas: material, vindo dos geradores e encaminhado ao aterro quando rejeito. Setas tracejadas: informação, inclusive a interface com o DM. Cenário de gestão, não fluxo auditado. \textit{Elaboração própria com base em [2, 3].}\par}
 \end{figure}
 \textbf{Dados pessoais que atravessam o R3} [R3, hipóteses do inventário da P2B; bases legais a validar com o encarregado]: cadastro de cooperados; produção por posto e turno; imagens da esteira; movimento, postura ou biometria (apenas estudos voluntários de ergonomia); endereço de moradores (tratado pelo DM, compartilhamento mínimo). Dois pontos de cruzamento merecem atenção: o retorno da qualidade por rota (quanto menor a rota, mais próxima do domicílio) e os agentes A4, que coordenam a rede.
 
@@ -349,7 +351,7 @@ Gêmeo do sistema e gêmeo do projeto & P2B; P3A [R3] & \textbf{Acrescentada} a 
 O \textit{Guide} lista variáveis que influenciam a adaptação: criticidade, escala, duração, complexidade, padrões do setor, cultura, número de partes interessadas e maturidade em gestão de projetos [1, \textit{Guide} §3.2]. A tabela as lê para o R3.
 
 \begingroup\SingleSpacing\small
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*158/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*473/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*370/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*158/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*472/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*370/1000\relax}@{}}
 \toprule
 \textbf{Variável} & \textbf{Leitura típica no R3} & \textbf{Efeito na gestão}\\
 \midrule
@@ -362,11 +364,11 @@ O \textit{Guide} lista variáveis que influenciam a adaptação: criticidade, es
 \endfoot
 \bottomrule
 \endlastfoot
-Criticidade & Média: erro afeta renda de catadores e dados pessoais, não vidas; imagem e dado pessoal elevam a criticidade de DSQ2 & Rigor maior em privacidade e inclusão; menor em formalismo de custos\\[3pt]
+Criticidade & A avaliar por projeto: erros podem afetar renda, direitos dos titulares e segurança operacional; imagem e dados pessoais podem elevar a criticidade de DSQ2 & Controles proporcionais aos impactos verificados, inclusive em privacidade, inclusão e segurança\\[3pt]
 Escala & Pequena por cooperativa; grande na rede & Projetos pequenos, plano enxuto; rede exige integração\\[3pt]
 Duração & Incrementos curtos por DSQ; programa longo & Ciclos repetidos; gates por configuração\\[3pt]
 Complexidade & Sociotécnica, com muitas interfaces & Mapa de interfaces e acordos de dados\\[3pt]
-Padrões do setor & PNRS, decretos, LGPD, certificados de crédito & Requisitos de rastreabilidade e privacidade obrigatórios\\[3pt]
+Padrões do setor & PNRS, decretos, LGPD e, quando aplicável, mecanismos de certificação & Verificar requisitos de prestação de contas e proteção de dados aplicáveis ao projeto\\[3pt]
 Cultura & Autogestão, assembleia, saber tácito & Governança participativa; comunicação simples\\[3pt]
 Partes interessadas & Muitas e heterogêneas (catadores, SLU, compradores, moradores) & Engajamento diferenciado, incluindo titulares passivos\\[3pt]
 Maturidade & Baixa a média em gestão de projetos e em dados & Modelos prontos, treinamento, apoio da universidade\\[3pt]
@@ -383,7 +385,7 @@ Esta é a matriz que mostra o que é “sob medida”. A coluna \textit{Operaç�
 
 \begingroup\SingleSpacing\footnotesize
 \setcounter{table}{3}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*49/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*178/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*59/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*178/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*178/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*48/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*177/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*183/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*59/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*177/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*177/1000\relax}@{}}
 \caption[{Matriz de adaptação do guia R3}]{Matriz de adaptação do guia R3}\\
 \toprule
 \textbf{\#} & \textbf{Característica do R3} & \textbf{Escolha de adaptação} & \textbf{Prática (PMBOK 8 / SIPA)} & \textbf{Op.} & \textbf{Responsável} & \textbf{Evidência}\\
@@ -399,20 +401,20 @@ Esta é a matriz que mostra o que é “sob medida”. A coluna \textit{Operaç�
 \endlastfoot
 1 & Autogestão: a assembleia decide; os dados são da cooperativa [R3] & Autoridade de decisão local; comitê enxuto com representação da cooperativa & \textit{Initiate Project or Phase}; \textit{Assess and Implement Changes} [PMI] & M & Coordenação da cooperativa; gerente do projeto & Ata ou termo; registro de decisões\\[3pt]
 2 & Inclusão produtiva é filtro de projeto [R3] & Critério de exclusão no escopo: sem vigilância nem substituição de catadores & \textit{Elicit and Analyze Requirements}; \textit{Define Scope} [PMI]; 5SPA e 4BAL & A & Gerente do projeto; representantes de catadores & Requisitos; critérios de aceitação; lista de exclusões\\[3pt]
-3 & Dados pessoais de cooperados, imagens, moradores [R3] & Processos P1–P8 com gates antes de coletar & P1–P8 [P3A]; \textit{Identify Stakeholders}; \textit{Identify Risks} [PMI] & A & Encarregado de dados; gerente do projeto & Inventário; RIPD; registro de decisões\\[3pt]
+3 & Dados pessoais de cooperados, imagens, moradores [R3] & Processos P1–P8 com gates antes de iniciar novo tratamento de dados pessoais & P1–P8 [P3A]; \textit{Identify Stakeholders}; \textit{Identify Risks} [PMI] & A & Encarregado de dados; gerente do projeto & Inventário; RIPD; registro de decisões\\[3pt]
 4 & Baixa maturidade digital; conectividade e energia limitadas [R3] & Incrementos simples; operação desconectada; treinamento embutido & \textit{Plan Communications Management}; \textit{Lead the Team} [PMI] & M & Gerente do projeto; equipe técnica & Plano de comunicação; teste offline; registro de treinamento\\[3pt]
 5 & Recursos financeiros restritos; renda variável [R3] & Orçamento por configuração com reserva; custo de privacidade explícito & \textit{Estimate Costs}; \textit{Develop Budget}; \textit{Monitor and Control Finances} [PMI]; Inovação [LENTE] & M & Gerente do projeto; tesouraria da cooperativa & Orçamento por DSQ; reserva; variações\\[3pt]
 6 & Rede multiorganizacional [R3] & Acordos de dados e de papéis; processos harmonizados & \textit{Plan Sourcing Strategy}; \textit{Manage Communications} [PMI] & L & Gerente do projeto; SLU; cooperativas & Acordos; matriz de responsabilidades\\[3pt]
 7 & Evolução por cadeia DSQ(k) [R3] & Marcos = critérios de avanço de DSQ; validação por configuração & \textit{Develop Schedule}; \textit{Validate Scope} [PMI]; Sustentabilidade [LENTE] & M & Gerente do projeto; coordenação & Cronograma de marcos; ata de validação\\[3pt]
 8 & Agentes de IA recomendam, não decidem [R3] & Regra de decisão humana; log de recomendações aprovadas & \textit{Manage Project Execution}; \textit{Assess and Implement Changes} [PMI] & A & Coordenação ou assembleia & Trilha de auditoria; registro de aprovação\\[3pt]
-9 & Contexto legal: rastreabilidade de massa e certificados [R3] & Requisito de conciliação de pesagem; verificação de qualidade & \textit{Manage Quality Assurance} [PMI]; 3QPD & A & Responsável de qualidade; gerente do projeto & Conciliação; relatório de qualidade\\[3pt]
+9 & Prestação de contas e, quando aplicável, certificação de massa [R3] & Requisito de conciliação de pesagem; verificação de qualidade & \textit{Manage Quality Assurance} [PMI]; 3QPD & A & Responsável de qualidade; gerente do projeto & Conciliação; relatório de qualidade\\[3pt]
 10 & Retorno R3 \ensuremath{\rightarrow} DM e destino de suportes em D [R3] & Limites de compartilhamento e destino de dados acordados & \textit{Integrate and Align Project Plans} [PMI]; P2 e P8 [P3A] & L & Gerente do projeto; encarregado & Acordo de dados; registro de destino\\[3pt]
 11 & Gêmeo do sistema e gêmeo do projeto [R3] & Dados do sistema alimentam o registro de riscos do projeto & \textit{Monitor Risks}; \textit{Monitor and Control Project Performance} [PMI] & C & Gerente do projeto & Registro de riscos com gatilhos medidos\\[3pt]
 12 & Saber tácito e rotatividade [R3] & Captura de conhecimento por incremento; lições por DSQ & \textit{Manage Project Knowledge} [PMI] & M & Equipe; coordenação & Registro de lições; ontologia de materiais\\[3pt]
 13 & Propósito socioambiental: desvio de aterro, renda [R3] & Indicadores de sustentabilidade nos critérios de aceitação & Sustentabilidade [LENTE]; 5SPA [PMI] & A & Gerente do projeto; coordenação & Indicadores com linha de base ou plano de obtenção\\[3pt]
 14 & Maturidade tecnológica desigual entre DSQ [R3] & Nível de prontidão e tipo de atividade (P\&D, protótipo, implantação) por configuração & Inovação [LENTE]; \textit{Estimate Resources} [PMI] & A & Equipe técnica; universidade & Ficha de prontidão por DSQ\\[3pt]
 15 & Decisões sob incerteza e recursos limitados [R3] & Gate “vale iniciar / avançar?” com critério de risco explícito & Análise de negócios [LENTE]; \textit{Initiate Project or Phase}; \textit{Plan Risk Management} [PMI] & A & Coordenação; gerente do projeto & Registro do gate; critério e decisão\\[3pt]
-16 & Nem todo projeto compra de terceiros [R3] & Dispensar formalização de aquisição quando não há compra relevante, mantendo contratos e cláusulas de dados & \textit{Plan Sourcing Strategy} [PMI] & R & Gerente do projeto & Justificativa de dispensa\\[3pt]
+16 & Nem todo projeto compra de terceiros [R3] & Retirar a etapa de seleção de fornecedor quando não houver aquisição; se houver, formalizar conforme as regras aplicáveis, inclusive cláusulas de dados & \textit{Plan Sourcing Strategy} [PMI] & R & Gerente do projeto & Justificativa de não aplicação ou instrumento de aquisição\\[3pt]
 17 & Projeto pequeno [R3] & Planos de escopo e de cronograma reunidos, com rastreabilidade & \textit{Plan Scope Management}; \textit{Plan Schedule Management} [PMI] & C & Gerente do projeto & Plano integrado enxuto\\[3pt]
 \end{longtable}
 \endgroup
@@ -430,7 +432,7 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \node[above=1mm of G1,font=\sffamily\scriptsize,text width=2.4cm,align=center]{vale iniciar?};
 \node[box,text width=3.3cm,right=5mm of G1](PL){PL · D3 escopo · D4 privacidade e impacto\\ D5 prazo, custo, recursos\\ D6 riscos · D7 comunicação};
 \node[gate,right=5mm of PL](G2){G2};
-\node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{pode coletar dados / instrumentar?};
+\node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{dados pessoais / câmera?};
 \node[box,text width=3.3cm,anchor=north,at={($(G2 |- PL.south)+(0,-17mm)$)}](EX){EX · D8 executar, qualidade, direitos};
 \node[box,text width=3.3cm,left=5mm of EX](MC){MC · D9 monitorar, mudar, avançar};
 \node[gate,left=5mm of MC](G3){G3};
@@ -473,7 +475,7 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \textbf{Ações} & Escolher uma DSQ como fronteira; levantar alternativas; estimar esforço e riscos em ordem de grandeza; avaliar prontidão tecnológica; declarar hipóteses onde não houver patrocinador, orçamento ou autorização.\\[3pt]
 \textbf{Saídas / evidências} & Registro do gate G1 (decisão, critério, data, decisores); lista de hipóteses; delimitação do projeto.\\[3pt]
 \textbf{Critério de decisão} & A necessidade é verificável? Há alternativa mais simples? O risco a pessoas (dados, renda) é aceitável com os controles previstos? Há responsável para sustentar os benefícios? Se qualquer resposta for “não sei”, iniciar só um incremento de aprendizado.\\[3pt]
-\textbf{Motivo da adaptação} & Cooperativas têm pouca folga financeira e decidem em assembleia; o gate substitui um termo de abertura pesado e traz a análise de negócios ajustada a risco [LENTE]. \textbf{Operação:} modificar \textit{Initiate Project or Phase} (linha 1) e adicionar o gate (linha 15).\\[3pt]
+\textbf{Motivo da adaptação} & Cooperativas têm pouca folga financeira e decidem em assembleia; o gate fundamenta um termo de abertura enxuto e traz a análise de negócios ajustada a risco [LENTE]. \textbf{Operação:} modificar \textit{Initiate Project or Phase} (linha 1) e adicionar o gate (linha 15).\\[3pt]
 \end{longtable}
 \endgroup
 \vspace{4pt}
@@ -547,13 +549,13 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \endfoot
 \bottomrule
 \endlastfoot
-\textbf{Objetivo} & Decidir finalidade, base legal a verificar, papéis, retenção e controles \textbf{antes} de coletar ou instrumentar.\\[3pt]
-\textbf{Quando} & Antes de G2: coleta de dados, instalação de câmera ou integração com outro gêmeo.\\[3pt]
+\textbf{Objetivo} & Decidir finalidade, hipótese de base legal, papéis, retenção e controles \textbf{antes} de iniciar novo tratamento de dados pessoais ou instrumentar.\\[3pt]
+\textbf{Quando} & Antes de iniciar o tratamento previsto para a DSQ, instalar câmera ou integrar dados pessoais com outro gêmeo; a decisão é registrada em G2.\\[3pt]
 \textbf{Responsável} & Encarregado de dados e coordenação (decidem); gerente do projeto (integra); assessoria jurídica (apoio).\\[3pt]
 \textbf{Entradas} & Inventário (D2); arquitetura do gêmeo; mapa de fluxos.\\[3pt]
 \textbf{Ações} & P2 planejar a gestão de privacidade; P3 avaliar impactos (decidir se cabe RIPD, conforme orientação da ANPD [10], e registrar a decisão); P4 selecionar controles proporcionais: agregação por posto, processamento local, descarte após extração de métricas, restrição de acesso, retenção.\\[3pt]
 \textbf{Saídas / evidências} & Plano de privacidade; registro de avaliação de impacto e, quando cabível, RIPD; plano de controles com responsáveis; registro do gate G2.\\[3pt]
-\textbf{Critério de decisão} & Sem inventário, finalidade e decisão sobre RIPD, não se coleta nem se instrumenta. O R3 exige RIPD antes de DSQ2, que usa câmera [3].\\[3pt]
+\textbf{Critério de decisão} & Sem inventário, finalidade, base legal validada e decisão sobre RIPD, não se inicia tratamento de dados pessoais nem instrumentação. Este guia exige RIPD antes da DSQ2 com câmera como condição de projeto [3]; a exigência legal de RIPD depende do caso concreto [10].\\[3pt]
 \textbf{Motivo da adaptação} & Imagens da esteira e dados de produção por posto podem reidentificar pessoas ou virar instrumento de pressão. \textbf{Operação:} adicionar P2–P4 como gate (linha 3).\\[3pt]
 \end{longtable}
 \endgroup
@@ -780,7 +782,7 @@ P8 Encerrar ou transferir tratamento & Destino dos dados e suportes & Decisão d
 \noindent Bases legais são \textbf{hipóteses a validar com o encarregado de dados} [3]. A LGPD é a lei brasileira de proteção de dados pessoais [7].
 \begingroup\SingleSpacing\footnotesize
 \setcounter{table}{6}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*136/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*158/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*298/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*273/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*136/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*157/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*349/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*136/1000\relax}@{}}
 \caption[{Dados do R3, hipóteses de base legal e gate}]{Dados do R3, hipóteses de base legal e gate}\\
 \toprule
 \textbf{Dado} & \textbf{Finalidade} & \textbf{Base legal possível (LGPD)} & \textbf{Controle mínimo} & \textbf{Gate}\\
@@ -796,8 +798,9 @@ P8 Encerrar ou transferir tratamento & Destino dos dados e suportes & Decisão d
 \endlastfoot
 Cadastro de cooperados & Gestão, rateio, contratos & Execução de contrato (art. 7º, V); obrigação legal (art. 7º, II) & Acesso restrito; minimização & G2\\[3pt]
 Produção por posto e turno & Planejamento e rateio & Execução de contrato; legítimo interesse (art. 7º, IX), com teste de balanceamento & Agregação; proibição de uso punitivo; transparência ao cooperado & G2\\[3pt]
-Imagens da esteira & Composição do fluxo & Legítimo interesse, se não houver identificação & Enquadrar só a esteira; processar no local; descartar após extrair métricas & \textbf{RIPD antes de DSQ2}\\[3pt]
-Movimento, postura ou biometria & Estudos de ergonomia & Consentimento específico e destacado (art. 11, I) & Só estudos voluntários; anonimização; RIPD & RIPD + decisão da assembleia\\[3pt]
+Imagens da esteira & Composição do fluxo & Se pessoas forem identificáveis, hipótese do art. 7º a validar; legítimo interesse só para dados não sensíveis e após teste de balanceamento [14]. Se não houver pessoa identificável, não há dado pessoal nessa imagem & Enquadrar só a esteira; processar no local; descartar após extrair métricas & \textbf{RIPD antes de DSQ2: condição do guia}\\[3pt]
+Movimento ou postura identificáveis & Estudos de ergonomia & Hipótese do art. 7º a validar conforme finalidade e contexto; não presumir consentimento válido & Estudo voluntário; minimização; avaliação de impacto & G2 + decisão da assembleia\\[3pt]
+Biometria vinculada a pessoa & Estudos de ergonomia & Dado sensível: hipótese do art. 11 a validar; consentimento específico e destacado é uma possibilidade, se livre e adequado ao contexto & Evitar se não for necessária; controles reforçados; RIPD & RIPD + decisão da assembleia\\[3pt]
 Endereço de moradores & Agendamento de coleta & Tratado pelo gêmeo do DM & Compartilhamento mínimo entre gêmeos & Acordo de dados DM–R3\\[3pt]
 \end{longtable}
 \endgroup
@@ -867,7 +870,7 @@ Endereço de moradores & Agendamento de coleta & Tratado pelo gêmeo do DM & Com
 \endgroup
 \textbf{O que o cenário mostra.} (i) A necessidade do real (conhecer o fluxo) não é abandonada pelo filtro de privacidade; ela é atendida de forma proporcional (métricas agregadas). (ii) Os gates fazem a gestão decidir \textit{antes} de coletar. (iii) Cada artefato aponta para uma linha da Tabela 4, o que torna as escolhas rastreáveis.
 
-\textbf{O que alimentará a entrega seguinte (marcos iniciais do projeto).} O cenário sugere, como \textbf{candidato} de projeto delimitado, a implantação de uma DSQ em uma cooperativa-piloto, com: necessidade e lacuna (§8, etapa 1); alternativas para o \textit{business case} (amostragem manual, registro apenas por pesagem, câmera local); benefícios candidatos (reação no dia; renda; desvio de aterro), todos a medir; riscos iniciais (Tabela 9, etapas 2, 4 e 6); partes interessadas (Tabela de §2.3); e as regras do guia que sustentarão o plano (fichas D1–D10). A escolha final do projeto, do patrocinador e dos números cabe à próxima entrega.
+\textbf{O que alimentará a entrega seguinte (marcos iniciais do projeto).} O cenário da DSQ2 expõe riscos e dependências que favorecem avaliar primeiro a \textbf{DSQ1 — registro e visibilidade} como projeto-candidato em uma cooperativa-piloto. A próxima entrega deverá comparar alternativas (processo manual, registro digital mínimo e câmera), explicitar necessidades e lacunas, benefícios mensuráveis, riscos iniciais (Tabela 9, etapas 2, 4 e 6), partes interessadas (§2.3) e as regras do guia que sustentarão o plano (fichas D1–D10). A escolha e autorização do projeto, do patrocinador e dos números dependem de validação; renda e desvio de aterro são benefícios futuros, sem atribuição direta à DSQ1.
 
 \section{Verificação, rastreabilidade e uso do guia}
 \subsection{Lista de verificação de uso}
@@ -877,7 +880,7 @@ Antes de aplicar o guia a um projeto R3, conferir:
 \item A DSQ e a cooperativa estão delimitadas (D1)? Há registro do gate G1?
 \item O inventário de dados existe, mesmo que conclua que não há dado pessoal (D2)?
 \item O escopo declara exclusões e protege o catador como decisor (D3)?
-\item Há decisão sobre RIPD e controles antes de coletar ou instrumentar (D4, G2)?
+\item Há base legal validada, decisão sobre RIPD e controles antes de iniciar novo tratamento de dados pessoais ou instrumentar (D4, G2)?
 \item Cada marco tem critério de avanço e custo previsto (D5)?
 \item O registro de riscos inclui dano a pessoas e gatilhos do gêmeo (D6)?
 \item Cooperados e titulares conseguem saber o que é registrado (D7)?
@@ -925,9 +928,7 @@ Revisar (i) quando a P3C for obtida (Tabela 3 e §3.3); (ii) após o primeiro us
 
 % AVISO-IA:INICIO
 \subsection{Uso de inteligência artificial}
-Este trabalho usou IA generativa (Claude Sonnet 5.5, por meio do Claude Code) como apoio à leitura das entregas anteriores do grupo e do PMBOK 8, à estruturação, à redação de tabelas e à tradução. Seguimos, no que couber, a Portaria CNPq nº 3.004/2026 (CNPq, 2026), que pede declarar a ferramenta e sua versão (Claude Sonnet 5.5), a fase da pesquisa (elaboração dos documentos) e a finalidade do uso (leitura de fontes, estruturação, tabelas e tradução), e atribui aos autores a responsabilidade integral e a validação final do conteúdo (arts. 4º e 6º). Adicionalmente, OpenAI Codex (modelo GPT-6) apoiou a revisão visual dos diagramas, os ajustes de LaTeX e a conferência dos PDFs desta entrega.
-
-\textbf{A IA não é autora nem fonte.} Afirmações sobre o PMBOK 8, a LGPD ou o componente R3 indicam a fonte para conferência. \textbf{Riscos conhecidos:} invenção de referências, troca de números, nomes de processos e tradução entre português e inglês; por isso, contagens, nomes de processos e referências devem ser conferidos contra as fontes. \textbf{Responsabilidade:} o grupo responde pelo conteúdo. A declaração descreve categorias de uso, não registra cada interação. O cenário é hipotético; não houve coleta de dados pessoais de terceiros.
+Este trabalho usou Claude Sonnet 5.5 (Claude Code) e OpenAI Codex (GPT-6) como apoio à elaboração e à revisão desta entrega. O grupo verificou o resultado e responde pelo conteúdo, conforme a Portaria CNPq nº 3.004/2026. A IA não é autora nem fonte.
 
 CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). \textit{Portaria CNPq nº 3.004, de 16 de novembro de 2026}: institui diretrizes para o uso de modelos de Inteligência Artificial Generativa (IAG) e Inteligência Preditiva (IAP) na pesquisa científica apoiada pelo CNPq. Diário Oficial da União, Brasília, DF, seção 1, extra A, ed. 217-A, p. 1, 18 nov. 2026. Disponível em: <\url{https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>}.
 
@@ -981,7 +982,7 @@ Numeradas na ordem de primeira citação. No texto, a numeração aparece entre 
 
 \refentry{8}{GIEL, R.; D\k{A}BROWSKA, A. Digital twin concept for manual waste sorting management. \textit{Environment Protection Engineering}, v. 51, n. 1, p. 65-74, 2025. DOI: 10.37190/epe250104.}
 
-\refentry{9}{BRASIL. \textit{Decreto nº 10.936, de 12 de janeiro de 2022}, \textit{Decreto nº 11.413, de 13 de fevereiro de 2023} e \textit{Decreto nº 11.414, de 13 de fevereiro de 2023}. Brasília, DF.}
+\refentry{9}{BRASIL. \textit{Decreto nº 10.936, de 12 de janeiro de 2022}; \textit{Decreto nº 11.413, de 13 de fevereiro de 2023}; \textit{Decreto nº 11.414, de 13 de fevereiro de 2023}. Brasília, DF. Textos oficiais disponíveis em: \url{https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d10936.htm}; \url{https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11413.htm}; \url{https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11414.htm}.}
 
 \refentry{10}{ANPD — AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS. \textit{Relatório de Impacto à Proteção de Dados Pessoais (RIPD): perguntas e respostas}. Brasília: ANPD, [s.d.]. Disponível em: \url{https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/relatorio-de-impacto-a-protecao-de-dados-pessoais-ripd}.}
 
@@ -990,6 +991,8 @@ Numeradas na ordem de primeira citação. No texto, a numeração aparece entre 
 \refentry{12}{GHARAJEDAGHI, J. \textit{Systems thinking: managing chaos and complexity}. 3. ed. Burlington: Morgan Kaufmann, 2011.}
 
 \refentry{13}{DIGITAL TWIN CONSORTIUM (DTC). \textit{Digital twins capabilities periodic table}. Versão 1.2. [S.l.]: DTC, 2025.}
+
+\refentry{14}{ANPD — AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS. \textit{Guia orientativo: hipóteses legais de tratamento de dados pessoais — legítimo interesse}. Brasília: ANPD, 2024. Disponível em: \url{https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_hipoteses_legais_tratamento_de_dados_pessoais_legitimo_interesse}.}
 
 
 \end{document}

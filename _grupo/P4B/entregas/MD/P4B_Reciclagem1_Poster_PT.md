@@ -18,32 +18,37 @@ flowchart LR
 
 ## 1. Necessidade
 
-Na triagem manual, a cooperativa conhece em geral só o **peso total do dia**; a produção só aparece ao pesar fardos e a venda não se liga ao que entrou. Decretos de 2023 tornam a comprovação rastreável de massas uma necessidade concreta [3, 4]. **Lacuna:** registro conferível, visível e com privacidade. A situação da cooperativa-piloto é **hipótese** a confirmar no galpão.
+Na triagem manual descrita para o R3, conhece-se em geral só o **peso total do dia**; a produção aparece ao pesar fardos e a venda não se liga ao que entrou [3]. O Decreto 11.413/2023 prevê certificados de logística reversa; o 11.414/2023 institui o Programa Pró-Catadoras e Pró-Catadores [4]. **Lacuna proposta:** registro conferível e visível para prestação de contas e eventual certificação. A situação da cooperativa-piloto é **hipótese** a confirmar no galpão.
 
 ## 2. *Business case*: decisão
 
 | Alternativa | Leitura |
 | --- | --- |
 | A0 não fazer | Não atende às necessidades |
-| A1 melhorar o processo manual | Barata e segura; sem base de dados; **contingência** |
+| A1 melhorar o processo manual | Simples, com dados dispersos; **contingência sujeita a autorização** |
 | **A2 registro digital mínimo (DSQ1)** | **Recomendada:** equilibra aderência, risco, custo e prontidão |
 | A3 câmera na esteira (DSQ2) já de início | Maior risco à pessoa e custo; exige RIPD antes |
 | A4 solução de terceiros | Desconhecida; não pesquisada |
 
-**Vale iniciar (G1)** se: assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo · necessidade verificada na cooperativa · sem imagem nem dado individual · risco residual aceito.
+**Vale iniciar (G1)** se: assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo · necessidade verificada na cooperativa · sem imagem nem dado individual além do mínimo para operadores · risco residual aceito.
 
 ## 3. Benefícios (metas ilustrativas, a calibrar com a linha de base)
 
 | Benefício | Indicador | Responsável |
 | --- | --- | --- |
 | B1 visibilidade | ≥ 90% dos lotes e fardos registrados no mesmo dia | Ponto focal |
-| B2 rastreabilidade | Divergência entrada × fardos × venda explicada | Qualidade da cooperativa |
+| B2 rastreabilidade | Conciliação explicada, incluindo rejeitos e estoques | Qualidade da cooperativa |
 | B3 transparência | ≥ 80% dos cooperados explicam o que é registrado | Coordenação |
+
+## Indicadores e acompanhamento
+
+| Benefício | Indicador | Responsável |
+| --- | --- | --- |
 | B4 base para a DSQ2 | Critérios de avanço atendidos | Gerente; assembleia |
 | B5 privacidade | 100% dos fluxos com finalidade e base antes de operar; zero uso punitivo | Encarregado de dados |
 | B6 renda e desvio de aterro | **Benefício futuro**; sem meta na DSQ1 | Coordenação |
 
-**Linha de base a obter:** quatro semanas de observação do processo atual. Depois da entrega: painel semanal, conciliação mensal, pesquisa e revisão de privacidade trimestrais.
+**Linha de base a obter:** quatro semanas de observação de totais agregados, sem identificadores pessoais; pesquisa com cooperados só após G2. Depois da entrega: painel semanal, conciliação mensal, pesquisa e revisão de privacidade trimestrais.
 
 ## 4. Termo de abertura (proposta **não assinada**)
 
@@ -54,7 +59,7 @@ Na triagem manual, a cooperativa conhece em geral só o **peso total do dia**; a
 | Semana | Marco |
 | --- | --- |
 | 2 | **G1** vale iniciar |
-| 5 | **G2** pode coletar dados (avaliação de impacto, controles) |
+| 5 | **G2** pode tratar dados pessoais do DSQ1 (avaliação de impacto, bases legais, controles) |
 | 6 | Modelo de dados validado em assembleia |
 | 7–10 | Operação em paralelo ao processo atual |
 | 11 | **G3** avançar ou repetir; medir B1–B5 |
@@ -71,5 +76,5 @@ Projeto hipotético (cooperativa CH-1 fictícia); prazos, esforço e metas são 
 **Referências:** [1] PMI. *PMBOK Guide*, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P4A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Brasil. Decretos 11.413 e 11.414, 2023.
 
 <!-- AVISO-IA:INICIO -->
-*Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (CNPq, 2026). Adicionalmente, OpenAI Codex (modelo GPT-6) apoiou a revisão visual dos diagramas, os ajustes de LaTeX e a conferência dos PDFs desta entrega.*
+*Uso de IA: Claude Sonnet 5.5 e OpenAI Codex (GPT-6) apoiaram a elaboração e a revisão desta entrega; o grupo é responsável pelo conteúdo (CNPq, 2026).*
 <!-- AVISO-IA:FIM -->

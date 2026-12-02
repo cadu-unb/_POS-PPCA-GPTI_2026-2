@@ -20,7 +20,7 @@ PMBOK 8 (7 domains, 40 processes, 6 principles, 5 focus areas, *tailoring*) **+*
 ```mermaid
 flowchart LR
     C["R3 characteristics<br/>self-management · productive inclusion<br/>personal data · network · DSQ"] --> T(("TAILORING<br/>A · M · R · B · L"))
-    T --> D["10 decisions D1–D10<br/>G1 worth starting · G2 may collect · G3 advance"]
+    T --> D["10 decisions D1–D10<br/>G1 start · G2 personal data/camera · G3 advance"]
     classDef core fill:#c8f0ec,stroke:#087f8c,stroke-width:3px,color:#064f57
     classDef el fill:#e8f1fa,stroke:#17365d,stroke-width:2px,color:#17365d
     class T core
@@ -41,7 +41,7 @@ flowchart LR
 flowchart LR
     IN["IN · D1 delimit and decide<br/>D2 stakeholders and data subjects"] --> G1{{"G1 worth starting?"}}
     G1 --> PL["PL · D3 scope · D4 privacy and impact<br/>D5 schedule, cost, resources<br/>D6 risks · D7 communication"]
-    PL --> G2{{"G2 may collect data / instrument?"}}
+    PL --> G2{{"G2 personal data / camera?"}}
     G2 --> EX["EX · D8 execute, quality, rights"]
     EX --> MC["MC · D9 monitor, change, advance"]
     MC --> G3{{"G3 advance from DSQ?"}}
@@ -61,12 +61,12 @@ The fictitious cooperative CH-1 assesses moving from record (DSQ1) to **instrume
 
 ## 6. What comes next
 
-The example indicates the candidate project for the initial milestones of the next deliverable: deploy a DSQ in a pilot cooperative (need, *business case*, benefits, project charter, management plan).
+The DSQ2 example shows why **DSQ1 (recording and visibility)** should be assessed first as a candidate project in a pilot cooperative. The next deliverable sets out the need, *business case*, benefits, project charter and management plan.
 
-**Limits:** documentary guide; not applied in the field; without the P3C; legal bases and the need for a DPIA depend on legal analysis; not an official PMI extension.
+**Limits:** documentary guide; not applied in the field; without the P3C; legal bases and the legal requirement for a DPIA (RIPD) depend on the case; the guide requires a DPIA (RIPD) for DSQ2 with a camera; not an official PMI extension.
 
 **References:** [1] PMI. *PMBOK Guide*, 8th ed., 2025. [2] Reciclagem 1 / Privacy 2 Group. P2A, 2026. [3] Reciclagem 1 / Privacy 2 Group. P2B, 2026. [4] Privacy 2 Group. P3A, 2026.
 
 <!-- AVISO-IA:INICIO -->
-*AI use: Generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (CNPq, 2026). Additionally, OpenAI Codex (GPT-6 model) supported visual review of the diagrams, LaTeX adjustments and verification of this deliverable's PDFs.*
+*AI use: Claude Sonnet 5.5 and OpenAI Codex (GPT-6) supported the preparation and review of this deliverable; the group is responsible for its content (CNPq, 2026).*
 <!-- AVISO-IA:FIM -->

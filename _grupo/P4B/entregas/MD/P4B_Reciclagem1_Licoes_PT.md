@@ -12,9 +12,9 @@
 
 **3. Metas sem linha de base precisam de plano, não de número firme.** Os benefícios têm indicadores e metas **ilustrativas**, mas a primeira atividade do cronograma é obter a linha de base em quatro semanas. A lição é que o plano de benefícios é, na prática, um plano para **conseguir os dados** que justificarão as metas.
 
-**4. O *business case* ficou melhor com uma alternativa "sem tecnologia".** Incluir a melhoria do processo manual (e não só "não fazer") deu ao projeto uma contingência honesta: se o portão de decisão não for atendido, a cooperativa ainda ganha algo. Comparar também a câmera na esteira mostrou que a alternativa mais "inteligente" não é a mais adequada a quem tem pouca folga e pessoas como titulares de dados.
+**4. O *business case* ficou melhor com uma alternativa "sem tecnologia".** Incluir a melhoria do processo manual (e não só "não fazer") deu ao projeto uma contingência a propor à cooperativa, sujeita à sua autorização se o portão de decisão não for atendido. Comparar também a câmera na esteira mostrou que a alternativa mais "inteligente" não é a mais adequada a quem tem pouca folga e pessoas como titulares de dados.
 
-**5. Privacidade entrou no escopo, não no fim.** Até a trilha de auditoria da ferramenta é dado pessoal dos operadores. Registrar por turno e material, não por pessoa, e decidir sobre a avaliação de impacto antes de coletar foram decisões de escopo e de cronograma, não tarefas de conformidade posteriores.
+**5. Privacidade entrou no escopo, não no fim.** Até a trilha de auditoria da ferramenta é dado pessoal dos operadores. Registrar por turno e material, não por pessoa, e decidir sobre a avaliação de impacto antes de iniciar o tratamento de dados pessoais do DSQ1 foram decisões de escopo e de cronograma, não tarefas de conformidade posteriores.
 
 **6. Uma tabela de consistência é o instrumento de revisão.** Cruzar objetivo, indicador, prazo, custo, responsável e risco nos cinco marcos obriga a que cada benefício tenha quem o meça e um prazo coerente com o cronograma. Montamos a tabela como parte da elaboração, mas ela ainda **não foi revisada por outra pessoa**; fica a recomendação de mantê-la como ferramenta de revisão em todo projeto.
 
@@ -27,5 +27,5 @@ Confirmaríamos uma cooperativa real e seu patrocinador, obteríamos cotações 
 **Limite deste trabalho:** são documentos de início e planejamento de projeto hipotético; não relatam execução, benefícios realizados nem autorização real.
 
 <!-- AVISO-IA:INICIO -->
-*Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou leitura de fontes, estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (CNPq, 2026). Adicionalmente, OpenAI Codex (modelo GPT-6) apoiou a revisão visual dos diagramas, os ajustes de LaTeX e a conferência dos PDFs desta entrega.*
+*Uso de IA: Claude Sonnet 5.5 e OpenAI Codex (GPT-6) apoiaram a elaboração e a revisão desta entrega; o grupo é responsável pelo conteúdo (CNPq, 2026).*
 <!-- AVISO-IA:FIM -->

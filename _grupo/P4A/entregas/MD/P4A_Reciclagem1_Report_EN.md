@@ -52,7 +52,7 @@ R3 belongs to the solid waste system (SRS), which is part of the P3RD programme 
 | **Function** | Recycle dry waste via cooperatives in four functional groups: C1 selective collection, T1 sorting, T2 transformation (organisational and material) and C2 commercialisation. Results: landfill diversion, work and income, return of materials to the chain, environmental education. | Monitor, predict, simulate, recommend and demonstrate the performance of C1 to C2; generate and update the DSQ(k) reference configurations. |
 | **Structure** | Cooperatives, sheds, sorting belts, presses, scales, vehicles, protective equipment, statute and assemblies, apportionment rules, contracts with the SLU, buyers, industry, generators, university. | Weighing, flow, composition, environment and market data (connected scale, sensor, *encoder*, belt camera, mobile phones); materials ontology, business rules, simulation models; four AI agents (A1–A4); APIs and data agreements with the SLU, Sinir, buyers and other twins. |
 | **Process** | Sequence C1 → T1 → T2 → C2, with flows of material, information and money. Loss of information at the handovers: what arrives is known only in aggregate; sorting output appears only in the weighing of bales; the sale is recorded without a link to the incoming composition. | Cycle of sense → understand → decide → act → learn, synchronised with the real system at the frequency each decision requires; evolution through a chain of configurations DSQ1, DSQ2, DSQ3, DSQn (configurations table below). |
-| **Context** | Waste recovery via cooperatives (C0); SRS (C1); P3RD programme (C2); AEDR portfolio (C3). PNRS, Decree 10.936/2022, Decrees 11.413 and 11.414/2023 (recycling credit certificates; waste pickers at the centre of the component) [9]. | Same context, with the LGPD constraining the data structure, limited connectivity and energy in the shed, and data that belong to the cooperative. |
+| **Context** | Waste recovery via cooperatives (C0); SRS (C1); P3RD programme (C2); AEDR portfolio (C3). PNRS, Decree 10.936/2022, Decree 11.413/2023 (certificates within reverse logistics) and Decree 11.414/2023 (Pro-Waste Pickers Programme) [9]. | Same context, with the LGPD governing personal data processing, limited connectivity and energy in the shed, and data governance by the cooperative. |
 
 **Implementable configurations** [R3, P2B]. The twin evolves through a chain of configurations, each compatible with the state of the real system at that moment:
 
@@ -83,13 +83,14 @@ R3 belongs to the solid waste system (SRS), which is part of the P3RD programme 
 
 ### 2.4 Material flows, data flows and interfaces
 
-**Figure 1 — R3 flows and interfaces with DM and D.** Solid arrows: material. Dashed arrows: information. Management scenario, not an audited flow. *Own elaboration based on [2, 3].*
+**Figure 1 — R3 flows and interfaces with DM and D.** Solid arrows: material from generators and rejects sent to landfill. Dashed arrows: information, including the DM interface. Management scenario, not an audited flow. *Own elaboration based on [2, 3].*
 
-<!-- Future drawing: four blocks in sequence C1 → T1 → T2 → C2, inside a frame "R3 cooperative". On the left, a DM block with a material arrow to C1; on the right, a D (landfill) block receiving rejects from T1/T2. Blue dashed arrow from R3 to DM: "quality of separation by route". Dashed arrows to SLU (accountability reporting) and buyers (sales records). Above R3, a digital twin icon with A1–A4. Alternative text: sequence C1–T1–T2–C2 with material and data interfaces with DM, SLU, buyers and landfill. -->
+<!-- Diagram: four blocks C1 → T1 → T2 → C2 within R3. Generators send material to C1; DM sends registration and route information and receives sorting quality by route. T1 sends rejects to landfill. R3 sends accountability information to SLU and C2 sends sales records to buyers. Alt text: material from generators follows C1–T1–T2–C2; DM is an information interface. -->
 
 ```mermaid
 flowchart LR
-    DM["DM · Mobiliser<br/>registration, route"] -->|separated material| C1
+    G["Generators / residents"] -->|separated material| C1
+    DM["DM · Mobiliser<br/>registration, route"] -. registration and route .-> C1
     subgraph R3["R3 · cooperative"]
         C1["C1 collection"] --> T1["T1 sorting"] --> T2["T2 transformation"] --> C2["C2 commercialisation"]
     end
@@ -150,11 +151,11 @@ The *Guide* lists variables that influence tailoring: criticality, scale, durati
 
 | Variable | Typical reading in R3 | Effect on management |
 | --- | --- | --- |
-| Criticality | Medium: errors affect waste pickers' income and personal data, not lives; images and personal data raise the criticality of DSQ2 | Greater rigour in privacy and inclusion; less in cost formalism |
+| Criticality | To be assessed per project: errors may affect income, data subjects' rights and operational safety; images and personal data may raise the criticality of DSQ2 | Controls proportionate to verified impacts, including privacy, inclusion and safety |
 | Scale | Small per cooperative; large across the network | Small projects, lean plan; the network requires integration |
 | Duration | Short increments per DSQ; long programme | Repeated cycles; gates per configuration |
 | Complexity | Sociotechnical, with many interfaces | Interface map and data agreements |
-| Industry standards | PNRS, decrees, LGPD, credit certificates | Mandatory traceability and privacy requirements |
+| Industry standards | PNRS, decrees, LGPD and, where applicable, certification mechanisms | Check accountability and data protection requirements applicable to the project |
 | Culture | Self-management, assembly, tacit knowledge | Participatory governance; simple communication |
 | Stakeholders | Many and heterogeneous (waste pickers, SLU, buyers, residents) | Differentiated engagement, including passive data subjects |
 | Maturity | Low to medium in project management and in data | Ready-made templates, training, university support |
@@ -175,20 +176,20 @@ This is the matrix that shows what "tailored" means. The *Operation* column uses
 | ---: | --- | --- | --- | :-: | --- | --- |
 | 1 | Self-management: the assembly decides; the data belong to the cooperative [R3] | Local decision authority; lean committee with cooperative representation | *Initiate Project or Phase*; *Assess and Implement Changes* [PMI] | M | Cooperative coordination; project manager | Minutes or term; decision log |
 | 2 | Productive inclusion is a project filter [R3] | Exclusion criterion in scope: no surveillance and no replacement of waste pickers | *Elicit and Analyze Requirements*; *Define Scope* [PMI]; 5SPA and 4BAL | A | Project manager; waste picker representatives | Requirements; acceptance criteria; list of exclusions |
-| 3 | Personal data of cooperative members, images, residents [R3] | Processes P1–P8 with gates before collecting | P1–P8 [P3A]; *Identify Stakeholders*; *Identify Risks* [PMI] | A | Data protection officer; project manager | Inventory; DPIA; decision log |
+| 3 | Personal data of cooperative members, images, residents [R3] | Processes P1–P8 with gates before new personal data processing starts | P1–P8 [P3A]; *Identify Stakeholders*; *Identify Risks* [PMI] | A | Data protection officer; project manager | Inventory; DPIA; decision log |
 | 4 | Low digital maturity; limited connectivity and energy [R3] | Simple increments; offline operation; embedded training | *Plan Communications Management*; *Lead the Team* [PMI] | M | Project manager; technical team | Communications plan; offline test; training record |
 | 5 | Restricted financial resources; variable income [R3] | Budget per configuration with reserve; explicit privacy cost | *Estimate Costs*; *Develop Budget*; *Monitor and Control Finances* [PMI]; Innovation [LENS] | M | Project manager; cooperative treasury | Budget per DSQ; reserve; variances |
 | 6 | Multi-organisational network [R3] | Data and role agreements; harmonised processes | *Plan Sourcing Strategy*; *Manage Communications* [PMI] | L | Project manager; SLU; cooperatives | Agreements; responsibility matrix |
 | 7 | Evolution through the DSQ(k) chain [R3] | Milestones = DSQ advancement criteria; validation per configuration | *Develop Schedule*; *Validate Scope* [PMI]; Sustainability [LENS] | M | Project manager; coordination | Milestone schedule; validation minutes |
 | 8 | AI agents recommend, do not decide [R3] | Human decision rule; log of approved recommendations | *Manage Project Execution*; *Assess and Implement Changes* [PMI] | A | Coordination or assembly | Audit trail; approval record |
-| 9 | Legal context: mass traceability and certificates [R3] | Weighing reconciliation requirement; quality verification | *Manage Quality Assurance* [PMI]; 3QPD | A | Quality lead; project manager | Reconciliation; quality report |
+| 9 | Accountability and, where applicable, mass certification [R3] | Weighing reconciliation requirement; quality verification | *Manage Quality Assurance* [PMI]; 3QPD | A | Quality lead; project manager | Reconciliation; quality report |
 | 10 | Return flow R3 → DM and destination of media in D [R3] | Agreed limits on sharing and on data destination | *Integrate and Align Project Plans* [PMI]; P2 and P8 [P3A] | L | Project manager; data protection officer | Data agreement; destination record |
 | 11 | System twin and project twin [R3] | System data feed the project's risk register | *Monitor Risks*; *Monitor and Control Project Performance* [PMI] | B | Project manager | Risk register with measured triggers |
 | 12 | Tacit knowledge and turnover [R3] | Knowledge capture per increment; lessons per DSQ | *Manage Project Knowledge* [PMI] | M | Team; coordination | Lessons log; materials ontology |
 | 13 | Socio-environmental purpose: landfill diversion, income [R3] | Sustainability indicators in the acceptance criteria | Sustainability [LENS]; 5SPA [PMI] | A | Project manager; coordination | Indicators with baseline or plan to obtain one |
 | 14 | Uneven technological maturity across DSQs [R3] | Readiness level and type of activity (R&D, prototype, deployment) per configuration | Innovation [LENS]; *Estimate Resources* [PMI] | A | Technical team; university | Readiness sheet per DSQ |
 | 15 | Decisions under uncertainty and limited resources [R3] | "Worth starting / advancing?" gate with explicit risk criterion | Business analysis [LENS]; *Initiate Project or Phase*; *Plan Risk Management* [PMI] | A | Coordination; project manager | Gate record; criterion and decision |
-| 16 | Not every project buys from third parties [R3] | Dispense with procurement formalisation when there is no relevant purchase, keeping contracts and data clauses | *Plan Sourcing Strategy* [PMI] | R | Project manager | Justification for dispensing |
+| 16 | Not every project buys from third parties [R3] | Omit supplier selection when there is no acquisition; otherwise formalize according to applicable rules, including data clauses | *Plan Sourcing Strategy* [PMI] | R | Project manager | Reason for non-application or procurement instrument |
 | 17 | Small project [R3] | Scope and schedule plans combined, with traceability | *Plan Scope Management*; *Plan Schedule Management* [PMI] | B | Project manager | Lean integrated plan |
 
 The 17 rows cover the five operations: add (2, 3, 8, 9, 13, 14, 15), modify (1, 4, 5, 7, 12), remove (16), blend (11, 17) and align (6, 10). No operation dispenses with a legal or contractual requirement [1, *Guide* §3.3].
@@ -198,13 +199,13 @@ Each decision is a **card**: objective, when it applies, owner, inputs, actions,
 
 **Figure 2 — The ten decisions and the five focus areas, with the gates.** The three gates (G1, G2, G3) are decision points of the guide; the dashed arrow indicates the return to planning when a relevant change occurs. *Own elaboration.*
 
-<!-- Future drawing: horizontal band with five blocks IN, PL, EX, MC, CL. IN: D1, D2. PL: D3–D7. EX: D8. MC: D9. CL: D10. Diamonds G1 (after D1: worth starting), G2 (after D4: may collect data / switch on camera) and G3 (in D9: advance from DSQ). Dashed arrow from MC to PL: "relevant change". Alternative text: ten decisions distributed across five focus areas, with three gates. -->
+<!-- Diagram: five blocks IN, PL, EX, MC, CL. IN: D1, D2. PL: D3–D7. EX: D8. MC: D9. CL: D10. Gates G1 (worth starting), G2 (new personal data processing or camera) and G3 (advance from DSQ). Dashed arrow from MC to PL: "relevant change". Alt text: ten decisions distributed across five focus areas, with three gates. -->
 
 ```mermaid
 flowchart LR
     IN["IN · D1 delimit and decide<br/>D2 stakeholders and data subjects"] --> G1{{"G1 worth starting?"}}
     G1 --> PL["PL · D3 scope · D4 privacy and impact<br/>D5 schedule, cost, resources<br/>D6 risks · D7 communication"]
-    PL --> G2{{"G2 may collect data / instrument?"}}
+    PL --> G2{{"G2 personal data / camera?"}}
     G2 --> EX["EX · D8 execute, quality, rights"]
     EX --> MC["MC · D9 monitor, change, advance"]
     MC --> G3{{"G3 advance from DSQ?"}}
@@ -223,7 +224,7 @@ flowchart LR
 | **Actions** | Choose one DSQ as the boundary; survey alternatives; estimate effort and risks as orders of magnitude; assess technology readiness; state hypotheses wherever there is no sponsor, budget, or authorization. |
 | **Outputs / evidence** | Record of gate G1 (decision, criterion, date, decision-makers); list of hypotheses; project delimitation. |
 | **Decision criterion** | Is the need verifiable? Is there a simpler alternative? Is the risk to people (data, income) acceptable with the planned controls? Is there an owner to sustain the benefits? If any answer is "I don't know", start only a learning increment. |
-| **Reason for tailoring** | Cooperatives have little financial slack and decide in general assembly; the gate replaces a heavy project charter and brings in the risk-adjusted business analysis [LENS]. **Operation:** Modify *Initiate Project or Phase* (row 1) and Add the gate (row 15). |
+| **Reason for tailoring** | Cooperatives have little financial slack and decide in general assembly; the gate informs a lean project charter and brings in risk-adjusted business analysis [LENS]. **Operation:** Modify *Initiate Project or Phase* (row 1) and Add the gate (row 15). |
 
 ### D2 — Identify stakeholders and data subjects
 
@@ -255,13 +256,13 @@ flowchart LR
 
 | Field | Content |
 | --- | --- |
-| **Objective** | Decide purpose, legal basis to be verified, roles, retention, and controls **before** collecting data or instrumenting. |
-| **When** | Before G2: data collection, camera installation, or integration with another twin. |
+| **Objective** | Decide purpose, proposed legal basis, roles, retention and controls **before** starting new personal data processing or instrumenting. |
+| **When** | Before starting the processing planned for the DSQ, installing a camera, or integrating personal data with another twin; the decision is recorded at G2. |
 | **Owner** | Data protection officer (encarregado) and coordination (decide); project manager (integrates); legal advisory (support). |
 | **Inputs** | Inventory (D2); twin architecture; flow map. |
 | **Actions** | P2 plan privacy management; P3 assess impacts (decide whether a DPIA (RIPD) is warranted, following ANPD guidance [10], and record the decision); P4 select proportional controls: aggregation by workstation, local processing, disposal after metric extraction, access restriction, retention. |
 | **Outputs / evidence** | Privacy plan; impact assessment record and, when warranted, DPIA; controls plan with owners; record of gate G2. |
-| **Decision criterion** | Without an inventory, a purpose, and a decision on the DPIA, no data is collected and nothing is instrumented. R3 requires a DPIA before DSQ2, which uses a camera [3]. |
+| **Decision criterion** | Without an inventory, a purpose, a validated legal basis and a decision on the DPIA (RIPD), no personal data processing or instrumentation starts. This guide requires a DPIA (RIPD) before DSQ2 with a camera as a project condition [3]; whether the law requires a DPIA depends on the specific case [10]. |
 | **Reason for tailoring** | Conveyor belt images and per-workstation production data can re-identify people or become an instrument of pressure. **Operation:** Add P2–P4 as a gate (row 3). |
 
 ### D5 — Plan schedule, costs, and resources per configuration
@@ -382,8 +383,9 @@ Table 5 shows how each SIPA letter influences project decisions. Privacy has its
 | --- | --- | --- | --- | --- |
 | Cooperative member register | Management, revenue sharing, contracts | Contract performance (art. 7, V); legal obligation (art. 7, II) | Restricted access; minimization | G2 |
 | Production per workstation and shift | Planning and revenue sharing | Contract performance; legitimate interest (art. 7, IX), with a balancing test | Aggregation; prohibition of punitive use; transparency to the cooperative member | G2 |
-| Conveyor belt images | Flow composition | Legitimate interest, if there is no identification | Frame only the conveyor belt; process locally; discard after extracting metrics | **DPIA before DSQ2** |
-| Movement, posture, or biometrics | Ergonomics studies | Specific and prominent consent (art. 11, I) | Voluntary studies only; anonymization; DPIA | DPIA + general assembly decision |
+| Conveyor belt images | Flow composition | If people are identifiable, an art. 7 basis must be validated; legitimate interest is only for non-sensitive data after a balancing test [14]. If no person is identifiable, the image contains no personal data | Frame only the conveyor belt; process locally; discard after extracting metrics | **DPIA (RIPD) before DSQ2: guide condition** |
+| Identifiable movement or posture | Ergonomics studies | An art. 7 basis to be validated for the purpose and context; do not presume valid consent | Voluntary study; minimization; impact assessment | G2 + general assembly decision |
+| Biometrics linked to a person | Ergonomics studies | Sensitive data: validate an art. 11 basis; specific and prominent consent is one possibility if freely given and appropriate in context | Avoid if unnecessary; stronger controls; DPIA (RIPD) | DPIA (RIPD) + general assembly decision |
 | Residents' addresses | Collection scheduling | Processed by the DM twin | Minimum sharing between twins | DM–R3 data agreement |
 
 ### 7.3 Inclusions and changes to the Stakeholder and Risk processes, in R3
@@ -426,7 +428,7 @@ Table 5 shows how each SIPA letter influences project decisions. Privacy has its
 
 **What the scenario shows.** (i) The need of the real system (knowing the flow) is not abandoned by the privacy filter; it is met in a proportional way (aggregate metrics). (ii) The gates make management decide *before* collecting. (iii) Each artifact points to a row of Table 4, which makes the choices traceable.
 
-**What will feed the next deliverable (initial project milestones).** The scenario suggests, as a **candidate** delimited project, the implementation of a DSQ in a pilot cooperative, with: need and gap (§8, step 1); alternatives for the *business case* (manual sampling, recording by weighing only, local camera); candidate benefits (same-day reaction; income; landfill diversion), all to be measured; initial risks (Table 9, steps 2, 4 and 6); stakeholders (Table in §2.3); and the rules of the guide that will support the plan (sheets D1–D10). The final choice of project, sponsor and numbers is up to the next deliverable.
+**What will feed the next deliverable (initial project milestones).** The DSQ2 scenario exposes risks and dependencies that make **DSQ1 — recording and visibility** the first candidate project to assess in a pilot cooperative. The next deliverable should compare alternatives (manual process, minimal digital recording and camera), set out needs and gaps, measurable benefits, initial risks (Table 9, steps 2, 4 and 6), stakeholders (§2.3) and the guide rules that will support the plan (sheets D1–D10). The choice and authorization of the project, sponsor and figures depend on validation; income and landfill diversion are future benefits, not directly attributable to DSQ1.
 
 ## 9. Verification, traceability and use of the guide
 
@@ -437,7 +439,7 @@ Before applying the guide to an R3 project, check:
 1. Are the DSQ and the cooperative delimited (D1)? Is there a record of gate G1?
 2. Does the data inventory exist, even if it concludes that there is no personal data (D2)?
 3. Does the scope declare exclusions and protect the waste picker as a decision-maker (D3)?
-4. Is there a decision on a DPIA and on controls before collecting or instrumenting (D4, G2)?
+4. Is there a validated legal basis, a decision on the DPIA (RIPD), and controls before starting new personal data processing or instrumenting (D4, G2)?
 5. Does each milestone have an advancement criterion and a forecast cost (D5)?
 6. Does the risk register include harm to people and triggers of the twin (D6)?
 7. Can cooperative members and data subjects find out what is recorded (D7)?
@@ -475,9 +477,7 @@ Revise (i) when the P3C is obtained (Table 3 and §3.3); (ii) after the first re
 <!-- AVISO-IA:INICIO (subseção final; apagar tudo entre os marcadores a remove) -->
 ### 10.1 Use of artificial intelligence
 
-This work used generative AI (Claude Sonnet 5.5, through Claude Code) as support for reading the group's previous deliverables and PMBOK 8, for structuring, for drafting tables and for translation. We follow, as applicable, CNPq Ordinance No. 3,004/2026 (CNPq, 2026), which asks authors to declare the tool and its version (Claude Sonnet 5.5), the research phase (preparation of the documents) and the specific purpose of use (source reading, structuring, tables and translation), and which makes authors fully responsible for, and the final validators of, the content (arts. 4 and 6). Additionally, OpenAI Codex (GPT-6 model) supported visual review of the diagrams, LaTeX adjustments and verification of this deliverable's PDFs.
-
-**AI is neither author nor source.** Statements about PMBOK 8, the LGPD or the R3 component indicate the source for checking. **Known risks:** invention of references, swapping of numbers, process names and translation between Portuguese and English; therefore, counts, process names and references must be checked against the sources. **Responsibility:** the group is responsible for the content. The declaration describes categories of use; it does not record each interaction. The scenario is hypothetical; no personal data of third parties was collected.
+This work used Claude Sonnet 5.5 (Claude Code) and OpenAI Codex (GPT-6) to support the preparation and review of this deliverable. The group verified the result and remains responsible for its content, in line with CNPq Ordinance No. 3,004/2026. AI is neither an author nor a source.
 
 CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). *Portaria CNPq nº 3.004, of 16 Nov. 2026*: establishes guidelines for the use of Generative Artificial Intelligence (GAI) and Predictive Artificial Intelligence (PAI) models in CNPq-supported scientific research. Diário Oficial da União, Brasília, DF, section 1, extra A, ed. 217-A, p. 1, 18 Nov. 2026. Available at: <https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>.
 <!-- AVISO-IA:FIM -->
@@ -517,7 +517,7 @@ Numbered in order of first citation. In the text, the number appears in square b
 
 [8] GIEL, R.; DĄBROWSKA, A. Digital twin concept for manual waste sorting management. *Environment Protection Engineering*, v. 51, n. 1, p. 65-74, 2025. DOI: 10.37190/epe250104.
 
-[9] BRASIL. *Decreto nº 10.936, de 12 de janeiro de 2022* (Decree No. 10,936 of 12 January 2022), *Decreto nº 11.413, de 13 de fevereiro de 2023* (Decree No. 11,413 of 13 February 2023) and *Decreto nº 11.414, de 13 de fevereiro de 2023* (Decree No. 11,414 of 13 February 2023). Brasília, DF.
+[9] BRASIL. *Decreto nº 10.936, de 12 de janeiro de 2022* (Decree No. 10,936 of 12 January 2022); *Decreto nº 11.413, de 13 de fevereiro de 2023* (Decree No. 11,413 of 13 February 2023); *Decreto nº 11.414, de 13 de fevereiro de 2023* (Decree No. 11,414 of 13 February 2023). Brasília, DF. Official texts: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d10936.htm; https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11413.htm; https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11414.htm.
 
 [10] ANPD — AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS (Brazilian National Data Protection Authority). *Relatório de Impacto à Proteção de Dados Pessoais (RIPD): perguntas e respostas* (Data Protection Impact Assessment (DPIA): questions and answers). Brasília: ANPD, [n.d.]. Available at: https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/relatorio-de-impacto-a-protecao-de-dados-pessoais-ripd.
 
@@ -526,3 +526,5 @@ Numbered in order of first citation. In the text, the number appears in square b
 [12] GHARAJEDAGHI, J. *Systems thinking: managing chaos and complexity*. 3rd ed. Burlington: Morgan Kaufmann, 2011.
 
 [13] DIGITAL TWIN CONSORTIUM (DTC). *Digital twins capabilities periodic table*. Version 1.2. [S.l.]: DTC, 2025.
+
+[14] ANPD — AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS. *Guia orientativo: hipóteses legais de tratamento de dados pessoais — legítimo interesse* (Guidance on legal bases for personal data processing: legitimate interest). Brasília: ANPD, 2024. Available at: https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_hipoteses_legais_tratamento_de_dados_pessoais_legitimo_interesse.

@@ -25,7 +25,7 @@
 \definecolor{bandaValor}{RGB}{238,242,245}
 
 
-\newcommand{\corpo}{\fontsize{23}{28}\selectfont}
+\newcommand{\corpo}{\fontsize{26}{31}\selectfont}
 \def\LHead#1{\noindent{\LARGE\color{DarkBlue} #1}\smallskip}
 \newcommand{\quiteHuge}{\fontsize{50}{62}\selectfont}
 \def\Title#1{\begin{center}\noindent{\quiteHuge\color{DarkGreen}#1}\end{center}}
@@ -81,40 +81,47 @@
 \vspace{0.3cm}
 \LHead{1. Necessidade}
 
-Na triagem manual, a cooperativa conhece em geral só o \textbf{peso total do dia}; a produção só aparece ao pesar fardos e a venda não se liga ao que entrou. Decretos de 2023 tornam a comprovação rastreável de massas uma necessidade concreta [3, 4]. \textbf{Lacuna:} registro conferível, visível e com privacidade. A situação da cooperativa-piloto é \textbf{hipótese} a confirmar no galpão.
+Na triagem manual descrita para o R3, conhece-se em geral só o \textbf{peso total do dia}; a produção aparece ao pesar fardos e a venda não se liga ao que entrou [3]. O Decreto 11.413/2023 prevê certificados de logística reversa; o 11.414/2023 institui o Programa Pró-Catadoras e Pró-Catadores [4]. \textbf{Lacuna proposta:} registro conferível e visível para prestação de contas e eventual certificação. A situação da cooperativa-piloto é \textbf{hipótese} a confirmar no galpão.
 
 \vspace{0.3cm}
 \LHead{2. \textit{Business case}: decisão}
 
-{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.397\linewidth}>{\raggedright\arraybackslash}p{0.543\linewidth}}
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.381\linewidth}>{\raggedright\arraybackslash}p{0.559\linewidth}}
 \hline
 \textbf{Alternativa} & \textbf{Leitura}\\ \hline
 A0 não fazer & Não atende às necessidades\\
-A1 melhorar o processo manual & Barata e segura; sem base de dados; \textbf{contingência}\\
+A1 melhorar o processo manual & Simples, com dados dispersos; \textbf{contingência sujeita a autorização}\\
 \textbf{A2 registro digital mínimo (DSQ1)} & \textbf{Recomendada:} equilibra aderência, risco, custo e prontidão\\
 A3 câmera na esteira (DSQ2) já de início & Maior risco à pessoa e custo; exige RIPD antes\\
 A4 solução de terceiros & Desconhecida; não pesquisada\\
 \hline\end{tabular}\par}
-\textbf{Vale iniciar (G1)} se: assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo · necessidade verificada na cooperativa · sem imagem nem dado individual · risco residual aceito.
+\textbf{Vale iniciar (G1)} se: assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo · necessidade verificada na cooperativa · sem imagem nem dado individual além do mínimo para operadores · risco residual aceito.
 
+\vspace{0.3cm}
+\LHead{3. Benefícios (metas ilustrativas, a calibrar com a linha de base)}
+
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.209\linewidth}>{\raggedright\arraybackslash}p{0.500\linewidth}>{\raggedright\arraybackslash}p{0.231\linewidth}}
+\hline
+\textbf{Benefício} & \textbf{Indicador} & \textbf{Responsável}\\ \hline
+B1 visibilidade & \ensuremath{\geq} 90\% dos lotes e fardos registrados no mesmo dia & Ponto focal\\
+B2 rastreabilidade & Conciliação explicada, incluindo rejeitos e estoques & Qualidade da cooperativa\\
+B3 transparência & \ensuremath{\geq} 80\% dos cooperados explicam o que é registrado & Coordenação\\
+\hline\end{tabular}\par}
 \vspace{0.3cm}
 
 \end{textblock}
 
 \begin{textblock}{11}(12,2.15)
-\LHead{3. Benefícios (metas ilustrativas, a calibrar com a linha de base)}
+\LHead{Indicadores e acompanhamento}
 
-{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.228\linewidth}>{\raggedright\arraybackslash}p{0.504\linewidth}>{\raggedright\arraybackslash}p{0.208\linewidth}}
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.240\linewidth}>{\raggedright\arraybackslash}p{0.497\linewidth}>{\raggedright\arraybackslash}p{0.203\linewidth}}
 \hline
 \textbf{Benefício} & \textbf{Indicador} & \textbf{Responsável}\\ \hline
-B1 visibilidade & \ensuremath{\geq} 90\% dos lotes e fardos registrados no mesmo dia & Ponto focal\\
-B2 rastreabilidade & Divergência entrada \ensuremath{\times} fardos \ensuremath{\times} venda explicada & Qualidade da cooperativa\\
-B3 transparência & \ensuremath{\geq} 80\% dos cooperados explicam o que é registrado & Coordenação\\
 B4 base para a DSQ2 & Critérios de avanço atendidos & Gerente; assembleia\\
 B5 privacidade & 100\% dos fluxos com finalidade e base antes de operar; zero uso punitivo & Encarregado de dados\\
 B6 renda e desvio de aterro & \textbf{Benefício futuro}; sem meta na DSQ1 & Coordenação\\
 \hline\end{tabular}\par}
-\textbf{Linha de base a obter:} quatro semanas de observação do processo atual. Depois da entrega: painel semanal, conciliação mensal, pesquisa e revisão de privacidade trimestrais.
+\textbf{Linha de base a obter:} quatro semanas de observação de totais agregados, sem identificadores pessoais; pesquisa com cooperados só após G2. Depois da entrega: painel semanal, conciliação mensal, pesquisa e revisão de privacidade trimestrais.
 
 \vspace{0.3cm}
 \LHead{4. Termo de abertura (proposta \textbf{não assinada})}
@@ -124,11 +131,11 @@ B6 renda e desvio de aterro & \textbf{Benefício futuro}; sem meta na DSQ1 & Coo
 \vspace{0.3cm}
 \LHead{5. Plano de gestão: três portões em 12 semanas (hipótese)}
 
-{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.223\linewidth}>{\raggedright\arraybackslash}p{0.717\linewidth}}
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.183\linewidth}>{\raggedright\arraybackslash}p{0.757\linewidth}}
 \hline
 \textbf{Semana} & \textbf{Marco}\\ \hline
 2 & \textbf{G1} vale iniciar\\
-5 & \textbf{G2} pode coletar dados (avaliação de impacto, controles)\\
+5 & \textbf{G2} pode tratar dados pessoais do DSQ1 (avaliação de impacto, bases legais, controles)\\
 6 & Modelo de dados validado em assembleia\\
 7–10 & Operação em paralelo ao processo atual\\
 11 & \textbf{G3} avançar ou repetir; medir B1–B5\\
@@ -151,7 +158,7 @@ Projeto hipotético (cooperativa CH-1 fictícia); prazos, esforço e metas são 
 
 % AVISO-IA:INICIO
 \begin{textblock}{23}(0,11.85)
-{\small\noindent \textit{Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (CNPq, 2026). Adicionalmente, OpenAI Codex (modelo GPT-6) apoiou a revisão visual dos diagramas, os ajustes de LaTeX e a conferência dos PDFs desta entrega.}\par}
+{\small\noindent \textit{Uso de IA: Claude Sonnet 5.5 e OpenAI Codex (GPT-6) apoiaram a elaboração e a revisão desta entrega; o grupo é responsável pelo conteúdo (CNPq, 2026).}\par}
 \end{textblock}
 % AVISO-IA:FIM
 

@@ -179,7 +179,7 @@ This report sets out the initial milestones of a digital twin project for Recycl
 \medskip
 \textbf{Why DSQ1.} The DSQ1 configuration is at the first level of the chain (model \ensuremath{\rightarrow} shadow) and has as its advancement criterion “complete and verified records for a period to be defined” [COURSE, P2B]. It is the data basis for the following configurations, has the lowest risk to the person (it uses no camera or biometrics), and is the one that best fits a cooperative with little resource slack [GUIDE, sheet D1: start only an increment that can be sustained].
 
-\textbf{What the project delivers (high level).} A simple tool for recording incoming weighings, bale production, inventory, and sales, with disconnected operation; a visibility dashboard for the cooperative members; a reconciliation report for accountability and certificates; training and a channel for questions; and the transition package to the cooperative's operation.
+\textbf{What the project delivers (high level).} A simple tool for recording incoming weighings, bale production, rejects, inventory and sales, with disconnected operation; a visibility dashboard for cooperative members; a reconciliation report for accountability and, where applicable, certification; training and a channel for questions; and the transition package to the cooperative's operation.
 
 \textbf{In scope.} Aggregated registration and visibility; data inventory and privacy decision; training; transition; readiness assessment for DSQ2.
 
@@ -187,7 +187,7 @@ This report sets out the initial milestones of a digital twin project for Recycl
 
 \subsection{Delimitation hypotheses}
 \begingroup\SingleSpacing\small
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*77/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*495/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*249/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*68/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*511/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*178/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*243/1000\relax}@{}}
 \toprule
 \textbf{ID} & \textbf{Hypothesis} & \textbf{Condition} & \textbf{How it is validated}\\
 \midrule
@@ -207,7 +207,7 @@ H4 & There is a minimum resource (own, partner, or call for proposals) for equip
 H5 & The cooperative already weighs incoming material and bales on a scale, with records on paper or in a spreadsheet & [HYP] based on the shortcoming described in [COURSE] & Observation in the shed\\[3pt]
 H6 & DSQ1 will not process images, biometrics, or per-person data beyond the minimum on operators & [GUIDE] scope decision & P1 inventory and G2\\[3pt]
 H7 & The baseline period is four weeks and the parallel operation period is four weeks & [HYP] & Calibrate with the coordination\\[3pt]
-H8 & The LGPD [7] applies to the processing of data of cooperative members and operators & [COURSE] & Legal analysis and data protection officer (encarregado)\\[3pt]
+H8 & If identifiable personal data of cooperative members or operators are processed, the LGPD [7] applies; flows and legal bases still need verification & [HYP] as to the flows; legal rule [7] & Inventory, legal analysis and data protection officer (encarregado)\\[3pt]
 \end{longtable}
 \endgroup
 \vspace{4pt}
@@ -217,12 +217,12 @@ H8 & The LGPD [7] applies to the processing of data of cooperative members and o
 \item R3 brings together cooperatives that carry out selective collection (C1), sorting (T1), processing (T2), and marketing (C2); it generates work and income for waste pickers, diversion of waste from landfill, and return of materials to the chain [COURSE, P2B].
 \item In manual sorting, generally only the \textbf{total weight received in the day} is known; productivity can only be verified through the quantity sorted over several days, which prevents reacting quickly to flow variability [COURSE, P2B, from Giel and D\k{a}browska [8]].
 \item There is loss of information at the handoffs: what arrives is known in aggregate; sorting output only appears in the weighing of bales; the sale is recorded on invoices, with no link to the composition of what came in [COURSE, P2B].
-\item Decrees 11.413/2023 and 11.414/2023 create recycling credit certificates with priority for waste pickers and place waste pickers at the center of the component [9], which makes \textbf{traceable substantiation of masses} a concrete need [COURSE, P2B].
+\item Decree 11.413/2023 establishes certificates within reverse logistics systems and provides for actions primarily directed to waste pickers and cooperatives; Decree 11.414/2023 establishes the Pro-Waste Pickers Programme [9]. Traceable records are relevant to a cooperative that participates in certification or accounts for masses; CH-1's participation remains to be verified.
 \item The context scale of the DF: more than 53 thousand tonnes of dry waste collected in 2023; 42 contracts with 31 organizations and 1,004 waste pickers in 2024; annual contracted amounts from R\$ 14 million to R\$ 53 million between 2019 and 2023 [COURSE, P2B]. They serve as an order of magnitude, not as a description of CH-1.
 \item The R3 digital twin evolves through configurations; DSQ1 requires complete and verified records [COURSE, P2B].
 \end{itemize}
 \subsection{Problem or opportunity}
-\textbf{Problem.} The cooperative does not have a \textbf{sufficiently detailed, verifiable, and visible record} of incoming material, production, inventory, and sales; as a result, it decides late, has difficulty accounting for and substantiating masses, and does not accumulate the data basis needed to evolve the twin.
+\textbf{Proposed problem.} The hypothetical CH-1 may lack a \textbf{sufficiently detailed, verifiable and visible record} of incoming material, production, rejects, inventory and sales. This may delay decisions, complicate accountability and limit the data basis needed to evolve the twin. The size of the gap must be verified at the cooperative.
 
 \textbf{Opportunity.} A simple digital record, with privacy by design, can create the data basis for the following configurations and give visibility to the cooperative members themselves, without individual surveillance.
 
@@ -254,7 +254,7 @@ Residents and DM & Outside the scope of DSQ1; future interface & [COURSE]\\[3pt]
 \subsection{Available evidence, limitations, and gaps}
 \begingroup\SingleSpacing\footnotesize
 \setcounter{table}{1}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*51/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*203/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*214/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*206/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*49/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*190/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*235/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*200/1000\relax}@{}}
 \caption[{Needs, gaps, and difference between current and desired situation}]{Needs, gaps, and difference between current and desired situation}\\
 \toprule
 \textbf{ID} & \textbf{Need} & \textbf{Current situation (fact or hypothesis)} & \textbf{Desired situation} & \textbf{Gap} & \textbf{Evidence and limit}\\
@@ -269,14 +269,14 @@ Residents and DM & Outside the scope of DSQ1; future interface & [COURSE]\\[3pt]
 \bottomrule
 \endlastfoot
 N1 & Know what comes in, goes out, and remains & Only the total weight of the day is known [COURSE] & Record by batch, material, and shift & Granularity and frequency & Shortcoming described in literature and P2B; not measured in CH-1\\[3pt]
-N2 & Substantiate masses for certificates and accountability & Sale recorded with no link to the incoming composition [COURSE] & Reconciliation of incoming \ensuremath{\times} bales \ensuremath{\times} sale & Link between stages & 2023 decrees [COURSE]; no data from CH-1\\[3pt]
+N2 & Reconcile masses for accountability and possible certification & Sale recorded with no link to the incoming composition [COURSE] & Reconciliation by period of incoming material, bales, rejects, inventory changes and sales & Link between stages & Decree 11.413/2023 [9]; applicability and CH-1 data to verify\\[3pt]
 N3 & Transparency to the cooperative member & The dashboard does not exist [HYP] & The cooperative member sees what is recorded and the aggregated production & Visibility and trust & Transparency principle of P2B; no survey of cooperative members\\[3pt]
 N4 & Basis to evolve the twin & No complete records [HYP] & Records verified over a defined period & Data basis & DSQ1 advancement criterion [COURSE]\\[3pt]
 N5 & Protect data subjects without losing management & Preliminary data inventory from P2B [COURSE] & Validated inventory; controls per data item & Legal validation and with the cooperative & Legal bases are hypotheses [COURSE]\\[3pt]
 \end{longtable}
 \endgroup
 \subsection{Facts and assumptions}
-\textbf{Facts from the course material:} N1 and N2 (shortcoming and decrees), context scale, DSQ1 advancement criterion, preliminary inventory. \textbf{Assumptions of the group:} the situation of CH-1 (H5), the absence of a dashboard, the existence of a pilot (H1–H3), the availability of resources (H4). The first activity of the project (D1/G1) is to \textbf{turn the assumptions into facts} through observation and conversation; the project charter can only be signed after that.
+\textbf{Facts from the course material:} the shortcoming described for R3, legal context, context scale, DSQ1 advancement criterion and preliminary inventory. \textbf{Group assumptions:} CH-1's situation (H5), absence of a dashboard, participation in certification, existence of a pilot (H1–H3) and availability of resources (H4). Due diligence before G1 aims to \textbf{verify these assumptions} through observation and discussion; the project charter may be signed only after that.
 
 \subsection{How this milestone feeds the following ones}
 N1–N5 define the \textbf{alternatives} of the \textit{business case} (§4), the \textbf{benefits} that need to be measured (§5), the \textbf{objectives} and initial risks of the charter (§6), and the baseline of the plan (§7).
@@ -335,12 +335,12 @@ Sustainability by the cooperative & 3 & 2 & 2 & 1 & 1\\[3pt]
 Readiness for DSQ2 & 1 & 1 & 3 & 3 & 1\\[3pt]
 \end{longtable}
 \endgroup
-\textit{Reading:} A0 does not meet the needs; A1 is cheap and safe, but does not create the data basis for the twin and depends on manual data entry; A3 meets more, but concentrates the greatest risk to the person (images) and cost, and anticipates the configuration that the guide itself requires to be conditioned on a DPIA (RIPD); A4 is unknown (cost, adherence, data). A2 balances adherence, risk, cost, and readiness.
+\textit{Reading:} A0 does not meet the needs; A1 is cheap and simple, but keeps scattered manual records and weekly updates, insufficient for the intended daily visibility; A3 meets more, but concentrates greater risk to people (images) and cost, and anticipates the configuration that the guide conditions on a DPIA (RIPD); A4 is unknown (cost, fit, data). A2 balances fit, risk, cost and readiness in the group's preliminary judgment.
 
 \subsection{Recommended option and justification}
-\textbf{Recommendation: A2, with A1 as a contingency alternative.} If gate G1 is not met (for example, no operation owner or no minimum resource), A1 is executed as a process improvement, with no new tool.
+\textbf{Recommendation: A2, with A1 as a contingency alternative.} If gate G1 is not met (for example, no operation owner or no minimum resource), A1 may be proposed to the cooperative as a process improvement without a new tool; its implementation also requires the cooperative's authorization.
 
-\textbf{Link to the need.} A2 meets N1 and N2 with registration by batch, material, and shift and with reconciliation; N3 with the aggregated dashboard; N4 with the data basis and the advancement criteria of DSQ1; N5 with inventory, impact assessment, and controls before collecting [GUIDE, sheets D2 and D4].
+\textbf{Link to the need.} A2 meets N1 and N2 with registration by batch, material and shift and with reconciliation; N3 with the aggregated dashboard; N4 with the data basis and DSQ1 advancement criteria; N5 with inventory, impact assessment and controls before DSQ1 personal data processing begins [GUIDE, sheets D2 and D4].
 
 \subsection{Expected value}
 The expected benefits are detailed in the benefits management plan (§5): record visibility (B1), mass traceability (B2), transparency to the cooperative member (B3), basis for DSQ2 (B4), and verifiable privacy (B5). The waste picker's income and landfill diversion (B6) are \textbf{future benefits}, not directly attributable to DSQ1; they enter as a direction, not as a project target. Financial value \textbf{was not estimated}; any calculation (for example, net present value) depends on cost and revenue data from CH-1 that do not exist [TO OBTAIN].
@@ -436,7 +436,7 @@ Baselines \textbf{do not exist}: the first activity of the plan is to obtain the
 \bottomrule
 \endlastfoot
 B1 & Visibility of what comes in, is produced, and goes out & \% of batches and bales recorded on the same day; average recording delay & [TO OBTAIN] 4 weeks of observation of the current process & \ensuremath{\geq} 90\% on the same day & End of the parallel operation (week 11) & Cooperative focal point (measures); coordination (sustains)\\[3pt]
-B2 & Mass traceability & Discrepancy between inputs, bales, and sales per period (reconciliation) & [TO OBTAIN] retroactive manual reconciliation of one period & Discrepancy explained and recorded in \ensuremath{\geq} 95\% of periods & Week 11; monthly thereafter & Cooperative quality officer; project team at the start\\[3pt]
+B2 & Mass traceability & \% of periods with documented reconciliation of incoming material, bales, rejects, inventory changes and sales & [TO OBTAIN] retroactive manual reconciliation of one period & Differences explained and recorded in \ensuremath{\geq} 95\% of periods & Week 11; monthly thereafter & Cooperative quality officer; project team at the start\\[3pt]
 B3 & Transparency to cooperative members & \% of cooperative members who can explain what is recorded; open versus resolved questions & [TO OBTAIN] short survey before the dashboard & \ensuremath{\geq} 80\% explain; questions resolved at the next assembly & Week 11 and every quarter & Coordination; data protection officer (encarregado) (support)\\[3pt]
 B4 & Base ready for DSQ2 & DSQ1 advancement criteria met: complete records, checked over the defined period & Not applicable & All criteria met & Gate G3 (week 11) & Project manager; assembly (decides)\\[3pt]
 B5 & Verifiable privacy & \% of flows with purpose and legal basis recorded before operating; punitive uses; data subject requests answered on time & Preliminary inventory from P2B [COURSE] & 100\% of flows; zero punitive use; requests answered within the agreed deadline & Before G2; quarterly review & Data protection officer (encarregado)\\[3pt]
@@ -466,9 +466,9 @@ Risks to the benefits & Incomplete recording due to lack of routine; perception 
 \vspace{4pt}
 \subsection{How to obtain the baseline}
 \begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
-\item Observe and record, for four weeks, the current process (inbound weighing, bales, sales) without altering it (B1, B2).
-\item Perform a retroactive manual reconciliation of one period to estimate the discrepancy (B2).
-\item Apply a short survey and hold a conversation in the assembly about what cooperative members know about what is recorded (B3).
+\item Observe, for four weeks, only existing aggregate operational totals (incoming material, bales, rejects, inventory and sales), without personal identifiers or changes to the current process (B1, B2). Verification before G1 is pre-project due diligence; continuation requires the cooperative's authorization.
+\item Perform a retroactive manual reconciliation of one period to estimate differences (B2). Incoming material, bales and sales are not directly equal masses: rejects, inventory, losses, moisture and different periods must be recorded or explained.
+\item Apply the short survey and discuss in the assembly what members know about the records \textbf{after G2}, with purpose, legal basis and controls defined (B3).
 \item Confirm the inventory and legal bases with the data protection officer (encarregado) (B5).
 \end{enumerate}
 \subsection{How to monitor after delivery}
@@ -521,14 +521,14 @@ The project charter is the document issued by the initiator or sponsor that \tex
 \endlastfoot
 \textbf{Title} & Implementation of the DSQ1 configuration (recording and visibility) of the R3 digital twin in a pilot cooperative\\[3pt]
 \textbf{Purpose} & To give the cooperative verifiable and visible recording of inbound, production, stock, and sales, with privacy by design, forming the data foundation of the digital twin [§3, §4]\\[3pt]
-\textbf{Measurable objectives} & \textbf{O1} digital recording in use by the cooperative by week 10, with \ensuremath{\geq} 90\% of batches and bales recorded on the same day (B1); \textbf{O2} reconciliation report issued, with discrepancies explained in \ensuremath{\geq} 95\% of periods, by week 11 (B2); \textbf{O3} aggregated dashboard understood by \ensuremath{\geq} 80\% of the surveyed cooperative members, by week 11 (B3); \textbf{O4} DSQ1 advancement criteria met and readiness for DSQ2 assessed at gate G3 (B4); \textbf{O5} no data collected before gate G2 and 100\% of flows with purpose and legal basis recorded (B5); \textbf{O6} operation transferred to a named responsible person by week 12. \textbf{Illustrative} targets, to be calibrated after the baseline\\[3pt]
+\textbf{Measurable objectives} & \textbf{O1} digital recording in use by the cooperative by week 10, with \ensuremath{\geq} 90\% of batches and bales recorded on the same day (B1); \textbf{O2} reconciliation report issued, with differences explained in \ensuremath{\geq} 95\% of periods, by week 11 (B2); \textbf{O3} aggregated dashboard understood by \ensuremath{\geq} 80\% of the surveyed cooperative members, by week 11 (B3); \textbf{O4} DSQ1 advancement criteria met and readiness for DSQ2 assessed at gate G3 (B4); \textbf{O5} no new DSQ1 personal data processing before gate G2 and 100\% of flows with validated purpose and legal basis before operation (B5); \textbf{O6} operation transferred to a named responsible person by week 12. \textbf{Illustrative} targets, to be calibrated after the baseline\\[3pt]
 \textbf{High-level requirements} & Disconnected operation; simple use in the shed; recording by batch, material, and shift, \textbf{not by person}; aggregated dashboard; reconciliation; audit trail; channel for questions and rights; productive inclusion preserved\\[3pt]
 \textbf{Description and boundaries} & Section 2.1: in scope, DSQ1; out of scope, DSQ2 and DSQ3, camera, biometrics, ranking, agents A3 and A4, integration with DM\\[3pt]
 \textbf{Main deliverables} & \textbf{E1} data inventory and privacy decision (P1–P4); \textbf{E2} data model and recording rules; \textbf{E3} offline recording tool; \textbf{E4} aggregated transparency dashboard; \textbf{E5} reconciliation report for accountability; \textbf{E6} training, user guide, and channel for questions; \textbf{E7} transition package, lessons, and DSQ2 readiness assessment\\[3pt]
 \textbf{Assumptions} & H1 to H8 (§2.2)\\[3pt]
 \textbf{Constraints} & LGPD; assembly decision; limited resources, not yet identified; hypothetical 12-week timeframe; productive inclusion\\[3pt]
 \textbf{Initial risks} & See Table 8 (RS1 to RS10). The five most relevant: unconfirmed cooperative (RS1), insufficient resources (RS2), perception of surveillance (RS3), punitive use of data (RS4), absence of a post-project owner (RS10)\\[3pt]
-\textbf{Summary milestone schedule} & M1 G1 (week 2); M2 integrated plan approved (week 4); M3 G2 (week 5); M4 data model validated in assembly (week 6); M5 parallel operation started (week 7); M6 G3 (week 11); M7 transition and closure (week 12). Hypothesis\\[3pt]
+\textbf{Summary milestone schedule} & M1 G1 (week 2); M2 preliminary integrated plan (week 4); M3 G2 and privacy controls approved (week 5); M4 data model validated in assembly (week 6); M5 parallel operation started (week 7); M6 G3 (week 11); M7 transition and closure (week 12). Hypothesis\\[3pt]
 \textbf{Budget} & \textbf{No pre-approved resources.} Cost structure in Table 5; values to be quoted [TO OBTAIN]\\[3pt]
 \textbf{Main stakeholders} & Cooperative members and waste pickers; coordination and assembly; focal point; SLU; buyers; data protection officer (encarregado); project team\\[3pt]
 \textbf{Proposed sponsor} & Coordination of the pilot cooperative, with authorization from the assembly (H2)\\[3pt]
@@ -548,7 +548,7 @@ The plan describes how the project will be executed, monitored, controlled, and 
 \subsection{Overview of components and guide rules}
 \begingroup\SingleSpacing\footnotesize
 \setcounter{table}{6}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*176/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*191/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*123/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*168/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*176/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*165/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*173/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*197/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*168/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*173/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*163/1000\relax}@{}}
 \caption[{Management plan components and the P4A guide rule that supports them}]{Management plan components and the P4A guide rule that supports them}\\
 \toprule
 \textbf{Component} & \textbf{Main decision} & \textbf{Guide rule} & \textbf{Acceptance criterion} & \textbf{Owner} & \textbf{Pending item}\\
@@ -570,16 +570,16 @@ Resources & Part-time university team; focal point; on-the-job training at the w
 Communications & Simple channels (assembly, dashboard in the shed, short message); transparency about what is recorded & Sheet D7; rows 4 and 6 & Cooperative members explain what is recorded & Manager; coordination & Define the assembly calendar\\[3pt]
 Risks & Single register (Table 8) with harm to the person and to income; triggers; review at each gate & Sheet D6; row 11 & Every high risk with a response and an owner & Manager; data protection officer (encarregado) & Calibrate the scale after the baseline\\[3pt]
 Stakeholders & Register including data subjects (cooperative members, operators); strategy for those outside the project (residents, via DM, \textbf{only as a future interface}) & Sheet D2; Table 8 of P4A & Register approved & Manager; data protection officer (encarregado) & Confirm who the data protection officer (encarregado) is\\[3pt]
-Procurement & Equipment purchase by simple quotation with acceptance; \textbf{no full formalization}; data clauses in any third-party service & Row 16 and row 6 & Quotation and acceptance; data clause & Manager & Identify suppliers\\[3pt]
+Procurement & Equipment purchase with documented quotations and acceptance; formalization proportionate to applicable obligations; data clauses in any third-party service & Row 6; row 16 does not waive the process because a purchase is planned & Quotation, acceptance and any required instrument; data clause & Manager & Identify suppliers and applicable rules\\[3pt]
 Changes & Rule in §7.4 & Sheet D9; rows 1 and 8 & Change decided and recorded & Coordination; manager & —\\[3pt]
 Benefits & Milestone document 3 plan incorporated; indicators B1–B5 monitored & Sheets D9 and D10 & Measurement within deadlines & Focal point; data protection officer (encarregado) & Obtain baseline\\[3pt]
-Privacy & P1–P8 applied; inventory before collecting; impact assessment before G2 & Sheets D2, D4, D8, and D10; Tables 6 to 8 of P4A & G2 recorded; controls with evidence & Data protection officer (encarregado); manager & Decide on DPIA (RIPD) (§7.3)\\[3pt]
+Privacy & P1–P8 applied; inventory and impact assessment before DSQ1 personal data processing starts at G2 & Sheets D2, D4, D8, and D10; Tables 6 to 8 of P4A & G2 recorded; controls with evidence & Data protection officer (encarregado); manager & Decide on DPIA (RIPD) (§7.3)\\[3pt]
 \end{longtable}
 \endgroup
 \subsection{Milestone and gate schedule}
 \begingroup\renewcommand{\thetable}{8a}\SingleSpacing\small
 \setcounter{table}{7}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*104/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*551/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*241/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*104/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*78/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*574/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*267/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*82/1000\relax}@{}}
 \caption[{Milestone schedule (12-week hypothesis)}]{Milestone schedule (12-week hypothesis)}\\
 \toprule
 \textbf{Week} & \textbf{Main activities} & \textbf{Milestone or gate} & \textbf{Sheet}\\
@@ -593,9 +593,9 @@ Privacy & P1–P8 applied; inventory before collecting; impact assessment before
 \endfoot
 \bottomrule
 \endlastfoot
-1–2 & Confirm facts of CH-1 (H1–H5); start the four-week baseline; verify conditions C1–C6 & \textbf{M1 · G1 worth starting} (end of week 2) & D1\\[3pt]
-2–4 & Stakeholders and data subjects; inventory; scope and requirements; integrated plans & \textbf{M2} integrated plan approved (week 4) & D2, D3, D5–D7\\[3pt]
-4–5 & Impact assessment; decision on DPIA (RIPD); controls & \textbf{M3 · G2 may collect} (week 5) & D4\\[3pt]
+1–2 & Pre-project due diligence authorized by the cooperative: verify H1–H5 and C1–C6; start aggregate observation without personal data for the four-week baseline & \textbf{M1 · G1 worth starting} (end of week 2); charter signed only after G1 & D1\\[3pt]
+2–4 & Stakeholders and data subjects; inventory; scope and requirements; integrated plans & \textbf{M2} preliminary integrated plan (week 4), subject to G2 & D2, D3, D5–D7\\[3pt]
+4–5 & Impact assessment; validation of legal bases; decision on DPIA (RIPD); controls & \textbf{M3 · G2 may process DSQ1 personal data} (week 5) & D4\\[3pt]
 5–6 & Data model and recording rules validated in assembly & \textbf{M4} (week 6) & D3, D8\\[3pt]
 6–8 & Recording tool, dashboard, reconciliation; on-the-job training at the workstation & — & D8\\[3pt]
 7–10 & Operation in parallel with the current process for four weeks; checking of records & \textbf{M5} start (week 7) & D8, D9\\[3pt]
@@ -664,13 +664,13 @@ O1 registration in use & N1, N4 & A2; E2, E3, E6 & B1: \% registered on the same
 O2 reconciliation & N2 & A2; E5 & B2: divergence explained & Week 11 & Development & Quality lead & RS8\\[3pt]
 O3 dashboard understood & N3 & A2; E4, E6 & B3: \% who can explain it & Week 11 & Development; training & Coordination & RS3\\[3pt]
 O4 progression criteria and DSQ2 readiness & N4 & A2; E7 & B4: criteria met & G3, week 11 & Management & Manager; assembly & RS9\\[3pt]
-O5 privacy before collection & N5 & A2; E1 & B5: flows with purpose and legal basis & G2, week 5 & Privacy & Data protection officer (encarregado) & RS4, RS5\\[3pt]
+O5 privacy before DSQ1 processing & N5 & A2; E1 & B5: flows with purpose and legal basis & G2, week 5 & Privacy & Data protection officer (encarregado) & RS4, RS5\\[3pt]
 O6 transition & N4 & A2; E7 & B1 to B5 sustained & Week 12 & Operation after the project & Coordination & RS10\\[3pt]
 \end{longtable}
 \endgroup
 \subsection{Traceability to the P4A guide}
 \begingroup\SingleSpacing\small
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*643/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*357/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*633/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*367/1000\relax}@{}}
 \toprule
 \textbf{Relevant decision} & \textbf{P4A guide rule}\\
 \midrule
@@ -685,13 +685,13 @@ O6 transition & N4 & A2; E7 & B1 to B5 sustained & Week 12 & Operation after the
 \endlastfoot
 Delimit one DSQ and use a gate to start & Sheet D1; rows 1 and 15 of the matrix\\[3pt]
 Record by shift and material, not by person; exclusions in the scope & Sheet D3; row 2\\[3pt]
-Inventory and impact assessment before collecting & Sheets D2 and D4; row 3; P1–P4\\[3pt]
+Inventory and impact assessment before DSQ1 personal data processing & Sheets D2 and D4; row 3; P1–P4\\[3pt]
 Budget by configuration, with privacy cost and reserve & Sheet D5; row 5\\[3pt]
 Milestones = progression criteria & Sheet D5; row 7\\[3pt]
 Single risk register, including harm to persons & Sheet D6; row 11\\[3pt]
 Simple communication and transparency & Sheet D7; row 4\\[3pt]
 Human decision on changes and recommendations & Sheets D8 and D9; row 8\\[3pt]
-Waiver of formal procurement & Row 16\\[3pt]
+Equipment acquisition formalized; no waiver of supplier selection & Rows 6 and 16 (waiver condition not met)\\[3pt]
 Data destination at transition & Sheet D10; row 10; P8\\[3pt]
 Single, lean plan & Row 17\\[3pt]
 \end{longtable}
@@ -728,7 +728,7 @@ Cross-review by the four members & Coherence and authorship & Before submission\
 
 % AVISO-IA:INICIO
 \subsection{Use of artificial intelligence}
-This work used generative AI (Claude Sonnet 5.5, through Claude Code) as support for reading the previous deliverables and PMBOK 8, structuring the documents, drafting tables, and translation. We follow, as applicable, CNPq Ordinance No. 3,004/2026 (CNPq, 2026), which asks authors to declare the tool and its version (Claude Sonnet 5.5), the research phase (preparation of the documents) and the specific purpose of use (reading, structuring, tables and translation), and which makes authors fully responsible for, and the final validators of, the content (arts. 4 and 6). \textbf{AI is neither an author nor a source}; claims indicate their source for verification. \textbf{Known risks:} fabricated references, swapped numbers and names, and shifts in meaning during translation; numerical values in this report are labeled hypotheses and must be checked. \textbf{Responsibility:} the group is answerable for the content. The project is hypothetical; no personal data of third parties was collected. Additionally, OpenAI Codex (GPT-6 model) supported visual review of the diagrams, LaTeX adjustments and verification of this deliverable's PDFs.
+This work used Claude Sonnet 5.5 (Claude Code) and OpenAI Codex (GPT-6) to support the preparation and review of this deliverable. The group verified the result and remains responsible for its content, in line with CNPq Ordinance No. 3,004/2026. AI is neither an author nor a source.
 
 CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). \textit{Portaria CNPq nº 3.004, of 16 Nov. 2026}: establishes guidelines for the use of Generative Artificial Intelligence (GAI) and Predictive Artificial Intelligence (PAI) models in CNPq-supported scientific research. Diário Oficial da União, Brasília, DF, section 1, extra A, ed. 217-A, p. 1, 18 Nov. 2026. Available at: <\url{https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>}.
 
@@ -782,7 +782,7 @@ Numbered in order of first citation.
 
 \refentry{8}{GIEL, R.; D\k{A}BROWSKA, A. Digital twin concept for manual waste sorting management. \textit{Environment Protection Engineering}, v. 51, n. 1, p. 65-74, 2025. DOI: 10.37190/epe250104.}
 
-\refentry{9}{BRASIL. \textit{Decreto nº 11.413, de 13 de fevereiro de 2023} (Decree No. 11,413 of 13 February 2023) and \textit{Decreto nº 11.414, de 13 de fevereiro de 2023} (Decree No. 11,414 of 13 February 2023). Brasília, DF.}
+\refentry{9}{BRASIL. \textit{Decreto nº 11.413, de 13 de fevereiro de 2023} (Decree No. 11,413 of 13 February 2023) and \textit{Decreto nº 11.414, de 13 de fevereiro de 2023} (Decree No. 11,414 of 13 February 2023). Brasília, DF. Official texts: \url{https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11413.htm}; \url{https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11414.htm}.}
 
 
 \end{document}

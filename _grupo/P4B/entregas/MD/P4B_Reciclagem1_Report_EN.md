@@ -43,7 +43,7 @@ This report sets out the initial milestones of a digital twin project for Recycl
 
 **Why DSQ1.** The DSQ1 configuration is at the first level of the chain (model → shadow) and has as its advancement criterion "complete and verified records for a period to be defined" [COURSE, P2B]. It is the data basis for the following configurations, has the lowest risk to the person (it uses no camera or biometrics), and is the one that best fits a cooperative with little resource slack [GUIDE, sheet D1: start only an increment that can be sustained].
 
-**What the project delivers (high level).** A simple tool for recording incoming weighings, bale production, inventory, and sales, with disconnected operation; a visibility dashboard for the cooperative members; a reconciliation report for accountability and certificates; training and a channel for questions; and the transition package to the cooperative's operation.
+**What the project delivers (high level).** A simple tool for recording incoming weighings, bale production, rejects, inventory and sales, with disconnected operation; a visibility dashboard for cooperative members; a reconciliation report for accountability and, where applicable, certification; training and a channel for questions; and the transition package to the cooperative's operation.
 
 **In scope.** Aggregated registration and visibility; data inventory and privacy decision; training; transition; readiness assessment for DSQ2.
 
@@ -60,7 +60,7 @@ This report sets out the initial milestones of a digital twin project for Recycl
 | H5 | The cooperative already weighs incoming material and bales on a scale, with records on paper or in a spreadsheet | [HYP] based on the shortcoming described in [COURSE] | Observation in the shed |
 | H6 | DSQ1 will not process images, biometrics, or per-person data beyond the minimum on operators | [GUIDE] scope decision | P1 inventory and G2 |
 | H7 | The baseline period is four weeks and the parallel operation period is four weeks | [HYP] | Calibrate with the coordination |
-| H8 | The LGPD [7] applies to the processing of data of cooperative members and operators | [COURSE] | Legal analysis and data protection officer (encarregado) |
+| H8 | If identifiable personal data of cooperative members or operators are processed, the LGPD [7] applies; flows and legal bases still need verification | [HYP] as to the flows; legal rule [7] | Inventory, legal analysis and data protection officer (encarregado) |
 
 ## 3. Milestone document 1 — Needs and gaps
 
@@ -69,13 +69,13 @@ This report sets out the initial milestones of a digital twin project for Recycl
 - R3 brings together cooperatives that carry out selective collection (C1), sorting (T1), processing (T2), and marketing (C2); it generates work and income for waste pickers, diversion of waste from landfill, and return of materials to the chain [COURSE, P2B].
 - In manual sorting, generally only the **total weight received in the day** is known; productivity can only be verified through the quantity sorted over several days, which prevents reacting quickly to flow variability [COURSE, P2B, from Giel and Dąbrowska [8]].
 - There is loss of information at the handoffs: what arrives is known in aggregate; sorting output only appears in the weighing of bales; the sale is recorded on invoices, with no link to the composition of what came in [COURSE, P2B].
-- Decrees 11.413/2023 and 11.414/2023 create recycling credit certificates with priority for waste pickers and place waste pickers at the center of the component [9], which makes **traceable substantiation of masses** a concrete need [COURSE, P2B].
+- Decree 11.413/2023 establishes certificates within reverse logistics systems and provides for actions primarily directed to waste pickers and cooperatives; Decree 11.414/2023 establishes the Pro-Waste Pickers Programme [9]. Traceable records are relevant to a cooperative that participates in certification or accounts for masses; CH-1's participation remains to be verified.
 - The context scale of the DF: more than 53 thousand tonnes of dry waste collected in 2023; 42 contracts with 31 organizations and 1,004 waste pickers in 2024; annual contracted amounts from R$ 14 million to R$ 53 million between 2019 and 2023 [COURSE, P2B]. They serve as an order of magnitude, not as a description of CH-1.
 - The R3 digital twin evolves through configurations; DSQ1 requires complete and verified records [COURSE, P2B].
 
 ### 3.2 Problem or opportunity
 
-**Problem.** The cooperative does not have a **sufficiently detailed, verifiable, and visible record** of incoming material, production, inventory, and sales; as a result, it decides late, has difficulty accounting for and substantiating masses, and does not accumulate the data basis needed to evolve the twin.
+**Proposed problem.** The hypothetical CH-1 may lack a **sufficiently detailed, verifiable and visible record** of incoming material, production, rejects, inventory and sales. This may delay decisions, complicate accountability and limit the data basis needed to evolve the twin. The size of the gap must be verified at the cooperative.
 
 **Opportunity.** A simple digital record, with privacy by design, can create the data basis for the following configurations and give visibility to the cooperative members themselves, without individual surveillance.
 
@@ -98,14 +98,14 @@ This report sets out the initial milestones of a digital twin project for Recycl
 | ID | Need | Current situation (fact or hypothesis) | Desired situation | Gap | Evidence and limit |
 | --- | --- | --- | --- | --- | --- |
 | N1 | Know what comes in, goes out, and remains | Only the total weight of the day is known [COURSE] | Record by batch, material, and shift | Granularity and frequency | Shortcoming described in literature and P2B; not measured in CH-1 |
-| N2 | Substantiate masses for certificates and accountability | Sale recorded with no link to the incoming composition [COURSE] | Reconciliation of incoming × bales × sale | Link between stages | 2023 decrees [COURSE]; no data from CH-1 |
+| N2 | Reconcile masses for accountability and possible certification | Sale recorded with no link to the incoming composition [COURSE] | Reconciliation by period of incoming material, bales, rejects, inventory changes and sales | Link between stages | Decree 11.413/2023 [9]; applicability and CH-1 data to verify |
 | N3 | Transparency to the cooperative member | The dashboard does not exist [HYP] | The cooperative member sees what is recorded and the aggregated production | Visibility and trust | Transparency principle of P2B; no survey of cooperative members |
 | N4 | Basis to evolve the twin | No complete records [HYP] | Records verified over a defined period | Data basis | DSQ1 advancement criterion [COURSE] |
 | N5 | Protect data subjects without losing management | Preliminary data inventory from P2B [COURSE] | Validated inventory; controls per data item | Legal validation and with the cooperative | Legal bases are hypotheses [COURSE] |
 
 ### 3.5 Facts and assumptions
 
-**Facts from the course material:** N1 and N2 (shortcoming and decrees), context scale, DSQ1 advancement criterion, preliminary inventory. **Assumptions of the group:** the situation of CH-1 (H5), the absence of a dashboard, the existence of a pilot (H1–H3), the availability of resources (H4). The first activity of the project (D1/G1) is to **turn the assumptions into facts** through observation and conversation; the project charter can only be signed after that.
+**Facts from the course material:** the shortcoming described for R3, legal context, context scale, DSQ1 advancement criterion and preliminary inventory. **Group assumptions:** CH-1's situation (H5), absence of a dashboard, participation in certification, existence of a pilot (H1–H3) and availability of resources (H4). Due diligence before G1 aims to **verify these assumptions** through observation and discussion; the project charter may be signed only after that.
 
 ### 3.6 How this milestone feeds the following ones
 
@@ -142,13 +142,13 @@ The criteria follow from the needs (§3) and from the guide: adherence to N1–N
 | Sustainability by the cooperative | 3 | 2 | 2 | 1 | 1 |
 | Readiness for DSQ2 | 1 | 1 | 3 | 3 | 1 |
 
-*Reading:* A0 does not meet the needs; A1 is cheap and safe, but does not create the data basis for the twin and depends on manual data entry; A3 meets more, but concentrates the greatest risk to the person (images) and cost, and anticipates the configuration that the guide itself requires to be conditioned on a DPIA (RIPD); A4 is unknown (cost, adherence, data). A2 balances adherence, risk, cost, and readiness.
+*Reading:* A0 does not meet the needs; A1 is cheap and simple, but keeps scattered manual records and weekly updates, insufficient for the intended daily visibility; A3 meets more, but concentrates greater risk to people (images) and cost, and anticipates the configuration that the guide conditions on a DPIA (RIPD); A4 is unknown (cost, fit, data). A2 balances fit, risk, cost and readiness in the group's preliminary judgment.
 
 ### 4.3 Recommended option and justification
 
-**Recommendation: A2, with A1 as a contingency alternative.** If gate G1 is not met (for example, no operation owner or no minimum resource), A1 is executed as a process improvement, with no new tool.
+**Recommendation: A2, with A1 as a contingency alternative.** If gate G1 is not met (for example, no operation owner or no minimum resource), A1 may be proposed to the cooperative as a process improvement without a new tool; its implementation also requires the cooperative's authorization.
 
-**Link to the need.** A2 meets N1 and N2 with registration by batch, material, and shift and with reconciliation; N3 with the aggregated dashboard; N4 with the data basis and the advancement criteria of DSQ1; N5 with inventory, impact assessment, and controls before collecting [GUIDE, sheets D2 and D4].
+**Link to the need.** A2 meets N1 and N2 with registration by batch, material and shift and with reconciliation; N3 with the aggregated dashboard; N4 with the data basis and DSQ1 advancement criteria; N5 with inventory, impact assessment and controls before DSQ1 personal data processing begins [GUIDE, sheets D2 and D4].
 
 ### 4.4 Expected value
 
@@ -211,7 +211,7 @@ Baselines **do not exist**: the first activity of the plan is to obtain them (§
 | ID | Benefit | Indicator (how to measure) | Baseline | Illustrative target | Measurement deadline | Owner for measuring and sustaining |
 | --- | --- | --- | --- | --- | --- | --- |
 | B1 | Visibility of what comes in, is produced, and goes out | % of batches and bales recorded on the same day; average recording delay | [TO OBTAIN] 4 weeks of observation of the current process | ≥ 90% on the same day | End of the parallel operation (week 11) | Cooperative focal point (measures); coordination (sustains) |
-| B2 | Mass traceability | Discrepancy between inputs, bales, and sales per period (reconciliation) | [TO OBTAIN] retroactive manual reconciliation of one period | Discrepancy explained and recorded in ≥ 95% of periods | Week 11; monthly thereafter | Cooperative quality officer; project team at the start |
+| B2 | Mass traceability | % of periods with documented reconciliation of incoming material, bales, rejects, inventory changes and sales | [TO OBTAIN] retroactive manual reconciliation of one period | Differences explained and recorded in ≥ 95% of periods | Week 11; monthly thereafter | Cooperative quality officer; project team at the start |
 | B3 | Transparency to cooperative members | % of cooperative members who can explain what is recorded; open versus resolved questions | [TO OBTAIN] short survey before the dashboard | ≥ 80% explain; questions resolved at the next assembly | Week 11 and every quarter | Coordination; data protection officer (encarregado) (support) |
 | B4 | Base ready for DSQ2 | DSQ1 advancement criteria met: complete records, checked over the defined period | Not applicable | All criteria met | Gate G3 (week 11) | Project manager; assembly (decides) |
 | B5 | Verifiable privacy | % of flows with purpose and legal basis recorded before operating; punitive uses; data subject requests answered on time | Preliminary inventory from P2B [COURSE] | 100% of flows; zero punitive use; requests answered within the agreed deadline | Before G2; quarterly review | Data protection officer (encarregado) |
@@ -227,9 +227,9 @@ Baselines **do not exist**: the first activity of the plan is to obtain them (§
 
 ### 5.4 How to obtain the baseline
 
-1. Observe and record, for four weeks, the current process (inbound weighing, bales, sales) without altering it (B1, B2).
-2. Perform a retroactive manual reconciliation of one period to estimate the discrepancy (B2).
-3. Apply a short survey and hold a conversation in the assembly about what cooperative members know about what is recorded (B3).
+1. Observe, for four weeks, only existing aggregate operational totals (incoming material, bales, rejects, inventory and sales), without personal identifiers or changes to the current process (B1, B2). Verification before G1 is pre-project due diligence; continuation requires the cooperative's authorization.
+2. Perform a retroactive manual reconciliation of one period to estimate differences (B2). Incoming material, bales and sales are not directly equal masses: rejects, inventory, losses, moisture and different periods must be recorded or explained.
+3. Apply the short survey and discuss in the assembly what members know about the records **after G2**, with purpose, legal basis and controls defined (B3).
 4. Confirm the inventory and legal bases with the data protection officer (encarregado) (B5).
 
 ### 5.5 How to monitor after delivery
@@ -260,14 +260,14 @@ The project charter is the document issued by the initiator or sponsor that **fo
 | --- | --- |
 | **Title** | Implementation of the DSQ1 configuration (recording and visibility) of the R3 digital twin in a pilot cooperative |
 | **Purpose** | To give the cooperative verifiable and visible recording of inbound, production, stock, and sales, with privacy by design, forming the data foundation of the digital twin [§3, §4] |
-| **Measurable objectives** | **O1** digital recording in use by the cooperative by week 10, with ≥ 90% of batches and bales recorded on the same day (B1); **O2** reconciliation report issued, with discrepancies explained in ≥ 95% of periods, by week 11 (B2); **O3** aggregated dashboard understood by ≥ 80% of the surveyed cooperative members, by week 11 (B3); **O4** DSQ1 advancement criteria met and readiness for DSQ2 assessed at gate G3 (B4); **O5** no data collected before gate G2 and 100% of flows with purpose and legal basis recorded (B5); **O6** operation transferred to a named responsible person by week 12. **Illustrative** targets, to be calibrated after the baseline |
+| **Measurable objectives** | **O1** digital recording in use by the cooperative by week 10, with ≥ 90% of batches and bales recorded on the same day (B1); **O2** reconciliation report issued, with differences explained in ≥ 95% of periods, by week 11 (B2); **O3** aggregated dashboard understood by ≥ 80% of the surveyed cooperative members, by week 11 (B3); **O4** DSQ1 advancement criteria met and readiness for DSQ2 assessed at gate G3 (B4); **O5** no new DSQ1 personal data processing before gate G2 and 100% of flows with validated purpose and legal basis before operation (B5); **O6** operation transferred to a named responsible person by week 12. **Illustrative** targets, to be calibrated after the baseline |
 | **High-level requirements** | Disconnected operation; simple use in the shed; recording by batch, material, and shift, **not by person**; aggregated dashboard; reconciliation; audit trail; channel for questions and rights; productive inclusion preserved |
 | **Description and boundaries** | Section 2.1: in scope, DSQ1; out of scope, DSQ2 and DSQ3, camera, biometrics, ranking, agents A3 and A4, integration with DM |
 | **Main deliverables** | **E1** data inventory and privacy decision (P1–P4); **E2** data model and recording rules; **E3** offline recording tool; **E4** aggregated transparency dashboard; **E5** reconciliation report for accountability; **E6** training, user guide, and channel for questions; **E7** transition package, lessons, and DSQ2 readiness assessment |
 | **Assumptions** | H1 to H8 (§2.2) |
 | **Constraints** | LGPD; assembly decision; limited resources, not yet identified; hypothetical 12-week timeframe; productive inclusion |
 | **Initial risks** | See Table 8 (RS1 to RS10). The five most relevant: unconfirmed cooperative (RS1), insufficient resources (RS2), perception of surveillance (RS3), punitive use of data (RS4), absence of a post-project owner (RS10) |
-| **Summary milestone schedule** | M1 G1 (week 2); M2 integrated plan approved (week 4); M3 G2 (week 5); M4 data model validated in assembly (week 6); M5 parallel operation started (week 7); M6 G3 (week 11); M7 transition and closure (week 12). Hypothesis |
+| **Summary milestone schedule** | M1 G1 (week 2); M2 preliminary integrated plan (week 4); M3 G2 and privacy controls approved (week 5); M4 data model validated in assembly (week 6); M5 parallel operation started (week 7); M6 G3 (week 11); M7 transition and closure (week 12). Hypothesis |
 | **Budget** | **No pre-approved resources.** Cost structure in Table 5; values to be quoted [TO OBTAIN] |
 | **Main stakeholders** | Cooperative members and waste pickers; coordination and assembly; focal point; SLU; buyers; data protection officer (encarregado); project team |
 | **Proposed sponsor** | Coordination of the pilot cooperative, with authorization from the assembly (H2) |
@@ -298,10 +298,10 @@ The plan describes how the project will be executed, monitored, controlled, and 
 | Communications | Simple channels (assembly, dashboard in the shed, short message); transparency about what is recorded | Sheet D7; rows 4 and 6 | Cooperative members explain what is recorded | Manager; coordination | Define the assembly calendar |
 | Risks | Single register (Table 8) with harm to the person and to income; triggers; review at each gate | Sheet D6; row 11 | Every high risk with a response and an owner | Manager; data protection officer (encarregado) | Calibrate the scale after the baseline |
 | Stakeholders | Register including data subjects (cooperative members, operators); strategy for those outside the project (residents, via DM, **only as a future interface**) | Sheet D2; Table 8 of P4A | Register approved | Manager; data protection officer (encarregado) | Confirm who the data protection officer (encarregado) is |
-| Procurement | Equipment purchase by simple quotation with acceptance; **no full formalization**; data clauses in any third-party service | Row 16 and row 6 | Quotation and acceptance; data clause | Manager | Identify suppliers |
+| Procurement | Equipment purchase with documented quotations and acceptance; formalization proportionate to applicable obligations; data clauses in any third-party service | Row 6; row 16 does not waive the process because a purchase is planned | Quotation, acceptance and any required instrument; data clause | Manager | Identify suppliers and applicable rules |
 | Changes | Rule in §7.4 | Sheet D9; rows 1 and 8 | Change decided and recorded | Coordination; manager | — |
 | Benefits | Milestone document 3 plan incorporated; indicators B1–B5 monitored | Sheets D9 and D10 | Measurement within deadlines | Focal point; data protection officer (encarregado) | Obtain baseline |
-| Privacy | P1–P8 applied; inventory before collecting; impact assessment before G2 | Sheets D2, D4, D8, and D10; Tables 6 to 8 of P4A | G2 recorded; controls with evidence | Data protection officer (encarregado); manager | Decide on DPIA (RIPD) (§7.3) |
+| Privacy | P1–P8 applied; inventory and impact assessment before DSQ1 personal data processing starts at G2 | Sheets D2, D4, D8, and D10; Tables 6 to 8 of P4A | G2 recorded; controls with evidence | Data protection officer (encarregado); manager | Decide on DPIA (RIPD) (§7.3) |
 
 ### 7.2 Milestone and gate schedule
 
@@ -309,9 +309,9 @@ The plan describes how the project will be executed, monitored, controlled, and 
 
 | Week | Main activities | Milestone or gate | Sheet |
 | --- | --- | --- | --- |
-| 1–2 | Confirm facts of CH-1 (H1–H5); start the four-week baseline; verify conditions C1–C6 | **M1 · G1 worth starting** (end of week 2) | D1 |
-| 2–4 | Stakeholders and data subjects; inventory; scope and requirements; integrated plans | **M2** integrated plan approved (week 4) | D2, D3, D5–D7 |
-| 4–5 | Impact assessment; decision on DPIA (RIPD); controls | **M3 · G2 may collect** (week 5) | D4 |
+| 1–2 | Pre-project due diligence authorized by the cooperative: verify H1–H5 and C1–C6; start aggregate observation without personal data for the four-week baseline | **M1 · G1 worth starting** (end of week 2); charter signed only after G1 | D1 |
+| 2–4 | Stakeholders and data subjects; inventory; scope and requirements; integrated plans | **M2** preliminary integrated plan (week 4), subject to G2 | D2, D3, D5–D7 |
+| 4–5 | Impact assessment; validation of legal bases; decision on DPIA (RIPD); controls | **M3 · G2 may process DSQ1 personal data** (week 5) | D4 |
 | 5–6 | Data model and recording rules validated in assembly | **M4** (week 6) | D3, D8 |
 | 6–8 | Recording tool, dashboard, reconciliation; on-the-job training at the workstation | — | D8 |
 | 7–10 | Operation in parallel with the current process for four weeks; checking of records | **M5** start (week 7) | D8, D9 |
@@ -357,7 +357,7 @@ The project's data inventory, as a hypothesis, includes: minimal identification 
 | O2 reconciliation | N2 | A2; E5 | B2: divergence explained | Week 11 | Development | Quality lead | RS8 |
 | O3 dashboard understood | N3 | A2; E4, E6 | B3: % who can explain it | Week 11 | Development; training | Coordination | RS3 |
 | O4 progression criteria and DSQ2 readiness | N4 | A2; E7 | B4: criteria met | G3, week 11 | Management | Manager; assembly | RS9 |
-| O5 privacy before collection | N5 | A2; E1 | B5: flows with purpose and legal basis | G2, week 5 | Privacy | Data protection officer (encarregado) | RS4, RS5 |
+| O5 privacy before DSQ1 processing | N5 | A2; E1 | B5: flows with purpose and legal basis | G2, week 5 | Privacy | Data protection officer (encarregado) | RS4, RS5 |
 | O6 transition | N4 | A2; E7 | B1 to B5 sustained | Week 12 | Operation after the project | Coordination | RS10 |
 
 ### 8.2 Traceability to the P4A guide
@@ -366,13 +366,13 @@ The project's data inventory, as a hypothesis, includes: minimal identification 
 | --- | --- |
 | Delimit one DSQ and use a gate to start | Sheet D1; rows 1 and 15 of the matrix |
 | Record by shift and material, not by person; exclusions in the scope | Sheet D3; row 2 |
-| Inventory and impact assessment before collecting | Sheets D2 and D4; row 3; P1–P4 |
+| Inventory and impact assessment before DSQ1 personal data processing | Sheets D2 and D4; row 3; P1–P4 |
 | Budget by configuration, with privacy cost and reserve | Sheet D5; row 5 |
 | Milestones = progression criteria | Sheet D5; row 7 |
 | Single risk register, including harm to persons | Sheet D6; row 11 |
 | Simple communication and transparency | Sheet D7; row 4 |
 | Human decision on changes and recommendations | Sheets D8 and D9; row 8 |
-| Waiver of formal procurement | Row 16 |
+| Equipment acquisition formalized; no waiver of supplier selection | Rows 6 and 16 (waiver condition not met) |
 | Data destination at transition | Sheet D10; row 10; P8 |
 | Single, lean plan | Row 17 |
 
@@ -396,7 +396,7 @@ The project's data inventory, as a hypothesis, includes: minimal identification 
 <!-- AVISO-IA:INICIO (final subsection; deleting everything between the markers removes it) -->
 ### 9.1 Use of artificial intelligence
 
-This work used generative AI (Claude Sonnet 5.5, through Claude Code) as support for reading the previous deliverables and PMBOK 8, structuring the documents, drafting tables, and translation. We follow, as applicable, CNPq Ordinance No. 3,004/2026 (CNPq, 2026), which asks authors to declare the tool and its version (Claude Sonnet 5.5), the research phase (preparation of the documents) and the specific purpose of use (reading, structuring, tables and translation), and which makes authors fully responsible for, and the final validators of, the content (arts. 4 and 6). **AI is neither an author nor a source**; claims indicate their source for verification. **Known risks:** fabricated references, swapped numbers and names, and shifts in meaning during translation; numerical values in this report are labeled hypotheses and must be checked. **Responsibility:** the group is answerable for the content. The project is hypothetical; no personal data of third parties was collected. Additionally, OpenAI Codex (GPT-6 model) supported visual review of the diagrams, LaTeX adjustments and verification of this deliverable's PDFs.
+This work used Claude Sonnet 5.5 (Claude Code) and OpenAI Codex (GPT-6) to support the preparation and review of this deliverable. The group verified the result and remains responsible for its content, in line with CNPq Ordinance No. 3,004/2026. AI is neither an author nor a source.
 
 CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). *Portaria CNPq nº 3.004, of 16 Nov. 2026*: establishes guidelines for the use of Generative Artificial Intelligence (GAI) and Predictive Artificial Intelligence (PAI) models in CNPq-supported scientific research. Diário Oficial da União, Brasília, DF, section 1, extra A, ed. 217-A, p. 1, 18 Nov. 2026. Available at: <https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>.
 <!-- AVISO-IA:FIM -->
@@ -436,4 +436,4 @@ Numbered in order of first citation.
 
 [8] GIEL, R.; DĄBROWSKA, A. Digital twin concept for manual waste sorting management. *Environment Protection Engineering*, v. 51, n. 1, p. 65-74, 2025. DOI: 10.37190/epe250104.
 
-[9] BRASIL. *Decreto nº 11.413, de 13 de fevereiro de 2023* (Decree No. 11,413 of 13 February 2023) and *Decreto nº 11.414, de 13 de fevereiro de 2023* (Decree No. 11,414 of 13 February 2023). Brasília, DF.
+[9] BRASIL. *Decreto nº 11.413, de 13 de fevereiro de 2023* (Decree No. 11,413 of 13 February 2023) and *Decreto nº 11.414, de 13 de fevereiro de 2023* (Decree No. 11,414 of 13 February 2023). Brasília, DF. Official texts: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11413.htm; https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11414.htm.

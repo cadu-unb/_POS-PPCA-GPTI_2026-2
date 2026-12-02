@@ -20,7 +20,7 @@ PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, *tailoring*
 ```mermaid
 flowchart LR
     C["Características do R3<br/>autogestão · inclusão produtiva<br/>dados pessoais · rede · DSQ"] --> T(("TAILORING<br/>A · M · R · C · L"))
-    T --> D["10 decisões D1–D10<br/>G1 vale iniciar · G2 pode coletar · G3 avançar"]
+    T --> D["10 decisões D1–D10<br/>G1 iniciar · G2 dados pessoais/câmera · G3 avançar"]
     classDef core fill:#c8f0ec,stroke:#087f8c,stroke-width:3px,color:#064f57
     classDef el fill:#e8f1fa,stroke:#17365d,stroke-width:2px,color:#17365d
     class T core
@@ -41,7 +41,7 @@ flowchart LR
 flowchart LR
     IN["IN · D1 delimitar e decidir<br/>D2 partes interessadas e titulares"] --> G1{{"G1 vale iniciar?"}}
     G1 --> PL["PL · D3 escopo · D4 privacidade e impacto<br/>D5 prazo, custo, recursos<br/>D6 riscos · D7 comunicação"]
-    PL --> G2{{"G2 pode coletar dados / instrumentar?"}}
+    PL --> G2{{"G2 dados pessoais / câmera?"}}
     G2 --> EX["EX · D8 executar, qualidade, direitos"]
     EX --> MC["MC · D9 monitorar, mudar, avançar"]
     MC --> G3{{"G3 avançar de DSQ?"}}
@@ -61,12 +61,12 @@ A cooperativa fictícia CH-1 avalia passar de registro (DSQ1) à **sombra instru
 
 ## 6. O que vem a seguir
 
-O exemplo indica o projeto-candidato para os marcos iniciais da próxima entrega: implantar uma DSQ em uma cooperativa-piloto (necessidade, *business case*, benefícios, termo de abertura, plano de gestão).
+O exemplo da DSQ2 indica por que avaliar primeiro a **DSQ1 (registro e visibilidade)** como projeto-candidato em uma cooperativa-piloto. A próxima entrega explicita necessidade, *business case*, benefícios, termo de abertura e plano de gestão.
 
-**Limites:** guia documental; não aplicado em campo; sem a P3C; bases legais e necessidade de RIPD dependem de análise jurídica; não é extensão oficial do PMI.
+**Limites:** guia documental; não aplicado em campo; sem a P3C; bases legais e exigência legal de RIPD dependem do caso concreto; o guia exige RIPD para DSQ2 com câmera; não é extensão oficial do PMI.
 
 **Referências:** [1] PMI. *PMBOK Guide*, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P2A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Grupo Privacidade 2. P3A, 2026.
 
 <!-- AVISO-IA:INICIO -->
-*Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (CNPq, 2026). Adicionalmente, OpenAI Codex (modelo GPT-6) apoiou a revisão visual dos diagramas, os ajustes de LaTeX e a conferência dos PDFs desta entrega.*
+*Uso de IA: Claude Sonnet 5.5 e OpenAI Codex (GPT-6) apoiaram a elaboração e a revisão desta entrega; o grupo é responsável pelo conteúdo (CNPq, 2026).*
 <!-- AVISO-IA:FIM -->

@@ -32,9 +32,9 @@ AUTORES = [
     ("Carlos Eduardo da Silva Papa", "261107680"),
 ]
 
-POSTER_FONT = {"P4A": (28, 33), "P4B": (23, 28)}   # corpo/entrelinha do pôster (ajustar para caber em uma página)
+POSTER_FONT = {"P4A": (28, 33), "P4B": (26, 31)}   # corpo/entrelinha do pôster (ajustar para caber em uma página)
 
-POSTER_SPLIT = {"P4A": 6}   # nº de blocos (incl. a ideia central) na coluna esquerda; vazio = automático
+POSTER_SPLIT = {"P4A": 6, "P4B": 5}   # nº de blocos (incl. a ideia central) na coluna esquerda; vazio = automático
 
 KINDS = {  # tipo -> (arquivo MD, idioma)
     "Relatorio_PT": "pt", "Report_EN": "en",
@@ -409,15 +409,17 @@ def fig_tikz(code: str, fs: str, up: bool = False):
         t.append(r"\node[box,right=7mm of T2](C2){%s};" % lab(nodes["C2"]))
         t.append(r"\begin{scope}[on background layer]\node[draw=exLine,rounded corners=4pt,fill=bandaResp!35,fit=(C1)(C2),"
                  r"inner sep=8pt,label={[font=\sffamily\bfseries" + fs + r"]above:%s}](R3){};\end{scope}" % lab(nodes["R3"]))
-        t.append(r"\node[ext,left=27mm of R3.west,yshift=0mm](DM){%s};" % lab(nodes["DM"]))
+        t.append(r"\node[ext,left=30mm of R3.west,yshift=12mm](DM){%s};" % lab(nodes["DM"]))
+        t.append(r"\node[ext,left=30mm of R3.west,yshift=-12mm](G){%s};" % lab(nodes["G"]))
         t.append(r"\node[ext,below=17mm of T1](D){%s};" % lab(nodes["D"]))
         t.append(r"\node[ext,below=17mm of T2](SLU){%s};" % lab(nodes["SLU"]))
         t.append(r"\node[ext,below=17mm of C2](B){%s};" % lab(nodes["B"]))
-        t.append(r"\draw[mat]([yshift=2mm]DM.east) -- node[above,font=\sffamily\scriptsize,align=center]{%s} ([yshift=2mm]R3.west);" % lab(solid[0]))
-        t.append(r"\draw[inf]([yshift=-2mm]R3.west) -- node[below,font=\sffamily\scriptsize,align=center]{%s} ([yshift=-2mm]DM.east);" % lab(dashed[0]))
+        t.append(r"\draw[mat](G.east) -- node[below,font=\sffamily\scriptsize,align=center]{%s} ([yshift=-5mm]R3.west);" % lab(solid[0]))
+        t.append(r"\draw[inf](DM.east) -- node[below,font=\sffamily\scriptsize,align=center]{%s} ([yshift=5mm]R3.west);" % lab(dashed[0]))
+        t.append(r"\draw[inf]([yshift=11mm]R3.west) -- node[above,font=\sffamily\scriptsize,align=center]{%s} ([yshift=3mm]DM.east);" % lab(dashed[1]))
         t.append(r"\draw[mat](T1.south) -- node[right,font=\sffamily\scriptsize]{%s} (D.north);" % lab(solid[1]))
-        t.append(r"\draw[inf](T2.south) -- node[right,font=\sffamily\scriptsize]{%s} (SLU.north);" % lab(dashed[1]))
-        t.append(r"\draw[inf](C2.south) -- node[right,font=\sffamily\scriptsize]{%s} (B.north);" % lab(dashed[2]))
+        t.append(r"\draw[inf](T2.south) -- node[right,font=\sffamily\scriptsize]{%s} (SLU.north);" % lab(dashed[2]))
+        t.append(r"\draw[inf](C2.south) -- node[right,font=\sffamily\scriptsize]{%s} (B.north);" % lab(dashed[3]))
         for a, b in (("C1", "T1"), ("T1", "T2"), ("T2", "C2")):
             t.append(r"\draw[mat](%s) -- (%s);" % (a, b))
         t.append(r"\end{tikzpicture}\end{adjustbox}")
@@ -931,7 +933,9 @@ def build_poster(lang):
 \end{document}
 """
     out = tpl
-    sz, ld = POSTER_FONT[PROJ]
+    sz, ld = ((25, 30) if PROJ == "P4B" and lang == "en"
+              else (27, 32) if PROJ == "P4A" and lang == "pt"
+              else POSTER_FONT[PROJ])
     for k, v in (("@CORPO@", r"\fontsize{%d}{%d}\selectfont" % (sz, ld)), ("@PROJ@", PROJ),("@LANG@", lang.upper()), ("@BABEL@", l["babel"]), ("@TITLE@", inline(title[2])),
                  ("@IDENT@", ident_tex(ident)), ("@LEFT@", left), ("@RIGHT@", right), ("@AVISO@", aviso_txt)):
         out = out.replace(k, v)

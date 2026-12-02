@@ -43,7 +43,7 @@ Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da 
 
 **Por que DSQ1.** A configuração DSQ1 está no primeiro nível da cadeia (modelo → sombra) e tem como critério de avanço "registros completos e conferidos por um período a definir" [DISC, P2B]. Ela é a base de dados das configurações seguintes, tem o menor risco à pessoa (não usa câmera nem biometria) e é a que melhor cabe em uma cooperativa com pouca folga de recursos [GUIA, ficha D1: iniciar só incremento que se consegue sustentar].
 
-**O que o projeto entrega (alto nível).** Uma ferramenta simples de registro de pesagens de entrada, produção de fardos, estoque e vendas, com operação desconectada; um painel de visibilidade para os cooperados; um relatório de conciliação para prestação de contas e certificados; treinamento e canal de dúvidas; e o pacote de transição à operação da cooperativa.
+**O que o projeto entrega (alto nível).** Uma ferramenta simples de registro de pesagens de entrada, produção de fardos, rejeitos, estoque e vendas, com operação desconectada; um painel de visibilidade para os cooperados; um relatório de conciliação para prestação de contas e, quando aplicável, certificação; treinamento e canal de dúvidas; e o pacote de transição à operação da cooperativa.
 
 **Dentro do escopo.** Registro e visibilidade agregados; inventário de dados e decisão de privacidade; treinamento; transição; avaliação de prontidão para a DSQ2.
 
@@ -60,7 +60,7 @@ Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da 
 | H5 | A cooperativa já pesa a entrada e os fardos em balança, com registro em papel ou planilha | [HIP] baseada na carência descrita em [DISC] | Observação no galpão |
 | H6 | O DSQ1 não tratará imagens, biometria nem dados por pessoa além do mínimo de operadores | [GUIA] decisão de escopo | Inventário P1 e G2 |
 | H7 | O período de linha de base é de quatro semanas e o de operação em paralelo, de quatro semanas | [HIP] | Calibrar com a coordenação |
-| H8 | A LGPD [7] se aplica ao tratamento de dados de cooperados e de operadores | [DISC] | Análise jurídica e encarregado de dados |
+| H8 | Se houver tratamento de dados pessoais identificáveis de cooperados ou operadores, a LGPD [7] se aplica; fluxos e bases legais ainda precisam ser verificados | [HIP] quanto aos fluxos; regra legal [7] | Inventário, análise jurídica e encarregado de dados |
 
 ## 3. Marco 1 — Necessidades e lacunas
 
@@ -69,13 +69,13 @@ Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da 
 - O R3 reúne cooperativas que fazem coleta seletiva (C1), triagem (T1), transformação (T2) e comercialização (C2); gera trabalho e renda para catadores, desvio de resíduos do aterro e retorno de materiais à cadeia [DISC, P2B].
 - Na triagem manual, em geral só se conhece o **peso total recebido no dia**; a produtividade só pode ser verificada pela quantidade separada ao longo de vários dias, o que impede reagir rapidamente à variabilidade do fluxo [DISC, P2B, a partir de Giel e Dąbrowska [8]].
 - Há perda de informação nas passagens: o que chega é conhecido no agregado; a produção da triagem só aparece na pesagem dos fardos; a venda é registrada em notas, sem ligação com a composição do que entrou [DISC, P2B].
-- Os decretos 11.413/2023 e 11.414/2023 criam certificados de crédito de reciclagem com prioridade para catadores e colocam os catadores no centro do componente [9], o que torna a **comprovação rastreável de massas** uma necessidade concreta [DISC, P2B].
+- O Decreto 11.413/2023 institui certificados no âmbito dos sistemas de logística reversa e prevê ações prioritariamente orientadas a catadores e cooperativas; o Decreto 11.414/2023 institui o Programa Pró-Catadoras e Pró-Catadores [9]. Para uma cooperativa que participe de certificação ou preste contas de massas, registros rastreáveis são relevantes; a participação da CH-1 ainda é hipótese a verificar.
 - A escala de contexto do DF: mais de 53 mil toneladas de resíduos secos coletados em 2023; 42 contratos com 31 organizações e 1.004 catadores em 2024; valores anuais contratados de R$ 14 milhões a R$ 53 milhões entre 2019 e 2023 [DISC, P2B]. Servem de ordem de grandeza, não de descrição de CH-1.
 - O gêmeo digital do R3 evolui por configurações; a DSQ1 exige registros completos e conferidos [DISC, P2B].
 
 ### 3.2 Problema ou oportunidade
 
-**Problema.** A cooperativa não tem **registro suficientemente detalhado, conferível e visível** da entrada, da produção, do estoque e da venda; por isso decide com atraso, tem dificuldade de prestar contas e de comprovar massas, e não acumula a base de dados necessária para evoluir o gêmeo.
+**Problema proposto.** A CH-1 hipotética pode não ter **registro suficientemente detalhado, conferível e visível** da entrada, da produção, dos rejeitos, do estoque e da venda; isso pode atrasar decisões, dificultar a prestação de contas e limitar a base de dados para evoluir o gêmeo. A dimensão da lacuna precisa ser verificada no galpão.
 
 **Oportunidade.** Um registro digital simples, com privacidade desde o desenho, pode criar a base de dados das configurações seguintes e dar visibilidade aos próprios cooperados, sem vigilância individual.
 
@@ -98,14 +98,14 @@ Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da 
 | ID | Necessidade | Situação atual (fato ou hipótese) | Situação desejada | Lacuna | Evidência e limite |
 | --- | --- | --- | --- | --- | --- |
 | N1 | Conhecer o que entra, sai e fica | Só o peso total do dia é conhecido [DISC] | Registro por lote, material e turno | Granularidade e frequência | Carência descrita em literatura e P2B; não medida em CH-1 |
-| N2 | Comprovar massas para certificados e prestação de contas | Venda registrada sem ligação com a composição de entrada [DISC] | Conciliação entrada × fardos × venda | Ligação entre etapas | Decretos de 2023 [DISC]; sem dado de CH-1 |
+| N2 | Conciliar massas para prestação de contas e eventual certificação | Venda registrada sem ligação com a composição de entrada [DISC] | Conciliação por período de entradas, fardos, rejeitos, variação de estoque e vendas | Ligação entre etapas | Decreto 11.413/2023 [9]; aplicabilidade e dados de CH-1 a verificar |
 | N3 | Transparência ao cooperado | O painel não existe [HIP] | Cooperado vê o que é registrado e a produção agregada | Visibilidade e confiança | Princípio de transparência da P2B; sem pesquisa com cooperados |
 | N4 | Base para evoluir o gêmeo | Sem registros completos [HIP] | Registros conferidos por período definido | Base de dados | Critério de avanço da DSQ1 [DISC] |
 | N5 | Proteger titulares sem perder gestão | Inventário preliminar de dados da P2B [DISC] | Inventário validado; controles por dado | Validação jurídica e com a cooperativa | Bases legais são hipóteses [DISC] |
 
 ### 3.5 Fatos e suposições
 
-**Fatos do material da disciplina:** N1 e N2 (carência e decretos), escala de contexto, critério de avanço da DSQ1, inventário preliminar. **Suposições do grupo:** a situação de CH-1 (H5), a ausência de painel, a existência de um piloto (H1–H3), a disponibilidade de recurso (H4). A primeira atividade do projeto (D1/G1) é **transformar as suposições em fatos** por observação e conversa; o termo de abertura só poderá ser assinado depois disso.
+**Fatos do material da disciplina:** carência descrita para o R3, marco normativo, escala de contexto, critério de avanço da DSQ1 e inventário preliminar. **Suposições do grupo:** a situação de CH-1 (H5), a ausência de painel, a participação em certificação, a existência de um piloto (H1–H3) e a disponibilidade de recurso (H4). A diligência prévia a G1 busca **verificar essas suposições** por observação e conversa; o termo de abertura só poderá ser assinado depois disso.
 
 ### 3.6 Como este marco alimenta os seguintes
 
@@ -142,13 +142,13 @@ Os critérios decorrem das necessidades (§3) e do guia: aderência a N1–N5, r
 | Sustentabilidade pela cooperativa | 3 | 2 | 2 | 1 | 1 |
 | Prontidão para a DSQ2 | 1 | 1 | 3 | 3 | 1 |
 
-*Leitura:* A0 não atende às necessidades; A1 é barata e segura, mas não cria a base de dados para o gêmeo e depende de digitação; A3 atende mais, mas concentra o maior risco à pessoa (imagens) e custo, e antecipa a configuração que o próprio guia manda condicionar a RIPD; A4 é desconhecida (custo, aderência, dados). A2 equilibra aderência, risco, custo e prontidão.
+*Leitura:* A0 não atende às necessidades; A1 é barata e simples, mas mantém registros manuais dispersos e atualização semanal, insuficientes para a visibilidade diária pretendida; A3 atende mais, mas concentra maior risco à pessoa (imagens) e custo, e antecipa a configuração que o guia condiciona a RIPD; A4 é desconhecida (custo, aderência, dados). A2 equilibra aderência, risco, custo e prontidão segundo julgamento preliminar do grupo.
 
 ### 4.3 Opção recomendada e justificativa
 
-**Recomendação: A2, com A1 como alternativa de contingência.** Se o portão G1 não for atendido (por exemplo, sem responsável de operação ou sem recurso mínimo), executa-se A1 como melhoria de processo, sem ferramenta nova.
+**Recomendação: A2, com A1 como alternativa de contingência.** Se o portão G1 não for atendido (por exemplo, sem responsável de operação ou sem recurso mínimo), A1 pode ser proposta à cooperativa como melhoria de processo, sem ferramenta nova; sua execução também depende de autorização da cooperativa.
 
-**Ligação com a necessidade.** A2 atende N1 e N2 com registro por lote, material e turno e conciliação; N3 com painel agregado; N4 com a base de dados e os critérios de avanço da DSQ1; N5 com inventário, avaliação de impacto e controles antes de coletar [GUIA, fichas D2 e D4].
+**Ligação com a necessidade.** A2 atende N1 e N2 com registro por lote, material e turno e conciliação; N3 com painel agregado; N4 com a base de dados e os critérios de avanço da DSQ1; N5 com inventário, avaliação de impacto e controles antes de iniciar o tratamento de dados pessoais do DSQ1 [GUIA, fichas D2 e D4].
 
 ### 4.4 Valor esperado
 
@@ -212,7 +212,7 @@ Linhas de base **não existem**: a primeira atividade do plano é obtê-las (§5
 | ID | Benefício | Indicador (como medir) | Linha de base | Meta ilustrativa | Prazo de aferição | Responsável por medir e sustentar |
 | --- | --- | --- | --- | --- | --- | --- |
 | B1 | Visibilidade do que entra, é produzido e sai | % de lotes e fardos registrados no mesmo dia; atraso médio do registro | [OBTER] 4 semanas de observação do processo atual | ≥ 90% no mesmo dia | Fim da operação em paralelo (semana 11) | Ponto focal da cooperativa (mede); coordenação (sustenta) |
-| B2 | Rastreabilidade de massa | Divergência entre entrada, fardos e venda por período (conciliação) | [OBTER] conciliação manual retroativa de um período | Divergência explicada e registrada em ≥ 95% dos períodos | Semana 11; depois mensal | Responsável de qualidade da cooperativa; equipe de projeto no início |
+| B2 | Rastreabilidade de massa | % de períodos com conciliação documentada de entrada, fardos, rejeitos, variação de estoque e vendas | [OBTER] conciliação manual retroativa de um período | Diferenças explicadas e registradas em ≥ 95% dos períodos | Semana 11; depois mensal | Responsável de qualidade da cooperativa; equipe de projeto no início |
 | B3 | Transparência ao cooperado | % de cooperados que conseguem explicar o que é registrado; dúvidas abertas versus resolvidas | [OBTER] pesquisa curta antes do painel | ≥ 80% explicam; dúvidas resolvidas na assembleia seguinte | Semana 11 e a cada trimestre | Coordenação; encarregado (apoio) |
 | B4 | Base pronta para a DSQ2 | Critérios de avanço da DSQ1 atendidos: registros completos e conferidos pelo período definido | Não aplicável | Todos os critérios atendidos | Portão G3 (semana 11) | Gerente do projeto; assembleia (decide) |
 | B5 | Privacidade verificável | % dos fluxos com finalidade e base legal registradas antes de operar; usos punitivos; pedidos de titulares atendidos no prazo | Inventário preliminar da P2B [DISC] | 100% dos fluxos; zero uso punitivo; pedidos no prazo acordado | Antes de G2; revisão trimestral | Encarregado de dados |
@@ -228,9 +228,9 @@ Linhas de base **não existem**: a primeira atividade do plano é obtê-las (§5
 
 ### 5.4 Como obter a linha de base
 
-1. Observar e registrar, por quatro semanas, o processo atual (pesagem de entrada, fardos, vendas) sem alterá-lo (B1, B2).
-2. Fazer conciliação manual retroativa de um período para estimar divergência (B2).
-3. Aplicar pesquisa curta e conversa em assembleia sobre o que os cooperados sabem do que é registrado (B3).
+1. Observar, por quatro semanas, apenas totais operacionais agregados já disponíveis (entrada, fardos, rejeitos, estoque e vendas), sem identificadores de pessoas e sem alterar o processo atual (B1, B2). A verificação anterior a G1 é diligência de pré-projeto; sua continuidade depende da autorização da cooperativa.
+2. Fazer conciliação manual retroativa de um período para estimar diferenças (B2). Entrada, fardos e vendas não são massas diretamente iguais: rejeitos, estoque, perdas, umidade e diferenças de período precisam ser registrados ou explicados.
+3. Aplicar a pesquisa curta e conversar em assembleia sobre o que os cooperados sabem do registro **após G2**, com finalidade, base legal e controles definidos (B3).
 4. Confirmar com o encarregado de dados o inventário e as bases legais (B5).
 
 ### 5.5 Como acompanhar após a entrega
@@ -261,14 +261,14 @@ O termo de abertura é o documento emitido pelo iniciador ou patrocinador que **
 | --- | --- |
 | **Título** | Implantação da configuração DSQ1 (registro e visibilidade) do gêmeo digital do R3 em cooperativa-piloto |
 | **Propósito** | Dar à cooperativa registro conferível e visível de entrada, produção, estoque e venda, com privacidade desde o desenho, formando a base de dados do gêmeo digital [§3, §4] |
-| **Objetivos mensuráveis** | **O1** registro digital em uso pela cooperativa até a semana 10, com ≥ 90% dos lotes e fardos registrados no mesmo dia (B1); **O2** relatório de conciliação emitido, com divergências explicadas em ≥ 95% dos períodos, até a semana 11 (B2); **O3** painel agregado compreendido por ≥ 80% dos cooperados pesquisados, até a semana 11 (B3); **O4** critérios de avanço da DSQ1 atendidos e prontidão para a DSQ2 avaliada no portão G3 (B4); **O5** nenhum dado coletado antes do portão G2 e 100% dos fluxos com finalidade e base legal registradas (B5); **O6** operação transferida a responsável nomeado até a semana 12. Metas **ilustrativas**, a calibrar após a linha de base |
+| **Objetivos mensuráveis** | **O1** registro digital em uso pela cooperativa até a semana 10, com ≥ 90% dos lotes e fardos registrados no mesmo dia (B1); **O2** relatório de conciliação emitido, com diferenças explicadas em ≥ 95% dos períodos, até a semana 11 (B2); **O3** painel agregado compreendido por ≥ 80% dos cooperados pesquisados, até a semana 11 (B3); **O4** critérios de avanço da DSQ1 atendidos e prontidão para a DSQ2 avaliada no portão G3 (B4); **O5** nenhum novo tratamento de dados pessoais do DSQ1 antes do portão G2 e 100% dos fluxos com finalidade e base legal validadas antes de operar (B5); **O6** operação transferida a responsável nomeado até a semana 12. Metas **ilustrativas**, a calibrar após a linha de base |
 | **Requisitos de alto nível** | Operação desconectada; uso simples no galpão; registro por lote, material e turno, **não por pessoa**; painel agregado; conciliação; trilha de auditoria; canal de dúvidas e direitos; inclusão produtiva preservada |
 | **Descrição e fronteiras** | Seção 2.1: dentro, DSQ1; fora, DSQ2 e DSQ3, câmera, biometria, ranking, agentes A3 e A4, integração com DM |
 | **Principais entregas** | **E1** inventário de dados e decisão de privacidade (P1–P4); **E2** modelo de dados e regras de registro; **E3** ferramenta de registro offline; **E4** painel de transparência agregado; **E5** relatório de conciliação para prestação de contas; **E6** treinamento, guia de uso e canal de dúvidas; **E7** pacote de transição, lições e avaliação de prontidão para DSQ2 |
 | **Premissas** | H1 a H8 (§2.2) |
 | **Restrições** | LGPD; decisão da assembleia; recursos limitados e ainda não identificados; prazo hipotético de 12 semanas; inclusão produtiva |
 | **Riscos iniciais** | Ver Tabela 8 (RS1 a RS10). Os cinco mais relevantes: cooperativa não confirmada (RS1), recurso insuficiente (RS2), percepção de vigilância (RS3), uso punitivo dos dados (RS4), ausência de responsável pós-projeto (RS10) |
-| **Cronograma resumido de marcos** | M1 G1 (semana 2); M2 plano integrado aprovado (semana 4); M3 G2 (semana 5); M4 modelo de dados validado em assembleia (semana 6); M5 operação em paralelo iniciada (semana 7); M6 G3 (semana 11); M7 transição e encerramento (semana 12). Hipótese |
+| **Cronograma resumido de marcos** | M1 G1 (semana 2); M2 plano integrado preliminar (semana 4); M3 G2 e aprovação dos controles de privacidade (semana 5); M4 modelo de dados validado em assembleia (semana 6); M5 operação em paralelo iniciada (semana 7); M6 G3 (semana 11); M7 transição e encerramento (semana 12). Hipótese |
 | **Orçamento** | **Sem recursos pré-aprovados.** Estrutura de custos na Tabela 5; valores a cotar [OBTER] |
 | **Partes interessadas principais** | Cooperados e catadores; coordenação e assembleia; ponto focal; SLU; compradores; encarregado de dados; equipe de projeto |
 | **Patrocinador proposto** | Coordenação da cooperativa-piloto, com autorização da assembleia (H2) |
@@ -299,10 +299,10 @@ O plano descreve como o projeto será executado, monitorado, controlado e encerr
 | Comunicações | Canais simples (assembleia, painel no galpão, mensagem curta); transparência sobre o que é registrado | Ficha D7; linhas 4 e 6 | Cooperados explicam o que é registrado | Gerente; coordenação | Definir calendário de assembleias |
 | Riscos | Registro único (Tabela 8) com dano à pessoa e à renda; gatilhos; revisão em cada portão | Ficha D6; linha 11 | Todo risco alto com resposta e responsável | Gerente; encarregado | Calibrar escala após linha de base |
 | Partes interessadas | Registro incluindo titulares (cooperados, operadores); estratégia para quem está fora do projeto (moradores, via DM, **só como interface futura**) | Ficha D2; Tabela 8 da P4A | Registro aprovado | Gerente; encarregado | Confirmar quem é o encarregado |
-| Aquisições | Compra de equipamentos por cotação simples com aceite; **sem formalização plena**; cláusulas de dados em qualquer serviço de terceiros | Linha 16 e linha 6 | Cotação e aceite; cláusula de dados | Gerente | Identificar fornecedores |
+| Aquisições | Compra de equipamentos com cotação e aceite documentados; formalização proporcional às obrigações aplicáveis; cláusulas de dados em qualquer serviço de terceiros | Linha 6; linha 16 não dispensa o processo porque há compra | Cotação, aceite e instrumento exigido no caso; cláusula de dados | Gerente | Identificar fornecedores e regras aplicáveis |
 | Mudanças | Regra de §7.4 | Ficha D9; linhas 1 e 8 | Mudança decidida e registrada | Coordenação; gerente | — |
 | Benefícios | Plano do marco 3 incorporado; indicadores B1–B5 monitorados | Fichas D9 e D10 | Aferição nos prazos | Ponto focal; encarregado | Obter linha de base |
-| Privacidade | P1–P8 aplicados; inventário antes de coletar; avaliação de impacto antes de G2 | Fichas D2, D4, D8 e D10; Tabelas 6 a 8 da P4A | G2 registrado; controles com evidência | Encarregado; gerente | Decidir sobre RIPD (§7.3) |
+| Privacidade | P1–P8 aplicados; inventário e avaliação de impacto antes de iniciar tratamento de dados pessoais do DSQ1 em G2 | Fichas D2, D4, D8 e D10; Tabelas 6 a 8 da P4A | G2 registrado; controles com evidência | Encarregado; gerente | Decidir sobre RIPD (§7.3) |
 
 ### 7.2 Cronograma de marcos e portões
 
@@ -310,9 +310,9 @@ O plano descreve como o projeto será executado, monitorado, controlado e encerr
 
 | Semana | Atividades principais | Marco ou portão | Ficha |
 | --- | --- | --- | --- |
-| 1–2 | Confirmar fatos de CH-1 (H1–H5); iniciar linha de base de quatro semanas; verificar condições C1–C6 | **M1 · G1 vale iniciar** (fim da semana 2) | D1 |
-| 2–4 | Partes interessadas e titulares; inventário; escopo e requisitos; planos integrados | **M2** plano integrado aprovado (semana 4) | D2, D3, D5–D7 |
-| 4–5 | Avaliação de impacto; decisão sobre RIPD; controles | **M3 · G2 pode coletar** (semana 5) | D4 |
+| 1–2 | Diligência prévia autorizada pela cooperativa: verificar H1–H5 e C1–C6; iniciar observação agregada, sem dados pessoais, para linha de base de quatro semanas | **M1 · G1 vale iniciar** (fim da semana 2); termo só é assinado após G1 | D1 |
+| 2–4 | Partes interessadas e titulares; inventário; escopo e requisitos; planos integrados | **M2** plano integrado preliminar (semana 4), sujeito a G2 | D2, D3, D5–D7 |
+| 4–5 | Avaliação de impacto; validação de bases legais; decisão sobre RIPD; controles | **M3 · G2 pode tratar dados pessoais do DSQ1** (semana 5) | D4 |
 | 5–6 | Modelo de dados e regras de registro validados em assembleia | **M4** (semana 6) | D3, D8 |
 | 6–8 | Ferramenta de registro, painel, conciliação; treinamento no posto | — | D8 |
 | 7–10 | Operação em paralelo ao processo atual por quatro semanas; conferência de registros | **M5** início (semana 7) | D8, D9 |
@@ -359,7 +359,7 @@ O inventário de dados do projeto, em hipótese, inclui: dados de identificaçã
 | O2 conciliação | N2 | A2; E5 | B2: divergência explicada | Semana 11 | Desenvolvimento | Responsável de qualidade | RS8 |
 | O3 painel compreendido | N3 | A2; E4, E6 | B3: % que explicam | Semana 11 | Desenvolvimento; treinamento | Coordenação | RS3 |
 | O4 critérios de avanço e prontidão DSQ2 | N4 | A2; E7 | B4: critérios atendidos | G3, semana 11 | Gestão | Gerente; assembleia | RS9 |
-| O5 privacidade antes de coletar | N5 | A2; E1 | B5: fluxos com finalidade e base | G2, semana 5 | Privacidade | Encarregado | RS4, RS5 |
+| O5 privacidade antes do DSQ1 | N5 | A2; E1 | B5: fluxos com finalidade e base | G2, semana 5 | Privacidade | Encarregado | RS4, RS5 |
 | O6 transição | N4 | A2; E7 | B1 a B5 sustentados | Semana 12 | Operação após o projeto | Coordenação | RS10 |
 
 ### 8.2 Rastreabilidade ao guia da P4A
@@ -368,13 +368,13 @@ O inventário de dados do projeto, em hipótese, inclui: dados de identificaçã
 | --- | --- |
 | Delimitar uma DSQ e usar gate para iniciar | Ficha D1; linhas 1 e 15 da matriz |
 | Registro por turno e material, não por pessoa; exclusões no escopo | Ficha D3; linha 2 |
-| Inventário e avaliação de impacto antes de coletar | Fichas D2 e D4; linha 3; P1–P4 |
+| Inventário e avaliação de impacto antes do tratamento de dados pessoais do DSQ1 | Fichas D2 e D4; linha 3; P1–P4 |
 | Orçamento por configuração, com custo de privacidade e reserva | Ficha D5; linha 5 |
 | Marcos = critérios de avanço | Ficha D5; linha 7 |
 | Registro único de riscos, com dano à pessoa | Ficha D6; linha 11 |
 | Comunicação simples e transparência | Ficha D7; linha 4 |
 | Decisão humana sobre mudanças e recomendações | Ficha D8 e D9; linha 8 |
-| Dispensa de formalização de aquisição | Linha 16 |
+| Aquisição de equipamentos formalizada; sem dispensa de seleção de fornecedor | Linhas 6 e 16 (condição de dispensa não atendida) |
 | Destino de dados na transição | Ficha D10; linha 10; P8 |
 | Plano único e enxuto | Linha 17 |
 
@@ -398,7 +398,7 @@ O inventário de dados do projeto, em hipótese, inclui: dados de identificaçã
 <!-- AVISO-IA:INICIO (subseção final; apagar tudo entre os marcadores a remove) -->
 ### 9.1 Uso de inteligência artificial
 
-Este trabalho usou IA generativa (Claude Sonnet 5.5, por meio do Claude Code) como apoio à leitura das entregas anteriores e do PMBOK 8, à estruturação dos documentos, à redação de tabelas e à tradução. Seguimos, no que couber, a Portaria CNPq nº 3.004/2026 (CNPq, 2026), que pede declarar a ferramenta e sua versão (Claude Sonnet 5.5), a fase da pesquisa (elaboração dos documentos) e a finalidade do uso (leitura, estruturação, tabelas e tradução), e atribui aos autores a responsabilidade integral e a validação final do conteúdo (arts. 4º e 6º). **A IA não é autora nem fonte**; afirmações indicam a fonte para conferência. **Riscos conhecidos:** invenção de referências, troca de números e nomes, e deslocamento de sentido na tradução; valores numéricos deste relatório são hipóteses rotuladas e devem ser conferidos. **Responsabilidade:** o grupo responde pelo conteúdo. O projeto é hipotético; não houve coleta de dados pessoais de terceiros. Adicionalmente, OpenAI Codex (modelo GPT-6) apoiou a revisão visual dos diagramas, os ajustes de LaTeX e a conferência dos PDFs desta entrega.
+Este trabalho usou Claude Sonnet 5.5 (Claude Code) e OpenAI Codex (GPT-6) como apoio à elaboração e à revisão desta entrega. O grupo verificou o resultado e responde pelo conteúdo, conforme a Portaria CNPq nº 3.004/2026. A IA não é autora nem fonte.
 
 CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). *Portaria CNPq nº 3.004, de 16 de novembro de 2026*: institui diretrizes para o uso de modelos de Inteligência Artificial Generativa (IAG) e Inteligência Preditiva (IAP) na pesquisa científica apoiada pelo CNPq. Diário Oficial da União, Brasília, DF, seção 1, extra A, ed. 217-A, p. 1, 18 nov. 2026. Disponível em: <https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>.
 <!-- AVISO-IA:FIM -->
@@ -438,4 +438,4 @@ Numeradas na ordem de primeira citação.
 
 [8] GIEL, R.; DĄBROWSKA, A. Digital twin concept for manual waste sorting management. *Environment Protection Engineering*, v. 51, n. 1, p. 65-74, 2025. DOI: 10.37190/epe250104.
 
-[9] BRASIL. *Decreto nº 11.413, de 13 de fevereiro de 2023* e *Decreto nº 11.414, de 13 de fevereiro de 2023*. Brasília, DF.
+[9] BRASIL. *Decreto nº 11.413, de 13 de fevereiro de 2023* e *Decreto nº 11.414, de 13 de fevereiro de 2023*. Brasília, DF. Textos oficiais disponíveis em: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11413.htm; https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11414.htm.

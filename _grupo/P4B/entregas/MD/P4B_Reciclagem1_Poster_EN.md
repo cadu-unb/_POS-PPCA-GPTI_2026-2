@@ -18,32 +18,37 @@ flowchart LR
 
 ## 1. Need
 
-In manual sorting, the cooperative generally knows only the **total weight of the day**; production only appears when bales are weighed, and sales are not linked to what came in. The 2023 decrees make traceable proof of masses a concrete need [3, 4]. **Gap:** a record that is verifiable, visible and privacy-preserving. The situation of the pilot cooperative is a **hypothesis** to be confirmed at the warehouse.
+In manual sorting as described for R3, generally only the **total weight of the day** is known; production appears when bales are weighed and sales are not linked to inputs [3]. Decree 11.413/2023 provides for reverse logistics certificates; Decree 11.414/2023 establishes the Pro-Waste Pickers Programme [4]. **Proposed gap:** a verifiable and visible record for accountability and possible certification. The pilot cooperative's situation is a **hypothesis** to be checked on site.
 
 ## 2. *Business case*: decision
 
 | Alternative | Assessment |
 | --- | --- |
 | A0 do nothing | Does not meet the needs |
-| A1 improve the manual process | Cheap and safe; no database; **contingency** |
+| A1 improve the manual process | Simple, with scattered data; **contingency subject to authorization** |
 | **A2 minimal digital record (DSQ1)** | **Recommended:** balances fit, risk, cost and readiness |
 | A3 camera on the conveyor belt (DSQ2) from the start | Higher risk to the person and higher cost; requires a DPIA (RIPD) first |
 | A4 third-party solution | Unknown; not researched |
 
-**Worth starting (G1)** if: the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources · the need was verified at the cooperative · no images or individual data · residual risk accepted.
+**Worth starting (G1)** if: the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources · the need was verified at the cooperative · no images or individual data beyond the minimum for operators · residual risk accepted.
 
 ## 3. Benefits (illustrative targets, to be calibrated with the baseline)
 
 | Benefit | Indicator | Owner |
 | --- | --- | --- |
 | B1 visibility | ≥ 90% of lots and bales recorded on the same day | Focal point |
-| B2 traceability | Discrepancy between input × bales × sales explained | Cooperative quality |
+| B2 traceability | Reconciliation explained, including rejects and inventory | Cooperative quality |
 | B3 transparency | ≥ 80% of cooperative members explain what is recorded | Coordination |
+
+## Indicators and follow-up
+
+| Benefit | Indicator | Owner |
+| --- | --- | --- |
 | B4 basis for DSQ2 | Advancement criteria met | Manager; assembly |
 | B5 privacy | 100% of flows with purpose and legal basis before operating; zero punitive use | Data protection officer (encarregado) |
 | B6 income and landfill diversion | **Future benefit**; no target in DSQ1 | Coordination |
 
-**Baseline to be obtained:** four weeks of observation of the current process. After delivery: weekly dashboard, monthly reconciliation, quarterly survey and privacy review.
+**Baseline to be obtained:** four weeks of observation of aggregate totals without personal identifiers; member survey only after G2. After delivery: weekly dashboard, monthly reconciliation, quarterly survey and privacy review.
 
 ## 4. Project charter (**unsigned** proposal)
 
@@ -54,7 +59,7 @@ In manual sorting, the cooperative generally knows only the **total weight of th
 | Week | Milestone |
 | --- | --- |
 | 2 | **G1** worth starting |
-| 5 | **G2** may collect data (impact assessment, controls) |
+| 5 | **G2** may process DSQ1 personal data (impact assessment, legal bases, controls) |
 | 6 | Data model validated in assembly |
 | 7–10 | Operation in parallel with the current process |
 | 11 | **G3** advance or repeat; measure B1–B5 |
@@ -71,5 +76,5 @@ Hypothetical project (fictitious cooperative CH-1); deadlines, effort and target
 **References:** [1] PMI. *PMBOK Guide*, 8th ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P4A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Brasil. Decretos 11.413 and 11.414, 2023.
 
 <!-- AVISO-IA:INICIO -->
-*Use of AI: generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (CNPq, 2026). Additionally, OpenAI Codex (GPT-6 model) supported visual review of the diagrams, LaTeX adjustments and verification of this deliverable's PDFs.*
+*AI use: Claude Sonnet 5.5 and OpenAI Codex (GPT-6) supported the preparation and review of this deliverable; the group is responsible for its content (CNPq, 2026).*
 <!-- AVISO-IA:FIM -->
