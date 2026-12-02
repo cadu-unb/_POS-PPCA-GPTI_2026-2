@@ -37,13 +37,17 @@ flowchart LR
 
 ## Figura P2 — As dez decisões e os gates
 
-| Foco | Decisões |
-| --- | --- |
-| Iniciação | D1 delimitar e decidir se vale iniciar **(G1)** · D2 partes interessadas e titulares |
-| Planejamento | D3 escopo com filtro de inclusão · D4 privacidade e impacto **(G2)** · D5 prazo, custo e recursos por DSQ · D6 riscos · D7 comunicação |
-| Execução | D8 qualidade, direitos dos titulares, decisão humana sobre agentes |
-| Monitoramento e controle | D9 monitorar, mudar e avançar de DSQ **(G3)** |
-| Encerramento | D10 transitar, decidir destino dos dados e registrar lições |
+```mermaid
+flowchart LR
+    IN["IN · D1 delimitar e decidir<br/>D2 partes interessadas e titulares"] --> G1{{"G1 vale iniciar?"}}
+    G1 --> PL["PL · D3 escopo · D4 privacidade e impacto<br/>D5 prazo, custo, recursos<br/>D6 riscos · D7 comunicação"]
+    PL --> G2{{"G2 pode coletar dados / instrumentar?"}}
+    G2 --> EX["EX · D8 executar, qualidade, direitos"]
+    EX --> MC["MC · D9 monitorar, mudar, avançar"]
+    MC --> G3{{"G3 avançar de DSQ?"}}
+    G3 --> CL["CL · D10 transitar e encerrar"]
+    MC -. mudança relevante .-> PL
+```
 
 Cada decisão tem ficha: objetivo, quando, responsável, entradas, ações, saídas, critério e motivo da adaptação. **17 escolhas** de adaptação cobrem as cinco operações do PMBOK 8.
 

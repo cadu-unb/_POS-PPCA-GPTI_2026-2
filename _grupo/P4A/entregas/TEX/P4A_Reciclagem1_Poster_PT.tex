@@ -1,0 +1,157 @@
+% =============================================================================
+% P4A -- pôster (PT), estilo style2 (a0poster A1 retrato, como o pôster da P2A/P3D)
+% ARQUIVO GERADO por ferramentas/gerar_tex.py a partir de ../MD. Ajuste o tamanho do texto em \corpo.
+% Marca da UnB: figuras/marca_unb.png.
+% =============================================================================
+\documentclass[a1,portrait]{a0poster}
+\usepackage[english,brazil]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[absolute]{textpos}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage[table]{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{tikz,adjustbox}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+
+\definecolor{DarkBlue}{rgb}{0.1,0.1,0.5}
+\definecolor{DarkGreen}{rgb}{0.10,0.50,0.10}
+\definecolor{exLine}{RGB}{23,54,93}
+\definecolor{bandaProativa}{RGB}{220,233,247}
+\definecolor{bandaResp}{RGB}{200,240,236}
+\definecolor{bandaValor}{RGB}{238,242,245}
+
+
+\newcommand{\corpo}{\fontsize{25}{30}\selectfont}
+\def\LHead#1{\noindent{\LARGE\color{DarkBlue} #1}\smallskip}
+\newcommand{\quiteHuge}{\fontsize{50}{62}\selectfont}
+\def\Title#1{\begin{center}\noindent{\quiteHuge\color{DarkGreen}#1}\end{center}}
+\newcommand{\SingleSpacing}{}
+
+\TPGrid[40mm,40mm]{23}{12}
+
+\parindent=0pt
+\parskip=0.5\baselineskip
+
+\begin{document}
+\corpo
+
+\begin{textblock}{23}(0,0)
+\centering
+\includegraphics[width=16cm]{figuras/marca_unb.png}
+\end{textblock}
+
+\begin{textblock}{23}(0,0.45)
+\Title{\textsc{Guia sob medida para projetos de gêmeos digitais da Reciclagem 1 (cooperativas de catadores)}}
+\end{textblock}
+
+\begin{textblock}{23}(0,1.25)
+\begin{center}
+  \parbox{0.9\textwidth}{
+    \small
+    \begin{center}
+    \textbf{Grupo SIPA Privacidade 2 · Componente R3 (RSRSR3-CC / DSRSR3-CC) · Código 3p2 / 3R31}\\
+    \textbf{Integrantes:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva e Carlos Eduardo da Silva Papa · \textbf{Professores:} Dr. João Mello da Silva e Dr. Edison Ishikawa · PPCA/UnB, Gestão de Projetos de TI
+    \end{center}
+  }
+\end{center}
+\end{textblock}
+
+\begin{textblock}{11}(0,2.15)
+\textbf{Ideia central:} o PMBOK 8 dá a estrutura de gestão; o R3 exige escolhas próprias. Este guia mostra \textbf{o que adotar, ajustar, combinar ou acrescentar} em projetos de gêmeo digital de cooperativas, com responsável e evidência [1].
+
+\vspace{0.3cm}
+\LHead{1. O problema}
+
+Na triagem manual, a cooperativa conhece em geral só o peso total do dia; reagir à variabilidade do fluxo é difícil. O gêmeo digital ajuda, mas traz dados de cooperados, imagens e retorno de informação por rota. Os catadores são \textbf{usuários e decisores}, não alvos de vigilância [2, 3].
+
+\vspace{0.3cm}
+\LHead{2. Como o guia foi feito}
+
+PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, \textit{tailoring}) \textbf{+} lente SIPA. A consolidação GPH.SIPA (P3C) \textbf{não estava disponível}: usamos base de trabalho com rótulos de condição — \textbf{[PMI]} oficial · \textbf{[P3A]} processos de Privacidade propostos pelo grupo (P1–P8) · \textbf{[LENTE]} S, I e A como critérios · \textbf{[ADAPT]} escolha do guia.
+
+\vspace{0.3cm}
+\LHead{Figura P1 — Das características do R3 às decisões}
+
+\begin{center}\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
+\node[ext,text width=5.4cm](C){Características do R3\\ autogestão · inclusão produtiva\\ dados pessoais · rede · DSQ};
+\node[core,right=9mm of C](T){TAILORING\\ A · M · R · C · L};
+\node[box,text width=5.0cm,right=9mm of T](D){10 decisões D1–D10\\ G1 vale iniciar · G2 pode coletar · G3 avançar};
+\draw[mat](C)--(T); \draw[mat](T)--(D);
+\end{tikzpicture}\end{adjustbox}\end{center}
+\vspace{0.3cm}
+\LHead{3. Três escolhas que definem o “sob medida”}
+
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.222\linewidth}>{\raggedright\arraybackslash}p{0.306\linewidth}>{\raggedright\arraybackslash}p{0.211\linewidth}>{\raggedright\arraybackslash}p{0.201\linewidth}}
+\hline
+\textbf{Característica do R3} & \textbf{Escolha do guia} & \textbf{Prática} & \textbf{Evidência}\\ \hline
+Assembleia decide; dados são da cooperativa & Decisão humana em gates; agentes de IA \textbf{recomendam, não ordenam} & \textit{Initiate Project or Phase}; \textit{Assess and Implement Changes} [PMI] & Registro de gates; trilha de auditoria\\
+Inclusão produtiva é filtro de projeto & Escopo com exclusões: \textbf{sem ranking nem vigilância individual} & \textit{Define Scope} [PMI] & Lista de exclusões; critérios de aceitação\\
+Imagem e dados de produção são risco à pessoa & \textbf{RIPD antes da câmera} (DSQ2); agregação por posto; processamento local & P1–P8 [P3A] & Inventário; RIPD; plano de controles\\
+\hline\end{tabular}\par}
+\vspace{0.3cm}
+
+\end{textblock}
+
+\begin{textblock}{11}(12,2.15)
+\LHead{Figura P2 — As dez decisões e os gates}
+
+\begin{center}\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
+\node[box,text width=3.3cm](IN){IN · D1 delimitar e decidir\\ D2 partes interessadas e titulares};
+\node[gate,right=5mm of IN](G1){G1};
+\node[above=1mm of G1,font=\sffamily\scriptsize,text width=2.4cm,align=center]{vale iniciar?};
+\node[box,text width=3.3cm,right=5mm of G1](PL){PL · D3 escopo · D4 privacidade e impacto\\ D5 prazo, custo, recursos\\ D6 riscos · D7 comunicação};
+\node[gate,right=5mm of PL](G2){G2};
+\node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{pode coletar dados / instrumentar?};
+\node[box,text width=3.3cm,below=27mm of IN](EX){EX · D8 executar, qualidade, direitos};
+\node[box,text width=3.3cm,right=5mm of EX](MC){MC · D9 monitorar, mudar, avançar};
+\node[gate,right=5mm of MC](G3){G3};
+\node[above=1mm of G3,font=\sffamily\scriptsize,text width=2.4cm,align=center]{avançar de DSQ?};
+\node[box,text width=3.3cm,right=5mm of G3](CL){CL · D10 transitar e encerrar};
+\draw[mat](IN) -- (G1);
+\draw[mat](G1) -- (PL);
+\draw[mat](PL) -- (G2);
+\draw[mat](G2.south) -- ++(0,-8mm) -| (EX.north);
+\draw[mat](EX) -- (MC);
+\draw[mat](MC) -- (G3);
+\draw[mat](G3) -- (CL);
+\draw[inf](MC.north) -- ++(0,6mm) -| (PL.south);
+\node[font=\sffamily\scriptsize,anchor=south east] at ($(MC.north)+(-1mm,6mm)$){mudança relevante};
+\end{tikzpicture}\end{adjustbox}\end{center}
+Cada decisão tem ficha: objetivo, quando, responsável, entradas, ações, saídas, critério e motivo da adaptação. \textbf{17 escolhas} de adaptação cobrem as cinco operações do PMBOK 8.
+
+\vspace{0.3cm}
+\LHead{4. SIPA no R3}
+
+\textbf{S} indicadores de desvio de aterro e renda no critério de aceitação · \textbf{I} prontidão tecnológica por DSQ (câmera < registro) · \textbf{P} processos P1–P8, inventário, RIPD · \textbf{A} gates com critério de risco e benefício. Privacidade tem processos próprios; S, I e A entram como lentes até a P3C.
+
+\vspace{0.3cm}
+\LHead{5. Exemplo percorrido (cenário hipotético)}
+
+A cooperativa fictícia CH-1 avalia passar de registro (DSQ1) à \textbf{sombra instrumentada com câmera (DSQ2)}. O guia pede: G1 com alternativa de amostragem manual \ensuremath{\rightarrow} inventário de imagens \ensuremath{\rightarrow} escopo sem ranking \ensuremath{\rightarrow} \textbf{RIPD e controles (G2)} \ensuremath{\rightarrow} orçamento com custo de privacidade \ensuremath{\rightarrow} riscos com gatilhos \ensuremath{\rightarrow} painel de transparência \ensuremath{\rightarrow} recomendação do agente só vira ordem com aprovação \ensuremath{\rightarrow} G3 \ensuremath{\rightarrow} destino das imagens. \textbf{Não há implantação real.}
+
+\vspace{0.3cm}
+\LHead{6. O que vem a seguir}
+
+O exemplo indica o projeto-candidato para os marcos iniciais da próxima entrega: implantar uma DSQ em uma cooperativa-piloto (necessidade, \textit{business case}, benefícios, termo de abertura, plano de gestão).
+
+\textbf{Limites:} guia documental; não aplicado em campo; sem a P3C; bases legais e necessidade de RIPD dependem de análise jurídica; não é extensão oficial do PMI.
+
+\textbf{Referências:} [1] PMI. \textit{PMBOK Guide}, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P2A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Grupo Privacidade 2. P3A, 2026.
+
+\vspace{0.3cm}
+
+\end{textblock}
+
+% AVISO-IA:INICIO
+\begin{textblock}{23}(0,11.85)
+{\small\noindent \textit{Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (COPE, 2023).}\par}
+\end{textblock}
+% AVISO-IA:FIM
+
+\end{document}

@@ -1,0 +1,95 @@
+% P4B -- lições aprendidas (EN), estilo style2. GERADO por ferramentas/gerar_tex.py a partir de ../MD.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage[scaled=.92]{helvet}
+\usepackage[brazil,english]{babel}
+\usepackage[a4paper,margin=2.5cm,top=2.6cm,bottom=2.4cm,headheight=14pt]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,longtable,booktabs}
+\usepackage{url}
+\usepackage[expansion=false]{microtype}
+\usepackage{titlesec,fancyhdr,caption,tocloft}
+\usepackage{tikz,adjustbox}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+\usepackage[colorlinks=true,linkcolor=Link,citecolor=Link,urlcolor=Link]{hyperref}
+\Urlmuskip=0mu plus 1mu\relax
+
+\definecolor{DarkBlue}{rgb}{0.12,0.15,0.60}
+\definecolor{DarkGreen}{rgb}{0.10,0.50,0.10}
+\definecolor{Link}{rgb}{0.10,0.25,0.75}
+\definecolor{exLine}{RGB}{23,54,93}
+\definecolor{bandaProativa}{RGB}{220,233,247}
+\definecolor{bandaResp}{RGB}{200,240,236}
+\definecolor{bandaValor}{RGB}{238,242,245}
+
+\newcommand{\SingleSpacing}{}
+\newcommand{\onelineskip}{\baselineskip}
+\newcommand{\fontetab}[1]{\par\vspace{3pt}{\small\noindent #1\par}}
+\newenvironment{resumo}[1][Resumo]{\section*{#1}\noindent\ignorespaces}{\bigskip}
+\newcommand{\refentry}[2]{\par\noindent\hangindent=1.0cm\hangafter=1\makebox[1.0cm][l]{[#1]}#2\par}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\emergencystretch}{3em}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+\renewcommand{\arraystretch}{1.2}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{0pt}
+
+\titleformat{\section}{\sffamily\Large\color{DarkBlue}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\sffamily\large\color{DarkBlue}}{\thesubsection}{0.8em}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\color{DarkBlue}}{\thesubsubsection}{0.8em}{}
+\titlespacing*{\section}{0pt}{16pt plus 2pt}{7pt}
+\titlespacing*{\subsection}{0pt}{12pt plus 2pt}{5pt}
+\titlespacing*{\subsubsection}{0pt}{9pt plus 2pt}{4pt}
+
+\captionsetup{font=small,labelfont=bf,labelsep=colon}
+\addto\captionsbrazil{\renewcommand{\contentsname}{Sumário}\renewcommand{\listfigurename}{Lista de ilustrações}\renewcommand{\listtablename}{Lista de tabelas}\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Tabela}}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsecpagefont}{\bfseries}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+
+
+\geometry{margin=2.2cm,top=2.2cm,bottom=2.0cm}
+\setlength{\parskip}{4pt plus 1pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small GPTI/PPCA/UnB \textbullet{} Deliverable P4B \textbullet{} SIPA Privacy 2 Group}
+\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0.4pt}
+\begin{document}
+\small
+\linespread{1.02}\selectfont
+
+\begin{center}{\sffamily\Large\color{DarkGreen}\textsc{Lessons-learned report}}\end{center}
+\textbf{SIPA Privacy 2 Group · R3 Component}\\ \textbf{Members:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva and Carlos Eduardo da Silva Papa\\ \textbf{Professors:} Dr. João Mello da Silva and Dr. Edison Ishikawa
+
+\subsection*{What we learned while preparing the milestones}
+\textbf{1. Delimiting the project before writing changed everything.} The R3 component accommodates several projects (from recording to a network of cooperatives). Choosing a single one, the DSQ1 configuration in a pilot cooperative, allowed the five documents to speak about the same project. The choice followed a criterion from the guide itself: start only the increment that the cooperative can sustain. Larger projects, such as the camera on the conveyor belt, were left \textbf{out of scope} and made conditional on a new decision gate.
+
+\textbf{2. Without a sponsor, budget or measurement, the risk is turning a hypothesis into a fact.} We created labels for each statement (fact from the course material, guide rule, hypothesis, data to be obtained) and made explicit that the project charter is an \textbf{unsigned proposal}. This avoided writing that anything was approved, measured or carried out, and kept visible what the real project would need to find out first.
+
+\textbf{3. Targets without a baseline need a plan, not a firm number.} The benefits have \textbf{illustrative} indicators and targets, but the first activity in the schedule is to obtain the baseline in four weeks. The lesson is that the benefits management plan is, in practice, a plan to \textbf{obtain the data} that will justify the targets.
+
+\textbf{4. The \textit{business case} improved with a “no technology” alternative.} Including improvement of the manual process (and not only “do nothing”) gave the project an honest contingency: if the decision gate is not met, the cooperative still gains something. Comparing the camera on the conveyor belt as well showed that the most “intelligent” alternative is not the most suitable for those with little slack and with people as data subjects.
+
+\textbf{5. Privacy entered the scope, not the end.} Even the tool's audit trail is personal data of the operators. Recording by shift and material, not by person, and deciding on the impact assessment before collecting were scope and schedule decisions, not later compliance tasks.
+
+\textbf{6. A consistency table is the review instrument.} Cross-checking objective, indicator, deadline, cost, owner and risk across the five milestones requires that each benefit have someone to measure it and a deadline consistent with the schedule. We built the table as part of the preparation, but it has \textbf{not yet been reviewed by another person}; we recommend keeping it as a review tool in every project.
+
+\textbf{7. Cross-review and validation still need to happen.} This version was consolidated in a single pass, with AI support, from the previous deliverables. Checking by the four members, verification of PT/EN equivalence and validation with the cooperative, the data protection officer (encarregado) and the project manager are \textbf{pending}.
+
+\subsection*{What we would revise in a next version}
+We would confirm a real cooperative and its sponsor, obtain quotations and a baseline, calibrate deadlines and targets, and compare the P4A guide with P3C, adjusting the rules cited.
+
+\textbf{Limitation of this work:} these are initiation and planning documents for a hypothetical project; they do not report execution, realized benefits or real authorization.
+
+% AVISO-IA:INICIO
+\textit{Use of AI: generative AI (Claude Sonnet 5.5) supported source reading, structuring, tables and translation; the group is responsible for the content (COPE, 2023).}
+
+% AVISO-IA:FIM
+\end{document}

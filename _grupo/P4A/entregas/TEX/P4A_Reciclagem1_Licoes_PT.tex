@@ -1,0 +1,95 @@
+% P4A -- lições aprendidas (PT), estilo style2. GERADO por ferramentas/gerar_tex.py a partir de ../MD.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage[scaled=.92]{helvet}
+\usepackage[english,brazil]{babel}
+\usepackage[a4paper,margin=2.5cm,top=2.6cm,bottom=2.4cm,headheight=14pt]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,longtable,booktabs}
+\usepackage{url}
+\usepackage[expansion=false]{microtype}
+\usepackage{titlesec,fancyhdr,caption,tocloft}
+\usepackage{tikz,adjustbox}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+\usepackage[colorlinks=true,linkcolor=Link,citecolor=Link,urlcolor=Link]{hyperref}
+\Urlmuskip=0mu plus 1mu\relax
+
+\definecolor{DarkBlue}{rgb}{0.12,0.15,0.60}
+\definecolor{DarkGreen}{rgb}{0.10,0.50,0.10}
+\definecolor{Link}{rgb}{0.10,0.25,0.75}
+\definecolor{exLine}{RGB}{23,54,93}
+\definecolor{bandaProativa}{RGB}{220,233,247}
+\definecolor{bandaResp}{RGB}{200,240,236}
+\definecolor{bandaValor}{RGB}{238,242,245}
+
+\newcommand{\SingleSpacing}{}
+\newcommand{\onelineskip}{\baselineskip}
+\newcommand{\fontetab}[1]{\par\vspace{3pt}{\small\noindent #1\par}}
+\newenvironment{resumo}[1][Resumo]{\section*{#1}\noindent\ignorespaces}{\bigskip}
+\newcommand{\refentry}[2]{\par\noindent\hangindent=1.0cm\hangafter=1\makebox[1.0cm][l]{[#1]}#2\par}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\emergencystretch}{3em}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+\renewcommand{\arraystretch}{1.2}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{0pt}
+
+\titleformat{\section}{\sffamily\Large\color{DarkBlue}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\sffamily\large\color{DarkBlue}}{\thesubsection}{0.8em}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\color{DarkBlue}}{\thesubsubsection}{0.8em}{}
+\titlespacing*{\section}{0pt}{16pt plus 2pt}{7pt}
+\titlespacing*{\subsection}{0pt}{12pt plus 2pt}{5pt}
+\titlespacing*{\subsubsection}{0pt}{9pt plus 2pt}{4pt}
+
+\captionsetup{font=small,labelfont=bf,labelsep=colon}
+\addto\captionsbrazil{\renewcommand{\contentsname}{Sumário}\renewcommand{\listfigurename}{Lista de ilustrações}\renewcommand{\listtablename}{Lista de tabelas}\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Tabela}}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsecpagefont}{\bfseries}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+
+
+\geometry{margin=2.2cm,top=2.2cm,bottom=2.0cm}
+\setlength{\parskip}{4pt plus 1pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small GPTI/PPCA/UnB \textbullet{} Entrega P4A \textbullet{} Grupo SIPA Privacidade 2}
+\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0.4pt}
+\begin{document}
+\small
+\linespread{1.02}\selectfont
+
+\begin{center}{\sffamily\Large\color{DarkGreen}\textsc{Relato de lições aprendidas}}\end{center}
+\textbf{Grupo SIPA Privacidade 2 · Componente R3}\\ \textbf{Integrantes:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva e Carlos Eduardo da Silva Papa\\ \textbf{Professores:} Dr. João Mello da Silva e Dr. Edison Ishikawa
+
+\subsection*{O que aprendemos na elaboração do guia}
+\textbf{1. Faltou a fonte que o guia deveria aplicar.} A consolidação GPH.SIPA (P3C) não estava disponível. A decisão foi não presumir seu conteúdo: construímos uma base de trabalho só com o que podíamos comprovar (PMBOK 8, nossa proposta de Privacidade e o material da disciplina) e rotulamos cada elemento como oficial, proposta do grupo, lente ou escolha do guia. Isso custou algum conteúdo (Sustentabilidade, Inovação e Análise de Negócios ficaram como lentes), mas evitou apresentar proposta como decisão aprovada. Recomendação: antes de aplicar, obter a P3C e revisar a Tabela 3.
+
+\textbf{2. “Sob medida” só aparece quando se liga característica a escolha.} Resumir o PMBOK 8 com exemplos do R3 não é adaptação. Decidimos estruturar o guia em torno da matriz \textit{característica do R3 \ensuremath{\rightarrow} escolha \ensuremath{\rightarrow} prática \ensuremath{\rightarrow} responsável \ensuremath{\rightarrow} evidência}, com a operação aplicada (adicionar, modificar, remover, combinar, alinhar). Ela obriga a justificar inclusive o que \textbf{removemos} (formalização de aquisição quando não há compra) e o que \textbf{combinamos}.
+
+\textbf{3. As características do R3 vieram de documentos, não do galpão.} Tudo o que dissemos sobre autogestão, conectividade, inclusão produtiva e dados vem da P2A, da P2B e do material da disciplina. Declaramos as premissas e deixamos claro que o cenário é hipotético. Recomendação: validar a matriz com cooperativa, profissional de privacidade e gestor de projetos antes de usá-la.
+
+\textbf{4. A inclusão produtiva virou requisito de gestão.} A P2B já havia redesenhado o monitoramento individual de catadores em métricas por posto. No guia isso passou a ser \textbf{exclusão explícita no escopo} e \textbf{regra de decisão humana} sobre recomendações dos agentes. Tratar a privacidade como parte do escopo, não como tarefa de conformidade ao final, mudou a ordem das decisões: o RIPD virou gate antes da câmera.
+
+\textbf{5. Gates substituíram documentos pesados.} Uma cooperativa não tem folga para um termo de abertura formal a cada incremento. Três gates (vale iniciar, pode coletar, avançar de configuração), cada um com critério e registro, deram rigor onde há risco e leveza onde não há.
+
+\textbf{6. Papéis, não pessoas.} Sem projeto real, não há patrocinador nem gerente. Atribuímos responsáveis por papel (coordenação ou assembleia, gerente do projeto, encarregado de dados) e deixamos a nomeação para o projeto.
+
+\textbf{7. A divisão em quatro frentes e a revisão cruzada ainda precisam acontecer.} Esta versão foi consolidada de uma só vez, com apoio de IA, a partir das entregas anteriores; a revisão cruzada pelos quatro integrantes, a conferência dos fatos do relatório final e a verificação da equivalência entre as versões em português e em inglês estão \textbf{pendentes}. Recomendação: fixar a versão da fonte SIPA antes de detalhar as fichas e registrar quem revisou cada parte.
+
+\subsection*{O que revisaríamos numa próxima versão}
+Testaríamos o guia em dois projetos de perfis diferentes (pouco dado pessoal; imagem na esteira), mediríamos o esforço de aplicar as fichas e reduziríamos as dez decisões se alguma se mostrasse redundante. Compararíamos cada linha da matriz com a P3C e com um profissional de privacidade.
+
+\textbf{Limite deste trabalho:} é proposta acadêmica documental, não extensão oficial do PMI, auditoria jurídica nem validação empírica.
+
+% AVISO-IA:INICIO
+\textit{Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou leitura de fontes, estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (COPE, 2023).}
+
+% AVISO-IA:FIM
+\end{document}

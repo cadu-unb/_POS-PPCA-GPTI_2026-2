@@ -1,0 +1,158 @@
+% =============================================================================
+% P4B -- pôster (PT), estilo style2 (a0poster A1 retrato, como o pôster da P2A/P3D)
+% ARQUIVO GERADO por ferramentas/gerar_tex.py a partir de ../MD. Ajuste o tamanho do texto em \corpo.
+% Marca da UnB: figuras/marca_unb.png.
+% =============================================================================
+\documentclass[a1,portrait]{a0poster}
+\usepackage[english,brazil]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[absolute]{textpos}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage[table]{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{tikz,adjustbox}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+
+\definecolor{DarkBlue}{rgb}{0.1,0.1,0.5}
+\definecolor{DarkGreen}{rgb}{0.10,0.50,0.10}
+\definecolor{exLine}{RGB}{23,54,93}
+\definecolor{bandaProativa}{RGB}{220,233,247}
+\definecolor{bandaResp}{RGB}{200,240,236}
+\definecolor{bandaValor}{RGB}{238,242,245}
+
+
+\newcommand{\corpo}{\fontsize{23}{28}\selectfont}
+\def\LHead#1{\noindent{\LARGE\color{DarkBlue} #1}\smallskip}
+\newcommand{\quiteHuge}{\fontsize{50}{62}\selectfont}
+\def\Title#1{\begin{center}\noindent{\quiteHuge\color{DarkGreen}#1}\end{center}}
+\newcommand{\SingleSpacing}{}
+
+\TPGrid[40mm,40mm]{23}{12}
+
+\parindent=0pt
+\parskip=0.5\baselineskip
+
+\begin{document}
+\corpo
+
+\begin{textblock}{23}(0,0)
+\centering
+\includegraphics[width=16cm]{figuras/marca_unb.png}
+\end{textblock}
+
+\begin{textblock}{23}(0,0.45)
+\Title{\textsc{Marcos iniciais do projeto de gêmeo digital da Reciclagem 1: da necessidade ao plano de gestão}}
+\end{textblock}
+
+\begin{textblock}{23}(0,1.25)
+\begin{center}
+  \parbox{0.9\textwidth}{
+    \small
+    \begin{center}
+    \textbf{Grupo SIPA Privacidade 2 · Componente R3 (RSRSR3-CC / DSRSR3-CC) · Código 3p2 / 3R31}\\
+    \textbf{Integrantes:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva e Carlos Eduardo da Silva Papa · \textbf{Professores:} Dr. João Mello da Silva e Dr. Edison Ishikawa · PPCA/UnB, Gestão de Projetos de TI
+    \end{center}
+  }
+\end{center}
+\end{textblock}
+
+\begin{textblock}{11}(0,2.15)
+\textbf{Ideia central:} um projeto pequeno, bem delimitado e com portões de decisão: \textbf{implantar a configuração DSQ1 (registro e visibilidade) do gêmeo digital em uma cooperativa-piloto}. Cinco documentos encadeados, orientados pelo PMBOK 8 e pelo guia da P4A [1, 2]. \textbf{Proposta acadêmica: não há patrocinador, orçamento, medição nem autorização reais.}
+
+\vspace{0.3cm}
+\LHead{Figura P1 — A cadeia dos cinco marcos}
+
+\begin{center}\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
+\node[box,text width=3.4cm](N){1 Necessidades\\ e lacunas};
+\node[box,text width=3.4cm,right=4mm of N](B){2 Business case\\ G1: vale iniciar?};
+\node[box,text width=3.4cm,right=4mm of B](P){3 Plano de\\ benefícios};
+\node[box,text width=3.4cm,right=4mm of P](T){4 Termo de\\ abertura};
+\node[box,text width=3.4cm,right=4mm of T](G){5 Plano de gestão\\ G2 · G3};
+\draw[mat](N) -- (B);
+\draw[mat](B) -- (P);
+\draw[mat](P) -- (T);
+\draw[mat](T) -- (G);
+\end{tikzpicture}\end{adjustbox}\end{center}
+\vspace{0.3cm}
+\LHead{1. Necessidade}
+
+Na triagem manual, a cooperativa conhece em geral só o \textbf{peso total do dia}; a produção só aparece ao pesar fardos e a venda não se liga ao que entrou. Decretos de 2023 tornam a comprovação rastreável de massas uma necessidade concreta [3, 4]. \textbf{Lacuna:} registro conferível, visível e com privacidade. A situação da cooperativa-piloto é \textbf{hipótese} a confirmar no galpão.
+
+\vspace{0.3cm}
+\LHead{2. \textit{Business case}: decisão}
+
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.397\linewidth}>{\raggedright\arraybackslash}p{0.543\linewidth}}
+\hline
+\textbf{Alternativa} & \textbf{Leitura}\\ \hline
+A0 não fazer & Não atende às necessidades\\
+A1 melhorar o processo manual & Barata e segura; sem base de dados; \textbf{contingência}\\
+\textbf{A2 registro digital mínimo (DSQ1)} & \textbf{Recomendada:} equilibra aderência, risco, custo e prontidão\\
+A3 câmera na esteira (DSQ2) já de início & Maior risco à pessoa e custo; exige RIPD antes\\
+A4 solução de terceiros & Desconhecida; não pesquisada\\
+\hline\end{tabular}\par}
+\textbf{Vale iniciar (G1)} se: assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo · necessidade verificada na cooperativa · sem imagem nem dado individual · risco residual aceito.
+
+\vspace{0.3cm}
+
+\end{textblock}
+
+\begin{textblock}{11}(12,2.15)
+\LHead{3. Benefícios (metas ilustrativas, a calibrar com a linha de base)}
+
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.228\linewidth}>{\raggedright\arraybackslash}p{0.504\linewidth}>{\raggedright\arraybackslash}p{0.208\linewidth}}
+\hline
+\textbf{Benefício} & \textbf{Indicador} & \textbf{Responsável}\\ \hline
+B1 visibilidade & \ensuremath{\geq} 90\% dos lotes e fardos registrados no mesmo dia & Ponto focal\\
+B2 rastreabilidade & Divergência entrada \ensuremath{\times} fardos \ensuremath{\times} venda explicada & Qualidade da cooperativa\\
+B3 transparência & \ensuremath{\geq} 80\% dos cooperados explicam o que é registrado & Coordenação\\
+B4 base para a DSQ2 & Critérios de avanço atendidos & Gerente; assembleia\\
+B5 privacidade & 100\% dos fluxos com finalidade e base antes de operar; zero uso punitivo & Encarregado de dados\\
+B6 renda e desvio de aterro & \textbf{Benefício futuro}; sem meta na DSQ1 & Coordenação\\
+\hline\end{tabular}\par}
+\textbf{Linha de base a obter:} quatro semanas de observação do processo atual. Depois da entrega: painel semanal, conciliação mensal, pesquisa e revisão de privacidade trimestrais.
+
+\vspace{0.3cm}
+\LHead{4. Termo de abertura (proposta \textbf{não assinada})}
+
+\textbf{Propósito:} dar à cooperativa registro conferível e visível, com privacidade desde o desenho. \textbf{Entregas:} inventário e decisão de privacidade · modelo de dados · ferramenta de registro offline · painel agregado · relatório de conciliação · treinamento · transição. \textbf{Fora do escopo:} câmera, biometria, ranking, monitoramento individual, agentes A3/A4, integração com moradores. \textbf{Patrocinador proposto:} coordenação da cooperativa, com a assembleia. \textbf{Aprovação: NÃO OBTIDA.}
+
+\vspace{0.3cm}
+\LHead{5. Plano de gestão: três portões em 12 semanas (hipótese)}
+
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.223\linewidth}>{\raggedright\arraybackslash}p{0.717\linewidth}}
+\hline
+\textbf{Semana} & \textbf{Marco}\\ \hline
+2 & \textbf{G1} vale iniciar\\
+5 & \textbf{G2} pode coletar dados (avaliação de impacto, controles)\\
+6 & Modelo de dados validado em assembleia\\
+7–10 & Operação em paralelo ao processo atual\\
+11 & \textbf{G3} avançar ou repetir; medir B1–B5\\
+12 & Transição e destino dos dados\\
+\hline\end{tabular}\par}
+\textbf{Regras do guia da P4A:} registro por turno e material, \textbf{não por pessoa}; decisão humana sobre mudanças; qualquer pedido de câmera, ranking ou novo dado volta ao planejamento de privacidade; orçamento com custo de privacidade; plano enxuto.
+
+\textbf{Riscos principais:} cooperativa não confirmada · recurso insuficiente · percepção de vigilância · uso punitivo dos dados · ausência de responsável após o projeto.
+
+\vspace{0.3cm}
+\LHead{6. Limites}
+
+Projeto hipotético (cooperativa CH-1 fictícia); prazos, esforço e metas são hipóteses; sem custos nem linha de base; guia da P4A não comparado à P3C; bases legais a validar com o encarregado de dados.
+
+\textbf{Referências:} [1] PMI. \textit{PMBOK Guide}, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P4A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Brasil. Decretos 11.413 e 11.414, 2023.
+
+\vspace{0.3cm}
+
+\end{textblock}
+
+% AVISO-IA:INICIO
+\begin{textblock}{23}(0,11.85)
+{\small\noindent \textit{Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (COPE, 2023).}\par}
+\end{textblock}
+% AVISO-IA:FIM
+
+\end{document}

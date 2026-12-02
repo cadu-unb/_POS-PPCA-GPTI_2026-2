@@ -37,13 +37,17 @@ flowchart LR
 
 ## Figure P2 — The ten decisions and the gates
 
-| Focus | Decisions |
-| --- | --- |
-| Initiation | D1 delimit and decide whether it is worth starting **(G1)** · D2 stakeholders and data subjects |
-| Planning | D3 scope with inclusion filter · D4 privacy and impact **(G2)** · D5 schedule, cost and resources per DSQ · D6 risks · D7 communication |
-| Execution | D8 quality, data subject rights, human decision over agents |
-| Monitoring and control | D9 monitor, change and advance DSQ **(G3)** |
-| Closing | D10 transition, decide the fate of the data and record lessons |
+```mermaid
+flowchart LR
+    IN["IN · D1 delimit and decide<br/>D2 stakeholders and data subjects"] --> G1{{"G1 worth starting?"}}
+    G1 --> PL["PL · D3 scope · D4 privacy and impact<br/>D5 schedule, cost, resources<br/>D6 risks · D7 communication"]
+    PL --> G2{{"G2 may collect data / instrument?"}}
+    G2 --> EX["EX · D8 execute, quality, rights"]
+    EX --> MC["MC · D9 monitor, change, advance"]
+    MC --> G3{{"G3 advance from DSQ?"}}
+    G3 --> CL["CL · D10 transition and close"]
+    MC -. relevant change .-> PL
+```
 
 Each decision has a sheet: objective, when, owner, inputs, actions, outputs, criterion and reason for the adaptation. **17 adaptation choices** cover the five PMBOK 8 operations.
 

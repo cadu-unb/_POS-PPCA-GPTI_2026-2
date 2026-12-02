@@ -1,0 +1,995 @@
+% =============================================================================
+% P4A -- relatório técnico-científico (EN), estilo style2 (como P3D/P2B)
+% ARQUIVO GERADO por ferramentas/gerar_tex.py a partir de ../MD. Para mudar o conteúdo,
+% edite o Markdown e gere de novo. Marca da UnB em figuras/marca_unb.png.
+% =============================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage[scaled=.92]{helvet}
+\usepackage[brazil,english]{babel}
+\usepackage[a4paper,margin=2.5cm,top=2.6cm,bottom=2.4cm,headheight=14pt]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,longtable,booktabs}
+\usepackage{url}
+\usepackage[expansion=false]{microtype}
+\usepackage{titlesec,fancyhdr,caption,tocloft}
+\usepackage{tikz,adjustbox}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+\usepackage[colorlinks=true,linkcolor=Link,citecolor=Link,urlcolor=Link]{hyperref}
+\Urlmuskip=0mu plus 1mu\relax
+
+\definecolor{DarkBlue}{rgb}{0.12,0.15,0.60}
+\definecolor{DarkGreen}{rgb}{0.10,0.50,0.10}
+\definecolor{Link}{rgb}{0.10,0.25,0.75}
+\definecolor{exLine}{RGB}{23,54,93}
+\definecolor{bandaProativa}{RGB}{220,233,247}
+\definecolor{bandaResp}{RGB}{200,240,236}
+\definecolor{bandaValor}{RGB}{238,242,245}
+
+\newcommand{\SingleSpacing}{}
+\newcommand{\onelineskip}{\baselineskip}
+\newcommand{\fontetab}[1]{\par\vspace{3pt}{\small\noindent #1\par}}
+\newenvironment{resumo}[1][Resumo]{\section*{#1}\noindent\ignorespaces}{\bigskip}
+\newcommand{\refentry}[2]{\par\noindent\hangindent=1.0cm\hangafter=1\makebox[1.0cm][l]{[#1]}#2\par}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\emergencystretch}{3em}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+\renewcommand{\arraystretch}{1.2}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{0pt}
+
+\titleformat{\section}{\sffamily\Large\color{DarkBlue}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\sffamily\large\color{DarkBlue}}{\thesubsection}{0.8em}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\color{DarkBlue}}{\thesubsubsection}{0.8em}{}
+\titlespacing*{\section}{0pt}{16pt plus 2pt}{7pt}
+\titlespacing*{\subsection}{0pt}{12pt plus 2pt}{5pt}
+\titlespacing*{\subsubsection}{0pt}{9pt plus 2pt}{4pt}
+
+\captionsetup{font=small,labelfont=bf,labelsep=colon}
+\addto\captionsbrazil{\renewcommand{\contentsname}{Sumário}\renewcommand{\listfigurename}{Lista de ilustrações}\renewcommand{\listtablename}{Lista de tabelas}\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Tabela}}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsecpagefont}{\bfseries}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small GPTI/PPCA/UnB \textbullet{} Deliverable P4A \textbullet{} SIPA Privacy 2 Group}
+\fancyhead[R]{\sffamily\small R3 guide : final report}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\begin{document}
+\thispagestyle{empty}
+\begin{center}
+\vspace*{0.5cm}
+\includegraphics[width=0.5\textwidth]{figuras/marca_unb.png}
+
+\vspace{1.8cm}
+{\Large\color{DarkGreen}\textsc{Tailored project management guide for Recycling 1 (R3) digital twins (waste picker cooperatives): GPH.SIPA extension applied to PMBOK 8}\par}
+\vspace{1.2cm}
+
+{\small
+\textbf{Authors -- Recycling 1 and Privacy 2 Groups}\\[3pt]
+\begin{tabular}{@{}l@{\hspace{0.5cm}}r@{\hspace{1.5cm}}r@{\hspace{0.5cm}}l@{}}
+    Filipe Alves de Sousa & 261108383 & 262114213 & Emanuel Brandão de Galvão Correia\\
+    Ruben Isaac Dias da Silva & 262115391 & 261107680 & Carlos Eduardo da Silva Papa\\
+\end{tabular}\\[6pt]
+\textbf{Course:} IT Project Management (GPTI) -- PPCA/CIC/UnB\\
+\textbf{Professors:} Dr. João Mello da Silva and Dr. Edison Ishikawa\\
+\textbf{Deliverable:} P4A -- SIPA Privacy 2 Group | \textbf{Code:} 3p2 / 3R31\\[6pt]
+Brasília -- DF, 2026\par}
+\end{center}
+\clearpage
+\pagenumbering{roman}
+\setcounter{page}{2}
+
+\begin{resumo}[Abstract]
+This report proposes a project management guide for Recycling 1 (R3) digital twins, a component of the solid waste system in which waste picker cooperatives carry out selective collection, sorting, transformation and commercialisation. The guide starts from PMBOK 8 (seven domains, 40 processes, six principles, five focus areas and tailoring) and extends it with the SIPA lens — sustainability, innovation, privacy and business analysis with risk-adjusted decisions. The consolidated GPH.SIPA version (P3C) was not available when this work was written; the guide therefore uses as its working basis the official PMBOK 8, the Privacy domain proposal (eight processes, P1–P8) developed by the group and the course material's guidance for the remaining SIPA domains, and marks each element with its status. The central contribution is a matrix that links \textbf{R3 characteristic \ensuremath{\rightarrow} tailoring choice \ensuremath{\rightarrow} PMBOK 8/SIPA practice \ensuremath{\rightarrow} responsible party \ensuremath{\rightarrow} evidence}, and ten management decisions along the project, each with objective, condition of use, responsible party, inputs, actions, outputs, decision criterion and rationale for the adaptation. A hypothetical scenario — deciding whether to introduce a camera on a cooperative's sorting belt — runs through the guide from the need to the verifications and indicates what will feed the next deliverable (initial project milestones). The work is documentary: it does not report deployment, measurement or field validation.
+
+\vspace{\onelineskip}
+\noindent\textbf{Keywords:} digital twin; cooperative-based recycling; waste pickers; PMBOK 8; tailoring; GPH.SIPA; privacy; LGPD.
+\end{resumo}
+\clearpage
+\begingroup
+\section*{List of abbreviations and acronyms}
+\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{\dimexpr\linewidth-3.4cm-2\tabcolsep\relax}@{}}
+\textbf{A1–A4} & Digital twin AI agents (they recommend; the decision is human)\\[2pt]
+\textbf{AEDR} & Basic sanitation portfolio: water, sewage, drainage and waste\\[2pt]
+\textbf{ANPD} & Brazilian National Data Protection Authority\\[2pt]
+\textbf{C1, T1, T2, C2} & R3 functional groups: selective collection, sorting, transformation and commercialisation\\[2pt]
+\textbf{CH-1} & Hypothetical (fictitious) cooperative used in the demonstration scenario\\[2pt]
+\textbf{D} & Landfill (neighbouring system of R3); in D1–D10, management decisions of the guide\\[2pt]
+\textbf{DM} & Digital Mobiliser (neighbouring system of R3)\\[2pt]
+\textbf{DSQ1, DSQ2, DSQ3, DSQn} & Reference configurations of the digital twin, in a chain\\[2pt]
+\textbf{FSPC} & Function, structure, process and context\\[2pt]
+\textbf{G1, G2, G3} & Decision gates of the guide: worth starting; may collect data; advance from a DSQ\\[2pt]
+\textbf{GPH.SIPA} & Consolidation of the project management guide with the SIPA lens (P3C)\\[2pt]
+\textbf{GPTI} & IT Project Management (course)\\[2pt]
+\textbf{AI} & Artificial intelligence\\[2pt]
+\textbf{IN, PL, EX, MC, CL} & PMBOK 8 Focus Areas: Initiating, Planning, Executing, Monitoring and Controlling, Closing\\[2pt]
+\textbf{LGPD} & Brazilian General Personal Data Protection Law (Law 13,709/2018)\\[2pt]
+\textbf{NIST} & National Institute of Standards and Technology\\[2pt]
+\textbf{P1–P8} & Processes of the Privacy domain proposed in P3A\\[2pt]
+\textbf{P3RD} & Programme of prevention, reduction, digital mobiliser, reuse, recycling and disposal\\[2pt]
+\textbf{PMBOK} & Project Management Body of Knowledge\\[2pt]
+\textbf{PMI} & Project Management Institute\\[2pt]
+\textbf{PNRS} & Brazilian National Solid Waste Policy\\[2pt]
+\textbf{R3} & Recycling 1: recycling of dry waste by cooperatives of waste pickers\\[2pt]
+\textbf{DPIA/RIPD} & Data protection impact assessment (RIPD in Brazil)\\[2pt]
+\textbf{SIPA} & Sustainability, Innovation, Privacy and Business analysis with risk-adjusted decisions\\[2pt]
+\textbf{SLU} & Urban Cleaning Service\\[2pt]
+\textbf{SWM} & Solid waste management system (SRS)\\[2pt]
+\textbf{ICT} & Information and communication technology\\[2pt]
+\end{longtable}
+\endgroup
+\clearpage
+\tableofcontents
+\bigskip
+\listoffigures
+\bigskip
+\listoftables
+\clearpage
+\pagenumbering{arabic}
+\setcounter{table}{0}
+
+\begin{flushleft}\small\noindent\textbf{Nature of the document.} \textbf{SIPA Group:} Privacy 2 · \textbf{Component:} Recycling 1 (R3) via waste picker cooperatives (RSRSR3-CC / DSRSR3-CC) · \textbf{Code:} 3p2 / 3R31\\ \textbf{Members:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva and Carlos Eduardo da Silva Papa\\ \textbf{Professors:} Dr. João Mello da Silva and Dr. Edison Ishikawa\\ \textbf{Nature:} reusable project management guide, tailored to the R3 component, prepared as an academic extension of PMBOK 8. It is not a PMI publication.\end{flushleft}
+\vspace{\onelineskip}
+\section{Object, sources and method}
+\textbf{Central question.} How can digital twin projects for Recycling 1 be managed with PMBOK 8 practices and the SIPA extension, taking into account the characteristics of the real system they represent?
+
+\textbf{Object.} A guide that is \textbf{reusable by projects of the R3 component}: it states which practices to adopt, adjust, blend or add, under which conditions and with which evidence. A specific project and its initial milestones are the subject of a later deliverable; here, the project appears only as a demonstration scenario (§8).
+
+\textbf{Sources.} (i) PMBOK 8, \textit{Standard} and \textit{Guide} [1] — the official source; used by section, table and figure, without extensive reproduction. (ii) Component descriptions produced by the group: the P2A report (real and digital twin of R3) and the P2B consolidation, which brings together the Digital Mobiliser (DM), Recycling (R3) and Landfill (D) [2, 3], supported by the systemic approach of function, structure, process and context [12] and by the capability tables of the \textit{Digital Twin Consortium} [13]. (iii) The Privacy domain proposal from P3A [4] and the PMBOK 8 synthesis from P3D [5]. (iv) Course material on the SIPA domains (2030 Agenda, Oslo Manual, Frascati and technology readiness levels, LGPD/GDPR/NIST, \textit{Guide to Business Analysis} and ISO 31000) [6]. (v) Standards and literature cited in the references.
+
+\textbf{Essential limitation: P3C.} The general GPH.SIPA consolidation (P3C) is the source that this guide should apply. It was \textbf{not available to the group} at the time of writing. Rather than presuming its content, we adopt a \textbf{GPH.SIPA-P4A working basis}, composed only of what the group can substantiate, and we label each element (Table 1). When P3C is obtained, Table 3 should be reviewed line by line; gaps and conflicts are recorded in §3.3.
+
+\begingroup\SingleSpacing\small
+\setcounter{table}{0}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*103/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*654/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*243/1000\relax}@{}}
+\caption[{Status labels for each element of the guide}]{Status labels for each element of the guide}\\
+\toprule
+\textbf{Label} & \textbf{Meaning} & \textbf{May be presented as}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Label} & \textbf{Meaning} & \textbf{May be presented as}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{[PMI]} & PMBOK 8 practice, process or concept, verifiable by section & Official\\[3pt]
+\textbf{[P3A]} & Process or concept of the Privacy domain proposed by the group (P1–P8) & Academic proposal, to be validated in P3C\\[3pt]
+\textbf{[LENS]} & Guidance from the course's SIPA material for Sustainability, Innovation or Business Analysis, used as a decision criterion, without processes of its own & Course guidance\\[3pt]
+\textbf{[R3]} & Fact or assumption about the component, taken from P2A/P2B & Group description\\[3pt]
+\textbf{[ADAPT]} & Tailoring choice made by this guide & Group decision, justified and traceable\\[3pt]
+\end{longtable}
+\endgroup
+\textbf{Method.} For each element of PMBOK 8 and of the SIPA basis, we ask: (1) what does the R3 characteristic require in terms of management? (2) which existing practice answers it? (3) is the answer kept, modified, blended, added or dispensed with (the five operations of the \textit{Guide}, ch. 3 [1])? (4) who decides, and what evidence proves that the decision was made? The answer feeds the matrix in §4 and the cards in §5. Original terms in English appear in italics; translations are working translations, not authorised by PMI.
+
+\textbf{Limits of the method.} There was no data collection in a cooperative and no interviews; the R3 characteristics come from the group's documents. PMBOK 8 states that the inputs and outputs of chapters 4 and 5 of the \textit{Guide} are examples, not requirements [1]; the same applies to the inputs and outputs of the cards in this guide.
+
+\section{Delimitation of the R3 component, real and digital}
+\subsection{What R3 is}
+R3 belongs to the solid waste system (SRS), which is part of the P3RD programme (prevention, reduction, digital mobiliser, reuse, recycling and disposal) within the AEDR basic sanitation portfolio (water, sewage, drainage and solid waste) [3]. It is an \textbf{open system with a purpose} [R3]: the recycling of dry waste by waste picker cooperatives, with the active participation of the waste pickers themselves as users and decision-makers, not as objects of monitoring.
+
+\textbf{Context scale} [R3, per P2B]: selective collection in the Federal District collected more than 53 thousand tonnes of dry waste in 2023; in 2024, the district government maintained 42 contracts with 31 organisations and 1,004 waste pickers; the annual contracted amounts rose from R\$ 14 million to R\$ 53 million between 2019 and 2023. These figures give an order of magnitude and do not describe a specific cooperative.
+
+\subsection{Function, structure, process and context (FSPC)}
+\begingroup\SingleSpacing\small
+\setcounter{table}{1}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*462/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*413/1000\relax}@{}}
+\caption[{R3 component overview: real twin and digital twin}]{R3 component overview: real twin and digital twin}\\
+\toprule
+\textbf{Dimension} & \textbf{Real twin (RSRSR3-CC)} & \textbf{Digital twin (DSRSR3-CC)}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Dimension} & \textbf{Real twin (RSRSR3-CC)} & \textbf{Digital twin (DSRSR3-CC)}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Function} & Recycle dry waste via cooperatives in four functional groups: C1 selective collection, T1 sorting, T2 transformation (organisational and material) and C2 commercialisation. Results: landfill diversion, work and income, return of materials to the chain, environmental education. & Monitor, predict, simulate, recommend and demonstrate the performance of C1 to C2; generate and update the DSQ(k) reference configurations.\\[3pt]
+\textbf{Structure} & Cooperatives, sheds, sorting belts, presses, scales, vehicles, protective equipment, statute and assemblies, apportionment rules, contracts with the SLU, buyers, industry, generators, university. & Weighing, flow, composition, environment and market data (connected scale, sensor, \textit{encoder}, belt camera, mobile phones); materials ontology, business rules, simulation models; four AI agents (A1–A4); APIs and data agreements with the SLU, Sinir, buyers and other twins.\\[3pt]
+\textbf{Process} & Sequence C1 \ensuremath{\rightarrow} T1 \ensuremath{\rightarrow} T2 \ensuremath{\rightarrow} C2, with flows of material, information and money. Loss of information at the handovers: what arrives is known only in aggregate; sorting output appears only in the weighing of bales; the sale is recorded without a link to the incoming composition. & Cycle of sense \ensuremath{\rightarrow} understand \ensuremath{\rightarrow} decide \ensuremath{\rightarrow} act \ensuremath{\rightarrow} learn, synchronised with the real system at the frequency each decision requires; evolution through a chain of configurations DSQ1, DSQ2, DSQ3, DSQn (configurations table below).\\[3pt]
+\textbf{Context} & Waste recovery via cooperatives (C0); SRS (C1); P3RD programme (C2); AEDR portfolio (C3). PNRS, Decree 10.936/2022, Decrees 11.413 and 11.414/2023 (recycling credit certificates; waste pickers at the centre of the component) [9]. & Same context, with the LGPD constraining the data structure, limited connectivity and energy in the shed, and data that belong to the cooperative.\\[3pt]
+\end{longtable}
+\endgroup
+\fontetab{\textit{Source: P2A and P2B [2, 3], condensed.}}
+\textbf{Implementable configurations} [R3, P2B]. The twin evolves through a chain of configurations, each compatible with the state of the real system at that moment:
+
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*255/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*416/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*182/1000\relax}@{}}
+\toprule
+\textbf{Configuration} & \textbf{Integration level} & \textbf{Criterion for advancing} & \textbf{Management}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Configuration} & \textbf{Integration level} & \textbf{Criterion for advancing} & \textbf{Management}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+DSQ1 — recording and visibility & Model \ensuremath{\rightarrow} shadow & Complete records, checked per period to be defined & Deployment project; operations\\[3pt]
+DSQ2 — instrumented shadow & Shadow & Simulation calibrated with acceptable error (target to be defined) & Project\\[3pt]
+DSQ3 — networked twin & Twin & Agreement among cooperatives and with the SLU & P3RD programme\\[3pt]
+DSQn — reference of the desired future & Twin & Continuous review of targets with the cooperatives & AEDR portfolio\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\textbf{AI agents} [R3, P2B]: A1 cooperative assistant (answers, does not decide); A2 weighing, inventory and accountability (audit trail; discrepancies validated by a person); A3 planning and optimisation (recommends, does not order; approval by the coordination or the assembly); A4 cooperative network, MAGS (federated learning, without exchange of raw data).
+
+\subsection{Actors and boundaries}
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*277/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*429/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*294/1000\relax}@{}}
+\toprule
+\textbf{Actor} & \textbf{Role in relation to R3} & \textbf{Position for the project}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Actor} & \textbf{Role in relation to R3} & \textbf{Position for the project}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+Cooperative members and waste pickers & Carry out C1–T2; users and decision-makers of the twin; \textbf{data subjects} & Primary stakeholder and data subject\\[3pt]
+Cooperative coordination and assembly & Internal governance; decides on changes; owner of the data & Local decision authority\\[3pt]
+SLU (public authority) & Contracts, oversees and receives accountability reports & Governance and data stakeholder\\[3pt]
+Buyers and industry & Buy recyclables; receive commercialisation records & External stakeholder\\[3pt]
+Generators and residents & Separate at source; address and route handled by the DM twin & Data subjects \textbf{outside} R3\\[3pt]
+Digital Mobiliser (DM) & Origin; receives back the quality of separation by route & Data interface (R3 \ensuremath{\rightarrow} DM)\\[3pt]
+Landfill (D) & Receives rejects and physical media & Material interface and data destination interface\\[3pt]
+University and project team & Develops and deploys the twin & Team and supplier\\[3pt]
+ANPD and data protection officer (encarregado) & Authority and privacy function & Compliance stakeholder\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\textbf{Boundary of the guide.} In scope: projects that conceive, deploy, evolve or close a digital twin (any DSQ) for R3. Out of scope: the daily operation of the shed (shift scheduling, allocation on the sorting belt), which R3 treats as \textit{operations}, and the projects of the other components (DM, R2, DS), with which only \textbf{interfaces} are defined.
+
+\subsection{Material flows, data flows and interfaces}
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{max width=\linewidth,center}
+\begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
+\node[box](C1){C1 collection};
+\node[box,right=7mm of C1](T1){T1 sorting};
+\node[box,right=7mm of T1](T2){T2 transformation};
+\node[box,right=7mm of T2](C2){C2 commercialisation};
+\begin{scope}[on background layer]\node[draw=exLine,rounded corners=4pt,fill=bandaResp!35,fit=(C1)(C2),inner sep=8pt,label={[font=\sffamily\bfseries\footnotesize]above:R3 · cooperative}](R3){};\end{scope}
+\node[ext,left=27mm of R3.west,yshift=0mm](DM){DM · Mobiliser\\ registration, route};
+\node[ext,below=17mm of T1](D){D · Landfill};
+\node[ext,below=17mm of T2](SLU){SLU};
+\node[ext,below=17mm of C2](B){Buyers};
+\draw[mat]([yshift=2mm]DM.east) -- node[above,font=\sffamily\scriptsize,align=center]{separated material} ([yshift=2mm]R3.west);
+\draw[inf]([yshift=-2mm]R3.west) -- node[below,font=\sffamily\scriptsize,align=center]{quality by route} ([yshift=-2mm]DM.east);
+\draw[mat](T1.south) -- node[right,font=\sffamily\scriptsize]{rejects} (D.north);
+\draw[inf](T2.south) -- node[right,font=\sffamily\scriptsize]{accountability reporting} (SLU.north);
+\draw[inf](C2.south) -- node[right,font=\sffamily\scriptsize]{sales records} (B.north);
+\draw[mat](C1) -- (T1);
+\draw[mat](T1) -- (T2);
+\draw[mat](T2) -- (C2);
+\end{tikzpicture}\end{adjustbox}
+\setcounter{figure}{0}
+\caption{R3 flows and interfaces with DM and D}\label{fig:1}
+\par{\small Solid arrows: material. Dashed arrows: information. Management scenario, not an audited flow. \textit{Own elaboration based on [2, 3].}\par}
+\end{figure}
+\textbf{Personal data that cross R3} [R3, hypotheses from the P2B inventory; legal bases to be validated with the data protection officer]: cooperative member registration; output per workstation and shift; belt images; movement, posture or biometrics (voluntary ergonomics studies only); residents' addresses (handled by the DM, minimum sharing). Two crossing points deserve attention: the return of quality by route (the shorter the route, the closer to the household) and the A4 agents, which coordinate the network.
+
+\subsection{Assumptions used}
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\item The guide applies to projects whose product is a digital twin (any DSQ) of a cooperative or of a network of R3 cooperatives.
+\item The data belong to the cooperative; the final decision on changes to operations is human (coordination or assembly).
+\item It is not presumed that a sponsor, budget, measurements or real authorisation exist; when they appear, they will be recorded as new facts.
+\item It is not presumed that every sensor processes personal data; the inventory (P1) decides.
+\item The productive inclusion of waste pickers is a project filter: full automation of sorting is outside the horizon of the component [R3].
+\end{enumerate}
+\section{Reading the GPH.SIPA-P4A basis}
+\subsection{What PMBOK 8 provides}
+PMBOK 8 brings together six principles (1AHV holistic view; 2FOV focus on value; 3QPD built-in quality; 4BAL responsible leadership; 5SPA integrated sustainability; 6BEC empowered culture), five focus areas (initiating, planning, executing, monitoring and controlling, closing) and seven performance domains with 40 processes: Governance (9), Scope (6), Schedule (3), Finance (4), Stakeholders (7), Resources (5) and Risk (6) [1, 5]. Chapter 3 of the \textit{Guide} deals with tailoring: what to tailor (life cycle and approach, processes, engagement), five operations on processes (add, modify, remove, blend, align), a four-step process and diagnostics for re-evaluating choices [1, \textit{Guide} ch. 3].
+
+PMBOK 8 \textbf{does not mention the digital twin} [5]. It provides the management structure; the specificity of R3 and of the twin comes from this guide.
+
+\subsection{What the SIPA basis adds}
+\begingroup\SingleSpacing\small
+\setcounter{table}{2}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*247/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*137/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*318/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*298/1000\relax}@{}}
+\caption[{Elements of the GPH.SIPA-P4A basis, source and decision on use in R3}]{Elements of the GPH.SIPA-P4A basis, source and decision on use in R3}\\
+\toprule
+\textbf{Element} & \textbf{Source and label} & \textbf{Decision in R3} & \textbf{Rationale}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Element} & \textbf{Source and label} & \textbf{Decision in R3} & \textbf{Rationale}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+Seven domains and 40 processes & PMBOK 8 [PMI] & \textbf{Kept} as the skeleton; applied through \textit{tailoring}, not in full & R3 has small, incremental projects; too much process is costly [1]\\[3pt]
+Six principles & PMBOK 8 [PMI] & \textbf{Kept} as decision criteria; 5SPA and 4BAL \textbf{reinforced} by the waste picker context & Inclusion and sustainability are the purpose of the component\\[3pt]
+Five focus areas & PMBOK 8 [PMI] & \textbf{Kept}; cycle repeated for each DSQ configuration & Each DSQ is an increment with initiating, planning, executing, controlling and closing\\[3pt]
+Privacy domain, Who concentration (P1–P8) & P3A [P3A] & \textbf{Added} as project processes, with gates; \textbf{blended} with Stakeholders and Risk & Data on cooperative members, images and residents; the DPIA (RIPD) precedes DSQ2 [R3]\\[3pt]
+Additions and changes to the 13 Stakeholder and Risk processes & P3A §7.1 [P3A] & \textbf{Modified} as per Table 8 & Data subjects outside the project; harm to the person as a risk criterion\\[3pt]
+Sustainability (Birth concentration: scope and schedule) & SIPA material [LENS]; principle 5SPA [PMI] & \textbf{Added as a criterion} in Scope and Schedule (SDGs, landfill diversion, income) & The function of R3 is in itself sustainable; it remains to make it measurable in the project\\[3pt]
+Innovation (Means concentration: finance and resources) & SIPA material [LENS] & \textbf{Added as a criterion} in Finance and Resources (technology readiness per configuration, R\&D versus deployment) & Each DSQ has a different maturity\\[3pt]
+Business analysis with risk-adjusted decisions (Consolidation concentration: governance) & SIPA material [LENS] & \textbf{Added as a criterion} in Governance (decision to start, to advance and to change) & The guide needs to say when it is worth starting and advancing\\[3pt]
+Four concentrations (Consolidation, Birth, Means, Who) & Course; analytical grouping, not from PMI [5] & \textbf{Kept} to organise the reading & They facilitate integration across SIPA groups\\[3pt]
+System twin and project twin & P2B; P3A [R3] & \textbf{Added} the two-level rule: the system twin feeds the project's risk register & A twin project generates and consumes data about itself\\[3pt]
+\end{longtable}
+\endgroup
+\subsection{Gaps and conflicts to validate}
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\item \textbf{P3C absent.} The processes and interfaces actually approved for Sustainability, Innovation and Business Analysis are unknown; we treat them as lenses. \textbf{Validate} in P3C.
+\item \textbf{Privacy may have changed in the consolidation.} The codes P1–P8 are the group's; P3C may have merged or renamed them. \textbf{Validate}.
+\item \textbf{Principles.} The supporting material says that the inclusion of principles in GPH.SIPA will be dealt with in P3C; this guide uses the six PMBOK 8 principles that are already official, without creating new ones.
+\item \textbf{Number of domains per group.} The course material is ambiguous as to whether each SIPA group develops one domain or all four; we adopt one (Privacy) in depth and the other three as lenses.
+\item \textbf{Potential naming conflict.} The component code appears as RSRSR3-CC/DSRSR3-CC (P2) and SRSR3.SIPA-CC/DSRSR3.SIPA-CC (group identification); this report uses the first pair for the systems and the group code only in the identification.
+\end{enumerate}
+\section{Tailoring criteria for R3}
+\subsection{PMBOK 8 variables read for R3}
+The \textit{Guide} lists variables that influence tailoring: criticality, scale, duration, complexity, industry standards, culture, number of stakeholders and project management maturity [1, \textit{Guide} §3.2]. The table reads them for R3.
+
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*158/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*493/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*349/1000\relax}@{}}
+\toprule
+\textbf{Variable} & \textbf{Typical reading in R3} & \textbf{Effect on management}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Variable} & \textbf{Typical reading in R3} & \textbf{Effect on management}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+Criticality & Medium: errors affect waste pickers' income and personal data, not lives; images and personal data raise the criticality of DSQ2 & Greater rigour in privacy and inclusion; less in cost formalism\\[3pt]
+Scale & Small per cooperative; large across the network & Small projects, lean plan; the network requires integration\\[3pt]
+Duration & Short increments per DSQ; long programme & Repeated cycles; gates per configuration\\[3pt]
+Complexity & Sociotechnical, with many interfaces & Interface map and data agreements\\[3pt]
+Industry standards & PNRS, decrees, LGPD, credit certificates & Mandatory traceability and privacy requirements\\[3pt]
+Culture & Self-management, assembly, tacit knowledge & Participatory governance; simple communication\\[3pt]
+Stakeholders & Many and heterogeneous (waste pickers, SLU, buyers, residents) & Differentiated engagement, including passive data subjects\\[3pt]
+Maturity & Low to medium in project management and in data & Ready-made templates, training, university support\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\subsection{Life cycle and approach}
+\textbf{Choice} [ADAPT]: a \textbf{hybrid} approach per configuration. Within each DSQ, predictive planning for what is regulated or has a high cost of error (data inventory, DPIA, legal requirements, milestone schedule), and adaptive, incremental delivery for what depends on field learning (calibration, interface, training). Each DSQ is an \textbf{increment} with the five focus areas. PMBOK 8 presents the combination of predictive and adaptive as a hybrid approach and accepts its choice on the basis of product, team and culture criteria [1, \textit{Standard} ch. 4; \textit{Guide} §3.4].
+
+\textbf{Management hierarchy} [R3, P2B]: the day's shift roster and the allocation on the sorting belt are \textbf{operations}; the deployment of each DSQ is a \textbf{project}; the network of cooperatives and the contracts are the P3RD \textbf{programme}; the investment priority is the AEDR \textbf{portfolio}. The guide regulates the \textit{project} level and declares its interfaces with the other three.
+
+\subsection{Central matrix: R3 characteristic \ensuremath{\rightarrow} tailoring \ensuremath{\rightarrow} practice \ensuremath{\rightarrow} responsible party \ensuremath{\rightarrow} evidence}
+This is the matrix that shows what “tailored” means. The \textit{Operation} column uses the five from the \textit{Guide}: \textbf{A}dd, \textbf{M}odify, \textbf{R}emove, \textbf{B}lend, a\textbf{L}ign. Responsible parties are roles, not people; the actual assignment is up to the project.
+
+\begingroup\SingleSpacing\footnotesize
+\setcounter{table}{3}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*48/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*183/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*59/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*176/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*176/1000\relax}@{}}
+\caption[{R3 guide tailoring matrix}]{R3 guide tailoring matrix}\\
+\toprule
+\textbf{\#} & \textbf{R3 characteristic} & \textbf{Tailoring choice} & \textbf{Practice (PMBOK 8 / SIPA)} & \textbf{Op.} & \textbf{Responsible} & \textbf{Evidence}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\#} & \textbf{R3 characteristic} & \textbf{Tailoring choice} & \textbf{Practice (PMBOK 8 / SIPA)} & \textbf{Op.} & \textbf{Responsible} & \textbf{Evidence}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+1 & Self-management: the assembly decides; the data belong to the cooperative [R3] & Local decision authority; lean committee with cooperative representation & \textit{Initiate Project or Phase}; \textit{Assess and Implement Changes} [PMI] & M & Cooperative coordination; project manager & Minutes or term; decision log\\[3pt]
+2 & Productive inclusion is a project filter [R3] & Exclusion criterion in scope: no surveillance and no replacement of waste pickers & \textit{Elicit and Analyze Requirements}; \textit{Define Scope} [PMI]; 5SPA and 4BAL & A & Project manager; waste picker representatives & Requirements; acceptance criteria; list of exclusions\\[3pt]
+3 & Personal data of cooperative members, images, residents [R3] & Processes P1–P8 with gates before collecting & P1–P8 [P3A]; \textit{Identify Stakeholders}; \textit{Identify Risks} [PMI] & A & Data protection officer; project manager & Inventory; DPIA; decision log\\[3pt]
+4 & Low digital maturity; limited connectivity and energy [R3] & Simple increments; offline operation; embedded training & \textit{Plan Communications Management}; \textit{Lead the Team} [PMI] & M & Project manager; technical team & Communications plan; offline test; training record\\[3pt]
+5 & Restricted financial resources; variable income [R3] & Budget per configuration with reserve; explicit privacy cost & \textit{Estimate Costs}; \textit{Develop Budget}; \textit{Monitor and Control Finances} [PMI]; Innovation [LENS] & M & Project manager; cooperative treasury & Budget per DSQ; reserve; variances\\[3pt]
+6 & Multi-organisational network [R3] & Data and role agreements; harmonised processes & \textit{Plan Sourcing Strategy}; \textit{Manage Communications} [PMI] & L & Project manager; SLU; cooperatives & Agreements; responsibility matrix\\[3pt]
+7 & Evolution through the DSQ(k) chain [R3] & Milestones = DSQ advancement criteria; validation per configuration & \textit{Develop Schedule}; \textit{Validate Scope} [PMI]; Sustainability [LENS] & M & Project manager; coordination & Milestone schedule; validation minutes\\[3pt]
+8 & AI agents recommend, do not decide [R3] & Human decision rule; log of approved recommendations & \textit{Manage Project Execution}; \textit{Assess and Implement Changes} [PMI] & A & Coordination or assembly & Audit trail; approval record\\[3pt]
+9 & Legal context: mass traceability and certificates [R3] & Weighing reconciliation requirement; quality verification & \textit{Manage Quality Assurance} [PMI]; 3QPD & A & Quality lead; project manager & Reconciliation; quality report\\[3pt]
+10 & Return flow R3 \ensuremath{\rightarrow} DM and destination of media in D [R3] & Agreed limits on sharing and on data destination & \textit{Integrate and Align Project Plans} [PMI]; P2 and P8 [P3A] & L & Project manager; data protection officer & Data agreement; destination record\\[3pt]
+11 & System twin and project twin [R3] & System data feed the project's risk register & \textit{Monitor Risks}; \textit{Monitor and Control Project Performance} [PMI] & B & Project manager & Risk register with measured triggers\\[3pt]
+12 & Tacit knowledge and turnover [R3] & Knowledge capture per increment; lessons per DSQ & \textit{Manage Project Knowledge} [PMI] & M & Team; coordination & Lessons log; materials ontology\\[3pt]
+13 & Socio-environmental purpose: landfill diversion, income [R3] & Sustainability indicators in the acceptance criteria & Sustainability [LENS]; 5SPA [PMI] & A & Project manager; coordination & Indicators with baseline or plan to obtain one\\[3pt]
+14 & Uneven technological maturity across DSQs [R3] & Readiness level and type of activity (R\&D, prototype, deployment) per configuration & Innovation [LENS]; \textit{Estimate Resources} [PMI] & A & Technical team; university & Readiness sheet per DSQ\\[3pt]
+15 & Decisions under uncertainty and limited resources [R3] & “Worth starting / advancing?” gate with explicit risk criterion & Business analysis [LENS]; \textit{Initiate Project or Phase}; \textit{Plan Risk Management} [PMI] & A & Coordination; project manager & Gate record; criterion and decision\\[3pt]
+16 & Not every project buys from third parties [R3] & Dispense with procurement formalisation when there is no relevant purchase, keeping contracts and data clauses & \textit{Plan Sourcing Strategy} [PMI] & R & Project manager & Justification for dispensing\\[3pt]
+17 & Small project [R3] & Scope and schedule plans combined, with traceability & \textit{Plan Scope Management}; \textit{Plan Schedule Management} [PMI] & B & Project manager & Lean integrated plan\\[3pt]
+\end{longtable}
+\endgroup
+The 17 rows cover the five operations: add (2, 3, 8, 9, 13, 14, 15), modify (1, 4, 5, 7, 12), remove (16), blend (11, 17) and align (6, 10). No operation dispenses with a legal or contractual requirement [1, \textit{Guide} §3.3].
+
+\section{The guide: ten management decisions across the R3 project}
+Each decision is a \textbf{card}: objective, when it applies, owner, inputs, actions, outputs and evidence, decision criterion, and reason for tailoring. The cards follow the order of the project and may be repeated for each DSQ configuration. They are not new PMBOK 8 processes: they group official processes [PMI] and, where indicated, proposed processes [P3A]. Inputs and outputs are examples for tailoring, not requirements.
+
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{max width=\linewidth,center}
+\begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
+\node[box,text width=3.3cm](IN){IN · D1 delimit and decide\\ D2 stakeholders and data subjects};
+\node[gate,right=5mm of IN](G1){G1};
+\node[above=1mm of G1,font=\sffamily\scriptsize,text width=2.4cm,align=center]{worth starting?};
+\node[box,text width=3.3cm,right=5mm of G1](PL){PL · D3 scope · D4 privacy and impact\\ D5 schedule, cost, resources\\ D6 risks · D7 communication};
+\node[gate,right=5mm of PL](G2){G2};
+\node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{may collect data / instrument?};
+\node[box,text width=3.3cm,below=27mm of IN](EX){EX · D8 execute, quality, rights};
+\node[box,text width=3.3cm,right=5mm of EX](MC){MC · D9 monitor, change, advance};
+\node[gate,right=5mm of MC](G3){G3};
+\node[above=1mm of G3,font=\sffamily\scriptsize,text width=2.4cm,align=center]{advance from DSQ?};
+\node[box,text width=3.3cm,right=5mm of G3](CL){CL · D10 transition and close};
+\draw[mat](IN) -- (G1);
+\draw[mat](G1) -- (PL);
+\draw[mat](PL) -- (G2);
+\draw[mat](G2.south) -- ++(0,-8mm) -| (EX.north);
+\draw[mat](EX) -- (MC);
+\draw[mat](MC) -- (G3);
+\draw[mat](G3) -- (CL);
+\draw[inf](MC.north) -- ++(0,6mm) -| (PL.south);
+\node[font=\sffamily\scriptsize,anchor=south east] at ($(MC.north)+(-1mm,6mm)$){relevant change};
+\end{tikzpicture}\end{adjustbox}
+\setcounter{figure}{1}
+\caption{The ten decisions and the five focus areas, with the gates}\label{fig:2}
+\par{\small The three gates (G1, G2, G3) are decision points of the guide; the dashed arrow indicates the return to planning when a relevant change occurs. \textit{Own elaboration.}\par}
+\end{figure}
+\subsection*{D1 — Delimit the project and decide whether it is worth starting (G1)}
+\addcontentsline{toc}{subsection}{D1 — Delimit the project and decide whether it is worth starting (G1)}
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*875/1000\relax}@{}}
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Objective} & Define which increment of the twin (which DSQ, in which cooperative) will be addressed and decide, with an explicit criterion, whether it is worth starting.\\[3pt]
+\textbf{When} & Before any detailed planning; repeat for each new DSQ or project.\\[3pt]
+\textbf{Owner} & Cooperative coordination or general assembly (decides); project manager (prepares); university (technical support).\\[3pt]
+\textbf{Inputs} & Need and gap observed; FSPC description of the component (Table 2); legal constraints; available resources (or their absence).\\[3pt]
+\textbf{Actions} & Choose one DSQ as the boundary; survey alternatives; estimate effort and risks as orders of magnitude; assess technology readiness; state hypotheses wherever there is no sponsor, budget, or authorization.\\[3pt]
+\textbf{Outputs / evidence} & Record of gate G1 (decision, criterion, date, decision-makers); list of hypotheses; project delimitation.\\[3pt]
+\textbf{Decision criterion} & Is the need verifiable? Is there a simpler alternative? Is the risk to people (data, income) acceptable with the planned controls? Is there an owner to sustain the benefits? If any answer is “I don't know”, start only a learning increment.\\[3pt]
+\textbf{Reason for tailoring} & Cooperatives have little financial slack and decide in general assembly; the gate replaces a heavy project charter and brings in the risk-adjusted business analysis [LENS]. \textbf{Operation:} Modify \textit{Initiate Project or Phase} (row 1) and Add the gate (row 15).\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\subsection*{D2 — Identify stakeholders and data subjects}
+\addcontentsline{toc}{subsection}{D2 — Identify stakeholders and data subjects}
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*875/1000\relax}@{}}
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Objective} & Know who is affected and which personal data will be processed, including those who do not take part in the project.\\[3pt]
+\textbf{When} & At initiation; review when the purpose, the technology, or the sharing changes.\\[3pt]
+\textbf{Owner} & Project manager; data protection officer (encarregado); waste picker representatives.\\[3pt]
+\textbf{Inputs} & Actors and boundaries (§2.3); flows in Figure 1; preliminary data inventory (P2B).\\[3pt]
+\textbf{Actions} & Perform \textit{Identify Stakeholders} with the category “personal data subject”; perform P1 (inventory by data item, purpose, direction, and frequency of the flow: model, shadow, or twin) [P3A]; mark who is outside the project (DM residents).\\[3pt]
+\textbf{Outputs / evidence} & Stakeholder register with data subjects; initial inventory of data and flows; interface map.\\[3pt]
+\textbf{Decision criterion} & Does each data item have an identified purpose, data subject, and destination? What is not necessary to the function does not enter.\\[3pt]
+\textbf{Reason for tailoring} & R3 processes cooperative member data, images and, through route feedback, information linked to households; the distinction between stakeholder and data subject is essential [P3A]. \textbf{Operation:} Add P1 and Modify \textit{Identify Stakeholders} (row 3).\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\subsection*{D3 — Define scope and requirements with an inclusion filter}
+\addcontentsline{toc}{subsection}{D3 — Define scope and requirements with an inclusion filter}
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*875/1000\relax}@{}}
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Objective} & Fix what the increment delivers and what it will not do, with productive inclusion as the filter.\\[3pt]
+\textbf{When} & Planning, before budgeting.\\[3pt]
+\textbf{Owner} & Project manager; waste pickers and coordination; technical team.\\[3pt]
+\textbf{Inputs} & Delimitation (D1); stakeholders (D2); sustainability criteria.\\[3pt]
+\textbf{Actions} & \textit{Elicit and Analyze Requirements} with cooperative members in the shed; \textit{Define Scope} with an explicit list of exclusions (no individual ranking, no individual monitoring of workers, no full automation); weighing reconciliation requirement; socio-environmental indicators (landfill diversion, income) with a baseline or a plan to obtain one.\\[3pt]
+\textbf{Outputs / evidence} & Prioritized requirements; scope statement with exclusions; acceptance criteria; traceability requirements.\\[3pt]
+\textbf{Decision criterion} & Is the requirement necessary for the function? Does it preserve the waste picker as decision-maker? Is it verifiable?\\[3pt]
+\textbf{Reason for tailoring} & R3 eliminates individual surveillance (the reference paper envisaged gloves and a camera per worker; the group redesigned this into per-workstation metrics) [2, 3]. \textbf{Operation:} Add exclusions (row 2), indicators (row 13), and a quality requirement (row 9).\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\subsection*{D4 — Plan privacy and assess impact (G2)}
+\addcontentsline{toc}{subsection}{D4 — Plan privacy and assess impact (G2)}
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*875/1000\relax}@{}}
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Objective} & Decide purpose, legal basis to be verified, roles, retention, and controls \textbf{before} collecting data or instrumenting.\\[3pt]
+\textbf{When} & Before G2: data collection, camera installation, or integration with another twin.\\[3pt]
+\textbf{Owner} & Data protection officer (encarregado) and coordination (decide); project manager (integrates); legal advisory (support).\\[3pt]
+\textbf{Inputs} & Inventory (D2); twin architecture; flow map.\\[3pt]
+\textbf{Actions} & P2 plan privacy management; P3 assess impacts (decide whether a DPIA (RIPD) is warranted, following ANPD guidance [10], and record the decision); P4 select proportional controls: aggregation by workstation, local processing, disposal after metric extraction, access restriction, retention.\\[3pt]
+\textbf{Outputs / evidence} & Privacy plan; impact assessment record and, when warranted, DPIA; controls plan with owners; record of gate G2.\\[3pt]
+\textbf{Decision criterion} & Without an inventory, a purpose, and a decision on the DPIA, no data is collected and nothing is instrumented. R3 requires a DPIA before DSQ2, which uses a camera [3].\\[3pt]
+\textbf{Reason for tailoring} & Conveyor belt images and per-workstation production data can re-identify people or become an instrument of pressure. \textbf{Operation:} Add P2–P4 as a gate (row 3).\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\subsection*{D5 — Plan schedule, costs, and resources per configuration}
+\addcontentsline{toc}{subsection}{D5 — Plan schedule, costs, and resources per configuration}
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*875/1000\relax}@{}}
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Objective} & Build a milestone schedule, budget, and resources per DSQ, so that each advance has a criterion and a planned cost.\\[3pt]
+\textbf{When} & Planning; review at each change.\\[3pt]
+\textbf{Owner} & Project manager; cooperative treasury; university.\\[3pt]
+\textbf{Inputs} & Scope (D3); controls (D4); DSQ advance criteria.\\[3pt]
+\textbf{Actions} & \textit{Develop Schedule} with milestones = advance criteria (complete records, calibration with accepted error, network agreement); \textit{Estimate Costs} and \textit{Develop Budget} per DSQ, with reserve and a privacy cost line (DPIA, training, handling of data subject requests); \textit{Estimate Resources} with a technology readiness card; blend scope and schedule plans when the project is small.\\[3pt]
+\textbf{Outputs / evidence} & Milestone schedule; budget per DSQ with reserve; resource plan; readiness card.\\[3pt]
+\textbf{Decision criterion} & Does the budget cover the full data lifecycle (including disposal)? Will the technical resource be available after the transition?\\[3pt]
+\textbf{Reason for tailoring} & Cooperative income varies; hidden privacy and maintenance costs make continuity unviable [P3A §7.2]. \textbf{Operation:} Modify \textit{Estimate Costs}/\textit{Develop Budget} (row 5), Modify \textit{Develop Schedule} (row 7), Blend plans (row 17), Add readiness (row 14).\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\subsection*{D6 — Plan risks and responses}
+\addcontentsline{toc}{subsection}{D6 — Plan risks and responses}
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*875/1000\relax}@{}}
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Objective} & Treat risks to the project and risks to people in the same register, with triggers measured by the twin.\\[3pt]
+\textbf{When} & Planning; review at each G and at each change.\\[3pt]
+\textbf{Owner} & Project manager; data protection officer (encarregado); coordination.\\[3pt]
+\textbf{Inputs} & Inventory; impact assessment; operating history of the system twin.\\[3pt]
+\textbf{Actions} & \textit{Plan Risk Management} with an impact scale that includes harm to the data subject and the waste picker's earnings; \textit{Identify Risks} with privacy categories (cause, event, consequence for the person); \textit{Perform Risk Analysis}; \textit{Plan Risk Responses} (including acceptance of residual risk with a named owner); link the project risk register to the system twin's indicators.\\[3pt]
+\textbf{Outputs / evidence} & Risk register with triggers; impact scale; responses and owners.\\[3pt]
+\textbf{Decision criterion} & High residual risk to a person requires a recorded decision by the coordination or the general assembly.\\[3pt]
+\textbf{Reason for tailoring} & Risk to the project does not exhaust risk to the person [P3A]; the system twin produces data that feeds project risk (P2B). \textbf{Operation:} Modify (additions in Table 8) and Blend (row 11).\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\subsection*{D7 — Plan communications and engagement}
+\addcontentsline{toc}{subsection}{D7 — Plan communications and engagement}
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*875/1000\relax}@{}}
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Objective} & Ensure that cooperative members, SLU, buyers, and data subjects understand what is recorded, for what purpose, and how to complain.\\[3pt]
+\textbf{When} & Planning; reinforce before G2 and before each DSQ.\\[3pt]
+\textbf{Owner} & Project manager; coordination; data protection officer (encarregado).\\[3pt]
+\textbf{Inputs} & Stakeholders and data subjects; privacy plan; connectivity and digital literacy limitations.\\[3pt]
+\textbf{Actions} & \textit{Plan Stakeholder Engagement} and \textit{Plan Communications Management} with simple channels (general assembly, a panel visible in the shed, short messages), accessible language, information on purpose and on the rights channel; communication agreement with SLU and buyers.\\[3pt]
+\textbf{Outputs / evidence} & Lean engagement and communications plan; transparency panel for cooperative members; data agreements.\\[3pt]
+\textbf{Decision criterion} & Can the cooperative member explain what the twin records about them? If not, revise.\\[3pt]
+\textbf{Reason for tailoring} & The culture is one of general assembly; connectivity is limited; passive data subjects exist outside the project. \textbf{Operation:} Modify (row 4) and Align (row 6).\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\subsection*{D8 — Execute, ensure quality, and honor rights}
+\addcontentsline{toc}{subsection}{D8 — Execute, ensure quality, and honor rights}
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*875/1000\relax}@{}}
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Objective} & Execute the increment with verifiable quality, active privacy controls, and human decision over the agents' recommendations.\\[3pt]
+\textbf{When} & Execution of the DSQ under way.\\[3pt]
+\textbf{Owner} & Project manager; technical team; coordination; data protection officer (encarregado).\\[3pt]
+\textbf{Inputs} & Plans (D3–D7); approved controls; channels for data subjects.\\[3pt]
+\textbf{Actions} & \textit{Manage Project Execution} and \textit{Manage Quality Assurance} (reconcile weighing, validate discrepancies per person); \textit{Manage Stakeholder Engagement} and \textit{Manage Communications} (record data subject requests); P5 manage communication and rights; P6 implement controls and handle incidents (distinguish a privacy event from a security incident) [P3A]; record every agent recommendation and the associated human decision; \textit{Lead the Team} (training at the workstation).\\[3pt]
+\textbf{Outputs / evidence} & Quality report; audit trail; records of data subject requests; evidence of controls; training record.\\[3pt]
+\textbf{Decision criterion} & A weighing discrepancy without human validation is not consolidated; a recommendation without approval does not become an order.\\[3pt]
+\textbf{Reason for tailoring} & The agents recommend and the cooperative decides [R3]; quality depends on mass traceability. \textbf{Operation:} Add a human decision rule (row 8) and quality (row 9).\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\subsection*{D9 — Monitor, change, and decide whether to advance from DSQ (G3)}
+\addcontentsline{toc}{subsection}{D9 — Monitor, change, and decide whether to advance from DSQ (G3)}
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*875/1000\relax}@{}}
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Objective} & Verify whether the increment met its criteria and decide whether to advance, repeat, or stop.\\[3pt]
+\textbf{When} & At each milestone and at the end of each DSQ.\\[3pt]
+\textbf{Owner} & Coordination or general assembly (decides); project manager; data protection officer (encarregado).\\[3pt]
+\textbf{Inputs} & Performance reports; twin indicators; requested changes; privacy records.\\[3pt]
+\textbf{Actions} & \textit{Monitor and Control Project Performance}; \textit{Validate Scope} with the acceptance criteria; \textit{Monitor Risks} with privacy triggers; \textit{Assess and Implement Changes} (new purpose, new data item, new supplier return to D4); P7 review the effectiveness of controls, including the effect on people; effectiveness indicators of the data subject channel.\\[3pt]
+\textbf{Outputs / evidence} & Record of gate G3; change requests decided; plan updates; performance report.\\[3pt]
+\textbf{Decision criterion} & Advance if (i) the DSQ advance criteria are met, (ii) residual risk is accepted with an owner, (iii) no new purpose without assessment.\\[3pt]
+\textbf{Reason for tailoring} & The twin evolves in a chain; each step needs proof of readiness. \textbf{Operation:} Modify \textit{Validate Scope} and \textit{Assess and Implement Changes} (rows 1, 7, 8).\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\subsection*{D10 — Transition and close}
+\addcontentsline{toc}{subsection}{D10 — Transition and close}
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*875/1000\relax}@{}}
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Field} & \textbf{Content}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Objective} & Hand the increment over to the cooperative's operation, decide the fate of the data, and record the learning.\\[3pt]
+\textbf{When} & End of each DSQ and of the project.\\[3pt]
+\textbf{Owner} & Project manager; coordination; data protection officer (encarregado); team.\\[3pt]
+\textbf{Inputs} & Results and validations; updated inventory; retention requirements.\\[3pt]
+\textbf{Actions} & \textit{Close Project or Phase}; P8 decide on retention, transfer, or deletion of each data set and of the physical media (agreed with the landfill, D); transfer operation and maintenance to an owner in the cooperative; \textit{Manage Project Knowledge} (lessons, materials ontology); final report in the PMBOK 8 format (§2.1.6.9, see §11).\\[3pt]
+\textbf{Outputs / evidence} & Record of data fate and future responsibilities; transition statement; lessons learned; final report.\\[3pt]
+\textbf{Decision criterion} & Close only with a named operations owner and a decided data fate.\\[3pt]
+\textbf{Reason for tailoring} & Closing the project does not end data processing; the twin continues in operation. \textbf{Operation:} Add P8 (row 10) and Modify knowledge capture (row 12).\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\section{SIPA in the R3 context}
+Table 5 shows how each SIPA letter influences project decisions. Privacy has its own processes [P3A], supported by the NIST Privacy Framework [11]; the others enter as \textbf{lenses} [LENS] until confirmed in P3C. Examples refer to the shed and the twin, \textbf{without claiming real implementation}.
+
+\begingroup\SingleSpacing\footnotesize
+\setcounter{table}{4}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*163/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*163/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*123/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*136/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*123/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*113/1000\relax}@{}}
+\caption[{Contribution of S, I, P, and A to the guide's decisions}]{Contribution of S, I, P, and A to the guide's decisions}\\
+\toprule
+\textbf{SIPA domain} & \textbf{Concentration (discipline)} & \textbf{Decisions influenced} & \textbf{Example in the shed/cooperative} & \textbf{Example in the digital twin} & \textbf{Evidence} & \textbf{Condition}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{SIPA domain} & \textbf{Concentration (discipline)} & \textbf{Decisions influenced} & \textbf{Example in the shed/cooperative} & \textbf{Example in the digital twin} & \textbf{Evidence} & \textbf{Condition}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{S} Sustainability & Birth (scope, schedule) & D3, D5, D9 & Landfill diversion and income-per-member indicator enters the acceptance criterion & Panel with mass diverted per material, reconciled with weighing & Indicator with baseline or plan to obtain one & [LENS] + 5SPA [PMI]\\[3pt]
+\textbf{I} Innovation & Means (finance, resources) & D1, D5 & Decide whether the step is R\&D, prototype, or deployment; do not budget a pilot as production & Readiness card per DSQ; DSQ2 (camera) with lower readiness than DSQ1 (records) & Readiness card; type of activity & [LENS]\\[3pt]
+\textbf{P} Privacy & Who (stakeholders, risks) & D2, D4, D6, D7, D8, D10 & Panel that the cooperative member sees; no individual ranking & DPIA before the camera; images processed locally & Inventory; DPIA; record of fate & [P3A]\\[3pt]
+\textbf{A} Business analysis with risk-adjusted decisions & Consolidation (governance) & D1, D6, D9 & General assembly decides with an explicit risk and benefit criterion & Gates G1–G3 with record of criterion and decision & Gate register & [LENS]\\[3pt]
+\end{longtable}
+\endgroup
+\textbf{How they influence each other.} Sustainability and privacy may compete: monitoring more increases traceability (credit certificates) but also identification. The guide resolves this through the criterion of \textbf{necessity} (D3, D4): collect the minimum needed to prove the mass and protect the waste picker. Innovation and business analysis compete for resources: gate G1 prevents starting a pilot without an owner to sustain it.
+
+\section{Privacy applied to R3: P1–P8, gates, and inclusions}
+\subsection{The eight processes applied}
+\noindent The input and output columns are examples.
+\begingroup\SingleSpacing\small
+\setcounter{table}{5}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*206/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*233/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*487/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*74/1000\relax}@{}}
+\caption[{Processes P1–P8 [P3A] applied to R3}]{Processes P1–P8 [P3A] applied to R3}\\
+\toprule
+\textbf{Process} & \textbf{Decision} & \textbf{In R3} & \textbf{Card}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Process} & \textbf{Decision} & \textbf{In R3} & \textbf{Card}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+P1 Identify data subjects and data & Which data and from whom & Cooperative member register; production per workstation; images; DM addresses; direction of flow (route feedback is a twin flow) & D2\\[3pt]
+P2 Plan privacy management & Purpose, legal basis to be verified, roles, retention & Roles among cooperative, SLU, university, and other twins; data belong to the cooperative & D4\\[3pt]
+P3 Assess impacts & Is a DPIA warranted? What risks to people? & DPIA before DSQ2; risk of inferring behavior and of ranking people & D4\\[3pt]
+P4 Plan responses and controls & Which proportional controls & Aggregation by workstation; local processing; disposal after metrics; restricted access & D4\\[3pt]
+P5 Manage communication and rights & How to inform and serve data subjects & Panel for cooperative members; channel for requests; referral to the controller & D7, D8\\[3pt]
+P6 Implement controls and handle incidents & Active controls and response & Evidence of local processing; incident register & D8\\[3pt]
+P7 Monitor risks and practices & Effectiveness and new purposes & Trigger: agent that starts to cross-reference previously separate data & D9\\[3pt]
+P8 Close or transfer processing & Fate of data and media & Decision on retention or disposal; agreement with the landfill & D10\\[3pt]
+\end{longtable}
+\endgroup
+\subsection{R3 data inventory and gates}
+\noindent Legal bases are \textbf{hypotheses to be validated with the data protection officer (encarregado)} [3]. The LGPD is the Brazilian law on personal data protection [7].
+\begingroup\SingleSpacing\footnotesize
+\setcounter{table}{6}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*153/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*150/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*285/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*287/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*125/1000\relax}@{}}
+\caption[{R3 data, legal basis hypotheses, and gate}]{R3 data, legal basis hypotheses, and gate}\\
+\toprule
+\textbf{Data} & \textbf{Purpose} & \textbf{Possible legal basis (LGPD)} & \textbf{Minimum control} & \textbf{Gate}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Data} & \textbf{Purpose} & \textbf{Possible legal basis (LGPD)} & \textbf{Minimum control} & \textbf{Gate}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+Cooperative member register & Management, revenue sharing, contracts & Contract performance (art. 7, V); legal obligation (art. 7, II) & Restricted access; minimization & G2\\[3pt]
+Production per workstation and shift & Planning and revenue sharing & Contract performance; legitimate interest (art. 7, IX), with a balancing test & Aggregation; prohibition of punitive use; transparency to the cooperative member & G2\\[3pt]
+Conveyor belt images & Flow composition & Legitimate interest, if there is no identification & Frame only the conveyor belt; process locally; discard after extracting metrics & \textbf{DPIA before DSQ2}\\[3pt]
+Movement, posture, or biometrics & Ergonomics studies & Specific and prominent consent (art. 11, I) & Voluntary studies only; anonymization; DPIA & DPIA + general assembly decision\\[3pt]
+Residents' addresses & Collection scheduling & Processed by the DM twin & Minimum sharing between twins & DM–R3 data agreement\\[3pt]
+\end{longtable}
+\endgroup
+\subsection{Inclusions and changes to the Stakeholder and Risk processes, in R3}
+\noindent The “Use in R3” column shows this guide's decision; the original inclusions are in [4, §7.1].
+\begingroup\SingleSpacing\small
+\setcounter{table}{7}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*250/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*143/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*607/1000\relax}@{}}
+\caption[{P3A inclusions applied to R3}]{P3A inclusions applied to R3}\\
+\toprule
+\textbf{Existing process [PMI]} & \textbf{Type} & \textbf{Use in R3}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Existing process [PMI]} & \textbf{Type} & \textbf{Use in R3}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textit{Identify Stakeholders} & Change and input & Record residents and cooperative members as data subjects; use the P1 inventory\\[3pt]
+\textit{Plan Stakeholder Engagement} & Inclusion & Strategy for passive data subjects (residents): information through the DM\\[3pt]
+\textit{Plan Communications Management} & Inclusion & Requirement to inform the purpose; restriction on sharing with SLU and buyers\\[3pt]
+\textit{Manage Stakeholder Engagement} & Inclusion & Statements from cooperative members and residents handled as issues (P5)\\[3pt]
+\textit{Manage Communications} & Change & Access and retention rules for the panel and the reports\\[3pt]
+\textit{Monitor Stakeholder Engagement} & Inclusion & Indicator of the data subject channel\\[3pt]
+\textit{Monitor Communications} & Inclusion & Verify whether the cooperative member understands the panel\\[3pt]
+\textit{Plan Risk Management} & Inclusion & Impact includes harm to the data subject and to the waste picker's income\\[3pt]
+\textit{Identify Risks} & Inclusion and input & Privacy risk categories (inferring behavior, ranking people, re-identifying by route and time)\\[3pt]
+\textit{Perform Risk Analysis} & Inclusion & Impact scale on data subjects\\[3pt]
+\textit{Plan Risk Responses} & Inclusion & Aggregation, restriction, retention; acceptance by a named owner\\[3pt]
+\textit{Implement Risk Responses} & Inclusion & Evidence of local processing linked to the risk\\[3pt]
+\textit{Monitor Risks} & Inclusion & Triggers for new purpose, technology, or supplier\\[3pt]
+\end{longtable}
+\endgroup
+\section{Demonstration: from the real system to practices, artifacts and verifications}
+\textbf{Hypothetical scenario.} The cooperative \textbf{CH-1} (fictitious, in the Federal District) has a scale and records only the total weight received per day; sorting productivity appears only after several days of bale weighing. This is the problem described for R3: knowing the aggregate prevents reacting to the variability of the flow [3, 8]. The coordination of CH-1 considers moving from DSQ1 (recording and visibility) to \textbf{DSQ2 (instrumented shadow)}, with a camera over the conveyor belt to estimate the composition of the flow. \textbf{There is no real sponsor, budget, measurement or authorization}; the scenario serves to walk through the guide, not to claim implementation.
+
+\begingroup\SingleSpacing\footnotesize
+\setcounter{table}{8}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*165/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*90/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*222/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*168/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*175/1000\relax}@{}}
+\caption[{Walkthrough of the scenario through the guide}]{Walkthrough of the scenario through the guide}\\
+\toprule
+\textbf{Step} & \textbf{Need of the real system} & \textbf{Matrix rows (Table 4)} & \textbf{Practice and sheet} & \textbf{Artifact produced} & \textbf{Verification}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Step} & \textbf{Need of the real system} & \textbf{Matrix rows (Table 4)} & \textbf{Practice and sheet} & \textbf{Artifact produced} & \textbf{Verification}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+1. Delimit & Know the composition of the flow on the conveyor belt in order to react within the day & 1, 15 & D1: decide whether it is worth starting DSQ2; alternative: manual sampling per shift & G1 record with alternatives, risk and hypotheses & Does the gate record criteria and decision-makers? Was a simpler alternative compared?\\[3pt]
+2. Identify & The camera may capture the faces and movements of cooperative members & 3 & D2: P1 inventories images and production data; classifies the flow as shadow (no automatic return to the physical) & Inventory with data subjects, purpose, direction and frequency & Does every flow have a purpose and a data subject? Is nothing collected outside the inventory?\\[3pt]
+3. Scope & Waste pickers must not become targets of surveillance & 2, 9 & D3: exclusions (no ranking, no individual monitoring); reconcile composition with bale weighing & Scope with exclusions; acceptance criterion: estimated composition checked against weighing & Does any function require identifying a person? If so, review\\[3pt]
+4. Privacy (G2) & Images are risk data & 3, 10 & D4: P2–P4; decide on a DPIA; controls: frame only the conveyor belt, process locally, discard after metrics & Privacy plan; DPIA; controls plan & Does a DPIA exist before the camera is installed? Do the controls have an owner?\\[3pt]
+5. Plan & Limited resources; weak power and connectivity & 4, 5, 7, 14 & D5: milestones by advancement criteria (complete records; accepted calibration); budget per DSQ2 with reserve; camera readiness lower than that of recording & Milestone schedule; budget; readiness sheet & Does the budget include the DPIA, training and disposal?\\[3pt]
+6. Risks & Re-identification by workstation and time; pressure for productivity & 11 & D6: privacy risks in the register, with measured triggers & Risk register; scale with harm to the data subject & Does a high residual risk have a decision by the assembly?\\[3pt]
+7. Communication & Cooperative members distrust what the camera does & 4, 6 & D7: visible panel, explanation in assembly, channel for questions & Lean plan; transparency panel & Can a cooperative member explain what the camera records?\\[3pt]
+8. Execute & Agent A3 recommends allocation per workstation & 8, 9 & D8: a recommendation becomes an order only with approval; weighing divergence validated by a person & Audit trail; quality report & Does every recommendation have a recorded human decision?\\[3pt]
+9. Advance (G3) & Decide whether DSQ2 is useful & 1, 7, 15 & D9: validate against criteria; monitor triggers; assess changes & G3 record; performance report & Were criteria met? Was there a new purpose without assessment?\\[3pt]
+10. Close & Data and images cannot be left without an owner & 10, 12 & D10: P8 decides the fate of data and media; lessons; transition & Disposition record; DSQ2 lessons & Is there someone responsible for operation? Was the fate of each dataset decided?\\[3pt]
+\end{longtable}
+\endgroup
+\textbf{What the scenario shows.} (i) The need of the real system (knowing the flow) is not abandoned by the privacy filter; it is met in a proportional way (aggregate metrics). (ii) The gates make management decide \textit{before} collecting. (iii) Each artifact points to a row of Table 4, which makes the choices traceable.
+
+\textbf{What will feed the next deliverable (initial project milestones).} The scenario suggests, as a \textbf{candidate} delimited project, the implementation of a DSQ in a pilot cooperative, with: need and gap (§8, step 1); alternatives for the \textit{business case} (manual sampling, recording by weighing only, local camera); candidate benefits (same-day reaction; income; landfill diversion), all to be measured; initial risks (Table 9, steps 2, 4 and 6); stakeholders (Table in §2.3); and the rules of the guide that will support the plan (sheets D1–D10). The final choice of project, sponsor and numbers is up to the next deliverable.
+
+\section{Verification, traceability and use of the guide}
+\subsection{Usage checklist}
+Before applying the guide to an R3 project, check:
+
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\item Are the DSQ and the cooperative delimited (D1)? Is there a record of gate G1?
+\item Does the data inventory exist, even if it concludes that there is no personal data (D2)?
+\item Does the scope declare exclusions and protect the waste picker as a decision-maker (D3)?
+\item Is there a decision on a DPIA and on controls before collecting or instrumenting (D4, G2)?
+\item Does each milestone have an advancement criterion and a forecast cost (D5)?
+\item Does the risk register include harm to people and triggers of the twin (D6)?
+\item Can cooperative members and data subjects find out what is recorded (D7)?
+\item Does every agent recommendation have a recorded human decision (D8)?
+\item Does a change of purpose, data or supplier return to planning (D9)?
+\item Do data and media have a fate and an owner after closure (D10)?
+\end{enumerate}
+\subsection{Traceability of the choices}
+Each sheet cites rows of Table 4; each row of Table 4 cites the PMBOK 8 practice or the proposed domain and the condition label. The table below closes the inverse circuit: from each source to the decision.
+
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*173/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*562/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*265/1000\relax}@{}}
+\toprule
+\textbf{Source} & \textbf{Element} & \textbf{Where it appears in the guide}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Source} & \textbf{Element} & \textbf{Where it appears in the guide}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+PMBOK 8 [1] & Governance processes (initiate, integrate, execute, quality, changes, knowledge, close) & D1, D8, D9, D10\\[3pt]
+PMBOK 8 [1] & Scope (requirements, define, validate) & D3, D9\\[3pt]
+PMBOK 8 [1] & Schedule, Finance, Resources & D5\\[3pt]
+PMBOK 8 [1] & Stakeholders, Risks & D2, D6, D7, D9\\[3pt]
+PMBOK 8 [1] & Tailoring (Ch. 3 of the \textit{Guide}) & §4; Table 4\\[3pt]
+P3A [4] & P1–P8; inclusions in the 13 processes & D2, D4, D6–D10; Tables 6 and 8\\[3pt]
+P2A/P2B [2, 3] & FSPC; DSQ; agents; inventory; legal context & §2; Tables 2 and 7; rows 1–17\\[3pt]
+SIPA material [6] & S, I, A as lenses & Table 5; rows 13–15\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\subsection{How the guide should be revised}
+Revise (i) when the P3C is obtained (Table 3 and §3.3); (ii) after the first real use in an R3 project (retrospective and PMBOK 8 diagnostics [1, \textit{Guide} §3.6]); (iii) when there is a relevant regulatory change (LGPD, decrees). The PMBOK 8 diagnostics (low-quality deliverables, slow approvals, lack of transparency, poorly engaged stakeholders) serve as a trigger to reopen a row of Table 4.
+
+\section{Limits, validation and conclusion}
+\textbf{Limits.} (i) The P3C was not available: Sustainability, Innovation and Business Analysis enter as lenses, and Privacy as a proposal by the group. (ii) The guide is documentary: it was not applied in a cooperative, and the legal bases and the need for a DPIA depend on legal analysis in the concrete case. (iii) The characteristics of R3 come from P2A and P2B, which use literature and group protocols and preliminary inventories; they were not verified in the field. (iv) Responsibilities are assigned by role. (v) The Portuguese translation of PMBOK 8 process names is a working translation.
+
+\textbf{Recommended validation.} Review by three profiles — project management, data protection and cooperative operation — with the checklist of §9.1; test of the guide in two DSQ projects with different profiles (few personal data; image on the conveyor belt); comparison of Table 3 with the P3C.
+
+\textbf{Conclusion.} PMBOK 8 offers the management structure, but it does not say how to manage a digital twin of a waste pickers' cooperative. The contribution of this guide is to make the adaptation explicit: seventeen choices that link R3 characteristics to practices, owners and evidence; ten management decisions with three gates; and the application of the eight privacy processes with the lens of the other SIPA domains. The result is a structure of decisions to be tested, not a promise of compliance nor an official extension.
+
+% AVISO-IA:INICIO
+\subsection{Use of artificial intelligence}
+This work used generative AI (Claude Sonnet 5.5, through Claude Code) as support for reading the group's previous deliverables and PMBOK 8, for structuring, for drafting tables and for translation. We follow the COPE position on authorship and AI tools (COPE, 2023), which asks authors to declare the use and to retain responsibility.
+
+\textbf{AI is neither author nor source.} Statements about PMBOK 8, the LGPD or the R3 component indicate the source for checking. \textbf{Known risks:} invention of references, swapping of numbers, process names and translation between Portuguese and English; therefore, counts, process names and references must be checked against the sources. \textbf{Responsibility:} the group is responsible for the content. The declaration describes categories of use; it does not record each interaction. The scenario is hypothetical; no personal data of third parties was collected.
+
+COMMITTEE ON PUBLICATION ETHICS (COPE). \textit{Authorship and AI tools: COPE position statement}. 13 Feb. 2023. Available at: <\url{https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools>}.
+
+% AVISO-IA:FIM
+\section{Final report of the work}
+Following the format of the \textit{Final report}, an output of the \textit{Close Project or Phase} process [1, \textit{Guide} §2.1.6.9], this item summarizes the performance of the \textbf{academic work of preparing the guide}, taken as the reported project. It does not claim that a real digital twin project was executed or closed.
+
+\begingroup\SingleSpacing\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*158/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*842/1000\relax}@{}}
+\toprule
+\textbf{Final report item} & \textbf{Status of the work}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Final report item} & \textbf{Status of the work}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Summary description} & Preparation of a tailored project management guide for R3 digital twins: delimitation of the component, reading of the GPH.SIPA-P4A base, adaptation criteria, matrix of 17 choices, ten decision sheets with three gates, application of SIPA and demonstration scenario.\\[3pt]
+\textbf{Scope objectives and completion evidence} & Scope: reusable guide with practices adopted, adjusted, combined or added, and justified. Completion criterion: sections 2 to 9 produced. Evidence: Tables 2, 3, 4, 5, 6, 7, 8 and 9 and sheets D1–D10. Limit: no field validation and no P3C.\\[3pt]
+\textbf{Quality objectives and verification} & Traceability of each choice to the source (§9.2) and condition labels (Table 1). The final check of process names, counts, PT/EN equivalence and consistency among report, poster and lessons \textbf{must still be confirmed by the authors}. Page count of the final files to be checked after typesetting. No external review.\\[3pt]
+\textbf{Cost objectives and variances} & No financial budget. Team effort not measured in this report.\\[3pt]
+\textbf{Validation of the final result} & Documentary synthesis produced; cross-review among the four members and comparison with the P3C pending. Validation by specialists and testing in an R3 project not performed.\\[3pt]
+\textbf{Schedule and benefits realization} & Prepared in December 2026; delivery date to be confirmed in the course environment. Benefits of using the guide (faster and more traceable decisions) are \textbf{hypotheses to be tested}; no benefit was measured.\\[3pt]
+\textbf{Business needs met} & The need for a tailored guide to manage R3 digital twin projects received a structured proposal; its effectiveness depends on validation.\\[3pt]
+\textbf{Risks and issues encountered} & (i) P3C unavailable: handled with a working basis and condition labels (§1, §3.3). (ii) Ambiguity about how many SIPA domains belong to each group: one domain with processes and three as lenses. (iii) Risk of presenting a group proposal as official: labels [PMI]/[P3A]/[LENS]. (iv) R3 data come from documents and not from the field: assumptions declared (§2.5). (v) Translation of PMBOK 8 terms: official names preserved in English. (vi) Risk of reference or number errors: final check proposed.\\[3pt]
+\end{longtable}
+\endgroup
+\vspace{4pt}
+\clearpage
+\section*{References}
+\addcontentsline{toc}{section}{References}
+Numbered in order of first citation. In the text, the number appears in square brackets, with the section where pertinent.
+
+\refentry{1}{PMI — PROJECT MANAGEMENT INSTITUTE. \textit{The Standard for Project Management and A Guide to the Project Management Body of Knowledge (PMBOK Guide)}. 8th ed. Newtown Square: PMI, 2025. Restricted-access document, obtained by purchase or PMI membership.}
+
+\refentry{2}{GROUP RECYCLING 1 / PRIVACY 2. \textit{Management of the recycling digital twin in cooperatives from the privacy perspective (SIPA)} (\textit{Gestão do gêmeo digital de reciclagem em cooperativas sob a ótica da privacidade (SIPA)}) (P2A). Brasília: PPCA/UnB, 2026. Course deliverable, GPTI.}
+
+\refentry{3}{GROUP RECYCLING 1 / PRIVACY 2. \textit{Consolidation of the digital twins of the solid waste system: Digital Mobilizer, Recycling and Landfill} (\textit{Consolidação dos gêmeos digitais do sistema de resíduos sólidos: Mobilizador Digital, Reciclagem e Aterro}) (P2B). Brasília: PPCA/UnB, 2026. Course deliverable, GPTI.}
+
+\refentry{4}{GROUP PRIVACY 2. \textit{Privacy as a proposed performance domain for PMBOK 8} (\textit{Privacidade como domínio de desempenho proposto para o PMBOK 8}) (P3A). Brasília: PPCA/UnB, 2026. Course deliverable, GPTI.}
+
+\refentry{5}{GROUP PRIVACY 2. \textit{PMBOK 8: principles, focus areas, domains and tailoring} (\textit{PMBOK 8: princípios, áreas de foco, domínios e adaptação sob medida}) (P3D). Brasília: PPCA/UnB, 2026. Course deliverable, GPTI.}
+
+\refentry{6}{SILVA, J. M.; ISHIKAWA, E. \textit{Summary of the SIPA knowledge areas: sustainability, innovation and privacy} (\textit{Resumo das áreas de conhecimento SIPA: sustentabilidade, inovação e privacidade}). Brasília: PPCA/UnB, Oct. 2026. Course material.}
+
+\refentry{7}{BRASIL. \textit{Lei nº 13.709, de 14 de agosto de 2018} (Law No. 13,709 of 14 August 2018). Lei Geral de Proteção de Dados Pessoais (LGPD) (Brazilian General Personal Data Protection Law). Available at: \url{https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm}.}
+
+\refentry{8}{GIEL, R.; D\k{A}BROWSKA, A. Digital twin concept for manual waste sorting management. \textit{Environment Protection Engineering}, v. 51, n. 1, p. 65-74, 2025. DOI: 10.37190/epe250104.}
+
+\refentry{9}{BRASIL. \textit{Decreto nº 10.936, de 12 de janeiro de 2022} (Decree No. 10,936 of 12 January 2022), \textit{Decreto nº 11.413, de 13 de fevereiro de 2023} (Decree No. 11,413 of 13 February 2023) and \textit{Decreto nº 11.414, de 13 de fevereiro de 2023} (Decree No. 11,414 of 13 February 2023). Brasília, DF.}
+
+\refentry{10}{ANPD — AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS (Brazilian National Data Protection Authority). \textit{Relatório de Impacto à Proteção de Dados Pessoais (RIPD): perguntas e respostas} (Data Protection Impact Assessment (DPIA): questions and answers). Brasília: ANPD, [n.d.]. Available at: \url{https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/relatorio-de-impacto-a-protecao-de-dados-pessoais-ripd}.}
+
+\refentry{11}{NIST — NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY. \textit{NIST Privacy Framework: a tool for improving privacy through enterprise risk management}. Version 1.0. Gaithersburg: NIST, 2020. Available at: \url{https://www.nist.gov/privacy-framework}.}
+
+\refentry{12}{GHARAJEDAGHI, J. \textit{Systems thinking: managing chaos and complexity}. 3rd ed. Burlington: Morgan Kaufmann, 2011.}
+
+\refentry{13}{DIGITAL TWIN CONSORTIUM (DTC). \textit{Digital twins capabilities periodic table}. Version 1.2. [S.l.]: DTC, 2025.}
+
+
+\end{document}
