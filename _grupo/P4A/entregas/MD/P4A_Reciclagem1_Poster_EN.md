@@ -68,5 +68,5 @@ The example indicates the candidate project for the initial milestones of the ne
 **References:** [1] PMI. *PMBOK Guide*, 8th ed., 2025. [2] Reciclagem 1 / Privacy 2 Group. P2A, 2026. [3] Reciclagem 1 / Privacy 2 Group. P2B, 2026. [4] Privacy 2 Group. P3A, 2026.
 
 <!-- AVISO-IA:INICIO -->
-*AI use: Generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (CNPq, 2026).*
+*AI use: Generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (CNPq, 2026). Additionally, OpenAI Codex (GPT-6 model) supported visual review of the diagrams, LaTeX adjustments and verification of this deliverable's PDFs.*
 <!-- AVISO-IA:FIM -->

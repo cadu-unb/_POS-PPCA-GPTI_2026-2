@@ -459,14 +459,15 @@ def fig_tikz(code: str, fs: str, up: bool = False):
         return "\n".join(t)
     if "N" in nodes and "G" in nodes:  # cadeia dos cinco marcos
         t = [pre + styles]
-        order = ["N", "B", "P", "T", "G"]
-        prev = None
-        for k in order:
-            t.append(r"\node[box,text width=3.4cm%s](%s){%s};" % (
-                ",right=4mm of %s" % prev if prev else "", k, lab(nodes[k])))
-            prev = k
-        for a, b in zip(order, order[1:]):
+        # No pôster A1, cinco cartões em uma linha reduzem demais as letras.
+        # Duas linhas em serpente mantêm a ordem 1→5 e ocupam a largura disponível.
+        for k, pos in (("N", ""), ("B", ",right=8mm of N"),
+                       ("P", ",right=8mm of B"), ("T", ",below=12mm of P"),
+                       ("G", ",left=8mm of T")):
+            t.append(r"\node[box,text width=5.6cm%s](%s){%s};" % (pos, k, lab(nodes[k])))
+        for a, b in (("N", "B"), ("B", "P"), ("T", "G")):
             t.append(r"\draw[mat](%s) -- (%s);" % (a, b))
+        t.append(r"\draw[mat](P.south) -- (T.north);")
         t.append(r"\end{tikzpicture}\end{adjustbox}")
         return "\n".join(t)
     return r"\fbox{(figura)}"

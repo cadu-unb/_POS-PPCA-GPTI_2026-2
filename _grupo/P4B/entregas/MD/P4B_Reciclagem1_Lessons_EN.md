@@ -27,5 +27,5 @@ We would confirm a real cooperative and its sponsor, obtain quotations and a bas
 **Limitation of this work:** these are initiation and planning documents for a hypothetical project; they do not report execution, realized benefits or real authorization.
 
 <!-- AVISO-IA:INICIO -->
-*Use of AI: generative AI (Claude Sonnet 5.5) supported source reading, structuring, tables and translation; the group is responsible for the content (CNPq, 2026).*
+*Use of AI: generative AI (Claude Sonnet 5.5) supported source reading, structuring, tables and translation; the group is responsible for the content (CNPq, 2026). Additionally, OpenAI Codex (GPT-6 model) supported visual review of the diagrams, LaTeX adjustments and verification of this deliverable's PDFs.*
 <!-- AVISO-IA:FIM -->

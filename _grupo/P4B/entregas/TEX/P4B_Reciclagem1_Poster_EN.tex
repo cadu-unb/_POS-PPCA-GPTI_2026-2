@@ -68,15 +68,15 @@
 
 \begin{center}\begin{adjustbox}{width=\linewidth}
 \begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
-\node[box,text width=3.4cm](N){1 Needs\\ and gaps};
-\node[box,text width=3.4cm,right=4mm of N](B){2 Business case\\ G1: worth starting?};
-\node[box,text width=3.4cm,right=4mm of B](P){3 Benefits\\ plan};
-\node[box,text width=3.4cm,right=4mm of P](T){4 Project\\ charter};
-\node[box,text width=3.4cm,right=4mm of T](G){5 Management plan\\ G2 · G3};
+\node[box,text width=5.6cm](N){1 Needs\\ and gaps};
+\node[box,text width=5.6cm,right=8mm of N](B){2 Business case\\ G1: worth starting?};
+\node[box,text width=5.6cm,right=8mm of B](P){3 Benefits\\ plan};
+\node[box,text width=5.6cm,below=12mm of P](T){4 Project\\ charter};
+\node[box,text width=5.6cm,left=8mm of T](G){5 Management plan\\ G2 · G3};
 \draw[mat](N) -- (B);
 \draw[mat](B) -- (P);
-\draw[mat](P) -- (T);
 \draw[mat](T) -- (G);
+\draw[mat](P.south) -- (T.north);
 \end{tikzpicture}\end{adjustbox}\end{center}
 \vspace{0.3cm}
 \LHead{1. Need}
@@ -151,7 +151,7 @@ Hypothetical project (fictitious cooperative CH-1); deadlines, effort and target
 
 % AVISO-IA:INICIO
 \begin{textblock}{23}(0,11.85)
-{\small\noindent \textit{Use of AI: generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (CNPq, 2026).}\par}
+{\small\noindent \textit{Use of AI: generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (CNPq, 2026). Additionally, OpenAI Codex (GPT-6 model) supported visual review of the diagrams, LaTeX adjustments and verification of this deliverable's PDFs.}\par}
 \end{textblock}
 % AVISO-IA:FIM
 

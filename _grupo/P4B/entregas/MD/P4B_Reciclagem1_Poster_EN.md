@@ -7,7 +7,7 @@
 
 ## Figure P1 — The chain of the five milestones
 
-<!-- Future layout: five blocks in sequence with arrows: Needs and gaps → Business case → Benefits plan → Project charter → Management plan. Below the blocks, a band with gate G1 (worth starting) between the business case and the charter; G2 and G3 in the plan. Dark blue = documents; turquoise = gates. Alt text: chain of five documents with three gates. -->
+<!-- Two-line layout: documents 1–3 on the top row; 4 below 3; 5 to the left of 4. Arrows lead from 1 to 5. G1 appears in the business case; G2 and G3, in the plan. Blue = documents. Alt text: chain of five documents across two lines, with the three gates indicated in the cards. -->
 
 ```mermaid
 flowchart LR
@@ -71,5 +71,5 @@ Hypothetical project (fictitious cooperative CH-1); deadlines, effort and target
 **References:** [1] PMI. *PMBOK Guide*, 8th ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P4A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Brasil. Decretos 11.413 and 11.414, 2023.
 
 <!-- AVISO-IA:INICIO -->
-*Use of AI: generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (CNPq, 2026).*
+*Use of AI: generative AI (Claude Sonnet 5.5) supported structuring, tables and translation; the group is responsible for the content (CNPq, 2026). Additionally, OpenAI Codex (GPT-6 model) supported visual review of the diagrams, LaTeX adjustments and verification of this deliverable's PDFs.*
 <!-- AVISO-IA:FIM -->

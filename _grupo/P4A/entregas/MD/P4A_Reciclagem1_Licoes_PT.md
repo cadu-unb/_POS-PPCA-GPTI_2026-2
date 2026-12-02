@@ -27,5 +27,5 @@ Testaríamos o guia em dois projetos de perfis diferentes (pouco dado pessoal; i
 **Limite deste trabalho:** é proposta acadêmica documental, não extensão oficial do PMI, auditoria jurídica nem validação empírica.
 
 <!-- AVISO-IA:INICIO -->
-*Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou leitura de fontes, estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (CNPq, 2026).*
+*Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou leitura de fontes, estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (CNPq, 2026). Adicionalmente, OpenAI Codex (modelo GPT-6) apoiou a revisão visual dos diagramas, os ajustes de LaTeX e a conferência dos PDFs desta entrega.*
 <!-- AVISO-IA:FIM -->

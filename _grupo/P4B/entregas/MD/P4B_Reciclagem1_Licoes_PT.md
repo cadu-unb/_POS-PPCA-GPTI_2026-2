@@ -27,5 +27,5 @@ Confirmaríamos uma cooperativa real e seu patrocinador, obteríamos cotações 
 **Limite deste trabalho:** são documentos de início e planejamento de projeto hipotético; não relatam execução, benefícios realizados nem autorização real.
 
 <!-- AVISO-IA:INICIO -->
-*Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou leitura de fontes, estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (CNPq, 2026).*
+*Uso de IA: IA generativa (Claude Sonnet 5.5) apoiou leitura de fontes, estruturação, tabelas e tradução; o grupo é responsável pelo conteúdo (CNPq, 2026). Adicionalmente, OpenAI Codex (modelo GPT-6) apoiou a revisão visual dos diagramas, os ajustes de LaTeX e a conferência dos PDFs desta entrega.*
 <!-- AVISO-IA:FIM -->

@@ -27,5 +27,5 @@ We would test the guide on two projects with different profiles (little personal
 **Limit of this work:** it is a documentary academic proposal, not an official PMI extension, a legal audit or an empirical validation.
 
 <!-- AVISO-IA:INICIO -->
-*AI use: Generative AI (Claude Sonnet 5.5) supported source reading, structuring, tables and translation; the group is responsible for the content (CNPq, 2026).*
+*AI use: Generative AI (Claude Sonnet 5.5) supported source reading, structuring, tables and translation; the group is responsible for the content (CNPq, 2026). Additionally, OpenAI Codex (GPT-6 model) supported visual review of the diagrams, LaTeX adjustments and verification of this deliverable's PDFs.*
 <!-- AVISO-IA:FIM -->
