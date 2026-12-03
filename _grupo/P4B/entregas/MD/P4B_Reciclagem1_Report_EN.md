@@ -7,7 +7,7 @@
 
 ## Abstract
 
-This report sets out the initial milestones of a digital twin project for Recycling 1 (R3): **deploying the DSQ1 configuration — registration and visibility — in a pilot cooperative**. The five milestones form a coherent chain: *needs and gaps → business case → benefits management plan → project charter → project management plan*. The need stems from a shortcoming described for the component: in manual sorting, the cooperative generally knows only the total weight of the day, which prevents reacting to flow variability and makes it hard to substantiate masses. The *business case* compares five alternatives and recommends a simple registration tool, with disconnected operation and privacy by design; it also defines the conditions for deciding whether it is worth starting. The benefits management plan presents six benefits, with indicators, a baseline to be obtained, a responsible party, and a means of follow-up after delivery. The project charter and the management plan apply the rules of the P4A guide (ten decisions and three decision gates) and declare, at each point, what is fact from the course material, what is a hypothesis of the group, and what still needs to be obtained. There is no real sponsor, budget, measurement, or authorization: the charter is an **unsigned academic proposal**, and the estimates are working hypotheses. The format follows the PMBOK 8 Final report, applied to the academic work of preparing the milestones.
+This report sets out the initial milestones of a digital twin project for Recycling 1 (R3): **deploying the DSQ1 configuration — registration and visibility — in a pilot cooperative**. The five milestones form a coherent chain: *needs and gaps → business case → benefits management plan → project charter → project management plan*. The need stems from a shortcoming described for the component: in manual sorting, the cooperative generally knows only the total weight of the day, which prevents reacting to flow variability and makes it hard to substantiate masses. The *business case* compares five alternatives and recommends a simple registration tool, with disconnected operation and privacy by design; the comparison is qualitative and was subjected to a weight-sensitivity check; it also defines the conditions for deciding whether it is worth starting. The benefits management plan presents six benefits, with indicators, a baseline to be obtained, a responsible party, and a means of follow-up after delivery. The project charter and the management plan apply the rules of the P4A guide (ten decisions and three decision gates, with the PV01–PV08 Privacy processes of the P3C consolidation), in a 12-week sequence in which each gate has explicit prerequisites, and declare, at each point, what is fact from the course material, what is a hypothesis of the group, and what still needs to be obtained. There is no real sponsor, budget, measurement, or authorization: the charter is an **unsigned academic proposal**, and the estimates are working hypotheses. The final report (§10) follows the PMBOK 6 format, item 4.7.3.3, applied to the academic work of preparing the milestones.
 
 **Keywords:** digital twin; recycling via cooperatives; *business case*; benefits management; project charter; project management plan; PMBOK 8; privacy.
 
@@ -17,9 +17,9 @@ This report sets out the initial milestones of a digital twin project for Recycl
 
 **What this report is and is not.** It is a set of **initiation and planning documents** for a delimited project. It does not report execution. According to PMBOK 8, the *business case* and the benefits management plan are **business documents**, developed before the start of the project and consulted after its end; they can feed the development of the project charter [1]. The project charter formally authorizes the project and gives the manager the authority to apply resources [1]. The project management plan describes how the project will be executed, monitored, controlled, and closed, and can be tailored to contain only the most relevant components [1].
 
-**Sources.** (i) PMBOK 8 [1]. (ii) The P4A tailored guide for R3 digital twins [2], whose decision sheets D1–D10, gates G1–G3, and matrix of 17 tailoring choices this report applies. (iii) Component descriptions: P2A and P2B [3, 4]. (iv) The privacy proposal of P3A and the PMBOK 8 synthesis of P3D [5, 6]. (v) Standards and literature in the references.
+**Sources.** (i) PMBOK 8 [1]. (ii) The P4A tailored guide for R3 digital twins [2], whose decision sheets D1–D10, gates G1–G3, and matrix of 17 tailoring choices this report applies. (iii) Component descriptions: P2A and P2B [3, 4]. (iv) The GPH.SIPA consolidation (P3C) [10], which the guide applies, and, as the origin of the Privacy processes, the P3A proposal and the PMBOK 8 synthesis of P3D [5, 6]. (v) For the format of the final report (§10), PMBOK 6, item 4.7.3.3 [11], as instructed by the professor. (vi) Standards and literature in the references.
 
-**Dependence on P3C.** The P4A guide was built without access to the GPH.SIPA consolidation (P3C). The milestones below use the guide **as it stands**; when P3C is obtained and the guide revised, the cited rules must be rechecked. We do not anticipate as an approved decision what is a proposal.
+**Basis: the P4A guide with P3C.** The P4A guide applies the GPH.SIPA consolidation (P3C, 25/11/2026) [10] and uses the Privacy processes **PV01–PV08, in the consolidated order**: PV01 identify data subjects, personal data, and flows; PV02 plan privacy management; PV03 assess threats and impacts; PV04 plan privacy requirements and controls; PV05 implement controls and handle incidents; PV06 manage transparency and data subject rights; PV07 monitor risks, compliance, and practices; PV08 close or transfer the processing of personal data. P3C is an academic proposal: we do not anticipate as an approved decision what is a proposal, and the cited rules must be rechecked if P3C or the guide changes. In the four-step PMBOK 8 tailoring process (1 select the initial approach; 2 tailor for the organization; 3 tailor for the project; 4 implement continuous improvement), the guide covers steps 1 and 2 and this P4B carries out **step 3, tailor for the project** (Table 1a of P4A [2]); no continuous improvement has been implemented.
 
 **Table 1 — Condition labels used across the five milestones.**
 
@@ -58,8 +58,8 @@ This report sets out the initial milestones of a digital twin project for Recycl
 | H3 | The project team is from the university, part-time, with a focal point from the cooperative | [HYP] | Collaboration agreement |
 | H4 | There is a minimum resource (own, partner, or call for proposals) for equipment and connectivity | [TO OBTAIN] | Quotation and source of resources |
 | H5 | The cooperative already weighs incoming material and bales on a scale, with records on paper or in a spreadsheet | [HYP] based on the shortcoming described in [COURSE] | Observation in the shed |
-| H6 | DSQ1 will not process images, biometrics, or per-person data beyond the minimum on operators | [GUIDE] scope decision | P1 inventory and G2 |
-| H7 | The baseline period is four weeks and the parallel operation period is four weeks | [HYP] | Calibrate with the coordination |
+| H6 | DSQ1 will not process images, biometrics, or per-person data beyond the minimum on operators | [GUIDE] scope decision | Preliminary list at G1; complete inventory (PV01) and G2 |
+| H7 | The baseline period is four weeks and the parallel operation period is three weeks | [HYP] | Calibrate with the coordination |
 | H8 | If identifiable personal data of cooperative members or operators are processed, the LGPD [7] applies; flows and legal bases still need verification | [HYP] as to the flows; legal rule [7] | Inventory, legal analysis and data protection officer (encarregado) |
 
 ## 3. Milestone document 1 — Needs and gaps
@@ -144,9 +144,22 @@ The criteria follow from the needs (§3) and from the guide: adherence to N1–N
 
 *Reading:* A0 does not meet the needs; A1 is cheap and simple, but keeps scattered manual records and weekly updates, insufficient for the intended daily visibility; A3 meets more, but concentrates greater risk to people (images) and cost, and anticipates the configuration that the guide conditions on a DPIA (RIPD); A4 is unknown (cost, fit, data). A2 balances fit, risk, cost and readiness in the group's preliminary judgment.
 
+**Sum and sensitivity.** The simple sum of the six scores (equal weights) gives A0 = 12, A1 = 13, **A2 = 15**, A3 = 10 and A4 = 8. Since the weights were not calibrated with the cooperative, we repeated the sum with altered weights (Table 4a). A2 stays ahead when the weight of "low risk to the person", of "low cost and effort" or of "sustainability by the cooperative" is doubled. A1 overtakes A2 only when the weight of "low cost and effort" exceeds the weight of "adherence to needs" plus twice the weight of "readiness for DSQ2" (for example, cost with weight 4 and the others with weight 1, or adherence and readiness with weight zero), which amounts to abandoning the project's objective of meeting N1–N5 and preparing DSQ2. The justification is **qualitative**: ordinal scores from the group's judgment, with no financial value (§4.4).
+
+**Table 4a — Sum and sensitivity (judgment of the group).** *Sum of the scores in Table 4 multiplied by the weights; weight 1 unless indicated.*
+
+| Weight scenario | A0 | A1 | A2 | A3 | A4 | First |
+| --- | :-: | :-: | :-: | :-: | :-: | :-: |
+| Equal weights | 12 | 13 | **15** | 10 | 8 | A2 |
+| "Low risk to the person" ×2 | 15 | 16 | **18** | 11 | 10 | A2 |
+| "Low cost and effort" ×2 | 15 | 16 | **17** | 11 | 9 | A2 |
+| "Sustainability by the cooperative" ×2 | 15 | 15 | **17** | 11 | 9 | A2 |
+| "Low cost and effort" ×4 (tipping point) | 21 | **22** | 21 | 13 | 11 | A1 |
+| "Adherence" and "readiness" with weight 0 | 10 | 10 | 9 | 4 | 5 | A0 = A1 |
+
 ### 4.3 Recommended option and justification
 
-**Recommendation: A2, with A1 as a contingency alternative.** If gate G1 is not met (for example, no operation owner or no minimum resource), A1 may be proposed to the cooperative as a process improvement without a new tool; its implementation also requires the cooperative's authorization.
+**Recommendation: A2, with A1 as a contingency alternative.** A2 has the highest sum with equal weights and in the three doubled-weight scenarios (Table 4a); the order changes only in scenarios that disregard adherence to the needs and readiness for DSQ2. If gate G1 is not met (for example, C2, no operation owner, or C3, no minimum resource), the recommendation becomes A1, proposed to the cooperative as a process improvement without a new tool; its implementation also requires the cooperative's authorization.
 
 **Link to the need.** A2 meets N1 and N2 with registration by batch, material and shift and with reconciliation; N3 with the aggregated dashboard; N4 with the data basis and DSQ1 advancement criteria; N5 with inventory, impact assessment and controls before DSQ1 personal data processing begins [GUIDE, sheets D2 and D4].
 
@@ -186,10 +199,12 @@ The project is **worth starting** if all the conditions below are met; an answer
 | --- | --- | --- |
 | C1 | Did the coordination or the assembly approve starting? | Minutes |
 | C2 | Is there a person in the cooperative responsible for operating the registration after the project? | Name and acceptance |
-| C3 | Is there a minimum resource for equipment and connectivity? | Quotation and source |
+| C3 | Is there a minimum resource for equipment and connectivity? | Quotation for the critical items and source (obtained in weeks 1–2) |
 | C4 | Was need N1–N2 **verified** in CH-1? | Observation in the shed; baseline started |
-| C5 | Does the inventory foresee no images, biometrics, or individual data beyond the minimum? | P1 inventory |
-| C6 | Is the residual risk to the person and to income acceptable with the planned controls? | Record of risk accepted by the responsible party |
+| C5 | Do the planned data exclude images, biometrics, and individual data beyond the minimum? | Preliminary list of planned data (scope statement); the complete inventory (PV01) is a prerequisite of G2 |
+| C6 | Is the residual risk to the person and to income acceptable with the controls planned at a high level (detailed and tested by G2)? | Record of risk accepted by the responsible party |
+
+The full sequence of gates and their prerequisites is in Table 8b (§7.2).
 
 ### 4.8 How this milestone feeds the following ones
 
@@ -210,7 +225,7 @@ Baselines **do not exist**: the first activity of the plan is to obtain them (§
 
 | ID | Benefit | Indicator (how to measure) | Baseline | Illustrative target | Measurement deadline | Owner for measuring and sustaining |
 | --- | --- | --- | --- | --- | --- | --- |
-| B1 | Visibility of what comes in, is produced, and goes out | % of batches and bales recorded on the same day; average recording delay | [TO OBTAIN] 4 weeks of observation of the current process | ≥ 90% on the same day | End of the parallel operation (week 11) | Cooperative focal point (measures); coordination (sustains) |
+| B1 | Visibility of what comes in, is produced, and goes out | % of batches and bales recorded on the same day; average recording delay | [TO OBTAIN] 4 weeks of observation of the current process | ≥ 90% on the same day | Measurement in week 11, after the parallel operation (weeks 8–10) | Cooperative focal point (measures); coordination (sustains) |
 | B2 | Mass traceability | % of periods with documented reconciliation of incoming material, bales, rejects, inventory changes and sales | [TO OBTAIN] retroactive manual reconciliation of one period | Differences explained and recorded in ≥ 95% of periods | Week 11; monthly thereafter | Cooperative quality officer; project team at the start |
 | B3 | Transparency to cooperative members | % of cooperative members who can explain what is recorded; open versus resolved questions | [TO OBTAIN] short survey before the dashboard | ≥ 80% explain; questions resolved at the next assembly | Week 11 and every quarter | Coordination; data protection officer (encarregado) (support) |
 | B4 | Base ready for DSQ2 | DSQ1 advancement criteria met: complete records, checked over the defined period | Not applicable | All criteria met | Gate G3 (week 11) | Project manager; assembly (decides) |
@@ -260,14 +275,14 @@ The project charter is the document issued by the initiator or sponsor that **fo
 | --- | --- |
 | **Title** | Implementation of the DSQ1 configuration (recording and visibility) of the R3 digital twin in a pilot cooperative |
 | **Purpose** | To give the cooperative verifiable and visible recording of inbound, production, stock, and sales, with privacy by design, forming the data foundation of the digital twin [§3, §4] |
-| **Measurable objectives** | **O1** digital recording in use by the cooperative by week 10, with ≥ 90% of batches and bales recorded on the same day (B1); **O2** reconciliation report issued, with differences explained in ≥ 95% of periods, by week 11 (B2); **O3** aggregated dashboard understood by ≥ 80% of the surveyed cooperative members, by week 11 (B3); **O4** DSQ1 advancement criteria met and readiness for DSQ2 assessed at gate G3 (B4); **O5** no new DSQ1 personal data processing before gate G2 and 100% of flows with validated purpose and legal basis before operation (B5); **O6** operation transferred to a named responsible person by week 12. **Illustrative** targets, to be calibrated after the baseline |
+| **Measurable objectives** | **O1** digital recording in parallel operation at the cooperative in weeks 8–10, with ≥ 90% of batches and bales recorded on the same day, measured in week 11 (B1); **O2** reconciliation report issued, with differences explained in ≥ 95% of periods, by week 11 (B2); **O3** aggregated dashboard understood by ≥ 80% of the surveyed cooperative members, by week 11 (B3); **O4** DSQ1 advancement criteria met and readiness for DSQ2 assessed at gate G3 (B4); **O5** no new DSQ1 personal data processing before gate G2 and 100% of flows with validated purpose and legal basis before operation (B5); **O6** operation transferred to a named responsible person by week 12. **Illustrative** targets, to be calibrated after the baseline |
 | **High-level requirements** | Disconnected operation; simple use in the shed; recording by batch, material, and shift, **not by person**; aggregated dashboard; reconciliation; audit trail; channel for questions and rights; productive inclusion preserved |
 | **Description and boundaries** | Section 2.1: in scope, DSQ1; out of scope, DSQ2 and DSQ3, camera, biometrics, ranking, agents A3 and A4, integration with DM |
-| **Main deliverables** | **E1** data inventory and privacy decision (P1–P4); **E2** data model and recording rules; **E3** offline recording tool; **E4** aggregated transparency dashboard; **E5** reconciliation report for accountability; **E6** training, user guide, and channel for questions; **E7** transition package, lessons, and DSQ2 readiness assessment |
+| **Main deliverables** | **E1** data inventory and privacy decision (PV01–PV04); **E2** data model and recording rules; **E3** offline recording tool; **E4** aggregated transparency dashboard; **E5** reconciliation report for accountability; **E6** training, user guide, and channel for questions; **E7** transition package, lessons, and DSQ2 readiness assessment |
 | **Assumptions** | H1 to H8 (§2.2) |
 | **Constraints** | LGPD; assembly decision; limited resources, not yet identified; hypothetical 12-week timeframe; productive inclusion |
 | **Initial risks** | See Table 8 (RS1 to RS10). The five most relevant: unconfirmed cooperative (RS1), insufficient resources (RS2), perception of surveillance (RS3), punitive use of data (RS4), absence of a post-project owner (RS10) |
-| **Summary milestone schedule** | M1 G1 (week 2); M2 preliminary integrated plan (week 4); M3 G2 and privacy controls approved (week 5); M4 data model validated in assembly (week 6); M5 parallel operation started (week 7); M6 G3 (week 11); M7 transition and closure (week 12). Hypothesis |
+| **Summary milestone schedule** | M1 G1 (week 2); M2 preliminary integrated plan (week 4); M3 G2 and privacy controls approved (end of week 5); M4 data model validated in assembly (week 5); M5 tool accepted (end of week 7), followed by parallel operation in weeks 8–10; M6 G3 (week 11); M7 transition and closure (week 12). Hypothesis |
 | **Budget** | **No pre-approved resources.** Cost structure in Table 5; values to be quoted [TO OBTAIN] |
 | **Main stakeholders** | Cooperative members and waste pickers; coordination and assembly; focal point; SLU; buyers; data protection officer (encarregado); project team |
 | **Proposed sponsor** | Coordination of the pilot cooperative, with authorization from the assembly (H2) |
@@ -291,8 +306,8 @@ The plan describes how the project will be executed, monitored, controlled, and 
 | Component | Main decision | Guide rule | Acceptance criterion | Owner | Pending item |
 | --- | --- | --- | --- | --- | --- |
 | Scope and requirements | Scope from §2.1 with a list of **exclusions** (no ranking, no individual surveillance, no camera); traceability and simplicity requirements | Sheet D3; rows 2 and 9 | Requirements prioritized and approved by the coordination; exclusions recorded | Manager; waste pickers; coordination | Validate requirements in a workshop in the shed |
-| Schedule | Twelve weeks, milestones M1–M7, advancement criteria = gate conditions | Sheet D5; row 7 | Milestones with verifiable criterion | Manager | Calibrate weeks with the coordination |
-| Costs | Budget by item (Table 5), reserve, and explicit privacy cost | Sheet D5; row 5 | Budget approved before G1 | Manager; treasury | Quote and fix the funding source |
+| Schedule | Twelve weeks, milestones M1–M7, advancement criteria = gate conditions; prerequisites in Table 8b | Sheet D5; row 7 | Milestones with verifiable criterion | Manager | Calibrate weeks with the coordination |
+| Costs | Budget by item (Table 5), reserve, and explicit privacy cost | Sheet D5; row 5 | Quotation and funding source verified at G1 (C3); budget approved before the tool work starts (week 5) | Manager; treasury | Quote and fix the funding source |
 | Quality | Quality metrics and weighing reconciliation; discrepancy validated by a person | Sheet D8; row 9; principle 3QPD [PMI] | Completeness and discrepancy within target; quality report | Cooperative quality officer | Define targets after the baseline |
 | Resources | Part-time university team; focal point; on-the-job training at the workstation; no resource depends on a single person | Sheets D5 and D8; rows 4 and 12 | Roles named; substitution plan | Manager; coordination | Name the people |
 | Communications | Simple channels (assembly, dashboard in the shed, short message); transparency about what is recorded | Sheet D7; rows 4 and 6 | Cooperative members explain what is recorded | Manager; coordination | Define the assembly calendar |
@@ -301,7 +316,7 @@ The plan describes how the project will be executed, monitored, controlled, and 
 | Procurement | Equipment purchase with documented quotations and acceptance; formalization proportionate to applicable obligations; data clauses in any third-party service | Row 6; row 16 does not waive the process because a purchase is planned | Quotation, acceptance and any required instrument; data clause | Manager | Identify suppliers and applicable rules |
 | Changes | Rule in §7.4 | Sheet D9; rows 1 and 8 | Change decided and recorded | Coordination; manager | — |
 | Benefits | Milestone document 3 plan incorporated; indicators B1–B5 monitored | Sheets D9 and D10 | Measurement within deadlines | Focal point; data protection officer (encarregado) | Obtain baseline |
-| Privacy | P1–P8 applied; inventory and impact assessment before DSQ1 personal data processing starts at G2 | Sheets D2, D4, D8, and D10; Tables 6 to 8 of P4A | G2 recorded; controls with evidence | Data protection officer (encarregado); manager | Decide on DPIA (RIPD) (§7.3) |
+| Privacy | PV01–PV08 applied; complete inventory (PV01) and impact assessment (PV03) before DSQ1 personal data processing starts at G2 | Sheets D2, D4, D8, and D10; Tables 6 to 8 of P4A | G2 recorded; controls with evidence | Data protection officer (encarregado); manager | Decide on DPIA (RIPD) (§7.3) |
 
 ### 7.2 Milestone and gate schedule
 
@@ -309,18 +324,26 @@ The plan describes how the project will be executed, monitored, controlled, and 
 
 | Week | Main activities | Milestone or gate | Sheet |
 | --- | --- | --- | --- |
-| 1–2 | Pre-project due diligence authorized by the cooperative: verify H1–H5 and C1–C6; start aggregate observation without personal data for the four-week baseline | **M1 · G1 worth starting** (end of week 2); charter signed only after G1 | D1 |
-| 2–4 | Stakeholders and data subjects; inventory; scope and requirements; integrated plans | **M2** preliminary integrated plan (week 4), subject to G2 | D2, D3, D5–D7 |
-| 4–5 | Impact assessment; validation of legal bases; decision on DPIA (RIPD); controls | **M3 · G2 may process DSQ1 personal data** (week 5) | D4 |
-| 5–6 | Data model and recording rules validated in assembly | **M4** (week 6) | D3, D8 |
-| 6–8 | Recording tool, dashboard, reconciliation; on-the-job training at the workstation | — | D8 |
-| 7–10 | Operation in parallel with the current process for four weeks; checking of records | **M5** start (week 7) | D8, D9 |
+| 1–2 | Pre-project due diligence authorized by the cooperative: verify H1–H5 and C1–C6; **quotation for the critical items** and the funding source; preliminary list of planned data (no images, biometrics, or individual data); start aggregate observation without personal data for the four-week baseline | **M1 · G1 worth starting** (end of week 2); charter signed only after G1 | D1 |
+| 2–4 | Stakeholders and data subjects; **complete inventory (PV01)**; scope and requirements; integrated plans | **M2** preliminary integrated plan (week 4), subject to G2 | D2, D3, D5–D7 |
+| 4–5 | Privacy plan (PV02); impact assessment and decision on DPIA (RIPD) (PV03); requirements and controls (PV04); validation of legal bases | **M3 · G2 may process DSQ1 personal data** (end of week 5) | D4 |
+| 5 | Data model and recording rules validated in assembly | **M4** (week 5) | D3, D8 |
+| 5–7 | Recording tool, dashboard, reconciliation, with fictitious data until G2; on-the-job training at the workstation; B3 survey after G2 | **M5** tool accepted (end of week 7) | D8 |
+| 8–10 | Operation in parallel with the current process for three weeks, only with the accepted tool (M5) and G2 met; checking of records | — | D8, D9 |
 | 11 | Measurement of B1–B5; DSQ2 readiness assessment | **M6 · G3 advance or repeat** | D9 |
 | 12 | Transition to the cooperative; data destination; lessons; final report | **M7** closure | D10 |
 
+**Table 8b — Sequence and prerequisites of the gates.**
+
+| Gate | Week | Decides | Prerequisites | Evidence | If not met |
+| --- | --- | --- | --- | --- | --- |
+| G1 | End of 2 | Whether it is worth starting and whether the charter may be signed | Needs verified in CH-1 (milestone 1); *business case* with A2 recommended (milestone 2); quotation for the critical items and source; preliminary list of planned data; operation owner; minutes | Conditions C1–C6 with the evidence of §4.7 | Charter not signed; repeat the due diligence or propose A1 (§4.3); no personal data processed |
+| G2 | End of 5 | Whether the project may process DSQ1 personal data | G1 met; complete inventory (PV01, by week 4); privacy plan (PV02); impact assessment and decision on DPIA (RIPD) (PV03); requirements and controls (PV04); legal bases to be validated with the data protection officer (encarregado) | Record of the decision, inventory, plan, and controls with an owner | Tool only with fictitious data; revise scope or controls; parallel operation does not start |
+| G3 | Week 11 | Advance to a new DSQ or repeat | M5 (tool accepted) and parallel operation (weeks 8–10) completed; baseline obtained | Measurement of B1–B5 against the baseline; residual risk accepted; no new purpose without assessment (§7.4) | Repeat the operation or adjust; close without advancing; a new purpose returns to sheet D4 and to a new G1 |
+
 ### 7.3 Privacy in the plan
 
-The project's data inventory, as a hypothesis, includes: minimal identification data of the recording operators and the **audit trail** (which is, in itself, personal data of the operators); weighing and production records **by shift and material**, without identifying any person; sales to buyers; and contact data of the focal point. **There is no image, biometrics, or per-workstation data in DSQ1** (H6). The impact assessment (P3) will decide whether a DPIA (RIPD) is warranted; the guide requires a DPIA (RIPD) before DSQ2 [GUIDE, sheet D4], and the project recommends, **as a precaution, recording the assessment and the decision even without a formal DPIA (RIPD)**. The dashboard shows **aggregates**; there is no ranking or punitive use; data subject requests are forwarded to the controller (the cooperative) through a defined channel. The destination of the data at closure is decided in D10 (P8). The legal bases are **hypotheses to be validated with the data protection officer (encarregado)** [COURSE, P2B].
+The project's data inventory, as a hypothesis, includes: minimal identification data of the recording operators and the **audit trail** (which is, in itself, personal data of the operators); weighing and production records **by shift and material**, without identifying any person; sales to buyers; and contact data of the focal point. **There is no image, biometrics, or per-workstation data in DSQ1** (H6). The impact assessment (PV03) will decide whether a DPIA (RIPD) is warranted; the guide requires a DPIA (RIPD) before DSQ2 [GUIDE, sheet D4], and the project recommends, **as a precaution, recording the assessment and the decision even without a formal DPIA (RIPD)**. The dashboard shows **aggregates**; there is no ranking or punitive use; data subject requests are forwarded to the controller (the cooperative) through a defined channel. The destination of the data at closure is decided in D10 (PV08). The legal bases are **hypotheses to be validated with the data protection officer (encarregado)** [COURSE, P2B].
 
 ### 7.4 Change management
 
@@ -344,7 +367,7 @@ The project's data inventory, as a hypothesis, includes: minimal identification 
 | RS7 | Dependence on a few people; turnover | M | M | Training of more than one person; user guide | Absence of the focal point | Coordination |
 | RS8 | Unexplained weighing discrepancy | M | M | Human checking; reconciliation; calibrate the scale | Discrepancy above target | Quality officer |
 | RS9 | Scope growth (camera, ranking) | M | A | Change rule (§7.4); new G1 | Request for a new function | Manager |
-| RS10 | No operation owner after the project | M | A | Condition C2 of G1; transition only with a name | No name in week 10 | Coordination |
+| RS10 | No operation owner after the project | M | A | Condition C2 of G1; transition only with a name | No name at G1 (week 2) or name lost by week 10 | Coordination |
 ## 8. Consistency across the five milestones and traceability to the guide
 
 ### 8.1 Consistency table
@@ -353,7 +376,7 @@ The project's data inventory, as a hypothesis, includes: minimal identification 
 
 | Objective (term) | Need (milestone 1) | Alternative and deliverable (milestone 2) | Benefit and indicator (milestone 3) | Deadline | Cost (Table 5) | Owner | Risk |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| O1 registration in use | N1, N4 | A2; E2, E3, E6 | B1: % registered on the same day | Week 10 | Development; equipment; training | Focal point | RS6, RS7 |
+| O1 registration in use | N1, N4 | A2; E2, E3, E6 | B1: % registered on the same day | Operation in weeks 8–10; measurement in week 11 | Development; equipment; training | Focal point | RS6, RS7 |
 | O2 reconciliation | N2 | A2; E5 | B2: divergence explained | Week 11 | Development | Quality lead | RS8 |
 | O3 dashboard understood | N3 | A2; E4, E6 | B3: % who can explain it | Week 11 | Development; training | Coordination | RS3 |
 | O4 progression criteria and DSQ2 readiness | N4 | A2; E7 | B4: criteria met | G3, week 11 | Management | Manager; assembly | RS9 |
@@ -366,14 +389,14 @@ The project's data inventory, as a hypothesis, includes: minimal identification 
 | --- | --- |
 | Delimit one DSQ and use a gate to start | Sheet D1; rows 1 and 15 of the matrix |
 | Record by shift and material, not by person; exclusions in the scope | Sheet D3; row 2 |
-| Inventory and impact assessment before DSQ1 personal data processing | Sheets D2 and D4; row 3; P1–P4 |
+| Inventory and impact assessment before DSQ1 personal data processing | Sheets D2 and D4; row 3; PV01–PV04 |
 | Budget by configuration, with privacy cost and reserve | Sheet D5; row 5 |
 | Milestones = progression criteria | Sheet D5; row 7 |
 | Single risk register, including harm to persons | Sheet D6; row 11 |
 | Simple communication and transparency | Sheet D7; row 4 |
 | Human decision on changes and recommendations | Sheets D8 and D9; row 8 |
 | Equipment acquisition formalized; no waiver of supplier selection | Rows 6 and 16 (waiver condition not met) |
-| Data destination at transition | Sheet D10; row 10; P8 |
+| Data destination at transition | Sheet D10; row 10; PV08 |
 | Single, lean plan | Row 17 |
 
 ### 8.3 Open items and uncertainties
@@ -384,12 +407,13 @@ The project's data inventory, as a hypothesis, includes: minimal identification 
 | Obtain baseline (B1 to B3) | Illustrative targets cannot be fixed | Four weeks of observation |
 | Obtain quotes for costs and funding source (H4) | Budget and G1 depend on it | Quotation |
 | Validate legal bases and DPIA with the data protection officer (encarregado) | Controls and G2 | Legal analysis |
-| Compare the guide with P3C | Cited rules may change | Review when available |
+| Recheck the cited rules if P3C or the P4A guide changes (PV codes, process order) | Cited rules may change | Review when a new version exists |
+| Calibrate the 12-week sequence and the scores and weights of the *business case* with the coordination | Deadlines, gates, and the order of the alternatives are hypotheses | Assembly and baseline |
 | Cross-review by the four members | Coherence and authorship | Before submission |
 
 ## 9. Limits and conclusion
 
-**Limits.** (i) Hypothetical project; CH-1 is fictitious. (ii) Estimates of schedule, effort, and targets are hypotheses without an empirical basis. (iii) No costs, no sponsor, no authorization, and no baseline. (iv) Facts about R3 come from group documents, not from fieldwork. (v) Legal bases and the need for a DPIA require legal analysis. (vi) The P4A guide was not compared with P3C.
+**Limits.** (i) Hypothetical project; CH-1 is fictitious. (ii) Estimates of schedule, effort, and targets are hypotheses without an empirical basis. (iii) No costs, no sponsor, no authorization, and no baseline. (iv) Facts about R3 come from group documents, not from fieldwork. (v) Legal bases and the need for a DPIA require legal analysis. (vi) P3C is an academic proposal and the P4A guide applies it with declared gaps (§3.3 of P4A). (vii) The comparison of alternatives is qualitative; the sensitivity check (Table 4a) tests the weights, not the scores.
 
 **Conclusion.** The five milestones describe **the same project**: from the need for a verifiable record (N1–N5), through the choice of a minimal solution (A2), through measurable benefits with a plan to obtain the baseline (B1–B5), to the proposed project charter and the management plan that applies the guide. The project should begin only if gate G1 is met; nothing here asserts that this has happened.
 
@@ -401,24 +425,24 @@ This work used Claude Sonnet 5.5 (Claude Code) and OpenAI Codex (GPT-6) to suppo
 CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). *Portaria CNPq nº 3.004, of 16 Nov. 2026*: establishes guidelines for the use of Generative Artificial Intelligence (GAI) and Predictive Artificial Intelligence (PAI) models in CNPq-supported scientific research. Diário Oficial da União, Brasília, DF, section 1, extra A, ed. 217-A, p. 1, 18 Nov. 2026. Available at: <https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>.
 <!-- AVISO-IA:FIM -->
 
-## 10. Final report of the work
+## 10. Final report of the work (PMBOK 6 format, item 4.7.3.3)
 
-Following the format of the *Final report*, an output of the *Close Project or Phase* process [1, *Guide* §2.1.6.9], this item summarizes the performance of the **academic work of preparing the milestones**. It does not claim that benefits were realized or that the real project was closed.
+This item follows the adapted format of the PMBOK 6 Final report, item 4.7.3.3 [11], the same used in P4A [2] and in P3C [10], with the eight categories in the order of the format. It summarizes the performance of the **academic work of preparing the five milestones**, taken as the project reported, and does **not** claim that the DSQ1-Pilot project was executed, that benefits were realized, or that the real project was closed. In each category, **fact** is what appears in the documents, **estimate** is the group's judgment, and **future benefit** is a hypothesis to be tested.
 
-| Final report item | Status of the work |
-| --- | --- |
-| **Summary description** | Preparation of five initiation and planning milestones for the R3 DSQ1-Pilot project: needs and gaps, *business case* (five alternatives, recommendation, and gate G1), benefits management plan (six benefits), project charter (unsigned proposal), and management plan (twelve components, schedule, risks, and changes). |
-| **Scope objectives and completion evidence** | Scope: a coherent chain of five milestones on a delimited project. Completion criterion: sections 3 to 8 produced and Table 9 consistent. Evidence: Tables 2 to 9. Limit: no execution, no authorization, and no field data. |
-| **Quality objectives and verification** | Consistency among objectives, indicators, deadlines, costs, owners, and risks (Table 9); traceability to the guide (§8.2); condition labels (Table 1). The final check of numbers, references, PT/EN equivalence, and coherence among the report, poster, and lessons **still has to be confirmed by the authors**. Page count to be checked after typesetting. No external review. |
-| **Cost objectives and variances** | No financial budget for this work. Costs of the hypothetical project are **not estimated in monetary terms**; project effort is given as an order of magnitude, as a hypothesis. The effort of the preparation team was not measured. |
-| **Validation of the final result** | Documents produced; cross-review among the four members and validation with the cooperative, the data protection officer (encarregado), and a project manager are **pending**. |
-| **Schedule and benefits realization** | Prepared in December 2026; submission date to be confirmed in the course environment. Benefits B1 to B6 of the project are **hypotheses**; none was realized or measured. |
-| **Business needs met** | The need to make the initial milestones of an R3 project explicit received a structured response; R3's own need (N1 to N5) remains unmet in practice. |
-| **Risks and issues encountered** | (i) P4A guide not compared with P3C. (ii) Absence of sponsor, budget, measurement, and authorization: handled with labeled hypotheses and an unsigned charter. (iii) Risk of treating a hypothesis as fact: handled by the labels and by gate G1. (iv) Targets without a baseline: treated as illustrative, with a plan to obtain it. (v) Possible errors in numbers or references: final check proposed. |
+| Category of the format | Treatment in this report | Where |
+| --- | --- | --- |
+| **1. Summary description of the project or phase** | *Fact:* preparation of five initiation and planning milestones for the R3 DSQ1-Pilot project: needs and gaps, *business case* (five alternatives, recommendation, sensitivity, and gate G1), benefits management plan (six benefits), project charter (unsigned proposal), and management plan (twelve components, 12-week schedule with gate prerequisites, risks, and changes). | §3 to §7 |
+| **2. Scope objectives, criteria, and completion evidence** | *Scope:* a coherent chain of five milestones on a delimited project. *Completion criterion:* sections 3 to 8 produced and Table 9 consistent with the schedule. *Evidence (fact):* Tables 2 to 9, including Tables 4a, 8a, and 8b. *Limit:* no execution, no authorization, and no field data. | §2 to §8 |
+| **3. Quality objectives, verification, and variances** | *Objectives:* consistency among objectives, indicators, deadlines, costs, owners, and risks; traceability to the guide; condition labels. *Fact:* Table 9, §8.2, and Table 1. *Variances:* the first version used the P1–P8 processes of P3A, a schedule in which the gates required evidence not yet produced, and the PMBOK 8 format; this version adopts PV01–PV08, the revised gate sequence (Table 8b), the sensitivity check (Table 4a), and the PMBOK 6 format. *Pending:* the final check by the authors of numbers, references, PT/EN equivalence, and coherence among report, poster, and lessons; page count to be checked after typesetting; no external review. | §1, §4.2, §7.2, §8 |
+| **4. Cost objectives and variances** | *Fact:* no financial budget for this work; the effort of the preparation team was not measured. *Estimate:* costs of the hypothetical project **not estimated in monetary terms**; project effort (13 to 16 person-weeks) as an order-of-magnitude hypothesis, which is not the cost of this work. | §4.5 |
+| **5. Validation of the final product** | *Fact:* documents produced and checked against each other through Table 9 and the gate sequence, from the revised P4A guide. *Pending:* cross-review among the four members; validation with the cooperative, the data protection officer (encarregado), and a project manager; field test (not carried out). | §8.3 |
+| **6. Schedule and benefits realization** | *Fact:* prepared in December 2026, with revision after P3C and the professor's guidance; submission date to be confirmed in the course environment. *Estimate:* 12-week schedule of the hypothetical project (Table 8a). *Future benefit:* B1 to B6 are **hypotheses**; none was realized or measured. | §5, §7.2 |
+| **7. Need that motivated the project** | The need to make the initial milestones of an R3 project explicit received a structured response; R3's own need (N1 to N5) remains unmet in practice. | §3 |
+| **8. Risks and issues encountered and treatment** | (i) First version based on the P4A guide predating P3C (P1–P8): PV01–PV08 adopted, in the consolidated order. (ii) Absence of sponsor, budget, measurement, and authorization: labeled hypotheses and an unsigned charter. (iii) Risk of treating a hypothesis as fact: labels and gate G1. (iv) Targets without a baseline: illustrative, with a plan to obtain it. (v) Recommendation based on ordinal scores without a sum: sum and sensitivity (Table 4a), declared qualitative. (vi) Gate G1 requiring a quotation and an inventory that the schedule provided only later, and parallel operation before the tool was accepted: sequence corrected (Tables 8a and 8b). (vii) PMBOK 8 *versus* PMBOK 6 final report format, item 4.7.3.3: the latter adopted, as the professor instructed. (viii) Possible errors in numbers or references: final check proposed. | §1, §4.2, §7.2 |
 
 ## References
 
-Numbered in order of first citation.
+Numbered in order of first citation; [10] and [11] were added in the revision with P3C and the PMBOK 6 format.
 
 [1] PMI — PROJECT MANAGEMENT INSTITUTE. *The Standard for Project Management and A Guide to the Project Management Body of Knowledge (PMBOK Guide)*. 8th ed. Newtown Square: PMI, 2025. Restricted-access document, obtained by purchase or PMI membership.
 
@@ -437,3 +461,7 @@ Numbered in order of first citation.
 [8] GIEL, R.; DĄBROWSKA, A. Digital twin concept for manual waste sorting management. *Environment Protection Engineering*, v. 51, n. 1, p. 65-74, 2025. DOI: 10.37190/epe250104.
 
 [9] BRASIL. *Decreto nº 11.413, de 13 de fevereiro de 2023* (Decree No. 11,413 of 13 February 2023) and *Decreto nº 11.414, de 13 de fevereiro de 2023* (Decree No. 11,414 of 13 February 2023). Brasília, DF. Official texts: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11413.htm; https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11414.htm.
+
+[10] COORDENAÇÃO DA CONSOLIDAÇÃO P3C (SADAO MIZUNO, L., coord. geral). *GPH.SIPA: consolidação técnico-científica dos quatro domínios SIPA: relatório final em português* (*GPH.SIPA: technical-scientific consolidation of the four SIPA domains: final report in Portuguese*) (P3C). Brasília: PPCA/UnB, 25 Nov. 2026. Course deliverable, GPTI.
+
+[11] PMI — PROJECT MANAGEMENT INSTITUTE. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*. 6th ed. Newtown Square: PMI, 2017. Item 4.7.3.3, *Final report*, adopted as the format of the final report as instructed by the course.

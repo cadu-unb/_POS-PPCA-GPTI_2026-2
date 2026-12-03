@@ -11,7 +11,7 @@ Na triagem manual, a cooperativa conhece em geral só o peso total do dia; reagi
 
 ## 2. Como o guia foi feito
 
-PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, *tailoring*) **+** lente SIPA. A consolidação GPH.SIPA (P3C) **não estava disponível**: usamos base de trabalho com rótulos de condição — **[PMI]** oficial · **[P3A]** processos de Privacidade propostos pelo grupo (P1–P8) · **[LENTE]** S, I e A como critérios · **[ADAPT]** escolha do guia.
+PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, *tailoring*) **+** consolidação GPH.SIPA (P3C [5]: 23 processos, entre eles **PV01–PV08**). Quatro passos de adaptação do PMBOK 8: **1** abordagem inicial (híbrida por DSQ) · **2** adaptar para a organização (17 escolhas; P3C com teste de não redundância) · **3** adaptar para o projeto (dez decisões, três gates) · **4** melhoria contínua (revisão e gatilhos). Rótulos: **[PMI]** oficial · **[P3C]** proposta acadêmica consolidada · **[ADAPT]** escolha do guia.
 
 ## Figura P1 — Das características do R3 às decisões
 
@@ -33,7 +33,7 @@ flowchart LR
 | --- | --- | --- | --- |
 | Assembleia decide; dados são da cooperativa | Decisão humana em gates; agentes de IA **recomendam, não ordenam** | *Initiate Project or Phase*; *Assess and Implement Changes* [PMI] | Registro de gates; trilha de auditoria |
 | Inclusão produtiva é filtro de projeto | Escopo com exclusões: **sem ranking nem vigilância individual** | *Define Scope* [PMI] | Lista de exclusões; critérios de aceitação |
-| Imagem e dados de produção são risco à pessoa | **RIPD antes da câmera** (DSQ2); agregação por posto; processamento local | P1–P8 [P3A] | Inventário; RIPD; plano de controles |
+| Imagem e dados de produção são risco à pessoa | **RIPD antes da câmera** (DSQ2); agregação por posto; processamento local | PV01–PV08 [P3C] | Inventário; RIPD; plano de controles |
 
 ## Figura P2 — As dez decisões e os gates
 
@@ -53,7 +53,7 @@ Cada decisão tem ficha: objetivo, quando, responsável, entradas, ações, saí
 
 ## 4. SIPA no R3
 
-**S** indicadores de desvio de aterro e renda no critério de aceitação · **I** prontidão tecnológica por DSQ (câmera < registro) · **P** processos P1–P8, inventário, RIPD · **A** gates com critério de risco e benefício. Privacidade tem processos próprios; S, I e A entram como lentes até a P3C.
+**S** indicadores de desvio de aterro e renda no critério de aceitação (SU03/SU04) · **I** prontidão tecnológica por DSQ (câmera < registro; I03/I04) · **P** processos PV01–PV08, inventário, RIPD · **A** gates com critério de risco e benefício (A01–A04, dispensáveis se os registros nativos bastam). Privacidade tem os oito processos da P3C; S, I e A entram como complementos seletivos, sob o teste de não redundância [5].
 
 ## 5. Exemplo percorrido (cenário hipotético)
 
@@ -63,9 +63,9 @@ A cooperativa fictícia CH-1 avalia passar de registro (DSQ1) à **sombra instru
 
 O exemplo da DSQ2 indica por que avaliar primeiro a **DSQ1 (registro e visibilidade)** como projeto-candidato em uma cooperativa-piloto. A próxima entrega explicita necessidade, *business case*, benefícios, termo de abertura e plano de gestão.
 
-**Limites:** guia documental; não aplicado em campo; sem a P3C; bases legais e exigência legal de RIPD dependem do caso concreto; o guia exige RIPD para DSQ2 com câmera; não é extensão oficial do PMI.
+**Limites:** guia documental; não aplicado em campo; a P3C é proposta acadêmica, com Análise de Negócios provisória; relatório no formato do PMBOK 6, item 4.7.3.3; bases legais e exigência legal de RIPD dependem do caso concreto; o guia exige RIPD para DSQ2 com câmera; não é extensão oficial do PMI.
 
-**Referências:** [1] PMI. *PMBOK Guide*, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P2A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Grupo Privacidade 2. P3A, 2026.
+**Referências:** [1] PMI. *PMBOK Guide*, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P2A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Colégio de Privacidade. P3B, 2026. [5] Coordenação da P3C. GPH.SIPA, 2026. [6] PMI. *PMBOK Guide*, 6. ed., 2017.
 
 <!-- AVISO-IA:INICIO -->
 *Uso de IA: Claude Sonnet 5.5 e OpenAI Codex (GPT-6) apoiaram a elaboração e a revisão desta entrega; o grupo é responsável pelo conteúdo (CNPq, 2026).*

@@ -24,6 +24,41 @@
 \definecolor{bandaResp}{RGB}{200,240,236}
 \definecolor{bandaValor}{RGB}{238,242,245}
 
+% ============================ CHAVES DE REVISAO ==============================
+% Trocar APENAS as duas linhas abaixo (\revisaotrue <-> \revisaofalse; \revtextotrue <-> \revtextofalse).
+% O que e "novo" ou "alterado" vem da comparacao com MD/anterior (feita por ferramentas/gerar_tex.py).
+%  1) GRIFO:  \revisaotrue  -> trechos novos ou reformulados saem com fundo azul
+%             \revisaofalse -> os mesmos trechos, sem grifo (versao limpa)
+%  2) TEXTO:  \revtextotrue  -> o texto novo faz parte do documento
+%             \revtextofalse -> volta ao texto anterior: trechos novos SAEM e os reformulados
+%                               mostram a redacao antiga (tabelas, secoes e figuras novas saem;
+%                               secoes, tabelas e figuras removidas nao voltam)
+% Versao para entrega: \revisaofalse + \revtextotrue.
+\newif\ifrevisao
+\newif\ifrevtexto
+\revisaotrue    % <-- GRIFO
+\revtextotrue    % <-- TEXTO
+\usepackage{soul}
+\usepackage{comment}
+\definecolor{revcor}{RGB}{204,235,243}
+\sethlcolor{revcor}
+\newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
+\newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
+\newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
+\newcommand{\revrow}[1]{\ifrevtexto#1\fi}
+\newcommand{\revrowold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revit}[1]{\ifrevtexto#1\fi}
+\newcommand{\revitold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revnote}[1]{\ifrevtexto\ifrevisao\par{\footnotesize\hl{#1}}\par\fi\fi}
+\ifrevtexto
+  \newenvironment{revblocoX}{}{}
+  \excludecomment{revdelX}
+\else
+  \excludecomment{revblocoX}
+  \newenvironment{revdelX}{}{}
+\fi
+
 
 \newcommand{\corpo}{\fontsize{27}{32}\selectfont}
 \def\LHead#1{\noindent{\LARGE\color{DarkBlue} #1}\smallskip}
@@ -71,8 +106,14 @@ Na triagem manual, a cooperativa conhece em geral só o peso total do dia; reagi
 \vspace{0.3cm}
 \LHead{2. Como o guia foi feito}
 
-PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, \textit{tailoring}) \textbf{+} lente SIPA. A consolidação GPH.SIPA (P3C) \textbf{não estava disponível}: usamos base de trabalho com rótulos de condição — \textbf{[PMI]} oficial · \textbf{[P3A]} processos de Privacidade propostos pelo grupo (P1–P8) · \textbf{[LENTE]} S, I e A como critérios · \textbf{[ADAPT]} escolha do guia.
+\begin{revblocoX}
+\revn{PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, \textit{tailoring}) \textbf{+} consolidação GPH.SIPA (P3C [5]: 23 processos, entre eles \textbf{PV01–PV08}). Quatro passos de adaptação do PMBOK 8: \textbf{1} abordagem inicial (híbrida por DSQ) · \textbf{2} adaptar para a organização (17 escolhas; P3C com teste de não redundância) · \textbf{3} adaptar para o projeto (dez decisões, três gates) · \textbf{4} melhoria contínua (revisão e gatilhos). Rótulos: \textbf{[PMI]} oficial · \textbf{[P3C]} proposta acadêmica consolidada · \textbf{[ADAPT]} escolha do guia.}
 
+\end{revblocoX}
+\begin{revdelX}
+\revo{PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, \textit{tailoring}) \textbf{+} lente SIPA. A consolidação GPH.SIPA (P3C) \textbf{não estava disponível}: usamos base de trabalho com rótulos de condição — \textbf{[PMI]} oficial · \textbf{[P3A]} processos de Privacidade propostos pelo grupo (P1–P8) · \textbf{[LENTE]} S, I e A como critérios · \textbf{[ADAPT]} escolha do guia.}
+
+\end{revdelX}
 \vspace{0.3cm}
 \LHead{Figura P1 — Das características do R3 às decisões}
 
@@ -86,17 +127,17 @@ PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, \textit{tai
 \vspace{0.3cm}
 \LHead{3. Três escolhas que definem o “sob medida”}
 
-{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.222\linewidth}>{\raggedright\arraybackslash}p{0.306\linewidth}>{\raggedright\arraybackslash}p{0.211\linewidth}>{\raggedright\arraybackslash}p{0.201\linewidth}}
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.222\linewidth}>{\raggedright\arraybackslash}p{0.305\linewidth}>{\raggedright\arraybackslash}p{0.213\linewidth}>{\raggedright\arraybackslash}p{0.200\linewidth}}
 \hline
 \textbf{Característica do R3} & \textbf{Escolha do guia} & \textbf{Prática} & \textbf{Evidência}\\ \hline
 Assembleia decide; dados são da cooperativa & Decisão humana em gates; agentes de IA \textbf{recomendam, não ordenam} & \textit{Initiate Project or Phase}; \textit{Assess and Implement Changes} [PMI] & Registro de gates; trilha de auditoria\\
 Inclusão produtiva é filtro de projeto & Escopo com exclusões: \textbf{sem ranking nem vigilância individual} & \textit{Define Scope} [PMI] & Lista de exclusões; critérios de aceitação\\
-Imagem e dados de produção são risco à pessoa & \textbf{RIPD antes da câmera} (DSQ2); agregação por posto; processamento local & P1–P8 [P3A] & Inventário; RIPD; plano de controles\\
+Imagem e dados de produção são risco à pessoa & \textbf{RIPD antes da câmera} (DSQ2); agregação por posto; processamento local & \revn{PV01–PV08 [P3C]}\revo{P1–P8 [P3A]} & Inventário; RIPD; plano de controles\\
 \hline\end{tabular}\par}
 \vspace{0.3cm}
 \LHead{4. SIPA no R3}
 
-\textbf{S} indicadores de desvio de aterro e renda no critério de aceitação · \textbf{I} prontidão tecnológica por DSQ (câmera < registro) · \textbf{P} processos P1–P8, inventário, RIPD · \textbf{A} gates com critério de risco e benefício. Privacidade tem processos próprios; S, I e A entram como lentes até a P3C.
+\revn{\textbf{S} indicadores de desvio de aterro e renda no critério de aceitação (SU03/SU04) · \textbf{I} prontidão tecnológica por DSQ (câmera < registro; I03/I04) · \textbf{P} processos PV01–PV08, inventário, RIPD · \textbf{A} gates com critério de risco e benefício (A01–A04, dispensáveis se os registros nativos bastam). Privacidade tem os oito processos da P3C; S, I e A entram como complementos seletivos, sob o teste de não redundância [5].}\revo{\textbf{S} indicadores de desvio de aterro e renda no critério de aceitação · \textbf{I} prontidão tecnológica por DSQ (câmera < registro) · \textbf{P} processos P1–P8, inventário, RIPD · \textbf{A} gates com critério de risco e benefício. Privacidade tem processos próprios; S, I e A entram como lentes até a P3C.}
 
 \vspace{0.3cm}
 
@@ -132,16 +173,16 @@ Cada decisão tem ficha: objetivo, quando, responsável, entradas, ações, saí
 \vspace{0.3cm}
 \LHead{5. Exemplo percorrido (cenário hipotético)}
 
-A cooperativa fictícia CH-1 avalia passar de registro (DSQ1) à \textbf{sombra instrumentada com câmera (DSQ2)}. O guia pede: G1 com alternativa de amostragem manual \ensuremath{\rightarrow} inventário de imagens \ensuremath{\rightarrow} escopo sem ranking \ensuremath{\rightarrow} \textbf{RIPD e controles (G2)} \ensuremath{\rightarrow} orçamento com custo de privacidade \ensuremath{\rightarrow} riscos com gatilhos \ensuremath{\rightarrow} painel de transparência \ensuremath{\rightarrow} recomendação do agente só vira ordem com aprovação \ensuremath{\rightarrow} G3 \ensuremath{\rightarrow} destino das imagens. \textbf{Não há implantação real.}
+A cooperativa fictícia CH-1 avalia passar de registro (DSQ1) à \textbf{sombra instrumentada com câmera (DSQ2)}. O guia pede: G1 com alternativa de amostragem manual \sRarr{} inventário de imagens \sRarr{} escopo sem ranking \sRarr{} \textbf{RIPD e controles (G2)} \sRarr{} orçamento com custo de privacidade \sRarr{} riscos com gatilhos \sRarr{} painel de transparência \sRarr{} recomendação do agente só vira ordem com aprovação \sRarr{} G3 \sRarr{} destino das imagens. \textbf{Não há implantação real.}
 
 \vspace{0.3cm}
 \LHead{6. O que vem a seguir}
 
 O exemplo da DSQ2 indica por que avaliar primeiro a \textbf{DSQ1 (registro e visibilidade)} como projeto-candidato em uma cooperativa-piloto. A próxima entrega explicita necessidade, \textit{business case}, benefícios, termo de abertura e plano de gestão.
 
-\textbf{Limites:} guia documental; não aplicado em campo; sem a P3C; bases legais e exigência legal de RIPD dependem do caso concreto; o guia exige RIPD para DSQ2 com câmera; não é extensão oficial do PMI.
+\textbf{Limites:} guia documental; não aplicado em campo; \revn{a P3C é proposta acadêmica, com Análise de Negócios provisória; relatório no formato do PMBOK 6, item 4.7.3.3;}\revo{sem a P3C;} bases legais e exigência legal de RIPD dependem do caso concreto; o guia exige RIPD para DSQ2 com câmera; não é extensão oficial do PMI.
 
-\textbf{Referências:} [1] PMI. \textit{PMBOK Guide}, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P2A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Grupo Privacidade 2. P3A, 2026.
+\textbf{Referências:} [1] PMI. \textit{PMBOK Guide}, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P2A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. \revn{[4] Colégio de Privacidade. P3B, 2026. [5] Coordenação da P3C. GPH.SIPA, 2026. [6] PMI. \textit{PMBOK Guide}, 6. ed., 2017.}\revo{[4] Grupo Privacidade 2. P3A, 2026.}
 
 \vspace{0.3cm}
 

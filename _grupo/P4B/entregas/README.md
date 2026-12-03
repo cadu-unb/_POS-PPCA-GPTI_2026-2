@@ -10,9 +10,9 @@ Seis arquivos exigidos, em `MD/`: relatório, pôster e lições, em português 
 
 **Projeto delimitado:** implantação da configuração DSQ1 (registro e visibilidade) do gêmeo digital do R3 em cooperativa-piloto hipotética (CH-1).
 
-**Estado:** conteúdo escrito em `MD/` e versão LaTeX em `TEX/` (estilo `style2` da P3D: relatório A4 em Times com capa da UnB; pôster `a0poster` A1 retrato em duas colunas). Os seis `.tex` **compilam sem erro** (pdflatex, WSL) e os PDFs estão em `TEX/out/`: relatório com 22 (PT) e 22 (EN) páginas, pôster e lições com 1 página cada. A versão EN foi traduzida com apoio de IA e **não foi revisada** por humano.
+**Estado:** conteúdo escrito em `MD/` e versão LaTeX em `TEX/` (estilo `style2` da P3D: relatório A4 em Times com capa da UnB; pôster `a0poster` A1 retrato em duas colunas). Os seis `.tex` **compilam sem erro** (pdflatex, WSL) e os PDFs estão em `TEX/out/`: relatório com 24 (PT) e 24 (EN) páginas, pôster e lições com 1 página cada. A versão EN foi traduzida com apoio de IA e **não foi revisada** por humano.
 
-**Pendências:** confirmar cooperativa/patrocinador real, cotações, linha de base; comparar o guia P4A com a P3C; revisão cruzada; conferência de números, referências e PT/EN; autoria.
+**Pendências:** confirmar cooperativa/patrocinador real, cotações, linha de base; validar a nova sequência de semanas e portões (Tabela 8b) e a Tabela 4a (soma e sensibilidade do business case) com a coordenação; rever o guia P4A (já aplica a P3C); revisão cruzada; conferência de números, referências e PT/EN; autoria.
 
 ## LaTeX (`TEX/`)
 
@@ -20,6 +20,7 @@ Seis arquivos exigidos, em `MD/`: relatório, pôster e lições, em português 
 - `compilar.sh` compila (duas passagens cada): `bash compilar.sh` (tudo), `relatorio`, `poster` ou `licoes`. Requer `pdflatex` com `a0poster`, `tikz`, `adjustbox`, `titlesec`, `tocloft`, `fancyhdr`, `longtable`.
 - Ajustes do pôster (tamanho do texto, divisão das colunas) em `POSTER_FONT` e `POSTER_SPLIT`, no topo do gerador.
 - Siglas do relatório: dicionário `SIGLAS` no gerador (só expansões sustentadas pelo texto).
+- **Marcação de revisão (o que mudou).** O gerador compara cada Markdown com o seu par em `MD/anterior/` (versão anterior, mesmos nomes de arquivo; cópia do commit anterior à aplicação da P3C e das PV01–PV08) e marca no `.tex` o que é novo ou foi reformulado, por frase. Cada `.tex` tem, no início, as mesmas chaves do artigo STE: `\revisaotrue/\revisaofalse` (grifo azul ligado/desligado) e `\revtextotrue/\revtextofalse` (texto novo incluído / volta ao texto anterior). Basta trocar a palavra na linha e compilar, sem regerar. **Para entregar: `\revisaofalse` + `\revtextotrue`.** Os `.tex` e PDFs gerados agora saem com o grifo ligado. Valores iniciais: `REV_GRIFO` e `REV_TEXTO` no topo do gerador (ou as variáveis de ambiente `REV_GRIFO=0`, `REV_TEXTO=0`; `REV_OFF=1` desliga a comparação). Para comparar com outra versão, substitua os arquivos de `MD/anterior/`. Limite do modo `\revtextofalse`: seções, tabelas e figuras removidas não voltam, e a lista de siglas não é comparada.
 
 ```
 cd /mnt/c/Users/Cadu/Documents/GitHub/_POS-PPCA-GPTI_2026-2/_grupo/P4B/entregas/TEX

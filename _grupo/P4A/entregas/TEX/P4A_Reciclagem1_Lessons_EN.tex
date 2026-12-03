@@ -27,6 +27,42 @@
 \definecolor{bandaResp}{RGB}{200,240,236}
 \definecolor{bandaValor}{RGB}{238,242,245}
 
+
+% ============================ CHAVES DE REVISAO ==============================
+% Trocar APENAS as duas linhas abaixo (\revisaotrue <-> \revisaofalse; \revtextotrue <-> \revtextofalse).
+% O que e "novo" ou "alterado" vem da comparacao com MD/anterior (feita por ferramentas/gerar_tex.py).
+%  1) GRIFO:  \revisaotrue  -> trechos novos ou reformulados saem com fundo azul
+%             \revisaofalse -> os mesmos trechos, sem grifo (versao limpa)
+%  2) TEXTO:  \revtextotrue  -> o texto novo faz parte do documento
+%             \revtextofalse -> volta ao texto anterior: trechos novos SAEM e os reformulados
+%                               mostram a redacao antiga (tabelas, secoes e figuras novas saem;
+%                               secoes, tabelas e figuras removidas nao voltam)
+% Versao para entrega: \revisaofalse + \revtextotrue.
+\newif\ifrevisao
+\newif\ifrevtexto
+\revisaotrue    % <-- GRIFO
+\revtextotrue    % <-- TEXTO
+\usepackage{soul}
+\usepackage{comment}
+\definecolor{revcor}{RGB}{204,235,243}
+\sethlcolor{revcor}
+\newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
+\newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
+\newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
+\newcommand{\revrow}[1]{\ifrevtexto#1\fi}
+\newcommand{\revrowold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revit}[1]{\ifrevtexto#1\fi}
+\newcommand{\revitold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revnote}[1]{\ifrevtexto\ifrevisao\par{\footnotesize\hl{#1}}\par\fi\fi}
+\ifrevtexto
+  \newenvironment{revblocoX}{}{}
+  \excludecomment{revdelX}
+\else
+  \excludecomment{revblocoX}
+  \newenvironment{revdelX}{}{}
+\fi
+
 \newcommand{\SingleSpacing}{}
 \newcommand{\onelineskip}{\baselineskip}
 \newcommand{\fontetab}[1]{\par\vspace{3pt}{\small\noindent #1\par}}
@@ -69,22 +105,32 @@
 \textbf{SIPA Privacy 2 Group · Component R3}\\ \textbf{Members:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva and Carlos Eduardo da Silva Papa\\ \textbf{Professors:} Dr. João Mello da Silva and Dr. Edison Ishikawa
 
 \subsection*{What we learned while preparing the guide}
-\textbf{1. The source the guide was supposed to apply was missing.} The GPH.SIPA consolidation (P3C) was not available. The decision was not to presume its content: we built a working base only with what we could prove (PMBOK 8, our Privacy proposal and the course material) and labeled each element as official, group proposal, lens or guide choice. This cost some content (Sustainability, Innovation and Business Analysis remained as lenses), but it avoided presenting a proposal as an approved decision. Recommendation: before applying the guide, obtain the P3C and review Table 3.
+\begin{revblocoX}
+\revn{\textbf{1. The P3C arrived later and changed the guide.} The first version was made without the P3C: we used PMBOK 8, our Privacy proposal (P1–P8) and the course material, with condition labels. With the consolidation (Nov. 25, 2026), we redid the application: the Privacy processes became PV01–PV08, in the consolidated order (P5 and P6 swapped places); Sustainability, Innovation and Business Analysis stopped being only lenses and entered as selective complements, under the non-redundancy test; the P3C flows became checkpoints between domains. Recommendation: fix the version of the source before detailing the sheets; the condition labels made the revision localized.}
 
-\textbf{2. “Tailoring” only appears when a characteristic is linked to a choice.} Summarizing PMBOK 8 with R3 examples is not adaptation. We decided to structure the guide around the matrix \textit{R3 characteristic \ensuremath{\rightarrow} choice \ensuremath{\rightarrow} practice \ensuremath{\rightarrow} owner \ensuremath{\rightarrow} evidence}, with the operation applied (add, modify, remove, blend, align). It forces us to justify even what we \textbf{removed} (supplier selection when there is no acquisition) and what we \textbf{blended}.
+\end{revblocoX}
+\begin{revblocoX}
+\revn{\textbf{2. Following the tailoring process and the requested format.} We organized the preparation around the four PMBOK 8 tailoring steps (initial approach; tailor for the organization; tailor for the project; continuous improvement) and moved the final report from the PMBOK 8 format to that of PMBOK 6, item 4.7.3.3, as the professor requested and as the P3C did. Recommendation: check the format required in the assignment before drafting that item.}
 
-\textbf{3. The R3 characteristics came from documents, not from the shed.} Everything we said about self-management, connectivity, productive inclusion and data comes from the P2A, the P2B and the course material. We stated the assumptions and made clear that the scenario is hypothetical. Recommendation: validate the matrix with a cooperative, a privacy professional and a project manager before using it.
+\end{revblocoX}
+\begin{revdelX}
+\revo{\textbf{1. The source the guide was supposed to apply was missing.} The GPH.SIPA consolidation (P3C) was not available. The decision was not to presume its content: we built a working base only with what we could prove (PMBOK 8, our Privacy proposal and the course material) and labeled each element as official, group proposal, lens or guide choice. This cost some content (Sustainability, Innovation and Business Analysis remained as lenses), but it avoided presenting a proposal as an approved decision. Recommendation: before applying the guide, obtain the P3C and review Table 3.}
 
-\textbf{4. Productive inclusion became a management requirement.} The P2B had already redesigned the individual monitoring of waste pickers into per-workstation metrics. In the guide this became an \textbf{explicit exclusion in the scope} and a \textbf{human decision rule} over the agents' recommendations. Treating privacy as part of the scope, not as a compliance task at the end, changed the order of the decisions: the DPIA (RIPD) became a gate before the camera.
+\end{revdelX}
+\revn{\textbf{3. “Tailoring” only appears when a characteristic is linked to a choice.} Summarizing PMBOK 8 with R3 examples is not adaptation.}\revo{\textbf{2. “Tailoring” only appears when a characteristic is linked to a choice.} Summarizing PMBOK 8 with R3 examples is not adaptation.} We decided to structure the guide around the matrix \textit{R3 characteristic \sRarr{} choice \sRarr{} practice \sRarr{} owner \sRarr{} evidence}, with the operation applied (add, modify, remove, blend, align). It forces us to justify even what we \textbf{removed} (supplier selection when there is no acquisition) and what we \textbf{blended}.
 
-\textbf{5. Gates informed lean documents.} A cooperative needs recorded decisions and a project charter proportionate to the increment. Three gates (worth starting, may process new personal data or install a camera, advance configuration), each with a criterion and a record, informed the charter and the plan.
+\revn{\textbf{4. The R3 characteristics came from documents, not from the shed.} Everything we said about self-management, connectivity, productive inclusion and data comes from the P2A, the P2B and the course material.}\revo{\textbf{3. The R3 characteristics came from documents, not from the shed.} Everything we said about self-management, connectivity, productive inclusion and data comes from the P2A, the P2B and the course material.} We stated the assumptions and made clear that the scenario is hypothetical. Recommendation: validate the matrix with a cooperative, a privacy professional and a project manager before using it.
 
-\textbf{6. Roles, not people.} Without a real project, there is no sponsor or manager. We assigned owners by role (coordination or assembly, project manager, data protection officer (encarregado)) and left the appointment to the project.
+\revn{\textbf{5. Productive inclusion became a management requirement.} The P2B had already redesigned the individual monitoring of waste pickers into per-workstation metrics.}\revo{\textbf{4. Productive inclusion became a management requirement.} The P2B had already redesigned the individual monitoring of waste pickers into per-workstation metrics.} In the guide this became an \textbf{explicit exclusion in the scope} and a \textbf{human decision rule} over the agents' recommendations. Treating privacy as part of the scope, not as a compliance task at the end, changed the order of the decisions: the DPIA (RIPD) became a gate before the camera.
 
-\textbf{7. The division into four workstreams and the cross-review still need to happen.} This version was consolidated in a single pass, with AI support, from the previous deliverables; the cross-review by the four members, the fact-checking of the final report and the verification of equivalence between the Portuguese and English versions are \textbf{pending}. Recommendation: fix the version of the SIPA source before detailing the sheets and record who reviewed each part.
+\revn{\textbf{6. Gates informed lean documents.} A cooperative needs recorded decisions and a project charter proportionate to the increment.}\revo{\textbf{5. Gates informed lean documents.} A cooperative needs recorded decisions and a project charter proportionate to the increment.} Three gates (worth starting, may process new personal data or install a camera, advance configuration), each with a criterion and a record, informed the charter and the plan.
+
+\revn{\textbf{7. Roles, not people.} Without a real project, there is no sponsor or manager.}\revo{\textbf{6. Roles, not people.} Without a real project, there is no sponsor or manager.} We assigned owners by role (coordination or assembly, project manager, data protection officer (encarregado)) and left the appointment to the project.
+
+\revn{\textbf{8. The division into four workstreams and the cross-review still need to happen.} This version was consolidated in a single pass, with AI support, from the previous deliverables;}\revo{\textbf{7. The division into four workstreams and the cross-review still need to happen.} This version was consolidated in a single pass, with AI support, from the previous deliverables;} the cross-review by the four members, the fact-checking of the final report and the verification of equivalence between the Portuguese and English versions are \textbf{pending}. Recommendation: fix the version of the SIPA source before detailing the sheets and record who reviewed each part.
 
 \subsection*{What we would revise in a next version}
-We would test the guide on two projects with different profiles (little personal data; image on the conveyor belt), measure the effort of applying the sheets and reduce the ten decisions if any proved redundant. We would compare each row of the matrix with the P3C and with a privacy professional.
+We would test the guide on two projects with different profiles (little personal data; image on the conveyor belt), measure the effort of applying the sheets and reduce the ten decisions if any proved redundant. \revn{We would review each row of the matrix with P3C representatives and with a privacy professional.}\revo{We would compare each row of the matrix with the P3C and with a privacy professional.}
 
 \textbf{Limit of this work:} it is a documentary academic proposal, not an official PMI extension, a legal audit or an empirical validation.
 

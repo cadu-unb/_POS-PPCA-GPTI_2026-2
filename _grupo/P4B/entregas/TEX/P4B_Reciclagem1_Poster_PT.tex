@@ -24,8 +24,43 @@
 \definecolor{bandaResp}{RGB}{200,240,236}
 \definecolor{bandaValor}{RGB}{238,242,245}
 
+% ============================ CHAVES DE REVISAO ==============================
+% Trocar APENAS as duas linhas abaixo (\revisaotrue <-> \revisaofalse; \revtextotrue <-> \revtextofalse).
+% O que e "novo" ou "alterado" vem da comparacao com MD/anterior (feita por ferramentas/gerar_tex.py).
+%  1) GRIFO:  \revisaotrue  -> trechos novos ou reformulados saem com fundo azul
+%             \revisaofalse -> os mesmos trechos, sem grifo (versao limpa)
+%  2) TEXTO:  \revtextotrue  -> o texto novo faz parte do documento
+%             \revtextofalse -> volta ao texto anterior: trechos novos SAEM e os reformulados
+%                               mostram a redacao antiga (tabelas, secoes e figuras novas saem;
+%                               secoes, tabelas e figuras removidas nao voltam)
+% Versao para entrega: \revisaofalse + \revtextotrue.
+\newif\ifrevisao
+\newif\ifrevtexto
+\revisaotrue    % <-- GRIFO
+\revtextotrue    % <-- TEXTO
+\usepackage{soul}
+\usepackage{comment}
+\definecolor{revcor}{RGB}{204,235,243}
+\sethlcolor{revcor}
+\newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
+\newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
+\newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
+\newcommand{\revrow}[1]{\ifrevtexto#1\fi}
+\newcommand{\revrowold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revit}[1]{\ifrevtexto#1\fi}
+\newcommand{\revitold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revnote}[1]{\ifrevtexto\ifrevisao\par{\footnotesize\hl{#1}}\par\fi\fi}
+\ifrevtexto
+  \newenvironment{revblocoX}{}{}
+  \excludecomment{revdelX}
+\else
+  \excludecomment{revblocoX}
+  \newenvironment{revdelX}{}{}
+\fi
 
-\newcommand{\corpo}{\fontsize{26}{31}\selectfont}
+
+\newcommand{\corpo}{\fontsize{24}{29}\selectfont}
 \def\LHead#1{\noindent{\LARGE\color{DarkBlue} #1}\smallskip}
 \newcommand{\quiteHuge}{\fontsize{50}{62}\selectfont}
 \def\Title#1{\begin{center}\noindent{\quiteHuge\color{DarkGreen}#1}\end{center}}
@@ -61,7 +96,7 @@
 \end{textblock}
 
 \begin{textblock}{11}(0,2.15)
-\textbf{Ideia central:} um projeto pequeno, bem delimitado e com portões de decisão: \textbf{implantar a configuração DSQ1 (registro e visibilidade) do gêmeo digital em uma cooperativa-piloto}. Cinco documentos encadeados, orientados pelo PMBOK 8 e pelo guia da P4A [1, 2]. \textbf{Proposta acadêmica: não há patrocinador, orçamento, medição nem autorização reais.}
+\textbf{Ideia central:} um projeto pequeno, bem delimitado e com portões de decisão: \textbf{implantar a configuração DSQ1 (registro e visibilidade) do gêmeo digital em uma cooperativa-piloto}. \revn{Cinco documentos encadeados, orientados pelo PMBOK 8 e pelo guia da P4A, que aplica a consolidação P3C [1, 2, 5].}\revo{Cinco documentos encadeados, orientados pelo PMBOK 8 e pelo guia da P4A [1, 2].} \textbf{Proposta acadêmica: não há patrocinador, orçamento, medição nem autorização reais.}
 
 \vspace{0.3cm}
 \LHead{Figura P1 — A cadeia dos cinco marcos}
@@ -71,13 +106,13 @@
 \node[box,text width=5.6cm](N){1 Necessidades\\ e lacunas};
 \node[box,text width=5.6cm,right=8mm of N](B){2 Business case\\ G1: vale iniciar?};
 \node[box,text width=5.6cm,right=8mm of B](P){3 Plano de\\ benefícios};
-\node[box,text width=5.6cm,below=12mm of P](T){4 Termo de\\ abertura};
+\node[box,text width=5.6cm,below=12mm of P](T){4 Termo de\\ abertura\\ (só após G1)};
 \node[box,text width=5.6cm,left=8mm of T](G){5 Plano de gestão\\ G2 · G3};
 \draw[mat](N) -- (B);
 \draw[mat](B) -- (P);
 \draw[mat](T) -- (G);
 \draw[mat](P.south) -- (T.north);
-\end{tikzpicture}\end{adjustbox}\end{center}
+\end{tikzpicture}\end{adjustbox}\end{center}\revnote{(figura alterada nesta versão)}
 \vspace{0.3cm}
 \LHead{1. Necessidade}
 
@@ -95,7 +130,11 @@ A1 melhorar o processo manual & Simples, com dados dispersos; \textbf{contingên
 A3 câmera na esteira (DSQ2) já de início & Maior risco à pessoa e custo; exige RIPD antes\\
 A4 solução de terceiros & Desconhecida; não pesquisada\\
 \hline\end{tabular}\par}
-\textbf{Vale iniciar (G1)} se: assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo · necessidade verificada na cooperativa · sem imagem nem dado individual além do mínimo para operadores · risco residual aceito.
+\begin{revblocoX}
+\revn{\textbf{Soma ordinal (pesos iguais):} A2 = 15; A1 = 13; A0 = 12; A3 = 10; A4 = 8. A2 segue à frente se o peso de risco, custo ou sustentabilidade for dobrado; A1 só passa à frente se o custo pesar mais que a aderência somada ao dobro da prontidão. Justificativa \textbf{qualitativa}, sem valor financeiro.}
+
+\end{revblocoX}
+\textbf{Vale iniciar (G1)} se: \revn{assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo (cotação e fonte) · necessidade verificada na cooperativa · dados previstos sem imagem nem dado individual além do mínimo para operadores (lista preliminar; inventário completo antes de G2) · risco residual aceito.}\revo{assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo · necessidade verificada na cooperativa · sem imagem nem dado individual além do mínimo para operadores · risco residual aceito.}
 
 \vspace{0.3cm}
 \LHead{3. Benefícios (metas ilustrativas, a calibrar com a linha de base)}
@@ -103,9 +142,9 @@ A4 solução de terceiros & Desconhecida; não pesquisada\\
 {\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.209\linewidth}>{\raggedright\arraybackslash}p{0.500\linewidth}>{\raggedright\arraybackslash}p{0.231\linewidth}}
 \hline
 \textbf{Benefício} & \textbf{Indicador} & \textbf{Responsável}\\ \hline
-B1 visibilidade & \ensuremath{\geq} 90\% dos lotes e fardos registrados no mesmo dia & Ponto focal\\
+B1 visibilidade & \sGeq{} 90\% dos lotes e fardos registrados no mesmo dia & Ponto focal\\
 B2 rastreabilidade & Conciliação explicada, incluindo rejeitos e estoques & Qualidade da cooperativa\\
-B3 transparência & \ensuremath{\geq} 80\% dos cooperados explicam o que é registrado & Coordenação\\
+B3 transparência & \sGeq{} 80\% dos cooperados explicam o que é registrado & Coordenação\\
 \hline\end{tabular}\par}
 \vspace{0.3cm}
 
@@ -131,26 +170,27 @@ B6 renda e desvio de aterro & \textbf{Benefício futuro}; sem meta na DSQ1 & Coo
 \vspace{0.3cm}
 \LHead{5. Plano de gestão: três portões em 12 semanas (hipótese)}
 
-{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.183\linewidth}>{\raggedright\arraybackslash}p{0.757\linewidth}}
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.126\linewidth}>{\raggedright\arraybackslash}p{0.814\linewidth}}
 \hline
 \textbf{Semana} & \textbf{Marco}\\ \hline
-2 & \textbf{G1} vale iniciar\\
-5 & \textbf{G2} pode tratar dados pessoais do DSQ1 (avaliação de impacto, bases legais, controles)\\
-6 & Modelo de dados validado em assembleia\\
-7–10 & Operação em paralelo ao processo atual\\
+2 & \revn{\textbf{G1} vale iniciar (cotação e lista preliminar de dados); o termo só é assinado depois}\revo{\textbf{G1} vale iniciar}\\
+5 & \revn{\textbf{G2} pode tratar dados pessoais do DSQ1 (inventário completo PV01, avaliação de impacto PV03, controles PV04); modelo de dados validado em assembleia}\revo{\textbf{G2} pode tratar dados pessoais do DSQ1 (avaliação de impacto, bases legais, controles)}\\
+\revrow{\revn{5–7} & \revn{Ferramenta, painel e treinamento; \textbf{ferramenta aceita} ao fim da semana 7}\\}
+\revrowold{6 & Modelo de dados validado em assembleia\\}
+\revn{8–10}\revo{7–10} & \revn{Operação em paralelo ao processo atual (três semanas)}\revo{Operação em paralelo ao processo atual}\\
 11 & \textbf{G3} avançar ou repetir; medir B1–B5\\
 12 & Transição e destino dos dados\\
 \hline\end{tabular}\par}
-\textbf{Regras do guia da P4A:} registro por turno e material, \textbf{não por pessoa}; decisão humana sobre mudanças; qualquer pedido de câmera, ranking ou novo dado volta ao planejamento de privacidade; orçamento com custo de privacidade; plano enxuto.
+\textbf{Regras do guia da P4A:} registro por turno e material, \textbf{não por pessoa}; decisão humana sobre mudanças; \revn{qualquer pedido de câmera, ranking ou novo dado volta ao planejamento de privacidade (PV02–PV04);}\revo{qualquer pedido de câmera, ranking ou novo dado volta ao planejamento de privacidade;} orçamento com custo de privacidade; plano enxuto.
 
 \textbf{Riscos principais:} cooperativa não confirmada · recurso insuficiente · percepção de vigilância · uso punitivo dos dados · ausência de responsável após o projeto.
 
 \vspace{0.3cm}
 \LHead{6. Limites}
 
-Projeto hipotético (cooperativa CH-1 fictícia); prazos, esforço e metas são hipóteses; sem custos nem linha de base; guia da P4A não comparado à P3C; bases legais a validar com o encarregado de dados.
+Projeto hipotético (cooperativa CH-1 fictícia); prazos, esforço e metas são hipóteses; sem custos nem linha de base; \revn{a P3C é proposta acadêmica, aplicada pelo guia da P4A com lacunas declaradas;}\revo{guia da P4A não comparado à P3C;} bases legais a validar com o encarregado de dados.
 
-\textbf{Referências:} [1] PMI. \textit{PMBOK Guide}, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P4A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Brasil. Decretos 11.413 e 11.414, 2023.
+\textbf{Referências:} [1] PMI. \textit{PMBOK Guide}, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P4A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Brasil. Decretos 11.413 e 11.414, 2023. \revn{[5] Coordenação da consolidação P3C. GPH.SIPA, 25 nov. 2026.}
 
 \vspace{0.3cm}
 

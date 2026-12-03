@@ -7,7 +7,7 @@
 
 ## Resumo
 
-Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da Reciclagem 1 (R3): **implantar a configuração DSQ1 — registro e visibilidade — em uma cooperativa-piloto**. Os cinco marcos formam uma cadeia coerente: *necessidades e lacunas → business case → plano de gestão de benefícios → termo de abertura → plano de gestão do projeto*. A necessidade parte de uma carência descrita para o componente: na triagem manual, a cooperativa conhece em geral só o peso total do dia, o que impede reagir à variabilidade do fluxo e dificulta comprovar massas. O *business case* compara cinco alternativas e recomenda uma ferramenta simples de registro, com operação desconectada e privacidade desde o desenho; define também as condições para decidir se vale iniciar. O plano de benefícios apresenta seis benefícios, com indicadores, linha de base a obter, responsável e forma de acompanhamento após a entrega. O termo de abertura e o plano de gestão aplicam as regras do guia da P4A (dez decisões e três portões de decisão) e declaram, a cada ponto, o que é fato do material da disciplina, o que é hipótese do grupo e o que ainda precisa ser obtido. Não há patrocinador, orçamento, medição nem autorização reais: o termo é uma **proposta acadêmica não assinada**, e as estimativas são hipóteses de trabalho. O formato segue o Relatório Final do PMBOK 8, aplicado ao trabalho acadêmico de preparar os marcos.
+Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da Reciclagem 1 (R3): **implantar a configuração DSQ1 — registro e visibilidade — em uma cooperativa-piloto**. Os cinco marcos formam uma cadeia coerente: *necessidades e lacunas → business case → plano de gestão de benefícios → termo de abertura → plano de gestão do projeto*. A necessidade parte de uma carência descrita para o componente: na triagem manual, a cooperativa conhece em geral só o peso total do dia, o que impede reagir à variabilidade do fluxo e dificulta comprovar massas. O *business case* compara cinco alternativas e recomenda uma ferramenta simples de registro, com operação desconectada e privacidade desde o desenho; a comparação é qualitativa e foi submetida a uma verificação de sensibilidade dos pesos; define também as condições para decidir se vale iniciar. O plano de benefícios apresenta seis benefícios, com indicadores, linha de base a obter, responsável e forma de acompanhamento após a entrega. O termo de abertura e o plano de gestão aplicam as regras do guia da P4A (dez decisões e três portões de decisão, com os processos de Privacidade PV01–PV08 da consolidação P3C), numa sequência de 12 semanas em que cada portão tem pré-requisitos explícitos, e declaram, a cada ponto, o que é fato do material da disciplina, o que é hipótese do grupo e o que ainda precisa ser obtido. Não há patrocinador, orçamento, medição nem autorização reais: o termo é uma **proposta acadêmica não assinada**, e as estimativas são hipóteses de trabalho. O relatório final (§10) segue o formato do PMBOK 6, item 4.7.3.3, aplicado ao trabalho acadêmico de preparar os marcos.
 
 **Palavras-chave:** gêmeo digital; reciclagem via cooperativas; *business case*; gestão de benefícios; termo de abertura; plano de gestão do projeto; PMBOK 8; privacidade.
 
@@ -17,9 +17,9 @@ Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da 
 
 **O que este relatório é e não é.** É um conjunto de **documentos de início e planejamento** de um projeto delimitado. Não relata execução. Segundo o PMBOK 8, o *business case* e o plano de gestão de benefícios são **documentos de negócio**, desenvolvidos antes do início do projeto e consultados depois do término; podem alimentar o desenvolvimento do termo de abertura [1]. O termo de abertura autoriza formalmente o projeto e dá ao gerente a autoridade para aplicar recursos [1]. O plano de gestão do projeto descreve como o projeto será executado, monitorado, controlado e encerrado, e pode ser adaptado para conter só os componentes mais relevantes [1].
 
-**Fontes.** (i) PMBOK 8 [1]. (ii) Guia sob medida da P4A para gêmeos digitais do R3 [2], de que este relatório aplica as fichas de decisão D1–D10, os portões G1–G3 e a matriz de 17 escolhas de adaptação. (iii) Descrições do componente: P2A e P2B [3, 4]. (iv) Proposta de privacidade da P3A e síntese do PMBOK 8 da P3D [5, 6]. (v) Normas e literatura nas referências.
+**Fontes.** (i) PMBOK 8 [1]. (ii) Guia sob medida da P4A para gêmeos digitais do R3 [2], de que este relatório aplica as fichas de decisão D1–D10, os portões G1–G3 e a matriz de 17 escolhas de adaptação. (iii) Descrições do componente: P2A e P2B [3, 4]. (iv) Consolidação GPH.SIPA (P3C) [10], que o guia aplica, e, como origem dos processos de Privacidade, a proposta da P3A e a síntese do PMBOK 8 da P3D [5, 6]. (v) Para o formato do relatório final (§10), o PMBOK 6, item 4.7.3.3 [11], conforme orientação do professor. (vi) Normas e literatura nas referências.
 
-**Dependência da P3C.** O guia da P4A foi construído sem acesso à consolidação GPH.SIPA (P3C). Os marcos abaixo usam o guia **como está**; quando a P3C for obtida e o guia revisto, as regras citadas devem ser reconferidas. Não antecipamos como decisão aprovada o que é proposta.
+**Base: o guia da P4A com a P3C.** O guia da P4A aplica a consolidação GPH.SIPA (P3C, 25/11/2026) [10] e usa os processos de Privacidade **PV01–PV08, na ordem consolidada**: PV01 identificar titulares, dados pessoais e fluxos; PV02 planejar a gestão da privacidade; PV03 avaliar ameaças e impactos; PV04 planejar requisitos e controles; PV05 implementar controles e tratar incidentes; PV06 gerir transparência e direitos dos titulares; PV07 monitorar riscos, conformidade e práticas; PV08 encerrar ou transferir o tratamento de dados pessoais. A P3C é proposta acadêmica: não antecipamos como decisão aprovada o que é proposta, e as regras citadas devem ser reconferidas se a P3C ou o guia mudarem. No processo de adaptação do PMBOK 8 em quatro passos (1 abordagem inicial; 2 adaptar para a organização; 3 adaptar para o projeto; 4 melhoria contínua), o guia cobre os passos 1 e 2 e esta P4B realiza o **passo 3, adaptar para o projeto** (Tabela 1a da P4A [2]); nenhuma melhoria contínua foi implantada.
 
 **Tabela 1 — Rótulos de condição usados nos cinco marcos.**
 
@@ -58,8 +58,8 @@ Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da 
 | H3 | A equipe de projeto é da universidade, em tempo parcial, com um ponto focal da cooperativa | [HIP] | Acordo de colaboração |
 | H4 | Existe recurso mínimo (próprio, parceiro ou edital) para equipamentos e conectividade | [OBTER] | Cotação e fonte de recurso |
 | H5 | A cooperativa já pesa a entrada e os fardos em balança, com registro em papel ou planilha | [HIP] baseada na carência descrita em [DISC] | Observação no galpão |
-| H6 | O DSQ1 não tratará imagens, biometria nem dados por pessoa além do mínimo de operadores | [GUIA] decisão de escopo | Inventário P1 e G2 |
-| H7 | O período de linha de base é de quatro semanas e o de operação em paralelo, de quatro semanas | [HIP] | Calibrar com a coordenação |
+| H6 | O DSQ1 não tratará imagens, biometria nem dados por pessoa além do mínimo de operadores | [GUIA] decisão de escopo | Lista preliminar em G1; inventário completo (PV01) e G2 |
+| H7 | O período de linha de base é de quatro semanas e o de operação em paralelo, de três semanas | [HIP] | Calibrar com a coordenação |
 | H8 | Se houver tratamento de dados pessoais identificáveis de cooperados ou operadores, a LGPD [7] se aplica; fluxos e bases legais ainda precisam ser verificados | [HIP] quanto aos fluxos; regra legal [7] | Inventário, análise jurídica e encarregado de dados |
 
 ## 3. Marco 1 — Necessidades e lacunas
@@ -144,9 +144,22 @@ Os critérios decorrem das necessidades (§3) e do guia: aderência a N1–N5, r
 
 *Leitura:* A0 não atende às necessidades; A1 é barata e simples, mas mantém registros manuais dispersos e atualização semanal, insuficientes para a visibilidade diária pretendida; A3 atende mais, mas concentra maior risco à pessoa (imagens) e custo, e antecipa a configuração que o guia condiciona a RIPD; A4 é desconhecida (custo, aderência, dados). A2 equilibra aderência, risco, custo e prontidão segundo julgamento preliminar do grupo.
 
+**Soma e sensibilidade.** A soma simples das seis notas (pesos iguais) dá A0 = 12, A1 = 13, **A2 = 15**, A3 = 10 e A4 = 8. Como os pesos não foram calibrados com a cooperativa, repetimos a soma com pesos alterados (Tabela 4a). A2 permanece à frente quando se dobra o peso de "baixo risco à pessoa", de "baixo custo e esforço" ou de "sustentabilidade pela cooperativa". A1 só ultrapassa A2 quando o peso de "baixo custo e esforço" supera a soma do peso de "aderência às necessidades" com o dobro do de "prontidão para a DSQ2" (por exemplo, custo com peso 4 e os demais com peso 1, ou aderência e prontidão com peso zero), o que equivale a abandonar o objetivo do projeto de atender N1–N5 e preparar a DSQ2. A justificativa é **qualitativa**: notas ordinais de julgamento do grupo, sem valor financeiro (§4.4).
+
+**Tabela 4a — Soma e sensibilidade (julgamento do grupo).** *Soma das notas da Tabela 4 multiplicadas pelos pesos; peso 1 salvo indicação.*
+
+| Cenário de pesos | A0 | A1 | A2 | A3 | A4 | Primeira |
+| --- | :-: | :-: | :-: | :-: | :-: | :-: |
+| Pesos iguais | 12 | 13 | **15** | 10 | 8 | A2 |
+| "Baixo risco à pessoa" ×2 | 15 | 16 | **18** | 11 | 10 | A2 |
+| "Baixo custo e esforço" ×2 | 15 | 16 | **17** | 11 | 9 | A2 |
+| "Sustentabilidade pela cooperativa" ×2 | 15 | 15 | **17** | 11 | 9 | A2 |
+| "Baixo custo e esforço" ×4 (ponto de virada) | 21 | **22** | 21 | 13 | 11 | A1 |
+| "Aderência" e "prontidão" com peso 0 | 10 | 10 | 9 | 4 | 5 | A0 = A1 |
+
 ### 4.3 Opção recomendada e justificativa
 
-**Recomendação: A2, com A1 como alternativa de contingência.** Se o portão G1 não for atendido (por exemplo, sem responsável de operação ou sem recurso mínimo), A1 pode ser proposta à cooperativa como melhoria de processo, sem ferramenta nova; sua execução também depende de autorização da cooperativa.
+**Recomendação: A2, com A1 como alternativa de contingência.** A2 tem a maior soma com pesos iguais e nos três cenários de peso dobrado (Tabela 4a); a ordem só muda em cenários que desprezam a aderência às necessidades e a prontidão para a DSQ2. Se o portão G1 não for atendido (por exemplo, C2, sem responsável de operação, ou C3, sem recurso mínimo), a recomendação passa a A1, proposta à cooperativa como melhoria de processo, sem ferramenta nova; sua execução também depende de autorização da cooperativa.
 
 **Ligação com a necessidade.** A2 atende N1 e N2 com registro por lote, material e turno e conciliação; N3 com painel agregado; N4 com a base de dados e os critérios de avanço da DSQ1; N5 com inventário, avaliação de impacto e controles antes de iniciar o tratamento de dados pessoais do DSQ1 [GUIA, fichas D2 e D4].
 
@@ -186,10 +199,12 @@ O projeto **vale iniciar** se todas as condições abaixo forem atendidas; uma r
 | --- | --- | --- |
 | C1 | A coordenação ou a assembleia aprovou iniciar? | Ata |
 | C2 | Há responsável da cooperativa por operar o registro após o projeto? | Nome e aceite |
-| C3 | Há recurso mínimo para equipamentos e conectividade? | Cotação e fonte |
+| C3 | Há recurso mínimo para equipamentos e conectividade? | Cotação dos itens críticos e fonte (obtidas nas semanas 1–2) |
 | C4 | A necessidade N1–N2 foi **verificada** em CH-1? | Observação no galpão; linha de base iniciada |
-| C5 | O inventário não prevê imagem, biometria nem dado individual além do mínimo? | Inventário P1 |
-| C6 | O risco residual à pessoa e à renda é aceitável com os controles previstos? | Registro de risco aceito por responsável |
+| C5 | Os dados previstos não incluem imagem, biometria nem dado individual além do mínimo? | Lista preliminar dos dados previstos (declaração de escopo); o inventário completo (PV01) é pré-requisito de G2 |
+| C6 | O risco residual à pessoa e à renda é aceitável com os controles previstos em alto nível (detalhados e testados até G2)? | Registro de risco aceito por responsável |
+
+A sequência completa dos portões e seus pré-requisitos está na Tabela 8b (§7.2).
 
 ### 4.8 Como este marco alimenta os seguintes
 
@@ -211,7 +226,7 @@ Linhas de base **não existem**: a primeira atividade do plano é obtê-las (§5
 
 | ID | Benefício | Indicador (como medir) | Linha de base | Meta ilustrativa | Prazo de aferição | Responsável por medir e sustentar |
 | --- | --- | --- | --- | --- | --- | --- |
-| B1 | Visibilidade do que entra, é produzido e sai | % de lotes e fardos registrados no mesmo dia; atraso médio do registro | [OBTER] 4 semanas de observação do processo atual | ≥ 90% no mesmo dia | Fim da operação em paralelo (semana 11) | Ponto focal da cooperativa (mede); coordenação (sustenta) |
+| B1 | Visibilidade do que entra, é produzido e sai | % de lotes e fardos registrados no mesmo dia; atraso médio do registro | [OBTER] 4 semanas de observação do processo atual | ≥ 90% no mesmo dia | Medição na semana 11, após a operação em paralelo (semanas 8–10) | Ponto focal da cooperativa (mede); coordenação (sustenta) |
 | B2 | Rastreabilidade de massa | % de períodos com conciliação documentada de entrada, fardos, rejeitos, variação de estoque e vendas | [OBTER] conciliação manual retroativa de um período | Diferenças explicadas e registradas em ≥ 95% dos períodos | Semana 11; depois mensal | Responsável de qualidade da cooperativa; equipe de projeto no início |
 | B3 | Transparência ao cooperado | % de cooperados que conseguem explicar o que é registrado; dúvidas abertas versus resolvidas | [OBTER] pesquisa curta antes do painel | ≥ 80% explicam; dúvidas resolvidas na assembleia seguinte | Semana 11 e a cada trimestre | Coordenação; encarregado (apoio) |
 | B4 | Base pronta para a DSQ2 | Critérios de avanço da DSQ1 atendidos: registros completos e conferidos pelo período definido | Não aplicável | Todos os critérios atendidos | Portão G3 (semana 11) | Gerente do projeto; assembleia (decide) |
@@ -261,14 +276,14 @@ O termo de abertura é o documento emitido pelo iniciador ou patrocinador que **
 | --- | --- |
 | **Título** | Implantação da configuração DSQ1 (registro e visibilidade) do gêmeo digital do R3 em cooperativa-piloto |
 | **Propósito** | Dar à cooperativa registro conferível e visível de entrada, produção, estoque e venda, com privacidade desde o desenho, formando a base de dados do gêmeo digital [§3, §4] |
-| **Objetivos mensuráveis** | **O1** registro digital em uso pela cooperativa até a semana 10, com ≥ 90% dos lotes e fardos registrados no mesmo dia (B1); **O2** relatório de conciliação emitido, com diferenças explicadas em ≥ 95% dos períodos, até a semana 11 (B2); **O3** painel agregado compreendido por ≥ 80% dos cooperados pesquisados, até a semana 11 (B3); **O4** critérios de avanço da DSQ1 atendidos e prontidão para a DSQ2 avaliada no portão G3 (B4); **O5** nenhum novo tratamento de dados pessoais do DSQ1 antes do portão G2 e 100% dos fluxos com finalidade e base legal validadas antes de operar (B5); **O6** operação transferida a responsável nomeado até a semana 12. Metas **ilustrativas**, a calibrar após a linha de base |
+| **Objetivos mensuráveis** | **O1** registro digital em operação paralela na cooperativa nas semanas 8–10, com ≥ 90% dos lotes e fardos registrados no mesmo dia, medido na semana 11 (B1); **O2** relatório de conciliação emitido, com diferenças explicadas em ≥ 95% dos períodos, até a semana 11 (B2); **O3** painel agregado compreendido por ≥ 80% dos cooperados pesquisados, até a semana 11 (B3); **O4** critérios de avanço da DSQ1 atendidos e prontidão para a DSQ2 avaliada no portão G3 (B4); **O5** nenhum novo tratamento de dados pessoais do DSQ1 antes do portão G2 e 100% dos fluxos com finalidade e base legal validadas antes de operar (B5); **O6** operação transferida a responsável nomeado até a semana 12. Metas **ilustrativas**, a calibrar após a linha de base |
 | **Requisitos de alto nível** | Operação desconectada; uso simples no galpão; registro por lote, material e turno, **não por pessoa**; painel agregado; conciliação; trilha de auditoria; canal de dúvidas e direitos; inclusão produtiva preservada |
 | **Descrição e fronteiras** | Seção 2.1: dentro, DSQ1; fora, DSQ2 e DSQ3, câmera, biometria, ranking, agentes A3 e A4, integração com DM |
-| **Principais entregas** | **E1** inventário de dados e decisão de privacidade (P1–P4); **E2** modelo de dados e regras de registro; **E3** ferramenta de registro offline; **E4** painel de transparência agregado; **E5** relatório de conciliação para prestação de contas; **E6** treinamento, guia de uso e canal de dúvidas; **E7** pacote de transição, lições e avaliação de prontidão para DSQ2 |
+| **Principais entregas** | **E1** inventário de dados e decisão de privacidade (PV01–PV04); **E2** modelo de dados e regras de registro; **E3** ferramenta de registro offline; **E4** painel de transparência agregado; **E5** relatório de conciliação para prestação de contas; **E6** treinamento, guia de uso e canal de dúvidas; **E7** pacote de transição, lições e avaliação de prontidão para DSQ2 |
 | **Premissas** | H1 a H8 (§2.2) |
 | **Restrições** | LGPD; decisão da assembleia; recursos limitados e ainda não identificados; prazo hipotético de 12 semanas; inclusão produtiva |
 | **Riscos iniciais** | Ver Tabela 8 (RS1 a RS10). Os cinco mais relevantes: cooperativa não confirmada (RS1), recurso insuficiente (RS2), percepção de vigilância (RS3), uso punitivo dos dados (RS4), ausência de responsável pós-projeto (RS10) |
-| **Cronograma resumido de marcos** | M1 G1 (semana 2); M2 plano integrado preliminar (semana 4); M3 G2 e aprovação dos controles de privacidade (semana 5); M4 modelo de dados validado em assembleia (semana 6); M5 operação em paralelo iniciada (semana 7); M6 G3 (semana 11); M7 transição e encerramento (semana 12). Hipótese |
+| **Cronograma resumido de marcos** | M1 G1 (semana 2); M2 plano integrado preliminar (semana 4); M3 G2 e aprovação dos controles de privacidade (fim da semana 5); M4 modelo de dados validado em assembleia (semana 5); M5 ferramenta aceita (fim da semana 7), seguida da operação em paralelo nas semanas 8–10; M6 G3 (semana 11); M7 transição e encerramento (semana 12). Hipótese |
 | **Orçamento** | **Sem recursos pré-aprovados.** Estrutura de custos na Tabela 5; valores a cotar [OBTER] |
 | **Partes interessadas principais** | Cooperados e catadores; coordenação e assembleia; ponto focal; SLU; compradores; encarregado de dados; equipe de projeto |
 | **Patrocinador proposto** | Coordenação da cooperativa-piloto, com autorização da assembleia (H2) |
@@ -292,8 +307,8 @@ O plano descreve como o projeto será executado, monitorado, controlado e encerr
 | Componente | Decisão principal | Regra do guia | Critério de aceitação | Responsável | Pendência |
 | --- | --- | --- | --- | --- | --- |
 | Escopo e requisitos | Escopo de §2.1 com lista de **exclusões** (sem ranking, sem vigilância individual, sem câmera); requisitos de rastreabilidade e simplicidade | Ficha D3; linhas 2 e 9 | Requisitos priorizados e aprovados pela coordenação; exclusões registradas | Gerente; catadores; coordenação | Validar requisitos em oficina no galpão |
-| Cronograma | Doze semanas, marcos M1–M7, critérios de avanço = condições dos portões | Ficha D5; linha 7 | Marcos com critério verificável | Gerente | Calibrar semanas com a coordenação |
-| Custos | Orçamento por item (Tabela 5), reserva e custo de privacidade explícito | Ficha D5; linha 5 | Orçamento aprovado antes de G1 | Gerente; tesouraria | Cotar e fixar fonte de recurso |
+| Cronograma | Doze semanas, marcos M1–M7, critérios de avanço = condições dos portões; pré-requisitos na Tabela 8b | Ficha D5; linha 7 | Marcos com critério verificável | Gerente | Calibrar semanas com a coordenação |
+| Custos | Orçamento por item (Tabela 5), reserva e custo de privacidade explícito | Ficha D5; linha 5 | Cotação e fonte de recurso verificadas em G1 (C3); orçamento aprovado antes de iniciar a ferramenta (semana 5) | Gerente; tesouraria | Cotar e fixar fonte de recurso |
 | Qualidade | Métricas de qualidade e conciliação de pesagem; divergência validada por pessoa | Ficha D8; linha 9; princípio 3QPD [PMI] | Completude e divergência dentro da meta; relatório de qualidade | Responsável de qualidade da cooperativa | Definir metas após linha de base |
 | Recursos | Equipe universitária em tempo parcial; ponto focal; treinamento no posto; nenhum recurso depende de uma só pessoa | Fichas D5 e D8; linhas 4 e 12 | Papéis nomeados; plano de substituição | Gerente; coordenação | Nomear pessoas |
 | Comunicações | Canais simples (assembleia, painel no galpão, mensagem curta); transparência sobre o que é registrado | Ficha D7; linhas 4 e 6 | Cooperados explicam o que é registrado | Gerente; coordenação | Definir calendário de assembleias |
@@ -302,7 +317,7 @@ O plano descreve como o projeto será executado, monitorado, controlado e encerr
 | Aquisições | Compra de equipamentos com cotação e aceite documentados; formalização proporcional às obrigações aplicáveis; cláusulas de dados em qualquer serviço de terceiros | Linha 6; linha 16 não dispensa o processo porque há compra | Cotação, aceite e instrumento exigido no caso; cláusula de dados | Gerente | Identificar fornecedores e regras aplicáveis |
 | Mudanças | Regra de §7.4 | Ficha D9; linhas 1 e 8 | Mudança decidida e registrada | Coordenação; gerente | — |
 | Benefícios | Plano do marco 3 incorporado; indicadores B1–B5 monitorados | Fichas D9 e D10 | Aferição nos prazos | Ponto focal; encarregado | Obter linha de base |
-| Privacidade | P1–P8 aplicados; inventário e avaliação de impacto antes de iniciar tratamento de dados pessoais do DSQ1 em G2 | Fichas D2, D4, D8 e D10; Tabelas 6 a 8 da P4A | G2 registrado; controles com evidência | Encarregado; gerente | Decidir sobre RIPD (§7.3) |
+| Privacidade | PV01–PV08 aplicados; inventário completo (PV01) e avaliação de impacto (PV03) antes de iniciar tratamento de dados pessoais do DSQ1 em G2 | Fichas D2, D4, D8 e D10; Tabelas 6 a 8 da P4A | G2 registrado; controles com evidência | Encarregado; gerente | Decidir sobre RIPD (§7.3) |
 
 ### 7.2 Cronograma de marcos e portões
 
@@ -310,18 +325,26 @@ O plano descreve como o projeto será executado, monitorado, controlado e encerr
 
 | Semana | Atividades principais | Marco ou portão | Ficha |
 | --- | --- | --- | --- |
-| 1–2 | Diligência prévia autorizada pela cooperativa: verificar H1–H5 e C1–C6; iniciar observação agregada, sem dados pessoais, para linha de base de quatro semanas | **M1 · G1 vale iniciar** (fim da semana 2); termo só é assinado após G1 | D1 |
-| 2–4 | Partes interessadas e titulares; inventário; escopo e requisitos; planos integrados | **M2** plano integrado preliminar (semana 4), sujeito a G2 | D2, D3, D5–D7 |
-| 4–5 | Avaliação de impacto; validação de bases legais; decisão sobre RIPD; controles | **M3 · G2 pode tratar dados pessoais do DSQ1** (semana 5) | D4 |
-| 5–6 | Modelo de dados e regras de registro validados em assembleia | **M4** (semana 6) | D3, D8 |
-| 6–8 | Ferramenta de registro, painel, conciliação; treinamento no posto | — | D8 |
-| 7–10 | Operação em paralelo ao processo atual por quatro semanas; conferência de registros | **M5** início (semana 7) | D8, D9 |
+| 1–2 | Diligência prévia autorizada pela cooperativa: verificar H1–H5 e C1–C6; **cotação dos itens críticos** e da fonte de recurso; lista preliminar dos dados previstos (sem imagem, biometria nem dado individual); iniciar observação agregada, sem dados pessoais, para linha de base de quatro semanas | **M1 · G1 vale iniciar** (fim da semana 2); termo só é assinado após G1 | D1 |
+| 2–4 | Partes interessadas e titulares; **inventário completo (PV01)**; escopo e requisitos; planos integrados | **M2** plano integrado preliminar (semana 4), sujeito a G2 | D2, D3, D5–D7 |
+| 4–5 | Plano de privacidade (PV02); avaliação de impacto e decisão sobre RIPD (PV03); requisitos e controles (PV04); validação de bases legais | **M3 · G2 pode tratar dados pessoais do DSQ1** (fim da semana 5) | D4 |
+| 5 | Modelo de dados e regras de registro validados em assembleia | **M4** (semana 5) | D3, D8 |
+| 5–7 | Ferramenta de registro, painel, conciliação, com dados fictícios até G2; treinamento no posto; pesquisa de B3 após G2 | **M5** ferramenta aceita (fim da semana 7) | D8 |
+| 8–10 | Operação em paralelo ao processo atual por três semanas, só com a ferramenta aceita (M5) e G2 atendido; conferência de registros | — | D8, D9 |
 | 11 | Medição de B1–B5; avaliação de prontidão para a DSQ2 | **M6 · G3 avançar ou repetir** | D9 |
 | 12 | Transição à cooperativa; destino dos dados; lições; relatório final | **M7** encerramento | D10 |
 
+**Tabela 8b — Sequência e pré-requisitos dos portões.**
+
+| Portão | Semana | Decide | Pré-requisitos | Evidência | Se não for atendido |
+| --- | --- | --- | --- | --- | --- |
+| G1 | Fim da 2 | Se vale iniciar e se o termo pode ser assinado | Necessidades verificadas em CH-1 (marco 1); *business case* com A2 recomendada (marco 2); cotação dos itens críticos e fonte; lista preliminar dos dados previstos; responsável de operação; ata | Condições C1–C6 com as evidências da §4.7 | Termo não assinado; repetir a diligência ou propor A1 (§4.3); nenhum dado pessoal tratado |
+| G2 | Fim da 5 | Se o projeto pode tratar dados pessoais do DSQ1 | G1 atendido; inventário completo (PV01, até a semana 4); plano de privacidade (PV02); avaliação de impacto e decisão sobre RIPD (PV03); requisitos e controles (PV04); bases legais a validar com o encarregado | Registro da decisão, inventário, plano e controles com responsável | Ferramenta só com dados fictícios; revisar escopo ou controles; operação em paralelo não começa |
+| G3 | Semana 11 | Avançar para nova DSQ ou repetir | M5 (ferramenta aceita) e operação em paralelo (semanas 8–10) concluídas; linha de base obtida | Medição de B1–B5 contra a linha de base; risco residual aceito; nenhuma nova finalidade sem avaliação (§7.4) | Repetir a operação ou ajustar; encerrar sem avançar; nova finalidade volta à ficha D4 e a novo G1 |
+
 ### 7.3 Privacidade no plano
 
-O inventário de dados do projeto, em hipótese, inclui: dados de identificação mínima dos operadores do registro e **trilha de auditoria** (que é, em si, dado pessoal dos operadores); registros de pesagem e produção **por turno e material**, sem identificar pessoa; vendas a compradores; e dados de contato do ponto focal. **Não há imagem, biometria nem dado por posto no DSQ1** (H6). A avaliação de impacto (P3) decidirá se cabe RIPD; o guia exige RIPD antes da DSQ2 [GUIA, ficha D4] e o projeto recomenda, **por prudência, registrar a avaliação e a decisão mesmo sem RIPD formal**. O painel mostra **agregados**; não há ranking nem uso punitivo; pedidos de titulares são encaminhados ao controlador (a cooperativa) por canal definido. O destino dos dados ao encerrar é decidido em D10 (P8). As bases legais são **hipóteses a validar com o encarregado de dados** [DISC, P2B].
+O inventário de dados do projeto, em hipótese, inclui: dados de identificação mínima dos operadores do registro e **trilha de auditoria** (que é, em si, dado pessoal dos operadores); registros de pesagem e produção **por turno e material**, sem identificar pessoa; vendas a compradores; e dados de contato do ponto focal. **Não há imagem, biometria nem dado por posto no DSQ1** (H6). A avaliação de impacto (PV03) decidirá se cabe RIPD; o guia exige RIPD antes da DSQ2 [GUIA, ficha D4] e o projeto recomenda, **por prudência, registrar a avaliação e a decisão mesmo sem RIPD formal**. O painel mostra **agregados**; não há ranking nem uso punitivo; pedidos de titulares são encaminhados ao controlador (a cooperativa) por canal definido. O destino dos dados ao encerrar é decidido em D10 (PV08). As bases legais são **hipóteses a validar com o encarregado de dados** [DISC, P2B].
 
 ### 7.4 Gestão de mudanças
 
@@ -345,7 +368,7 @@ O inventário de dados do projeto, em hipótese, inclui: dados de identificaçã
 | RS7 | Dependência de poucas pessoas; rotatividade | M | M | Treinamento de mais de uma pessoa; guia de uso | Ausência do ponto focal | Coordenação |
 | RS8 | Divergência de pesagem inexplicada | M | M | Conferência humana; conciliação; calibrar balança | Divergência acima da meta | Responsável de qualidade |
 | RS9 | Crescimento de escopo (câmera, ranking) | M | A | Regra de mudanças (§7.4); novo G1 | Pedido de nova função | Gerente |
-| RS10 | Sem responsável de operação após o projeto | M | A | Condição C2 de G1; transição só com nome | Sem nome na semana 10 | Coordenação |
+| RS10 | Sem responsável de operação após o projeto | M | A | Condição C2 de G1; transição só com nome | Sem nome em G1 (semana 2) ou nome perdido até a semana 10 | Coordenação |
 
 ## 8. Consistência entre os cinco marcos e rastreabilidade ao guia
 
@@ -355,7 +378,7 @@ O inventário de dados do projeto, em hipótese, inclui: dados de identificaçã
 
 | Objetivo (termo) | Necessidade (marco 1) | Alternativa e entrega (marco 2) | Benefício e indicador (marco 3) | Prazo | Custo (Tabela 5) | Responsável | Risco |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| O1 registro em uso | N1, N4 | A2; E2, E3, E6 | B1: % registrados no mesmo dia | Semana 10 | Desenvolvimento; equipamentos; treinamento | Ponto focal | RS6, RS7 |
+| O1 registro em uso | N1, N4 | A2; E2, E3, E6 | B1: % registrados no mesmo dia | Operação nas semanas 8–10; medição na semana 11 | Desenvolvimento; equipamentos; treinamento | Ponto focal | RS6, RS7 |
 | O2 conciliação | N2 | A2; E5 | B2: divergência explicada | Semana 11 | Desenvolvimento | Responsável de qualidade | RS8 |
 | O3 painel compreendido | N3 | A2; E4, E6 | B3: % que explicam | Semana 11 | Desenvolvimento; treinamento | Coordenação | RS3 |
 | O4 critérios de avanço e prontidão DSQ2 | N4 | A2; E7 | B4: critérios atendidos | G3, semana 11 | Gestão | Gerente; assembleia | RS9 |
@@ -368,14 +391,14 @@ O inventário de dados do projeto, em hipótese, inclui: dados de identificaçã
 | --- | --- |
 | Delimitar uma DSQ e usar gate para iniciar | Ficha D1; linhas 1 e 15 da matriz |
 | Registro por turno e material, não por pessoa; exclusões no escopo | Ficha D3; linha 2 |
-| Inventário e avaliação de impacto antes do tratamento de dados pessoais do DSQ1 | Fichas D2 e D4; linha 3; P1–P4 |
+| Inventário e avaliação de impacto antes do tratamento de dados pessoais do DSQ1 | Fichas D2 e D4; linha 3; PV01–PV04 |
 | Orçamento por configuração, com custo de privacidade e reserva | Ficha D5; linha 5 |
 | Marcos = critérios de avanço | Ficha D5; linha 7 |
 | Registro único de riscos, com dano à pessoa | Ficha D6; linha 11 |
 | Comunicação simples e transparência | Ficha D7; linha 4 |
 | Decisão humana sobre mudanças e recomendações | Ficha D8 e D9; linha 8 |
 | Aquisição de equipamentos formalizada; sem dispensa de seleção de fornecedor | Linhas 6 e 16 (condição de dispensa não atendida) |
-| Destino de dados na transição | Ficha D10; linha 10; P8 |
+| Destino de dados na transição | Ficha D10; linha 10; PV08 |
 | Plano único e enxuto | Linha 17 |
 
 ### 8.3 Pendências e incertezas
@@ -386,12 +409,13 @@ O inventário de dados do projeto, em hipótese, inclui: dados de identificaçã
 | Obter linha de base (B1 a B3) | Metas ilustrativas não podem ser fixadas | Quatro semanas de observação |
 | Cotar custos e fonte de recurso (H4) | Orçamento e G1 dependem | Cotação |
 | Validar bases legais e RIPD com encarregado | Controles e G2 | Análise jurídica |
-| Comparar o guia com a P3C | Regras citadas podem mudar | Revisão quando disponível |
+| Reconferir as regras citadas se a P3C ou o guia da P4A mudarem (códigos PV, ordem dos processos) | Regras citadas podem mudar | Revisão quando houver nova versão |
+| Calibrar a sequência de 12 semanas e as notas e pesos do *business case* com a coordenação | Prazos, portões e a ordem das alternativas são hipóteses | Assembleia e linha de base |
 | Revisão cruzada dos quatro integrantes | Coerência e autoria | Antes do envio |
 
 ## 9. Limites e conclusão
 
-**Limites.** (i) Projeto hipotético; CH-1 é fictícia. (ii) Estimativas de prazo, esforço e metas são hipóteses sem base empírica. (iii) Sem custos, sem patrocinador, sem autorização e sem linha de base. (iv) Fatos sobre o R3 vêm de documentos do grupo, não de campo. (v) Bases legais e necessidade de RIPD exigem análise jurídica. (vi) O guia da P4A não foi comparado à P3C.
+**Limites.** (i) Projeto hipotético; CH-1 é fictícia. (ii) Estimativas de prazo, esforço e metas são hipóteses sem base empírica. (iii) Sem custos, sem patrocinador, sem autorização e sem linha de base. (iv) Fatos sobre o R3 vêm de documentos do grupo, não de campo. (v) Bases legais e necessidade de RIPD exigem análise jurídica. (vi) A P3C é proposta acadêmica e o guia da P4A a aplica com lacunas declaradas (§3.3 da P4A). (vii) A comparação de alternativas é qualitativa; a sensibilidade (Tabela 4a) testa os pesos, não as notas.
 
 **Conclusão.** Os cinco marcos descrevem **o mesmo projeto**: da necessidade de registro conferível (N1–N5), passam pela escolha de uma solução mínima (A2), pelos benefícios mensuráveis com plano para obter a linha de base (B1–B5), pelo termo de abertura proposto e pelo plano de gestão que aplica o guia. O projeto só deve começar se o portão G1 for atendido; nada aqui afirma que isso aconteceu.
 
@@ -403,24 +427,24 @@ Este trabalho usou Claude Sonnet 5.5 (Claude Code) e OpenAI Codex (GPT-6) como a
 CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). *Portaria CNPq nº 3.004, de 16 de novembro de 2026*: institui diretrizes para o uso de modelos de Inteligência Artificial Generativa (IAG) e Inteligência Preditiva (IAP) na pesquisa científica apoiada pelo CNPq. Diário Oficial da União, Brasília, DF, seção 1, extra A, ed. 217-A, p. 1, 18 nov. 2026. Disponível em: <https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>.
 <!-- AVISO-IA:FIM -->
 
-## 10. Relatório final do trabalho
+## 10. Relatório final do trabalho (formato PMBOK 6, item 4.7.3.3)
 
-Seguindo o formato do *Final report*, saída do processo *Close Project or Phase* [1, *Guide* §2.1.6.9], este item resume o desempenho do **trabalho acadêmico de preparar os marcos**. Não afirma que benefícios foram realizados nem que o projeto real foi encerrado.
+Este item segue o formato adaptado de Relatório Final do PMBOK 6, item 4.7.3.3 [11], o mesmo usado na P4A [2] e na P3C [10], com as oito categorias na ordem do formato. Ele resume o desempenho do **trabalho acadêmico de elaborar os cinco marcos**, tomado como o projeto relatado, e **não** afirma que o projeto DSQ1-Piloto foi executado, que benefícios foram realizados nem que o projeto real foi encerrado. Em cada categoria, **fato** é o que consta dos documentos, **estimativa** é julgamento do grupo e **benefício futuro** é hipótese a testar.
 
-| Item do relatório final | Situação do trabalho |
-| --- | --- |
-| **Descrição resumida** | Elaboração de cinco marcos de início e planejamento para o projeto DSQ1-Piloto do R3: necessidades e lacunas, *business case* (cinco alternativas, recomendação e portão G1), plano de gestão de benefícios (seis benefícios), termo de abertura (proposta não assinada) e plano de gestão (doze componentes, cronograma, riscos e mudanças). |
-| **Objetivos de escopo e evidência de conclusão** | Escopo: cadeia coerente de cinco marcos sobre um projeto delimitado. Critério de conclusão: seções 3 a 8 produzidas e Tabela 9 consistente. Evidência: Tabelas 2 a 9. Limite: sem execução, sem autorização e sem dados de campo. |
-| **Objetivos de qualidade e verificação** | Consistência entre objetivos, indicadores, prazos, custos, responsáveis e riscos (Tabela 9); rastreabilidade ao guia (§8.2); rótulos de condição (Tabela 1). A conferência final dos números, das referências, da equivalência PT/EN e da coerência entre relatório, pôster e lições **ainda deve ser confirmada pelos autores**. Número de páginas a conferir após a composição. Sem revisão externa. |
-| **Objetivos de custo e variações** | Sem orçamento financeiro para este trabalho. Custos do projeto hipotético **não estimados em valor**; esforço do projeto em ordem de grandeza, como hipótese. Esforço da equipe de elaboração não medido. |
-| **Validação do resultado final** | Documentos produzidos; revisão cruzada entre os quatro integrantes e validação com cooperativa, encarregado de dados e gestor de projetos **pendentes**. |
-| **Cronograma e realização de benefícios** | Elaborado em dezembro de 2026; data de entrega a confirmar no ambiente da disciplina. Os benefícios B1 a B6 do projeto são **hipóteses**; nenhum foi realizado nem medido. |
-| **Necessidades de negócio atendidas** | A necessidade de explicitar os marcos iniciais de um projeto R3 recebeu resposta estruturada; a necessidade do R3 (N1 a N5) continua sem atendimento real. |
-| **Riscos e questões encontrados** | (i) Guia da P4A não comparado à P3C. (ii) Ausência de patrocinador, orçamento, medição e autorização: tratada com hipóteses rotuladas e termo não assinado. (iii) Risco de tratar hipótese como fato: tratado pelos rótulos e pelo portão G1. (iv) Metas sem linha de base: tratadas como ilustrativas, com plano para obtê-la. (v) Possíveis erros de número ou referência: conferência final proposta. |
+| Categoria do formato | Tratamento neste relatório | Onde |
+| --- | --- | --- |
+| **1. Descrição resumida do projeto ou fase** | *Fato:* elaboração de cinco marcos de início e planejamento para o projeto DSQ1-Piloto do R3: necessidades e lacunas, *business case* (cinco alternativas, recomendação, sensibilidade e portão G1), plano de gestão de benefícios (seis benefícios), termo de abertura (proposta não assinada) e plano de gestão (doze componentes, cronograma de 12 semanas com pré-requisitos dos portões, riscos e mudanças). | §3 a §7 |
+| **2. Objetivos de escopo, critérios e evidência de conclusão** | *Escopo:* cadeia coerente de cinco marcos sobre um projeto delimitado. *Critério de conclusão:* seções 3 a 8 produzidas e Tabela 9 consistente com o cronograma. *Evidência (fato):* Tabelas 2 a 9, incluindo as Tabelas 4a, 8a e 8b. *Limite:* sem execução, sem autorização e sem dados de campo. | §2 a §8 |
+| **3. Objetivos de qualidade, verificação e variações** | *Objetivos:* consistência entre objetivos, indicadores, prazos, custos, responsáveis e riscos; rastreabilidade ao guia; rótulos de condição. *Fato:* Tabela 9, §8.2 e Tabela 1. *Variações:* a primeira versão usou os processos P1–P8 da P3A, um cronograma em que os portões exigiam evidências ainda não produzidas e o formato do PMBOK 8; esta versão adota PV01–PV08, a sequência revisada dos portões (Tabela 8b), a verificação de sensibilidade (Tabela 4a) e o formato do PMBOK 6. *Pendente:* a conferência final dos números, das referências, da equivalência PT/EN e da coerência entre relatório, pôster e lições pelos autores; número de páginas a conferir após a composição; sem revisão externa. | §1, §4.2, §7.2, §8 |
+| **4. Objetivos de custo e variações** | *Fato:* sem orçamento financeiro para este trabalho; esforço da equipe de elaboração não medido. *Estimativa:* custos do projeto hipotético **não estimados em valor**; esforço do projeto (13 a 16 pessoas-semana) como hipótese de ordem de grandeza, que não é custo deste trabalho. | §4.5 |
+| **5. Validação do produto final** | *Fato:* documentos produzidos e conferidos entre si pela Tabela 9 e pela sequência de portões, a partir do guia da P4A revisado. *Pendentes:* revisão cruzada entre os quatro integrantes; validação com cooperativa, encarregado de dados e gestor de projetos; teste em campo (não realizado). | §8.3 |
+| **6. Cronograma e realização de benefícios** | *Fato:* elaborado em dezembro de 2026, com revisão após a P3C e a orientação do professor; data de entrega a confirmar no ambiente da disciplina. *Estimativa:* cronograma de 12 semanas do projeto hipotético (Tabela 8a). *Benefício futuro:* B1 a B6 são **hipóteses**; nenhum foi realizado nem medido. | §5, §7.2 |
+| **7. Necessidade que motivou o projeto** | A necessidade de explicitar os marcos iniciais de um projeto R3 recebeu resposta estruturada; a necessidade do R3 (N1 a N5) continua sem atendimento real. | §3 |
+| **8. Riscos e questões encontrados e tratamento** | (i) Primeira versão apoiada no guia da P4A anterior à P3C (P1–P8): adotados PV01–PV08, na ordem consolidada. (ii) Ausência de patrocinador, orçamento, medição e autorização: hipóteses rotuladas e termo não assinado. (iii) Risco de tratar hipótese como fato: rótulos e portão G1. (iv) Metas sem linha de base: ilustrativas, com plano para obtê-la. (v) Recomendação baseada em notas ordinais sem soma: soma e sensibilidade (Tabela 4a), declarada qualitativa. (vi) Portão G1 exigindo cotação e inventário que o cronograma só previa depois, e operação em paralelo antes da ferramenta aceita: sequência corrigida (Tabelas 8a e 8b). (vii) Formato do relatório final do PMBOK 8 *versus* PMBOK 6, item 4.7.3.3: adotado este último, conforme orientação do professor. (viii) Possíveis erros de número ou referência: conferência final proposta. | §1, §4.2, §7.2 |
 
 ## Referências
 
-Numeradas na ordem de primeira citação.
+Numeradas na ordem de primeira citação; [10] e [11] foram incluídas na revisão com a P3C e o formato do PMBOK 6.
 
 [1] PMI — PROJECT MANAGEMENT INSTITUTE. *The Standard for Project Management and A Guide to the Project Management Body of Knowledge (PMBOK Guide)*. 8. ed. Newtown Square: PMI, 2025. Documento de acesso restrito, obtido mediante aquisição ou associação ao PMI.
 
@@ -439,3 +463,7 @@ Numeradas na ordem de primeira citação.
 [8] GIEL, R.; DĄBROWSKA, A. Digital twin concept for manual waste sorting management. *Environment Protection Engineering*, v. 51, n. 1, p. 65-74, 2025. DOI: 10.37190/epe250104.
 
 [9] BRASIL. *Decreto nº 11.413, de 13 de fevereiro de 2023* e *Decreto nº 11.414, de 13 de fevereiro de 2023*. Brasília, DF. Textos oficiais disponíveis em: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11413.htm; https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11414.htm.
+
+[10] COORDENAÇÃO DA CONSOLIDAÇÃO P3C (SADAO MIZUNO, L., coord. geral). *GPH.SIPA: consolidação técnico-científica dos quatro domínios SIPA: relatório final em português* (P3C). Brasília: PPCA/UnB, 25 nov. 2026. Entrega da disciplina GPTI.
+
+[11] PMI — PROJECT MANAGEMENT INSTITUTE. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*. 6. ed. Newtown Square: PMI, 2017. Item 4.7.3.3, *Final report*, adotado como formato do relatório final por orientação da disciplina.

@@ -50,3 +50,6 @@ desktop.ini
 .~lock.*#
 *.tmp
 *.bak
+
+# Só referencias de funções de revisão
+lixo/
