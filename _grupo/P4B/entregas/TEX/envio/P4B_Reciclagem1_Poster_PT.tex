@@ -1,0 +1,195 @@
+% =============================================================================
+% P4B -- pôster (PT), estilo style2 (a0poster A1 retrato, como o pôster da P2A/P3D)
+% ARQUIVO GERADO por ferramentas/gerar_tex.py a partir de ../MD. Ajuste o tamanho do texto em \corpo.
+% Marca da UnB: figuras/marca_unb.png.
+% =============================================================================
+\documentclass[a1,portrait]{a0poster}
+\usepackage[english,brazil]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[absolute]{textpos}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage[table]{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{tikz,adjustbox}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+
+\definecolor{DarkBlue}{rgb}{0.1,0.1,0.5}
+\definecolor{DarkGreen}{rgb}{0.10,0.50,0.10}
+\definecolor{exLine}{RGB}{23,54,93}
+\definecolor{bandaProativa}{RGB}{220,233,247}
+\definecolor{bandaResp}{RGB}{200,240,236}
+\definecolor{bandaValor}{RGB}{238,242,245}
+
+\newif\ifrevisao
+\newif\ifrevtexto
+\revisaofalse
+\revtextotrue
+\usepackage{soul}
+\usepackage{comment}
+\definecolor{revcor}{RGB}{204,235,243}
+\sethlcolor{revcor}
+\newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
+\newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
+\newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
+\newcommand{\revrow}[1]{\ifrevtexto#1\fi}
+\newcommand{\revrowold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revit}[1]{\ifrevtexto#1\fi}
+\newcommand{\revitold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revnote}[1]{\ifrevtexto\ifrevisao\par{\footnotesize\hl{#1}}\par\fi\fi}
+\ifrevtexto
+  \newenvironment{revblocoX}{}{}
+  \excludecomment{revdelX}
+\else
+  \excludecomment{revblocoX}
+  \newenvironment{revdelX}{}{}
+\fi
+
+
+\newcommand{\corpo}{\fontsize{24}{29}\selectfont}
+\def\LHead#1{\noindent{\LARGE\color{DarkBlue} #1}\smallskip}
+\newcommand{\quiteHuge}{\fontsize{50}{62}\selectfont}
+\def\Title#1{\begin{center}\noindent{\quiteHuge\color{DarkGreen}#1}\end{center}}
+\newcommand{\SingleSpacing}{}
+
+\TPGrid[40mm,40mm]{23}{12}
+
+\parindent=0pt
+\parskip=0.5\baselineskip
+
+\begin{document}
+\corpo
+
+\begin{textblock}{23}(0,0)
+\centering
+\includegraphics[width=16cm]{figuras/marca_unb.png}
+\end{textblock}
+
+\begin{textblock}{23}(0,0.45)
+\Title{\textsc{Marcos iniciais do projeto de gêmeo digital da Reciclagem 1: da necessidade ao plano de gestão}}
+\end{textblock}
+
+\begin{textblock}{23}(0,1.25)
+\begin{center}
+  \parbox{0.9\textwidth}{
+    \small
+    \begin{center}
+    \textbf{Grupo SIPA Privacidade 2 · Componente R3 (RSRSR3-CC / DSRSR3-CC) · Código 3p2 / 3R31}\\
+    \textbf{Integrantes:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva e Carlos Eduardo da Silva Papa · \textbf{Professores:} Dr. João Mello da Silva e Dr. Edison Ishikawa · PPCA/UnB, Gestão de Projetos de TI
+    \end{center}
+  }
+\end{center}
+\end{textblock}
+
+\begin{textblock}{11}(0,2.15)
+\textbf{Ideia central:} um projeto pequeno, bem delimitado e com portões de decisão: \textbf{implantar a configuração DSQ1 (registro e visibilidade) do gêmeo digital em uma cooperativa-piloto}. \revn{Cinco documentos encadeados, orientados pelo PMBOK 8 e pelo guia da P4A, que aplica a consolidação P3C [1, 2, 5].}\revo{Cinco documentos encadeados, orientados pelo PMBOK 8 e pelo guia da P4A [1, 2].} \textbf{Proposta acadêmica: não há patrocinador, orçamento, medição nem autorização reais.}
+
+\vspace{0.3cm}
+\LHead{Figura P1 — A cadeia dos cinco marcos}
+
+\begin{center}\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
+\node[box,text width=5.6cm](N){1 Necessidades\\ e lacunas};
+\node[box,text width=5.6cm,right=8mm of N](B){2 Business case\\ G1: vale iniciar?};
+\node[box,text width=5.6cm,right=8mm of B](P){3 Plano de\\ benefícios};
+\node[box,text width=5.6cm,below=12mm of P](T){4 Termo de\\ abertura\\ (só após G1)};
+\node[box,text width=5.6cm,left=8mm of T](G){5 Plano de gestão\\ G2 · G3};
+\draw[mat](N) -- (B);
+\draw[mat](B) -- (P);
+\draw[mat](T) -- (G);
+\draw[mat](P.south) -- (T.north);
+\end{tikzpicture}\end{adjustbox}\end{center}\revnote{(figura alterada nesta versão)}
+\vspace{0.3cm}
+\LHead{1. Necessidade}
+
+Na triagem manual descrita para o R3, conhece-se em geral só o \textbf{peso total do dia}; a produção aparece ao pesar fardos e a venda não se liga ao que entrou [3]. O Decreto 11.413/2023 prevê certificados de logística reversa; o 11.414/2023 institui o Programa Pró-Catadoras e Pró-Catadores [4]. \textbf{Lacuna proposta:} registro conferível e visível para prestação de contas e eventual certificação. A situação da cooperativa-piloto é \textbf{hipótese} a confirmar no galpão.
+
+\vspace{0.3cm}
+\LHead{2. \textit{Business case}: decisão}
+
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.381\linewidth}>{\raggedright\arraybackslash}p{0.559\linewidth}}
+\hline
+\textbf{Alternativa} & \textbf{Leitura}\\ \hline
+A0 não fazer & Não atende às necessidades\\
+A1 melhorar o processo manual & Simples, com dados dispersos; \textbf{contingência sujeita a autorização}\\
+\textbf{A2 registro digital mínimo (DSQ1)} & \textbf{Recomendada:} equilibra aderência, risco, custo e prontidão\\
+A3 câmera na esteira (DSQ2) já de início & Maior risco à pessoa e custo; exige RIPD antes\\
+A4 solução de terceiros & Desconhecida; não pesquisada\\
+\hline\end{tabular}\par}
+\begin{revblocoX}
+\revn{\textbf{Soma ordinal (pesos iguais):} A2 = 15; A1 = 13; A0 = 12; A3 = 10; A4 = 8. A2 segue à frente se o peso de risco, custo ou sustentabilidade for dobrado; A1 só passa à frente se o custo pesar mais que a aderência somada ao dobro da prontidão. Justificativa \textbf{qualitativa}, sem valor financeiro.}
+
+\end{revblocoX}
+\textbf{Vale iniciar (G1)} se: \revn{assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo (cotação e fonte) · necessidade verificada na cooperativa · dados previstos sem imagem nem dado individual além do mínimo para operadores (lista preliminar; inventário completo antes de G2) · risco residual aceito.}\revo{assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo · necessidade verificada na cooperativa · sem imagem nem dado individual além do mínimo para operadores · risco residual aceito.}
+
+\vspace{0.3cm}
+\LHead{3. Benefícios (metas ilustrativas, a calibrar com a linha de base)}
+
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.209\linewidth}>{\raggedright\arraybackslash}p{0.500\linewidth}>{\raggedright\arraybackslash}p{0.231\linewidth}}
+\hline
+\textbf{Benefício} & \textbf{Indicador} & \textbf{Responsável}\\ \hline
+B1 visibilidade & \sGeq{} 90\% dos lotes e fardos registrados no mesmo dia & Ponto focal\\
+B2 rastreabilidade & Conciliação explicada, incluindo rejeitos e estoques & Qualidade da cooperativa\\
+B3 transparência & \sGeq{} 80\% dos cooperados explicam o que é registrado & Coordenação\\
+\hline\end{tabular}\par}
+\vspace{0.3cm}
+
+\end{textblock}
+
+\begin{textblock}{11}(12,2.15)
+\LHead{Indicadores e acompanhamento}
+
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.240\linewidth}>{\raggedright\arraybackslash}p{0.497\linewidth}>{\raggedright\arraybackslash}p{0.203\linewidth}}
+\hline
+\textbf{Benefício} & \textbf{Indicador} & \textbf{Responsável}\\ \hline
+B4 base para a DSQ2 & Critérios de avanço atendidos & Gerente; assembleia\\
+B5 privacidade & 100\% dos fluxos com finalidade e base antes de operar; zero uso punitivo & Encarregado de dados\\
+B6 renda e desvio de aterro & \textbf{Benefício futuro}; sem meta na DSQ1 & Coordenação\\
+\hline\end{tabular}\par}
+\textbf{Linha de base a obter:} quatro semanas de observação de totais agregados, sem identificadores pessoais; pesquisa com cooperados só após G2. Depois da entrega: painel semanal, conciliação mensal, pesquisa e revisão de privacidade trimestrais.
+
+\vspace{0.3cm}
+\LHead{4. Termo de abertura (proposta \textbf{não assinada})}
+
+\textbf{Propósito:} dar à cooperativa registro conferível e visível, com privacidade desde o desenho. \textbf{Entregas:} inventário e decisão de privacidade · modelo de dados · ferramenta de registro offline · painel agregado · relatório de conciliação · treinamento · transição. \textbf{Fora do escopo:} câmera, biometria, ranking, monitoramento individual, agentes A3/A4, integração com moradores. \textbf{Patrocinador proposto:} coordenação da cooperativa, com a assembleia. \textbf{Aprovação: NÃO OBTIDA.}
+
+\vspace{0.3cm}
+\LHead{5. Plano de gestão: três portões em 12 semanas (hipótese)}
+
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.126\linewidth}>{\raggedright\arraybackslash}p{0.814\linewidth}}
+\hline
+\textbf{Semana} & \textbf{Marco}\\ \hline
+2 & \revn{\textbf{G1} vale iniciar (cotação e lista preliminar de dados); o termo só é assinado depois}\revo{\textbf{G1} vale iniciar}\\
+5 & \revn{\textbf{G2} pode tratar dados pessoais do DSQ1 (inventário completo PV01, avaliação de impacto PV03, controles PV04); modelo de dados validado em assembleia}\revo{\textbf{G2} pode tratar dados pessoais do DSQ1 (avaliação de impacto, bases legais, controles)}\\
+\revrow{\revn{5–7} & \revn{Ferramenta, painel e treinamento; \textbf{ferramenta aceita} ao fim da semana 7}\\}
+\revrowold{6 & Modelo de dados validado em assembleia\\}
+\revn{8–10}\revo{7–10} & \revn{Operação em paralelo ao processo atual (três semanas)}\revo{Operação em paralelo ao processo atual}\\
+11 & \textbf{G3} avançar ou repetir; medir B1–B5\\
+12 & Transição e destino dos dados\\
+\hline\end{tabular}\par}
+\textbf{Regras do guia da P4A:} registro por turno e material, \textbf{não por pessoa}; decisão humana sobre mudanças; \revn{qualquer pedido de câmera, ranking ou novo dado volta ao planejamento de privacidade (PV02–PV04);}\revo{qualquer pedido de câmera, ranking ou novo dado volta ao planejamento de privacidade;} orçamento com custo de privacidade; plano enxuto.
+
+\textbf{Riscos principais:} cooperativa não confirmada · recurso insuficiente · percepção de vigilância · uso punitivo dos dados · ausência de responsável após o projeto.
+
+\vspace{0.3cm}
+\LHead{6. Limites}
+
+Projeto hipotético (cooperativa CH-1 fictícia); prazos, esforço e metas são hipóteses; sem custos nem linha de base; \revn{a P3C é proposta acadêmica, aplicada pelo guia da P4A com lacunas declaradas;}\revo{guia da P4A não comparado à P3C;} bases legais a validar com o encarregado de dados.
+
+\textbf{Referências:} [1] PMI. \textit{PMBOK Guide}, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P4A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Brasil. Decretos 11.413 e 11.414, 2023. \revn{[5] Coordenação da consolidação P3C. GPH.SIPA, 25 nov. 2026.}
+
+\vspace{0.3cm}
+
+\end{textblock}
+
+% AVISO-IA:INICIO
+\begin{textblock}{23}(0,11.85)
+{\small\noindent \textit{Uso de IA: Claude Sonnet 5.5 e OpenAI Codex (GPT-6) apoiaram a elaboração e a revisão desta entrega; o grupo é responsável pelo conteúdo (CNPq, 2026).}\par}
+\end{textblock}
+% AVISO-IA:FIM
+
+\end{document}

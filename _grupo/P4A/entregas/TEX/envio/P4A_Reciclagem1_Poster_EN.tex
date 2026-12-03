@@ -1,0 +1,187 @@
+% =============================================================================
+% P4A -- pôster (EN), estilo style2 (a0poster A1 retrato, como o pôster da P2A/P3D)
+% ARQUIVO GERADO por ferramentas/gerar_tex.py a partir de ../MD. Ajuste o tamanho do texto em \corpo.
+% Marca da UnB: figuras/marca_unb.png.
+% =============================================================================
+\documentclass[a1,portrait]{a0poster}
+\usepackage[brazil,english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[absolute]{textpos}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage[table]{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{tikz,adjustbox}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+
+\definecolor{DarkBlue}{rgb}{0.1,0.1,0.5}
+\definecolor{DarkGreen}{rgb}{0.10,0.50,0.10}
+\definecolor{exLine}{RGB}{23,54,93}
+\definecolor{bandaProativa}{RGB}{220,233,247}
+\definecolor{bandaResp}{RGB}{200,240,236}
+\definecolor{bandaValor}{RGB}{238,242,245}
+
+\newif\ifrevisao
+\newif\ifrevtexto
+\revisaofalse
+\revtextotrue
+\usepackage{soul}
+\usepackage{comment}
+\definecolor{revcor}{RGB}{204,235,243}
+\sethlcolor{revcor}
+\newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
+\newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
+\newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
+\newcommand{\revrow}[1]{\ifrevtexto#1\fi}
+\newcommand{\revrowold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revit}[1]{\ifrevtexto#1\fi}
+\newcommand{\revitold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revnote}[1]{\ifrevtexto\ifrevisao\par{\footnotesize\hl{#1}}\par\fi\fi}
+\ifrevtexto
+  \newenvironment{revblocoX}{}{}
+  \excludecomment{revdelX}
+\else
+  \excludecomment{revblocoX}
+  \newenvironment{revdelX}{}{}
+\fi
+
+
+\newcommand{\corpo}{\fontsize{26}{31}\selectfont}
+\def\LHead#1{\noindent{\LARGE\color{DarkBlue} #1}\smallskip}
+\newcommand{\quiteHuge}{\fontsize{50}{62}\selectfont}
+\def\Title#1{\begin{center}\noindent{\quiteHuge\color{DarkGreen}#1}\end{center}}
+\newcommand{\SingleSpacing}{}
+
+\TPGrid[40mm,40mm]{23}{12}
+
+\parindent=0pt
+\parskip=0.5\baselineskip
+
+\begin{document}
+\corpo
+
+\begin{textblock}{23}(0,0)
+\centering
+\includegraphics[width=16cm]{figuras/marca_unb.png}
+\end{textblock}
+
+\begin{textblock}{23}(0,0.45)
+\Title{\textsc{Tailored guide for Reciclagem 1 digital twin projects (waste picker cooperatives)}}
+\end{textblock}
+
+\begin{textblock}{23}(0,1.25)
+\begin{center}
+  \parbox{0.9\textwidth}{
+    \small
+    \begin{center}
+    \textbf{SIPA Privacy 2 Group · Component R3 (RSRSR3-CC / DSRSR3-CC) · Code 3p2 / 3R31}\\
+    \textbf{Members:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva and Carlos Eduardo da Silva Papa · \textbf{Professors:} Dr. João Mello da Silva and Dr. Edison Ishikawa · PPCA/UnB, IT Project Management
+    \end{center}
+  }
+\end{center}
+\end{textblock}
+
+\begin{textblock}{11}(0,2.15)
+\textbf{Central idea:} PMBOK 8 provides the management structure; R3 demands choices of its own. This guide shows \textbf{what to adopt, adjust, blend or add} in cooperative digital twin projects, with an owner and evidence [1].
+
+\vspace{0.3cm}
+\LHead{1. The problem}
+
+In manual sorting, the cooperative usually knows only the total weight of the day; reacting to flow variability is difficult. The digital twin helps, but it brings data on cooperative members, images and information feedback per route. The waste pickers are \textbf{users and decision-makers}, not targets of surveillance [2, 3].
+
+\vspace{0.3cm}
+\LHead{2. How the guide was built}
+
+\begin{revblocoX}
+\revn{PMBOK 8 (7 domains, 40 processes, 6 principles, 5 focus areas, \textit{tailoring}) \textbf{+} GPH.SIPA consolidation (P3C [5]: 23 processes, among them \textbf{PV01–PV08}). Four steps of the PMBOK 8 tailoring process: \textbf{1} initial approach (hybrid per DSQ) · \textbf{2} tailor for the organization (17 choices; P3C with a non-redundancy test) · \textbf{3} tailor for the project (ten decisions, three gates) · \textbf{4} continuous improvement (review and triggers). Labels: \textbf{[PMI]} official · \textbf{[P3C]} consolidated academic proposal · \textbf{[ADAPT]} guide choice.}
+
+\end{revblocoX}
+\begin{revdelX}
+\revo{PMBOK 8 (7 domains, 40 processes, 6 principles, 5 focus areas, \textit{tailoring}) \textbf{+} SIPA lens. The GPH.SIPA consolidation (P3C) was \textbf{not available}: we used a working base with condition labels: \textbf{[PMI]} official · \textbf{[P3A]} Privacy processes proposed by the group (P1–P8) · \textbf{[LENS]} S, I and A as criteria · \textbf{[ADAPT]} guide choice.}
+
+\end{revdelX}
+\vspace{0.3cm}
+\LHead{Figure P1 — From R3 characteristics to decisions}
+
+\begin{center}\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
+\node[ext,text width=5.4cm](C){R3 characteristics\\ self-management · productive inclusion\\ personal data · network · DSQ};
+\node[core,right=9mm of C](T){TAILORING\\ A · M · R · B · L};
+\node[box,text width=5.0cm,right=9mm of T](D){10 decisions D1–D10\\ G1 start · G2 personal data/camera · G3 advance};
+\draw[mat](C)--(T); \draw[mat](T)--(D);
+\end{tikzpicture}\end{adjustbox}\end{center}
+\vspace{0.3cm}
+\LHead{3. Three choices that define the “tailoring”}
+
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.244\linewidth}>{\raggedright\arraybackslash}p{0.322\linewidth}>{\raggedright\arraybackslash}p{0.206\linewidth}>{\raggedright\arraybackslash}p{0.169\linewidth}}
+\hline
+\textbf{R3 characteristic} & \textbf{Guide choice} & \textbf{Practice} & \textbf{Evidence}\\ \hline
+The assembly decides; the data belong to the cooperative & Human decision at gates; AI agents \textbf{recommend, not command} & \textit{Initiate Project or Phase}; \textit{Assess and Implement Changes} [PMI] & Gate record; audit trail\\
+Productive inclusion is a project filter & Scope with exclusions: \textbf{no ranking and no individual surveillance} & \textit{Define Scope} [PMI] & List of exclusions; acceptance criteria\\
+Images and production data are a risk to the person & \textbf{DPIA (RIPD) before the camera} (DSQ2); aggregation per workstation; local processing & \revn{PV01–PV08 [P3C]}\revo{P1–P8 [P3A]} & Inventory; DPIA; controls plan\\
+\hline\end{tabular}\par}
+\vspace{0.3cm}
+\LHead{4. SIPA in R3}
+
+\revn{\textbf{S} landfill diversion and income indicators in the acceptance criterion (SU03/SU04) · \textbf{I} technological readiness per DSQ (camera < record; I03/I04) · \textbf{P} processes PV01–PV08, inventory, DPIA · \textbf{A} gates with risk and benefit criterion (A01–A04, dispensable if the native records suffice). Privacy has the eight P3C processes; S, I and A enter as selective complements, under the non-redundancy test [5].}\revo{\textbf{S} landfill diversion and income indicators in the acceptance criterion · \textbf{I} technological readiness per DSQ (camera < record) · \textbf{P} processes P1–P8, inventory, DPIA · \textbf{A} gates with risk and benefit criterion. Privacy has its own processes; S, I and A enter as lenses until the P3C.}
+
+\vspace{0.3cm}
+
+\end{textblock}
+
+\begin{textblock}{11}(12,2.15)
+\LHead{Figure P2 — The ten decisions and the gates}
+
+\begin{center}\begin{adjustbox}{width=\linewidth}
+\begin{tikzpicture}[font=\sffamily\footnotesize,box/.style={draw=exLine,fill=bandaProativa,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},ext/.style={draw=exLine,fill=bandaValor,thick,rounded corners=2pt,align=center,minimum height=9mm,inner sep=4pt},core/.style={draw=teal!70!black,fill=bandaResp,very thick,circle,align=center,inner sep=3pt},gate/.style={draw=teal!70!black,fill=bandaResp,thick,diamond,aspect=1.6,inner sep=1pt,align=center,font=\sffamily\bfseries\footnotesize},mat/.style={-{Stealth[length=2.2mm]},thick,exLine},inf/.style={-{Stealth[length=2.2mm]},thick,dashed,teal!70!black}]
+\node[box,text width=3.3cm](IN){IN · D1–D2\\ initiate and identify};
+\node[gate,right=5mm of IN](G1){G1};
+\node[above=1mm of G1,font=\sffamily\scriptsize,text width=2.4cm,align=center]{worth starting?};
+\node[box,text width=3.3cm,right=5mm of G1](PL){PL · D3–D7\\ plan};
+\node[gate,right=5mm of PL](G2){G2};
+\node[above=1mm of G2,font=\sffamily\scriptsize,text width=2.4cm,align=center]{data or camera?};
+\node[box,text width=3.3cm,anchor=north,at={($(G2 |- PL.south)+(0,-17mm)$)}](EX){EX · D8\\ execute};
+\node[box,text width=3.3cm,left=5mm of EX](MC){MC · D9\\ monitor and change};
+\node[gate,left=5mm of MC](G3){G3};
+\node[above=1mm of G3,font=\sffamily\scriptsize,text width=2.4cm,align=center]{advance?};
+\node[box,text width=3.3cm,left=5mm of G3](CL){CL · D10\\ transition and close};
+\draw[mat](IN) -- (G1);
+\draw[mat](G1) -- (PL);
+\draw[mat](PL) -- (G2);
+\draw[mat](G2.south) -- (EX.north);
+\draw[mat](EX) -- (MC);
+\draw[mat](MC) -- (G3);
+\draw[mat](G3) -- (CL);
+\draw[inf](MC.north) to[out=90,in=270,looseness=1.1] node[midway,left,font=\sffamily\scriptsize,fill=white,inner sep=1pt]{replan} (PL.south);
+\end{tikzpicture}\end{adjustbox}\end{center}
+Each decision has a sheet: objective, when, owner, inputs, actions, outputs, criterion and reason for the adaptation. Relevant changes return to planning. \textbf{17 adaptation choices} cover the five PMBOK 8 operations.
+
+\vspace{0.3cm}
+\LHead{5. Worked example (hypothetical scenario)}
+
+The fictitious cooperative CH-1 assesses moving from record (DSQ1) to \textbf{instrumented shadow mode with camera (DSQ2)}. The guide asks for: G1 with a manual sampling alternative \sRarr{} image inventory \sRarr{} scope without ranking \sRarr{} \textbf{DPIA and controls (G2)} \sRarr{} budget with privacy cost \sRarr{} risks with triggers \sRarr{} transparency dashboard \sRarr{} the agent's recommendation becomes an order only with approval \sRarr{} G3 \sRarr{} fate of the images. \textbf{There is no real deployment.}
+
+\vspace{0.3cm}
+\LHead{6. What comes next}
+
+The DSQ2 example shows why \textbf{DSQ1 (recording and visibility)} should be assessed first as a candidate project in a pilot cooperative. The next deliverable sets out the need, \textit{business case}, benefits, project charter and management plan.
+
+\textbf{Limits:} documentary guide; not applied in the field; \revn{the P3C is an academic proposal, with Business Analysis provisional; report in the PMBOK 6 format, item 4.7.3.3;}\revo{without the P3C;} legal bases and the legal requirement for a DPIA (RIPD) depend on the case; the guide requires a DPIA (RIPD) for DSQ2 with a camera; not an official PMI extension.
+
+\textbf{References:} [1] PMI. \textit{PMBOK Guide}, 8th ed., 2025. [2] Reciclagem 1 / Privacy 2 Group. P2A, 2026. [3] Reciclagem 1 / Privacy 2 Group. P2B, 2026. \revn{[4] College of Privacy. P3B, 2026. [5] P3C Coordination. GPH.SIPA, 2026. [6] PMI. \textit{PMBOK Guide}, 6th ed., 2017.}\revo{[4] Privacy 2 Group. P3A, 2026.}
+
+\vspace{0.3cm}
+
+\end{textblock}
+
+% AVISO-IA:INICIO
+\begin{textblock}{23}(0,11.85)
+{\small\noindent \textit{AI use: Claude Sonnet 5.5 and OpenAI Codex (GPT-6) supported the preparation and review of this deliverable; the group is responsible for its content (CNPq, 2026).}\par}
+\end{textblock}
+% AVISO-IA:FIM
+
+\end{document}

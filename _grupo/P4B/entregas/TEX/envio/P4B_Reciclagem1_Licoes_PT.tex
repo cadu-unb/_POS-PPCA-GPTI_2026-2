@@ -1,0 +1,129 @@
+% P4B -- lições aprendidas (PT), estilo style2. GERADO por ferramentas/gerar_tex.py a partir de ../MD.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage[scaled=.92]{helvet}
+\usepackage[english,brazil]{babel}
+\usepackage[a4paper,margin=2.5cm,top=2.6cm,bottom=2.4cm,headheight=14pt]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,longtable,booktabs}
+\usepackage{url}
+\usepackage[expansion=false]{microtype}
+\usepackage{titlesec,fancyhdr,caption,tocloft}
+\usepackage{tikz,adjustbox}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+\usepackage[colorlinks=true,linkcolor=Link,citecolor=Link,urlcolor=Link]{hyperref}
+\Urlmuskip=0mu plus 1mu\relax
+
+\definecolor{DarkBlue}{rgb}{0.12,0.15,0.60}
+\definecolor{DarkGreen}{rgb}{0.10,0.50,0.10}
+\definecolor{Link}{rgb}{0.10,0.25,0.75}
+\definecolor{exLine}{RGB}{23,54,93}
+\definecolor{bandaProativa}{RGB}{220,233,247}
+\definecolor{bandaResp}{RGB}{200,240,236}
+\definecolor{bandaValor}{RGB}{238,242,245}
+
+
+\newif\ifrevisao
+\newif\ifrevtexto
+\revisaofalse
+\revtextotrue
+\usepackage{soul}
+\usepackage{comment}
+\definecolor{revcor}{RGB}{204,235,243}
+\sethlcolor{revcor}
+\newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
+\newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
+\newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
+\newcommand{\revrow}[1]{\ifrevtexto#1\fi}
+\newcommand{\revrowold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revit}[1]{\ifrevtexto#1\fi}
+\newcommand{\revitold}[1]{\ifrevtexto\else#1\fi}
+\newcommand{\revnote}[1]{\ifrevtexto\ifrevisao\par{\footnotesize\hl{#1}}\par\fi\fi}
+\ifrevtexto
+  \newenvironment{revblocoX}{}{}
+  \excludecomment{revdelX}
+\else
+  \excludecomment{revblocoX}
+  \newenvironment{revdelX}{}{}
+\fi
+
+\newcommand{\SingleSpacing}{}
+\newcommand{\onelineskip}{\baselineskip}
+\newcommand{\fontetab}[1]{\par\vspace{3pt}{\small\noindent #1\par}}
+\newenvironment{resumo}[1][Resumo]{\section*{#1}\noindent\ignorespaces}{\bigskip}
+\newcommand{\refentry}[2]{\par\noindent\hangindent=1.0cm\hangafter=1\makebox[1.0cm][l]{[#1]}#2\par}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\emergencystretch}{3em}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+\renewcommand{\arraystretch}{1.2}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{0pt}
+
+\titleformat{\section}{\sffamily\Large\color{DarkBlue}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\sffamily\large\color{DarkBlue}}{\thesubsection}{0.8em}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\color{DarkBlue}}{\thesubsubsection}{0.8em}{}
+\titlespacing*{\section}{0pt}{16pt plus 2pt}{7pt}
+\titlespacing*{\subsection}{0pt}{12pt plus 2pt}{5pt}
+\titlespacing*{\subsubsection}{0pt}{9pt plus 2pt}{4pt}
+
+\captionsetup{font=small,labelfont=bf,labelsep=colon}
+\addto\captionsbrazil{\renewcommand{\contentsname}{Sumário}\renewcommand{\listfigurename}{Lista de ilustrações}\renewcommand{\listtablename}{Lista de tabelas}\renewcommand{\figurename}{Figura}\renewcommand{\tablename}{Tabela}}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsecpagefont}{\bfseries}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+
+
+\geometry{margin=2.2cm,top=2.2cm,bottom=2.0cm}
+\setlength{\parskip}{4pt plus 1pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small GPTI/PPCA/UnB \textbullet{} Entrega P4B \textbullet{} Grupo SIPA Privacidade 2}
+\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0.4pt}
+\begin{document}
+\small
+\linespread{1.02}\selectfont
+
+\begin{center}{\sffamily\Large\color{DarkGreen}\textsc{Relato de lições aprendidas}}\end{center}
+\textbf{Grupo SIPA Privacidade 2 · Componente R3}\\ \textbf{Integrantes:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva e Carlos Eduardo da Silva Papa\\ \textbf{Professores:} Dr. João Mello da Silva e Dr. Edison Ishikawa
+
+\subsection*{O que aprendemos na elaboração dos marcos}
+\textbf{1. Delimitar o projeto antes de escrever mudou tudo.} O componente R3 comporta vários projetos (do registro à rede de cooperativas). Escolher um único, a configuração DSQ1 em uma cooperativa-piloto, permitiu que os cinco documentos falassem do mesmo projeto. \revn{A escolha seguiu um critério do guia: iniciar só o incremento que a cooperativa consegue sustentar; a câmera na esteira ficou \textbf{fora do escopo}, condicionada a novo portão.}\revo{A escolha seguiu um critério do próprio guia: iniciar só o incremento que a cooperativa consegue sustentar. Projetos maiores, como a câmera na esteira, ficaram \textbf{fora do escopo} e condicionados a novo portão de decisão.}
+
+\textbf{2. Sem patrocinador, orçamento ou medição, o risco é transformar hipótese em fato.} Criamos rótulos para cada afirmação (fato do material da disciplina, regra do guia, hipótese, dado a obter) e tornamos explícito que o termo de abertura é \textbf{proposta não assinada}. Isso evitou escrever que algo foi aprovado, medido ou realizado, e deixou visível o que o projeto real precisaria descobrir primeiro.
+
+\textbf{3. Metas sem linha de base precisam de plano, não de número firme.} Os benefícios têm indicadores e metas \textbf{ilustrativas}, mas a primeira atividade do cronograma é obter a linha de base em quatro semanas. A lição é que o plano de benefícios é, na prática, um plano para \textbf{conseguir os dados} que justificarão as metas.
+
+\textbf{4. O \textit{business case} ficou melhor com uma alternativa “sem tecnologia”.} Incluir a melhoria do processo manual (e não só “não fazer”) deu ao projeto uma contingência a propor à cooperativa, sujeita à sua autorização se o portão de decisão não for atendido. \revn{Comparar também a câmera na esteira mostrou que a alternativa mais “inteligente” não é a mais adequada a quem tem pouca folga.}\revo{Comparar também a câmera na esteira mostrou que a alternativa mais “inteligente” não é a mais adequada a quem tem pouca folga e pessoas como titulares de dados.}
+
+\textbf{5. Privacidade entrou no escopo, não no fim.} Até a trilha de auditoria da ferramenta é dado pessoal dos operadores. Registrar por turno e material, não por pessoa, e decidir sobre a avaliação de impacto antes de iniciar o tratamento de dados pessoais do DSQ1 foram decisões de escopo e de cronograma, não tarefas de conformidade posteriores.
+
+\textbf{6. Uma tabela de consistência é o instrumento de revisão.} Cruzar objetivo, indicador, prazo, custo, responsável e risco nos cinco marcos obriga a que cada benefício tenha quem o meça e um prazo coerente com o cronograma. Montamos a tabela como parte da elaboração, mas ela ainda \textbf{não foi revisada por outra pessoa}; fica a recomendação de mantê-la como ferramenta de revisão em todo projeto.
+
+\begin{revblocoX}
+\revn{\textbf{7. Revisamos o que a entrega dependia de outras entregas.} A P3C e a ordem PV01–PV08 dos processos de Privacidade entraram depois da primeira versão (que usava P1–P8 da P3A), e o formato do relatório final passou ao PMBOK 6, item 4.7.3.3, como pediu o professor. Lição: registrar de que versão de cada insumo o trabalho depende, para reconferir quando ele mudar.}
+
+\end{revblocoX}
+\begin{revblocoX}
+\revn{\textbf{8. Verificar o \textit{business case} e os portões achou falhas.} A recomendação de A2 vinha de notas ordinais sem soma nem teste; somamos (A2 = 15) e variamos os pesos: A2 segue à frente, e A1 só ganha se o custo pesar mais que aderência e prontidão, o que contradiz o objetivo; a justificativa continua \textbf{qualitativa}. Também o G1 pedia cotação e inventário que o cronograma só previa depois, e a operação em paralelo começava antes de a ferramenta ser aceita: reordenamos as semanas e criamos uma tabela de pré-requisitos dos portões.}
+
+\end{revblocoX}
+\revn{\textbf{9. A revisão cruzada e a validação ainda precisam acontecer.} Esta versão foi consolidada com apoio de IA a partir das entregas anteriores. A conferência pelos quatro integrantes, a equivalência PT/EN e a validação com cooperativa, encarregado de dados e gestor de projetos estão \textbf{pendentes}.}\revo{\textbf{7. A revisão cruzada e a validação ainda precisam acontecer.} Esta versão foi consolidada de uma só vez, com apoio de IA, a partir das entregas anteriores. A conferência pelos quatro integrantes, a verificação da equivalência PT/EN e a validação com cooperativa, encarregado de dados e gestor de projetos estão \textbf{pendentes}.}
+
+\subsection*{O que revisaríamos numa próxima versão}
+\revn{Confirmaríamos uma cooperativa real e seu patrocinador, obteríamos cotações e linha de base, calibraríamos prazos, pesos e metas, e reconferiríamos as regras citadas do guia da P4A se a P3C mudar.}\revo{Confirmaríamos uma cooperativa real e seu patrocinador, obteríamos cotações e linha de base, calibraríamos prazos e metas, e compararíamos o guia da P4A com a P3C, ajustando as regras citadas.}
+
+\textbf{Limite deste trabalho:} são documentos de início e planejamento de projeto hipotético; não relatam execução, benefícios realizados nem autorização real.
+
+% AVISO-IA:INICIO
+\textit{Uso de IA: Claude Sonnet 5.5 e OpenAI Codex (GPT-6) apoiaram a elaboração e a revisão desta entrega; o grupo é responsável pelo conteúdo (CNPq, 2026).}
+
+% AVISO-IA:FIM
+\end{document}

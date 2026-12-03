@@ -25,3 +25,12 @@ cd /mnt/c/Users/Cadu/Documents/GitHub/_POS-PPCA-GPTI_2026-2/_grupo/P4A/entregas/
 bash compilar.sh              # os 6 documentos
 bash compilar.sh limpar       # apaga auxiliares de out/
 ```
+
+## Versão de envio (`TEX/envio/`)
+
+Gera a versão final para enviar: sem grifo azul e sem marcas de revisão (`\revisaofalse` + `\revtextotrue`), a partir dos `.tex` atuais. **Não altera** `MD/`, os `.tex` nem `TEX/out/` e **não apaga nada**: só sobrescreve os arquivos de `TEX/envio/` (6 PDFs, 6 `.tex` limpos, `figuras/` e `MD/` com os 6 Markdown). Se o Markdown mudou, rode antes `python3 ferramentas/gerar_tex.py` (regenera os `.tex`).
+
+```
+cd /mnt/c/Users/Cadu/Documents/GitHub/_POS-PPCA-GPTI_2026-2/_grupo/P4A/entregas/TEX
+bash envio.sh                 # gera/atualiza envio/ (versão de envio)
+```
