@@ -25,8 +25,5 @@ Seis arquivos exigidos, em `MD/`: relatório, pôster e lições, em português 
 ```
 cd /mnt/c/Users/Cadu/Documents/GitHub/_POS-PPCA-GPTI_2026-2/_grupo/P4B/entregas/TEX
 bash compilar.sh              # os 6 documentos
-bash compilar.sh relatorio    # só relatórios PT e EN
-bash compilar.sh poster       # só pôsteres
-bash compilar.sh licoes       # só lições
 bash compilar.sh limpar       # apaga auxiliares de out/
 ```
