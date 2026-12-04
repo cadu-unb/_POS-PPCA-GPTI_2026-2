@@ -13,6 +13,8 @@ In manual sorting, the cooperative usually knows only the total weight of the da
 
 PMBOK 8 (7 domains, 40 processes, 6 principles, 5 focus areas, *tailoring*) **+** GPH.SIPA consolidation (P3C [5]: 23 processes, among them **PV01–PV08**). Four steps of the PMBOK 8 tailoring process: **1** initial approach (hybrid per DSQ) · **2** tailor for the organization (17 choices; P3C with a non-redundancy test) · **3** tailor for the project (ten decisions, three gates) · **4** continuous improvement (review and triggers). Labels: **[PMI]** official · **[P3C]** consolidated academic proposal · **[ADAPT]** guide choice.
 
+**PMBOK extension:** need · development criteria · publication and format · development and maintenance (four P3C prescriptions, distinct from *tailoring*). The guide's own FSPC: guide decisions · matrix/sheets/gates · apply and review · R3 cooperatives. PISO reads value: demand → industrialization → solution → offer.
+
 ## Figure P1 — From R3 characteristics to decisions
 
 <!-- Future layout: three columns. Left: six R3 characteristics (self-management; productive inclusion; personal data; low digital maturity; multi-organizational network; evolution through DSQ configurations). Center: turquoise "tailoring" card: add · modify · remove · blend · align. Right: D1–D10 band with three diamonds G1, G2, G3. Dark blue = PMBOK 8; turquoise = guide adaptation. Alternative text: R3 characteristics filtered by tailoring result in ten decisions with three gates. -->

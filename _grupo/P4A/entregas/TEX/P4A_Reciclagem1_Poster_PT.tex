@@ -41,9 +41,11 @@
 \usepackage{soul}
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
+\definecolor{revlaranja}{RGB}{255,220,170}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -60,7 +62,7 @@
 \fi
 
 
-\newcommand{\corpo}{\fontsize{27}{32}\selectfont}
+\newcommand{\corpo}{\fontsize{21}{26}\selectfont}
 \def\LHead#1{\noindent{\LARGE\color{DarkBlue} #1}\smallskip}
 \newcommand{\quiteHuge}{\fontsize{50}{62}\selectfont}
 \def\Title#1{\begin{center}\noindent{\quiteHuge\color{DarkGreen}#1}\end{center}}
@@ -108,6 +110,10 @@ Na triagem manual, a cooperativa conhece em geral só o peso total do dia; reagi
 
 \begin{revblocoX}
 \revn{PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, \textit{tailoring}) \textbf{+} consolidação GPH.SIPA (P3C [5]: 23 processos, entre eles \textbf{PV01–PV08}). Quatro passos de adaptação do PMBOK 8: \textbf{1} abordagem inicial (híbrida por DSQ) · \textbf{2} adaptar para a organização (17 escolhas; P3C com teste de não redundância) · \textbf{3} adaptar para o projeto (dez decisões, três gates) · \textbf{4} melhoria contínua (revisão e gatilhos). Rótulos: \textbf{[PMI]} oficial · \textbf{[P3C]} proposta acadêmica consolidada · \textbf{[ADAPT]} escolha do guia.}
+
+\end{revblocoX}
+\begin{revblocoX}
+\revnatual{\textbf{Extensão PMBOK:} necessidade · critérios de desenvolvimento · publicação e formato · desenvolvimento e manutenção (quatro prescrições da P3C, distintas do \textit{tailoring}). O próprio guia, em F/S/P/C: orientar decisões · matriz/fichas/gates · aplicar e revisar · cooperativas R3. PISO lê o valor: procura \sRarr{} industrialização \sRarr{} solução \sRarr{} oferta.}
 
 \end{revblocoX}
 \begin{revdelX}

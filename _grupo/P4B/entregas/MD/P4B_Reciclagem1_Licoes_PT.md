@@ -20,7 +20,7 @@
 
 **7. Revisamos o que a entrega dependia de outras entregas.** A P3C e a ordem PV01–PV08 dos processos de Privacidade entraram depois da primeira versão (que usava P1–P8 da P3A), e o formato do relatório final passou ao PMBOK 6, item 4.7.3.3, como pediu o professor. Lição: registrar de que versão de cada insumo o trabalho depende, para reconferir quando ele mudar.
 
-**8. Verificar o *business case* e os portões achou falhas.** A recomendação de A2 vinha de notas ordinais sem soma nem teste; somamos (A2 = 15) e variamos os pesos: A2 segue à frente, e A1 só ganha se o custo pesar mais que aderência e prontidão, o que contradiz o objetivo; a justificativa continua **qualitativa**. Também o G1 pedia cotação e inventário que o cronograma só previa depois, e a operação em paralelo começava antes de a ferramenta ser aceita: reordenamos as semanas e criamos uma tabela de pré-requisitos dos portões.
+**8. Verificar o *business case* e os portões achou falhas.** A recomendação de A2 vinha de notas ordinais sem soma nem teste; somamos (A2 = 15) e variamos os pesos: A2 segue à frente **entre A0–A3** nos cenários centrais; A1 ganha com custo de peso 4. Retiramos as notas de A4 porque a solução de terceiros não foi pesquisada: sua avaliação exige produto, demonstração e cotação antes de G1. A justificativa continua **qualitativa**. Também reordenamos as semanas e os pré-requisitos dos portões.
 
 **9. A revisão cruzada e a validação ainda precisam acontecer.** Esta versão foi consolidada com apoio de IA a partir das entregas anteriores. A conferência pelos quatro integrantes, a equivalência PT/EN e a validação com cooperativa, encarregado de dados e gestor de projetos estão **pendentes**.
 

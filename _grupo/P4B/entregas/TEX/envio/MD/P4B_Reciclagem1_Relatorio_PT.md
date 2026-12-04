@@ -7,7 +7,7 @@
 
 ## Resumo
 
-Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da Reciclagem 1 (R3): **implantar a configuração DSQ1 — registro e visibilidade — em uma cooperativa-piloto**. Os cinco marcos formam uma cadeia coerente: *necessidades e lacunas → business case → plano de gestão de benefícios → termo de abertura → plano de gestão do projeto*. A necessidade parte de uma carência descrita para o componente: na triagem manual, a cooperativa conhece em geral só o peso total do dia, o que impede reagir à variabilidade do fluxo e dificulta comprovar massas. O *business case* compara cinco alternativas e recomenda uma ferramenta simples de registro, com operação desconectada e privacidade desde o desenho; a comparação é qualitativa e foi submetida a uma verificação de sensibilidade dos pesos; define também as condições para decidir se vale iniciar. O plano de benefícios apresenta seis benefícios, com indicadores, linha de base a obter, responsável e forma de acompanhamento após a entrega. O termo de abertura e o plano de gestão aplicam as regras do guia da P4A (dez decisões e três portões de decisão, com os processos de Privacidade PV01–PV08 da consolidação P3C), numa sequência de 12 semanas em que cada portão tem pré-requisitos explícitos, e declaram, a cada ponto, o que é fato do material da disciplina, o que é hipótese do grupo e o que ainda precisa ser obtido. Não há patrocinador, orçamento, medição nem autorização reais: o termo é uma **proposta acadêmica não assinada**, e as estimativas são hipóteses de trabalho. O relatório final (§10) segue o formato do PMBOK 6, item 4.7.3.3, aplicado ao trabalho acadêmico de preparar os marcos.
+Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da Reciclagem 1 (R3): **implantar a configuração DSQ1 — registro e visibilidade — em uma cooperativa-piloto**. Os cinco marcos formam uma cadeia coerente: *necessidades e lacunas → business case → plano de gestão de benefícios → termo de abertura → plano de gestão do projeto*. A necessidade parte de uma carência descrita para o componente: na triagem manual, a cooperativa conhece em geral só o peso total do dia, o que impede reagir à variabilidade do fluxo e dificulta comprovar massas. O *business case* identifica cinco alternativas, avalia A0–A3 e recomenda provisoriamente uma ferramenta simples de registro, com operação desconectada e privacidade desde o desenho; a comparação é qualitativa e foi submetida a uma verificação de sensibilidade dos pesos; define também as condições para decidir se vale iniciar. O plano de benefícios apresenta seis benefícios, com indicadores, linha de base a obter, responsável e forma de acompanhamento após a entrega. O termo de abertura e o plano de gestão aplicam as regras do guia da P4A (dez decisões e três portões de decisão, com os processos de Privacidade PV01–PV08 da consolidação P3C), numa sequência de 12 semanas em que cada portão tem pré-requisitos explícitos, e declaram, a cada ponto, o que é fato do material da disciplina, o que é hipótese do grupo e o que ainda precisa ser obtido. Não há patrocinador, orçamento, medição nem autorização reais: o termo é uma **proposta acadêmica não assinada**, e as estimativas são hipóteses de trabalho. O relatório final (§10) segue o formato do PMBOK 6, item 4.7.3.3, aplicado ao trabalho acadêmico de preparar os marcos.
 
 **Palavras-chave:** gêmeo digital; reciclagem via cooperativas; *business case*; gestão de benefícios; termo de abertura; plano de gestão do projeto; PMBOK 8; privacidade.
 
@@ -125,41 +125,41 @@ O *business case* é um estudo documentado de viabilidade econômica e de valor,
 | A1 | Melhorar o processo manual | Padronizar planilha e caderno, com digitação semanal e conferência em assembleia; sem ferramenta nova | [HIP] |
 | A2 | **Registro digital mínimo (DSQ1)** | Ferramenta simples, offline, de pesagem, fardos, estoque e vendas; painel agregado ao cooperado; relatório de conciliação; treinamento e transição | [GUIA] DSQ1 |
 | A3 | Ir direto à sombra instrumentada (DSQ2) | Incluir câmera na esteira e estimativa automática de composição já na primeira implantação | [DISC] DSQ2; exige RIPD antes [DISC, P2B] |
-| A4 | Solução pronta de terceiros | Contratar sistema comercial de gestão de cooperativas | [HIP]; não pesquisada; sem custo conhecido |
+| A4 | Solução pronta de terceiros | Contratar sistema comercial de gestão de cooperativas | [OBTER]; alternativa identificada, sem pesquisa de produtos, cotação ou avaliação de aderência |
 
 ### 4.2 Critérios e comparação
 
-Os critérios decorrem das necessidades (§3) e do guia: aderência a N1–N5, risco à pessoa (privacidade e renda do catador), custo e esforço, prazo até o primeiro benefício, capacidade de a cooperativa sustentar a solução, e prontidão para a próxima configuração. A tabela usa uma escala ordinal **1 (fraco) a 3 (forte)** e é **julgamento do grupo**, não medição.
+Os critérios decorrem das necessidades (§3) e do guia: aderência a N1–N5, risco à pessoa (privacidade e renda do catador), custo e esforço, prazo até o primeiro benefício, capacidade de a cooperativa sustentar a solução, e prontidão para a próxima configuração. A tabela usa uma escala ordinal **1 (fraco) a 3 (forte)** e é **julgamento do grupo**, não medição. A4 foi identificada, mas **não foi pesquisada**: fica sem nota e fora das somas até haver produto concreto, demonstração e cotação.
 
 **Tabela 4 — Comparação qualitativa das alternativas (julgamento do grupo).**
 
 | Critério | A0 | A1 | A2 | A3 | A4 |
 | --- | :-: | :-: | :-: | :-: | :-: |
-| Aderência às necessidades N1–N5 | 1 | 2 | 3 | 3 | 2 |
-| Baixo risco à pessoa | 3 | 3 | 3 | 1 | 2 |
-| Baixo custo e esforço | 3 | 3 | 2 | 1 | 1 |
-| Prazo até o primeiro benefício | 1 | 2 | 2 | 1 | 1 |
-| Sustentabilidade pela cooperativa | 3 | 2 | 2 | 1 | 1 |
-| Prontidão para a DSQ2 | 1 | 1 | 3 | 3 | 1 |
+| Aderência às necessidades N1–N5 | 1 | 2 | 3 | 3 | — |
+| Baixo risco à pessoa | 3 | 3 | 3 | 1 | — |
+| Baixo custo e esforço | 3 | 3 | 2 | 1 | — |
+| Prazo até o primeiro benefício | 1 | 2 | 2 | 1 | — |
+| Sustentabilidade pela cooperativa | 3 | 2 | 2 | 1 | — |
+| Prontidão para a DSQ2 | 1 | 1 | 3 | 3 | — |
 
-*Leitura:* A0 não atende às necessidades; A1 é barata e simples, mas mantém registros manuais dispersos e atualização semanal, insuficientes para a visibilidade diária pretendida; A3 atende mais, mas concentra maior risco à pessoa (imagens) e custo, e antecipa a configuração que o guia condiciona a RIPD; A4 é desconhecida (custo, aderência, dados). A2 equilibra aderência, risco, custo e prontidão segundo julgamento preliminar do grupo.
+*Leitura:* A0 não atende às necessidades; A1 é barata e simples, mas mantém registros manuais dispersos e atualização semanal, insuficientes para a visibilidade diária pretendida; A3 atende mais, mas concentra maior risco à pessoa (imagens) e custo, e antecipa a configuração que o guia condiciona a RIPD. **A4 não pode ser comparada por nota**: faltam verificação de funções, operação offline, custos totais, suporte, portabilidade e tratamento de dados. A2 equilibra aderência, risco, custo e prontidão **entre A0–A3**, segundo julgamento preliminar do grupo.
 
-**Soma e sensibilidade.** A soma simples das seis notas (pesos iguais) dá A0 = 12, A1 = 13, **A2 = 15**, A3 = 10 e A4 = 8. Como os pesos não foram calibrados com a cooperativa, repetimos a soma com pesos alterados (Tabela 4a). A2 permanece à frente quando se dobra o peso de "baixo risco à pessoa", de "baixo custo e esforço" ou de "sustentabilidade pela cooperativa". A1 só ultrapassa A2 quando o peso de "baixo custo e esforço" supera a soma do peso de "aderência às necessidades" com o dobro do de "prontidão para a DSQ2" (por exemplo, custo com peso 4 e os demais com peso 1, ou aderência e prontidão com peso zero), o que equivale a abandonar o objetivo do projeto de atender N1–N5 e preparar a DSQ2. A justificativa é **qualitativa**: notas ordinais de julgamento do grupo, sem valor financeiro (§4.4).
+**Soma e sensibilidade.** Para as alternativas **avaliadas (A0–A3)**, a soma simples das seis notas (pesos iguais) dá A0 = 12, A1 = 13, **A2 = 15** e A3 = 10. Como os pesos não foram calibrados com a cooperativa, repetimos a soma com pesos alterados (Tabela 4a). A2 permanece à frente das alternativas avaliadas quando se dobra o peso de "baixo risco à pessoa", de "baixo custo e esforço" ou de "sustentabilidade pela cooperativa". A1 ultrapassa A2 quando o peso de "baixo custo e esforço" supera a soma do peso de "aderência às necessidades" com o dobro do de "prontidão para a DSQ2" (por exemplo, custo com peso 4 e os demais com peso 1). Com aderência e prontidão zeradas, A0 e A1 empatam e superam A2. A justificativa é **qualitativa**: notas ordinais de julgamento do grupo, sem valor financeiro (§4.4). **A4 não integra esta conclusão de sensibilidade.**
 
 **Tabela 4a — Soma e sensibilidade (julgamento do grupo).** *Soma das notas da Tabela 4 multiplicadas pelos pesos; peso 1 salvo indicação.*
 
 | Cenário de pesos | A0 | A1 | A2 | A3 | A4 | Primeira |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: |
-| Pesos iguais | 12 | 13 | **15** | 10 | 8 | A2 |
-| "Baixo risco à pessoa" ×2 | 15 | 16 | **18** | 11 | 10 | A2 |
-| "Baixo custo e esforço" ×2 | 15 | 16 | **17** | 11 | 9 | A2 |
-| "Sustentabilidade pela cooperativa" ×2 | 15 | 15 | **17** | 11 | 9 | A2 |
-| "Baixo custo e esforço" ×4 (ponto de virada) | 21 | **22** | 21 | 13 | 11 | A1 |
-| "Aderência" e "prontidão" com peso 0 | 10 | 10 | 9 | 4 | 5 | A0 = A1 |
+| Pesos iguais | 12 | 13 | **15** | 10 | — | A2 |
+| "Baixo risco à pessoa" ×2 | 15 | 16 | **18** | 11 | — | A2 |
+| "Baixo custo e esforço" ×2 | 15 | 16 | **17** | 11 | — | A2 |
+| "Sustentabilidade pela cooperativa" ×2 | 15 | 15 | **17** | 11 | — | A2 |
+| "Baixo custo e esforço" ×4 (ponto de virada) | 21 | **22** | 21 | 13 | — | A1 |
+| "Aderência" e "prontidão" com peso 0 | 10 | 10 | 9 | 4 | — | A0 = A1 |
 
 ### 4.3 Opção recomendada e justificativa
 
-**Recomendação: A2, com A1 como alternativa de contingência.** A2 tem a maior soma com pesos iguais e nos três cenários de peso dobrado (Tabela 4a); a ordem só muda em cenários que desprezam a aderência às necessidades e a prontidão para a DSQ2. Se o portão G1 não for atendido (por exemplo, C2, sem responsável de operação, ou C3, sem recurso mínimo), a recomendação passa a A1, proposta à cooperativa como melhoria de processo, sem ferramenta nova; sua execução também depende de autorização da cooperativa.
+**Recomendação provisória: A2, com A1 como alternativa de contingência.** A2 tem a maior soma **entre A0–A3** com pesos iguais e nos três cenários de peso dobrado (Tabela 4a); a ordem muda se custo receber peso 4 ou se aderência e prontidão forem desprezadas. **A4 permanece aberta:** antes da decisão G1, pesquisar ao menos uma solução identificada, solicitar demonstração e cotação de implantação e operação, verificar funções N1–N5, uso offline, exportação/portabilidade, suporte e governança de dados; então pontuá-la pelos mesmos critérios e recalcular a comparação. Sem essa diligência, a superioridade de A2 sobre A4 **não está demonstrada**. Se G1 não for atendido (por exemplo, C2, sem responsável de operação, ou C3, sem recurso mínimo), A1 pode ser proposta à cooperativa como melhoria de processo, sem ferramenta nova; sua execução também depende de autorização.
 
 **Ligação com a necessidade.** A2 atende N1 e N2 com registro por lote, material e turno e conciliação; N3 com painel agregado; N4 com a base de dados e os critérios de avanço da DSQ1; N5 com inventário, avaliação de impacto e controles antes de iniciar o tratamento de dados pessoais do DSQ1 [GUIA, fichas D2 e D4].
 
@@ -203,12 +203,13 @@ O projeto **vale iniciar** se todas as condições abaixo forem atendidas; uma r
 | C4 | A necessidade N1–N2 foi **verificada** em CH-1? | Observação no galpão; linha de base iniciada |
 | C5 | Os dados previstos não incluem imagem, biometria nem dado individual além do mínimo? | Lista preliminar dos dados previstos (declaração de escopo); o inventário completo (PV01) é pré-requisito de G2 |
 | C6 | O risco residual à pessoa e à renda é aceitável com os controles previstos em alto nível (detalhados e testados até G2)? | Registro de risco aceito por responsável |
+| C7 | A alternativa A4 foi investigada antes de concluir a recomendação? | Busca de mercado documentada; demonstração e cotação de solução comparável, com notas recalculadas, ou justificativa documentada de ausência de produto comparável |
 
 A sequência completa dos portões e seus pré-requisitos está na Tabela 8b (§7.2).
 
 ### 4.8 Como este marco alimenta os seguintes
 
-A opção A2 e as condições C1–C6 alimentam o **termo de abertura** (propósito, escopo, critérios de aprovação, riscos iniciais) e os benefícios B1–B5 alimentam o **plano de benefícios**.
+A opção A2, **provisória até a diligência C7**, e as condições C1–C7 alimentam o **termo de abertura** (propósito, escopo, critérios de aprovação, riscos iniciais); os benefícios B1–B5 alimentam o **plano de benefícios**. Se A4 superar A2, revisar esses documentos antes da assinatura.
 
 ## 5. Marco 3 — Plano de gestão de benefícios
 
@@ -294,7 +295,7 @@ O termo de abertura é o documento emitido pelo iniciador ou patrocinador que **
 
 ### 6.2 Coerência com os marcos anteriores
 
-O propósito e os requisitos vêm das necessidades N1–N5; as entregas e a opção, do *business case* (A2); os objetivos e os critérios de aprovação, dos benefícios B1–B5; as condições para assinar o termo são as condições C1–C6 do portão G1. Se uma condição C não for atendida, o termo **não deve ser assinado**.
+O propósito e os requisitos vêm das necessidades N1–N5; as entregas e a opção, do *business case* (A2 provisória até C7); os objetivos e os critérios de aprovação, dos benefícios B1–B5; as condições para assinar o termo são as condições C1–C7 do portão G1. Se uma condição C não for atendida, o termo **não deve ser assinado**.
 
 ## 7. Marco 5 — Plano de gestão do projeto
 
@@ -325,7 +326,7 @@ O plano descreve como o projeto será executado, monitorado, controlado e encerr
 
 | Semana | Atividades principais | Marco ou portão | Ficha |
 | --- | --- | --- | --- |
-| 1–2 | Diligência prévia autorizada pela cooperativa: verificar H1–H5 e C1–C6; **cotação dos itens críticos** e da fonte de recurso; lista preliminar dos dados previstos (sem imagem, biometria nem dado individual); iniciar observação agregada, sem dados pessoais, para linha de base de quatro semanas | **M1 · G1 vale iniciar** (fim da semana 2); termo só é assinado após G1 | D1 |
+| 1–2 | Diligência prévia autorizada pela cooperativa: verificar H1–H5 e C1–C7; **cotação dos itens críticos**, fonte de recurso e pesquisa de A4 (§4.3); lista preliminar dos dados previstos (sem imagem, biometria nem dado individual); iniciar observação agregada, sem dados pessoais, para linha de base de quatro semanas | **M1 · G1 vale iniciar** (fim da semana 2); termo só é assinado após G1 | D1 |
 | 2–4 | Partes interessadas e titulares; **inventário completo (PV01)**; escopo e requisitos; planos integrados | **M2** plano integrado preliminar (semana 4), sujeito a G2 | D2, D3, D5–D7 |
 | 4–5 | Plano de privacidade (PV02); avaliação de impacto e decisão sobre RIPD (PV03); requisitos e controles (PV04); validação de bases legais | **M3 · G2 pode tratar dados pessoais do DSQ1** (fim da semana 5) | D4 |
 | 5 | Modelo de dados e regras de registro validados em assembleia | **M4** (semana 5) | D3, D8 |
@@ -338,7 +339,7 @@ O plano descreve como o projeto será executado, monitorado, controlado e encerr
 
 | Portão | Semana | Decide | Pré-requisitos | Evidência | Se não for atendido |
 | --- | --- | --- | --- | --- | --- |
-| G1 | Fim da 2 | Se vale iniciar e se o termo pode ser assinado | Necessidades verificadas em CH-1 (marco 1); *business case* com A2 recomendada (marco 2); cotação dos itens críticos e fonte; lista preliminar dos dados previstos; responsável de operação; ata | Condições C1–C6 com as evidências da §4.7 | Termo não assinado; repetir a diligência ou propor A1 (§4.3); nenhum dado pessoal tratado |
+| G1 | Fim da 2 | Se vale iniciar e se o termo pode ser assinado | Necessidades verificadas em CH-1 (marco 1); *business case* com recomendação recalculada após diligência de A4 (marco 2); cotação dos itens críticos e fonte; lista preliminar dos dados previstos; responsável de operação; ata | Condições C1–C7 com as evidências da §4.7 | Termo não assinado; repetir a diligência ou propor A1 (§4.3); nenhum dado pessoal tratado |
 | G2 | Fim da 5 | Se o projeto pode tratar dados pessoais do DSQ1 | G1 atendido; inventário completo (PV01, até a semana 4); plano de privacidade (PV02); avaliação de impacto e decisão sobre RIPD (PV03); requisitos e controles (PV04); bases legais a validar com o encarregado | Registro da decisão, inventário, plano e controles com responsável | Ferramenta só com dados fictícios; revisar escopo ou controles; operação em paralelo não começa |
 | G3 | Semana 11 | Avançar para nova DSQ ou repetir | M5 (ferramenta aceita) e operação em paralelo (semanas 8–10) concluídas; linha de base obtida | Medição de B1–B5 contra a linha de base; risco residual aceito; nenhuma nova finalidade sem avaliação (§7.4) | Repetir a operação ou ajustar; encerrar sem avançar; nova finalidade volta à ficha D4 e a novo G1 |
 
@@ -415,7 +416,7 @@ O inventário de dados do projeto, em hipótese, inclui: dados de identificaçã
 
 ## 9. Limites e conclusão
 
-**Limites.** (i) Projeto hipotético; CH-1 é fictícia. (ii) Estimativas de prazo, esforço e metas são hipóteses sem base empírica. (iii) Sem custos, sem patrocinador, sem autorização e sem linha de base. (iv) Fatos sobre o R3 vêm de documentos do grupo, não de campo. (v) Bases legais e necessidade de RIPD exigem análise jurídica. (vi) A P3C é proposta acadêmica e o guia da P4A a aplica com lacunas declaradas (§3.3 da P4A). (vii) A comparação de alternativas é qualitativa; a sensibilidade (Tabela 4a) testa os pesos, não as notas.
+**Limites.** (i) Projeto hipotético; CH-1 é fictícia. (ii) Estimativas de prazo, esforço e metas são hipóteses sem base empírica. (iii) Sem custos, sem patrocinador, sem autorização e sem linha de base. (iv) Fatos sobre o R3 vêm de documentos do grupo, não de campo. (v) Bases legais e necessidade de RIPD exigem análise jurídica. (vi) A P3C é proposta acadêmica e o guia da P4A a aplica com lacunas declaradas (§3.3 da P4A). (vii) A comparação é qualitativa: a sensibilidade (Tabela 4a) testa pesos, não notas; **A4 não foi pesquisada nem pontuada**, e a recomendação A2 só se sustenta perante A0–A3 até completar a diligência de §4.3.
 
 **Conclusão.** Os cinco marcos descrevem **o mesmo projeto**: da necessidade de registro conferível (N1–N5), passam pela escolha de uma solução mínima (A2), pelos benefícios mensuráveis com plano para obter a linha de base (B1–B5), pelo termo de abertura proposto e pelo plano de gestão que aplica o guia. O projeto só deve começar se o portão G1 for atendido; nada aqui afirma que isso aconteceu.
 

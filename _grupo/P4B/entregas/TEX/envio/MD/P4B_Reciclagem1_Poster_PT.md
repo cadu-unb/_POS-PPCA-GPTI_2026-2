@@ -28,11 +28,11 @@ Na triagem manual descrita para o R3, conhece-se em geral só o **peso total do 
 | A1 melhorar o processo manual | Simples, com dados dispersos; **contingência sujeita a autorização** |
 | **A2 registro digital mínimo (DSQ1)** | **Recomendada:** equilibra aderência, risco, custo e prontidão |
 | A3 câmera na esteira (DSQ2) já de início | Maior risco à pessoa e custo; exige RIPD antes |
-| A4 solução de terceiros | Desconhecida; não pesquisada |
+| A4 solução de terceiros | Não pesquisada nem pontuada; avaliar antes de G1 |
 
-**Soma ordinal (pesos iguais):** A2 = 15; A1 = 13; A0 = 12; A3 = 10; A4 = 8. A2 segue à frente se o peso de risco, custo ou sustentabilidade for dobrado; A1 só passa à frente se o custo pesar mais que a aderência somada ao dobro da prontidão. Justificativa **qualitativa**, sem valor financeiro.
+**Soma ordinal (pesos iguais, só A0–A3):** A2 = 15; A1 = 13; A0 = 12; A3 = 10. A2 segue à frente se o peso de risco, custo ou sustentabilidade for dobrado; A1 passa se custo tiver peso 4. **A4 exige pesquisa, demonstração e cotação antes da decisão; A2 não foi comparada a ela.** Justificativa qualitativa, sem valor financeiro.
 
-**Vale iniciar (G1)** se: assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo (cotação e fonte) · necessidade verificada na cooperativa · dados previstos sem imagem nem dado individual além do mínimo para operadores (lista preliminar; inventário completo antes de G2) · risco residual aceito.
+**Vale iniciar (G1)** se: assembleia aprovou · há responsável pela operação após o projeto · há recurso mínimo (cotação e fonte) · necessidade verificada na cooperativa · dados previstos sem imagem nem dado individual além do mínimo para operadores (lista preliminar; inventário completo antes de G2) · risco residual aceito · **A4 pesquisada ou ausência de solução comparável justificada**.
 
 ## 3. Benefícios (metas ilustrativas, a calibrar com a linha de base)
 

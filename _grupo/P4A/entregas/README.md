@@ -18,7 +18,7 @@ Seis arquivos exigidos, em `MD/`: relatório, pôster e lições, em português 
 - `compilar.sh` compila (duas passagens cada): `bash compilar.sh` (tudo), `relatorio`, `poster` ou `licoes`. Requer `pdflatex` com `a0poster`, `tikz`, `adjustbox`, `titlesec`, `tocloft`, `fancyhdr`, `longtable`.
 - Ajustes do pôster (tamanho do texto, divisão das colunas) em `POSTER_FONT` e `POSTER_SPLIT`, no topo do gerador.
 - Siglas do relatório: dicionário `SIGLAS` no gerador (só expansões sustentadas pelo texto).
-- **Marcação de revisão (o que mudou).** O gerador compara cada Markdown com o seu par em `MD/anterior/` (versão anterior, mesmos nomes de arquivo; cópia do commit anterior à aplicação da P3C e das PV01–PV08) e marca no `.tex` o que é novo ou foi reformulado, por frase. Cada `.tex` tem, no início, as mesmas chaves do artigo STE: `\revisaotrue/\revisaofalse` (grifo azul ligado/desligado) e `\revtextotrue/\revtextofalse` (texto novo incluído / volta ao texto anterior). Basta trocar a palavra na linha e compilar, sem regerar. **Para entregar: `\revisaofalse` + `\revtextotrue`.** Os `.tex` e PDFs gerados agora saem com o grifo ligado. Valores iniciais: `REV_GRIFO` e `REV_TEXTO` no topo do gerador (ou as variáveis de ambiente `REV_GRIFO=0`, `REV_TEXTO=0`; `REV_OFF=1` desliga a comparação). Para comparar com outra versão, substitua os arquivos de `MD/anterior/`. Limite do modo `\revtextofalse`: seções, tabelas e figuras removidas não voltam, e a lista de siglas não é comparada.
+- **Marcação de revisão.** O gerador compara `MD/` com `MD/anterior/`: trechos anteriores à revisão atual continuam em **azul**. Compara também as chamadas de revisão do `.tex` atual com as do commit base `b6cfcbac` (fixado em `REV_BASE_COMMIT`): trechos desta rodada ficam em **laranja**. As chaves `\revisaotrue/\revisaofalse` ligam e desligam os grifos na versão de trabalho; `\revtextotrue/\revtextofalse` alternam o texto novo e o anterior, com a limitação de que seções, tabelas e figuras removidas não voltam. Para a versão limpa, use `bash envio.sh`, que gera `.tex` diretamente dos Markdown sem comandos de revisão.
 
 ```
 cd /mnt/c/Users/Cadu/Documents/GitHub/_POS-PPCA-GPTI_2026-2/_grupo/P4A/entregas/TEX
@@ -28,7 +28,7 @@ bash compilar.sh limpar       # apaga auxiliares de out/
 
 ## Versão de envio (`TEX/envio/`)
 
-Gera a versão final para enviar: sem grifo azul e sem marcas de revisão (`\revisaofalse` + `\revtextotrue`), a partir dos `.tex` atuais. **Não altera** `MD/`, os `.tex` nem `TEX/out/` e **não apaga nada**: só sobrescreve os arquivos de `TEX/envio/` (6 PDFs, 6 `.tex` limpos, `figuras/` e `MD/` com os 6 Markdown). Se o Markdown mudou, rode antes `python3 ferramentas/gerar_tex.py` (regenera os `.tex`).
+Gera a versão final para enviar, sem grifos nem macros de revisão, diretamente de `MD/`. **Não altera** `MD/`, os `.tex` da raiz nem `TEX/out/`; atualiza os arquivos de `TEX/envio/` (6 PDFs, 6 `.tex` limpos, `figuras/` e `MD/` com os 6 Markdown).
 
 ```
 cd /mnt/c/Users/Cadu/Documents/GitHub/_POS-PPCA-GPTI_2026-2/_grupo/P4A/entregas/TEX

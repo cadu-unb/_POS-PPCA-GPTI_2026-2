@@ -7,7 +7,7 @@
 
 ## Abstract
 
-This report sets out the initial milestones of a digital twin project for Recycling 1 (R3): **deploying the DSQ1 configuration — registration and visibility — in a pilot cooperative**. The five milestones form a coherent chain: *needs and gaps → business case → benefits management plan → project charter → project management plan*. The need stems from a shortcoming described for the component: in manual sorting, the cooperative generally knows only the total weight of the day, which prevents reacting to flow variability and makes it hard to substantiate masses. The *business case* compares five alternatives and recommends a simple registration tool, with disconnected operation and privacy by design; the comparison is qualitative and was subjected to a weight-sensitivity check; it also defines the conditions for deciding whether it is worth starting. The benefits management plan presents six benefits, with indicators, a baseline to be obtained, a responsible party, and a means of follow-up after delivery. The project charter and the management plan apply the rules of the P4A guide (ten decisions and three decision gates, with the PV01–PV08 Privacy processes of the P3C consolidation), in a 12-week sequence in which each gate has explicit prerequisites, and declare, at each point, what is fact from the course material, what is a hypothesis of the group, and what still needs to be obtained. There is no real sponsor, budget, measurement, or authorization: the charter is an **unsigned academic proposal**, and the estimates are working hypotheses. The final report (§10) follows the PMBOK 6 format, item 4.7.3.3, applied to the academic work of preparing the milestones.
+This report sets out the initial milestones of a digital twin project for Recycling 1 (R3): **deploying the DSQ1 configuration — registration and visibility — in a pilot cooperative**. The five milestones form a coherent chain: *needs and gaps → business case → benefits management plan → project charter → project management plan*. The need stems from a shortcoming described for the component: in manual sorting, the cooperative generally knows only the total weight of the day, which prevents reacting to flow variability and makes it hard to substantiate masses. The *business case* identifies five alternatives, scores A0–A3 and provisionally recommends a simple registration tool, with disconnected operation and privacy by design; the comparison is qualitative and was subjected to a weight-sensitivity check; it also defines the conditions for deciding whether it is worth starting. The benefits management plan presents six benefits, with indicators, a baseline to be obtained, a responsible party, and a means of follow-up after delivery. The project charter and the management plan apply the rules of the P4A guide (ten decisions and three decision gates, with the PV01–PV08 Privacy processes of the P3C consolidation), in a 12-week sequence in which each gate has explicit prerequisites, and declare, at each point, what is fact from the course material, what is a hypothesis of the group, and what still needs to be obtained. There is no real sponsor, budget, measurement, or authorization: the charter is an **unsigned academic proposal**, and the estimates are working hypotheses. The final report (§10) follows the PMBOK 6 format, item 4.7.3.3, applied to the academic work of preparing the milestones.
 
 **Keywords:** digital twin; recycling via cooperatives; *business case*; benefits management; project charter; project management plan; PMBOK 8; privacy.
 
@@ -125,41 +125,41 @@ The *business case* is a documented study of economic feasibility and value, whi
 | A1 | Improve the manual process | Standardize spreadsheet and notebook, with weekly data entry and verification in assembly; no new tool | [HYP] |
 | A2 | **Minimal digital registration (DSQ1)** | Simple, offline tool for weighing, bales, inventory, and sales; aggregated dashboard for the cooperative member; reconciliation report; training and transition | [GUIDE] DSQ1 |
 | A3 | Go straight to the instrumented shadow (DSQ2) | Include a camera on the conveyor belt and automatic estimation of composition already in the first deployment | [COURSE] DSQ2; requires a DPIA (RIPD) beforehand [COURSE, P2B] |
-| A4 | Off-the-shelf third-party solution | Contract a commercial cooperative management system | [HYP]; not researched; no known cost |
+| A4 | Off-the-shelf third-party solution | Contract a commercial cooperative management system | [TO OBTAIN]; alternative identified, without product research, quotation, or fit assessment |
 
 ### 4.2 Criteria and comparison
 
-The criteria follow from the needs (§3) and from the guide: adherence to N1–N5, risk to the person (privacy and the waste picker's income), cost and effort, time to the first benefit, the cooperative's capacity to sustain the solution, and readiness for the next configuration. The table uses an ordinal scale from **1 (weak) to 3 (strong)** and is a **judgment of the group**, not a measurement.
+The criteria follow from the needs (§3) and from the guide: adherence to N1–N5, risk to the person (privacy and the waste picker's income), cost and effort, time to the first benefit, the cooperative's capacity to sustain the solution, and readiness for the next configuration. The table uses an ordinal scale from **1 (weak) to 3 (strong)** and is a **judgment of the group**, not a measurement. A4 was identified but **not researched**: it remains unscored and outside the sums until a concrete product, demonstration, and quotation are available.
 
 **Table 4 — Qualitative comparison of the alternatives (judgment of the group).**
 
 | Criterion | A0 | A1 | A2 | A3 | A4 |
 | --- | :-: | :-: | :-: | :-: | :-: |
-| Adherence to needs N1–N5 | 1 | 2 | 3 | 3 | 2 |
-| Low risk to the person | 3 | 3 | 3 | 1 | 2 |
-| Low cost and effort | 3 | 3 | 2 | 1 | 1 |
-| Time to the first benefit | 1 | 2 | 2 | 1 | 1 |
-| Sustainability by the cooperative | 3 | 2 | 2 | 1 | 1 |
-| Readiness for DSQ2 | 1 | 1 | 3 | 3 | 1 |
+| Adherence to needs N1–N5 | 1 | 2 | 3 | 3 | — |
+| Low risk to the person | 3 | 3 | 3 | 1 | — |
+| Low cost and effort | 3 | 3 | 2 | 1 | — |
+| Time to the first benefit | 1 | 2 | 2 | 1 | — |
+| Sustainability by the cooperative | 3 | 2 | 2 | 1 | — |
+| Readiness for DSQ2 | 1 | 1 | 3 | 3 | — |
 
-*Reading:* A0 does not meet the needs; A1 is cheap and simple, but keeps scattered manual records and weekly updates, insufficient for the intended daily visibility; A3 meets more, but concentrates greater risk to people (images) and cost, and anticipates the configuration that the guide conditions on a DPIA (RIPD); A4 is unknown (cost, fit, data). A2 balances fit, risk, cost and readiness in the group's preliminary judgment.
+*Reading:* A0 does not meet the needs; A1 is cheap and simple, but keeps scattered manual records and weekly updates, insufficient for the intended daily visibility; A3 meets more, but concentrates greater risk to people (images) and cost, and anticipates the configuration that the guide conditions on a DPIA (RIPD). **A4 cannot be compared by score**: its functions, offline operation, total cost, support, portability, and data processing remain unverified. A2 balances fit, risk, cost and readiness **among A0–A3**, in the group's preliminary judgment.
 
-**Sum and sensitivity.** The simple sum of the six scores (equal weights) gives A0 = 12, A1 = 13, **A2 = 15**, A3 = 10 and A4 = 8. Since the weights were not calibrated with the cooperative, we repeated the sum with altered weights (Table 4a). A2 stays ahead when the weight of "low risk to the person", of "low cost and effort" or of "sustainability by the cooperative" is doubled. A1 overtakes A2 only when the weight of "low cost and effort" exceeds the weight of "adherence to needs" plus twice the weight of "readiness for DSQ2" (for example, cost with weight 4 and the others with weight 1, or adherence and readiness with weight zero), which amounts to abandoning the project's objective of meeting N1–N5 and preparing DSQ2. The justification is **qualitative**: ordinal scores from the group's judgment, with no financial value (§4.4).
+**Sum and sensitivity.** For the **scored alternatives (A0–A3)**, the simple sum of the six scores (equal weights) gives A0 = 12, A1 = 13, **A2 = 15**, and A3 = 10. Since the weights were not calibrated with the cooperative, we repeated the sum with altered weights (Table 4a). A2 stays ahead of the scored alternatives when the weight of "low risk to the person", "low cost and effort", or "sustainability by the cooperative" is doubled. A1 overtakes A2 when the weight of "low cost and effort" exceeds the weight of "adherence to needs" plus twice that of "readiness for DSQ2" (for example, cost with weight 4 and the others with weight 1). With adherence and readiness set to zero, A0 and A1 tie and exceed A2. The justification is **qualitative**: ordinal scores from the group's judgment, with no financial value (§4.4). **A4 is outside this sensitivity conclusion.**
 
 **Table 4a — Sum and sensitivity (judgment of the group).** *Sum of the scores in Table 4 multiplied by the weights; weight 1 unless indicated.*
 
 | Weight scenario | A0 | A1 | A2 | A3 | A4 | First |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: |
-| Equal weights | 12 | 13 | **15** | 10 | 8 | A2 |
-| "Low risk to the person" ×2 | 15 | 16 | **18** | 11 | 10 | A2 |
-| "Low cost and effort" ×2 | 15 | 16 | **17** | 11 | 9 | A2 |
-| "Sustainability by the cooperative" ×2 | 15 | 15 | **17** | 11 | 9 | A2 |
-| "Low cost and effort" ×4 (tipping point) | 21 | **22** | 21 | 13 | 11 | A1 |
-| "Adherence" and "readiness" with weight 0 | 10 | 10 | 9 | 4 | 5 | A0 = A1 |
+| Equal weights | 12 | 13 | **15** | 10 | — | A2 |
+| "Low risk to the person" ×2 | 15 | 16 | **18** | 11 | — | A2 |
+| "Low cost and effort" ×2 | 15 | 16 | **17** | 11 | — | A2 |
+| "Sustainability by the cooperative" ×2 | 15 | 15 | **17** | 11 | — | A2 |
+| "Low cost and effort" ×4 (tipping point) | 21 | **22** | 21 | 13 | — | A1 |
+| "Adherence" and "readiness" with weight 0 | 10 | 10 | 9 | 4 | — | A0 = A1 |
 
 ### 4.3 Recommended option and justification
 
-**Recommendation: A2, with A1 as a contingency alternative.** A2 has the highest sum with equal weights and in the three doubled-weight scenarios (Table 4a); the order changes only in scenarios that disregard adherence to the needs and readiness for DSQ2. If gate G1 is not met (for example, C2, no operation owner, or C3, no minimum resource), the recommendation becomes A1, proposed to the cooperative as a process improvement without a new tool; its implementation also requires the cooperative's authorization.
+**Provisional recommendation: A2, with A1 as a contingency alternative.** A2 has the highest sum **among A0–A3** with equal weights and in the three doubled-weight scenarios (Table 4a); the order changes if cost has weight 4 or adherence and readiness are disregarded. **A4 remains open:** before gate G1, research at least one identified product, request a demonstration and implementation and operating cost quotations, verify N1–N5 functions, offline use, data export/portability, support, and data governance; then score it by the same criteria and recalculate the comparison. Without this diligence, A2's superiority to A4 **has not been demonstrated**. If G1 is not met (for example, C2, no operation owner, or C3, no minimum resource), A1 may be proposed to the cooperative as a process improvement without a new tool; its implementation also requires authorization.
 
 **Link to the need.** A2 meets N1 and N2 with registration by batch, material and shift and with reconciliation; N3 with the aggregated dashboard; N4 with the data basis and DSQ1 advancement criteria; N5 with inventory, impact assessment and controls before DSQ1 personal data processing begins [GUIDE, sheets D2 and D4].
 
@@ -203,12 +203,13 @@ The project is **worth starting** if all the conditions below are met; an answer
 | C4 | Was need N1–N2 **verified** in CH-1? | Observation in the shed; baseline started |
 | C5 | Do the planned data exclude images, biometrics, and individual data beyond the minimum? | Preliminary list of planned data (scope statement); the complete inventory (PV01) is a prerequisite of G2 |
 | C6 | Is the residual risk to the person and to income acceptable with the controls planned at a high level (detailed and tested by G2)? | Record of risk accepted by the responsible party |
+| C7 | Was A4 investigated before the recommendation was concluded? | Documented market search; demonstration and quotation for a comparable product with scores recalculated, or a documented reason why no comparable product was found |
 
 The full sequence of gates and their prerequisites is in Table 8b (§7.2).
 
 ### 4.8 How this milestone feeds the following ones
 
-Option A2 and conditions C1–C6 feed the **project charter** (purpose, scope, approval criteria, initial risks), and benefits B1–B5 feed the **benefits management plan**.
+Option A2, **provisional until C7 diligence**, and conditions C1–C7 feed the **project charter** (purpose, scope, approval criteria, initial risks); benefits B1–B5 feed the **benefits management plan**. If A4 exceeds A2, revise these documents before signature.
 ## 5. Milestone document 3 — Benefits management plan
 
 The benefits management plan describes how and when the benefits will be delivered and the mechanisms for measuring them. Typical elements: target benefits, strategic alignment, realization timeframe, benefit owner, metrics, assumptions, and risks [1]. Data from the *business case* and the needs assessment feed the plan, which must remain aligned with the project charter and the management plan throughout the life cycle [1].
@@ -293,7 +294,7 @@ The project charter is the document issued by the initiator or sponsor that **fo
 
 ### 6.2 Coherence with the previous milestone documents
 
-The purpose and requirements come from needs N1–N5; the deliverables and the option, from the *business case* (A2); the objectives and approval criteria, from benefits B1–B5; the conditions for signing the charter are conditions C1–C6 of gate G1. If a condition C is not met, the charter **must not be signed**.
+The purpose and requirements come from needs N1–N5; the deliverables and the option, from the *business case* (A2 provisional until C7); the objectives and approval criteria, from benefits B1–B5; the conditions for signing the charter are conditions C1–C7 of gate G1. If a condition C is not met, the charter **must not be signed**.
 
 ## 7. Milestone document 5 — Project management plan
 
@@ -324,7 +325,7 @@ The plan describes how the project will be executed, monitored, controlled, and 
 
 | Week | Main activities | Milestone or gate | Sheet |
 | --- | --- | --- | --- |
-| 1–2 | Pre-project due diligence authorized by the cooperative: verify H1–H5 and C1–C6; **quotation for the critical items** and the funding source; preliminary list of planned data (no images, biometrics, or individual data); start aggregate observation without personal data for the four-week baseline | **M1 · G1 worth starting** (end of week 2); charter signed only after G1 | D1 |
+| 1–2 | Pre-project due diligence authorized by the cooperative: verify H1–H5 and C1–C7; **quotation for the critical items**, funding source, and A4 research (§4.3); preliminary list of planned data (no images, biometrics, or individual data); start aggregate observation without personal data for the four-week baseline | **M1 · G1 worth starting** (end of week 2); charter signed only after G1 | D1 |
 | 2–4 | Stakeholders and data subjects; **complete inventory (PV01)**; scope and requirements; integrated plans | **M2** preliminary integrated plan (week 4), subject to G2 | D2, D3, D5–D7 |
 | 4–5 | Privacy plan (PV02); impact assessment and decision on DPIA (RIPD) (PV03); requirements and controls (PV04); validation of legal bases | **M3 · G2 may process DSQ1 personal data** (end of week 5) | D4 |
 | 5 | Data model and recording rules validated in assembly | **M4** (week 5) | D3, D8 |
@@ -337,7 +338,7 @@ The plan describes how the project will be executed, monitored, controlled, and 
 
 | Gate | Week | Decides | Prerequisites | Evidence | If not met |
 | --- | --- | --- | --- | --- | --- |
-| G1 | End of 2 | Whether it is worth starting and whether the charter may be signed | Needs verified in CH-1 (milestone 1); *business case* with A2 recommended (milestone 2); quotation for the critical items and source; preliminary list of planned data; operation owner; minutes | Conditions C1–C6 with the evidence of §4.7 | Charter not signed; repeat the due diligence or propose A1 (§4.3); no personal data processed |
+| G1 | End of 2 | Whether it is worth starting and whether the charter may be signed | Needs verified in CH-1 (milestone 1); *business case* with recommendation recalculated after A4 diligence (milestone 2); quotation for the critical items and source; preliminary list of planned data; operation owner; minutes | Conditions C1–C7 with the evidence of §4.7 | Charter not signed; repeat the due diligence or propose A1 (§4.3); no personal data processed |
 | G2 | End of 5 | Whether the project may process DSQ1 personal data | G1 met; complete inventory (PV01, by week 4); privacy plan (PV02); impact assessment and decision on DPIA (RIPD) (PV03); requirements and controls (PV04); legal bases to be validated with the data protection officer (encarregado) | Record of the decision, inventory, plan, and controls with an owner | Tool only with fictitious data; revise scope or controls; parallel operation does not start |
 | G3 | Week 11 | Advance to a new DSQ or repeat | M5 (tool accepted) and parallel operation (weeks 8–10) completed; baseline obtained | Measurement of B1–B5 against the baseline; residual risk accepted; no new purpose without assessment (§7.4) | Repeat the operation or adjust; close without advancing; a new purpose returns to sheet D4 and to a new G1 |
 
@@ -413,7 +414,7 @@ The project's data inventory, as a hypothesis, includes: minimal identification 
 
 ## 9. Limits and conclusion
 
-**Limits.** (i) Hypothetical project; CH-1 is fictitious. (ii) Estimates of schedule, effort, and targets are hypotheses without an empirical basis. (iii) No costs, no sponsor, no authorization, and no baseline. (iv) Facts about R3 come from group documents, not from fieldwork. (v) Legal bases and the need for a DPIA require legal analysis. (vi) P3C is an academic proposal and the P4A guide applies it with declared gaps (§3.3 of P4A). (vii) The comparison of alternatives is qualitative; the sensitivity check (Table 4a) tests the weights, not the scores.
+**Limits.** (i) Hypothetical project; CH-1 is fictitious. (ii) Estimates of schedule, effort, and targets are hypotheses without an empirical basis. (iii) No costs, no sponsor, no authorization, and no baseline. (iv) Facts about R3 come from group documents, not from fieldwork. (v) Legal bases and the need for a DPIA require legal analysis. (vi) P3C is an academic proposal and the P4A guide applies it with declared gaps (§3.3 of P4A). (vii) The comparison is qualitative: sensitivity (Table 4a) tests weights, not scores; **A4 has not been researched or scored**, and the A2 recommendation only holds against A0–A3 until the diligence in §4.3 is completed.
 
 **Conclusion.** The five milestones describe **the same project**: from the need for a verifiable record (N1–N5), through the choice of a minimal solution (A2), through measurable benefits with a plan to obtain the baseline (B1–B5), to the proposed project charter and the management plan that applies the guide. The project should begin only if gate G1 is met; nothing here asserts that this has happened.
 
@@ -431,7 +432,7 @@ This item follows the adapted format of the PMBOK 6 Final report, item 4.7.3.3 [
 
 | Category of the format | Treatment in this report | Where |
 | --- | --- | --- |
-| **1. Summary description of the project or phase** | *Fact:* preparation of five initiation and planning milestones for the R3 DSQ1-Pilot project: needs and gaps, *business case* (five alternatives, recommendation, sensitivity, and gate G1), benefits management plan (six benefits), project charter (unsigned proposal), and management plan (twelve components, 12-week schedule with gate prerequisites, risks, and changes). | §3 to §7 |
+| **1. Summary description of the project or phase** | *Fact:* preparation of five initiation and planning milestones for the R3 DSQ1-Pilot project: needs and gaps, *business case* (five alternatives, four scored, provisional recommendation, sensitivity, and gate G1), benefits management plan (six benefits), project charter (unsigned proposal), and management plan (twelve components, 12-week schedule with gate prerequisites, risks, and changes). | §3 to §7 |
 | **2. Scope objectives, criteria, and completion evidence** | *Scope:* a coherent chain of five milestones on a delimited project. *Completion criterion:* sections 3 to 8 produced and Table 9 consistent with the schedule. *Evidence (fact):* Tables 2 to 9, including Tables 4a, 8a, and 8b. *Limit:* no execution, no authorization, and no field data. | §2 to §8 |
 | **3. Quality objectives, verification, and variances** | *Objectives:* consistency among objectives, indicators, deadlines, costs, owners, and risks; traceability to the guide; condition labels. *Fact:* Table 9, §8.2, and Table 1. *Variances:* the first version used the P1–P8 processes of P3A, a schedule in which the gates required evidence not yet produced, and the PMBOK 8 format; this version adopts PV01–PV08, the revised gate sequence (Table 8b), the sensitivity check (Table 4a), and the PMBOK 6 format. *Pending:* the final check by the authors of numbers, references, PT/EN equivalence, and coherence among report, poster, and lessons; page count to be checked after typesetting; no external review. | §1, §4.2, §7.2, §8 |
 | **4. Cost objectives and variances** | *Fact:* no financial budget for this work; the effort of the preparation team was not measured. *Estimate:* costs of the hypothetical project **not estimated in monetary terms**; project effort (13 to 16 person-weeks) as an order-of-magnitude hypothesis, which is not the cost of this work. | §4.5 |

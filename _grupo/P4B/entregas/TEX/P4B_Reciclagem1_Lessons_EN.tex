@@ -45,9 +45,11 @@
 \usepackage{soul}
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
+\definecolor{revlaranja}{RGB}{255,220,170}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -122,7 +124,7 @@
 
 \end{revblocoX}
 \begin{revblocoX}
-\revn{\textbf{8. Checking the \textit{business case} and the gates found flaws.} The recommendation of A2 came from ordinal scores with no sum or test; we added the sum (A2 = 15) and varied the weights: A2 stays ahead, and A1 wins only if cost outweighs adherence and readiness, which contradicts the project's objective; the justification remains \textbf{qualitative}. Also, G1 asked for a quotation and an inventory that the schedule only provided later, and parallel operation started before the tool was accepted: we reordered the weeks and added a table of gate prerequisites.}
+\revnatual{\textbf{8. Checking the \textit{business case} and the gates found flaws.} The recommendation of A2 came from ordinal scores with no sum or test; we added the sum (A2 = 15) and varied the weights: A2 stays ahead \textbf{among A0–A3} in the central scenarios; A1 wins when cost has weight 4. We removed A4's scores because the third-party solution was not researched: it requires a product, demonstration, and quotation before G1. The justification remains \textbf{qualitative}. We also reordered the weeks and gate prerequisites.}
 
 \end{revblocoX}
 \revn{\textbf{9. Cross-review and validation still need to happen.} This version was consolidated with AI support from the previous deliverables. Checking by the four members, PT/EN equivalence and validation with the cooperative, the data protection officer (encarregado) and the project manager are \textbf{pending}.}\revo{\textbf{7. Cross-review and validation still need to happen.} This version was consolidated in a single pass, with AI support, from the previous deliverables. Checking by the four members, verification of PT/EN equivalence and validation with the cooperative, the data protection officer (encarregado) and the project manager are \textbf{pending}.}

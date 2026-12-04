@@ -28,11 +28,11 @@ In manual sorting as described for R3, generally only the **total weight of the 
 | A1 improve the manual process | Simple, with scattered data; **contingency subject to authorization** |
 | **A2 minimal digital record (DSQ1)** | **Recommended:** balances fit, risk, cost and readiness |
 | A3 camera on the conveyor belt (DSQ2) from the start | Higher risk to the person and higher cost; requires a DPIA (RIPD) first |
-| A4 third-party solution | Unknown; not researched |
+| A4 third-party solution | Not researched or scored; assess before G1 |
 
-**Ordinal sum (equal weights):** A2 = 15; A1 = 13; A0 = 12; A3 = 10; A4 = 8. A2 stays ahead if the weight of risk, cost or sustainability is doubled; A1 overtakes it only if cost weighs more than adherence plus twice readiness. **Qualitative** justification, no financial value.
+**Ordinal sum (equal weights, A0–A3 only):** A2 = 15; A1 = 13; A0 = 12; A3 = 10. A2 stays ahead if the weight of risk, cost or sustainability is doubled; A1 leads if cost has weight 4. **A4 requires research, demonstration and quotation before the decision; A2 has not been compared against it.** Qualitative justification, no financial value.
 
-**Worth starting (G1)** if: the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources (quotation and source) · the need was verified at the cooperative · planned data with no images or individual data beyond the minimum for operators (preliminary list; complete inventory before G2) · residual risk accepted.
+**Worth starting (G1)** if: the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources (quotation and source) · the need was verified at the cooperative · planned data with no images or individual data beyond the minimum for operators (preliminary list; complete inventory before G2) · residual risk accepted · **A4 researched or no comparable solution documented**.
 
 ## 3. Benefits (illustrative targets, to be calibrated with the baseline)
 

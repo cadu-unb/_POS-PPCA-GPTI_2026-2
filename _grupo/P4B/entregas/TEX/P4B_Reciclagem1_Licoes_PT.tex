@@ -45,9 +45,11 @@
 \usepackage{soul}
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
+\definecolor{revlaranja}{RGB}{255,220,170}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -122,7 +124,7 @@
 
 \end{revblocoX}
 \begin{revblocoX}
-\revn{\textbf{8. Verificar o \textit{business case} e os portões achou falhas.} A recomendação de A2 vinha de notas ordinais sem soma nem teste; somamos (A2 = 15) e variamos os pesos: A2 segue à frente, e A1 só ganha se o custo pesar mais que aderência e prontidão, o que contradiz o objetivo; a justificativa continua \textbf{qualitativa}. Também o G1 pedia cotação e inventário que o cronograma só previa depois, e a operação em paralelo começava antes de a ferramenta ser aceita: reordenamos as semanas e criamos uma tabela de pré-requisitos dos portões.}
+\revnatual{\textbf{8. Verificar o \textit{business case} e os portões achou falhas.} A recomendação de A2 vinha de notas ordinais sem soma nem teste; somamos (A2 = 15) e variamos os pesos: A2 segue à frente \textbf{entre A0–A3} nos cenários centrais; A1 ganha com custo de peso 4. Retiramos as notas de A4 porque a solução de terceiros não foi pesquisada: sua avaliação exige produto, demonstração e cotação antes de G1. A justificativa continua \textbf{qualitativa}. Também reordenamos as semanas e os pré-requisitos dos portões.}
 
 \end{revblocoX}
 \revn{\textbf{9. A revisão cruzada e a validação ainda precisam acontecer.} Esta versão foi consolidada com apoio de IA a partir das entregas anteriores. A conferência pelos quatro integrantes, a equivalência PT/EN e a validação com cooperativa, encarregado de dados e gestor de projetos estão \textbf{pendentes}.}\revo{\textbf{7. A revisão cruzada e a validação ainda precisam acontecer.} Esta versão foi consolidada de uma só vez, com apoio de IA, a partir das entregas anteriores. A conferência pelos quatro integrantes, a verificação da equivalência PT/EN e a validação com cooperativa, encarregado de dados e gestor de projetos estão \textbf{pendentes}.}

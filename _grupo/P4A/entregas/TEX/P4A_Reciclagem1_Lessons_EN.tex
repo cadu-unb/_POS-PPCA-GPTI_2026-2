@@ -45,9 +45,11 @@
 \usepackage{soul}
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
+\definecolor{revlaranja}{RGB}{255,220,170}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -110,7 +112,7 @@
 
 \end{revblocoX}
 \begin{revblocoX}
-\revn{\textbf{2. Following the tailoring process and the requested format.} We organized the preparation around the four PMBOK 8 tailoring steps (initial approach; tailor for the organization; tailor for the project; continuous improvement) and moved the final report from the PMBOK 8 format to that of PMBOK 6, item 4.7.3.3, as the professor requested and as the P3C did. Recommendation: check the format required in the assignment before drafting that item.}
+\revnatual{\textbf{2. Distinguishing tailoring from preparing the extension.} We organized application around the four PMBOK 8 tailoring steps and separately stated the four prescriptions for preparing the extension revisited in P3C (need, development criteria, publication and format, maintenance). We also characterized the guide itself using FSPC and used PISO to read its value. We moved the final report to the PMBOK 6 format, item 4.7.3.3, as requested by the professor. Recommendation: check each assignment requirement before treating two lists of four items as equivalent.}
 
 \end{revblocoX}
 \begin{revdelX}

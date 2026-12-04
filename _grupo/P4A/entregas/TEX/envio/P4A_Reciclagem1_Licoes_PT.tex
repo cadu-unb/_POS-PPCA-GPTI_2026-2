@@ -27,32 +27,7 @@
 \definecolor{bandaResp}{RGB}{200,240,236}
 \definecolor{bandaValor}{RGB}{238,242,245}
 
-
-\newif\ifrevisao
-\newif\ifrevtexto
-\revisaofalse
-\revtextotrue
-\usepackage{soul}
-\usepackage{comment}
-\definecolor{revcor}{RGB}{204,235,243}
-\sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
-\newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
-\newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
-\newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
-\newcommand{\revrow}[1]{\ifrevtexto#1\fi}
-\newcommand{\revrowold}[1]{\ifrevtexto\else#1\fi}
-\newcommand{\revit}[1]{\ifrevtexto#1\fi}
-\newcommand{\revitold}[1]{\ifrevtexto\else#1\fi}
-\newcommand{\revnote}[1]{\ifrevtexto\ifrevisao\par{\footnotesize\hl{#1}}\par\fi\fi}
-\ifrevtexto
-  \newenvironment{revblocoX}{}{}
-  \excludecomment{revdelX}
-\else
-  \excludecomment{revblocoX}
-  \newenvironment{revdelX}{}{}
-\fi
-
 \newcommand{\SingleSpacing}{}
 \newcommand{\onelineskip}{\baselineskip}
 \newcommand{\fontetab}[1]{\par\vspace{3pt}{\small\noindent #1\par}}
@@ -95,32 +70,24 @@
 \textbf{Grupo SIPA Privacidade 2 · Componente R3}\\ \textbf{Integrantes:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva e Carlos Eduardo da Silva Papa\\ \textbf{Professores:} Dr. João Mello da Silva e Dr. Edison Ishikawa
 
 \subsection*{O que aprendemos na elaboração do guia}
-\begin{revblocoX}
-\revn{\textbf{1. A P3C chegou depois e mudou o guia.} A primeira versão foi feita sem a P3C: usamos o PMBOK 8, nossa proposta de Privacidade (P1–P8) e o material da disciplina, com rótulos de condição. Com a consolidação (25/11/2026), refizemos a aplicação: os processos de Privacidade passaram a PV01–PV08, na ordem consolidada (P5 e P6 trocaram de lugar); Sustentabilidade, Inovação e Análise de Negócios deixaram de ser só lentes e entraram como complementos seletivos, sob o teste de não redundância; os fluxos da P3C viraram pontos de checagem entre domínios. Recomendação: fixar a versão da fonte antes de detalhar as fichas; os rótulos de condição tornaram a revisão localizada.}
+\textbf{1. A P3C chegou depois e mudou o guia.} A primeira versão foi feita sem a P3C: usamos o PMBOK 8, nossa proposta de Privacidade (P1–P8) e o material da disciplina, com rótulos de condição. Com a consolidação (25/11/2026), refizemos a aplicação: os processos de Privacidade passaram a PV01–PV08, na ordem consolidada (P5 e P6 trocaram de lugar); Sustentabilidade, Inovação e Análise de Negócios deixaram de ser só lentes e entraram como complementos seletivos, sob o teste de não redundância; os fluxos da P3C viraram pontos de checagem entre domínios. Recomendação: fixar a versão da fonte antes de detalhar as fichas; os rótulos de condição tornaram a revisão localizada.
 
-\end{revblocoX}
-\begin{revblocoX}
-\revn{\textbf{2. Seguir o processo de adaptação e o formato pedido.} Organizamos a elaboração pelos quatro passos de adaptação do PMBOK 8 (abordagem inicial; adaptar para a organização; adaptar para o projeto; melhoria contínua) e passamos o relatório final do formato do PMBOK 8 para o do PMBOK 6, item 4.7.3.3, como pediu o professor e como fez a P3C. Recomendação: conferir o formato exigido no enunciado antes de redigir esse item.}
+\textbf{2. Distinguir adaptação de elaboração da extensão.} Organizamos a aplicação pelos quatro passos de \textit{tailoring} do PMBOK 8 e explicitamos, em separado, as quatro prescrições de elaboração da extensão retomadas da P3C (necessidade, critérios de desenvolvimento, publicação e formato, manutenção). Caracterizamos também o próprio guia em F/S/P/C e usamos PISO como leitura do valor. Passamos o relatório final ao formato do PMBOK 6, item 4.7.3.3, como pediu o professor. Recomendação: conferir cada exigência da ementa antes de tratar listas de quatro itens como equivalentes.
 
-\end{revblocoX}
-\begin{revdelX}
-\revo{\textbf{1. Faltou a fonte que o guia deveria aplicar.} A consolidação GPH.SIPA (P3C) não estava disponível. A decisão foi não presumir seu conteúdo: construímos uma base de trabalho só com o que podíamos comprovar (PMBOK 8, nossa proposta de Privacidade e o material da disciplina) e rotulamos cada elemento como oficial, proposta do grupo, lente ou escolha do guia. Isso custou algum conteúdo (Sustentabilidade, Inovação e Análise de Negócios ficaram como lentes), mas evitou apresentar proposta como decisão aprovada. Recomendação: antes de aplicar, obter a P3C e revisar a Tabela 3.}
+\textbf{3. “Sob medida” só aparece quando se liga característica a escolha.} Resumir o PMBOK 8 com exemplos do R3 não é adaptação. Decidimos estruturar o guia em torno da matriz \textit{característica do R3 \sRarr{} escolha \sRarr{} prática \sRarr{} responsável \sRarr{} evidência}, com a operação aplicada (adicionar, modificar, remover, combinar, alinhar). Ela obriga a justificar inclusive o que \textbf{removemos} (seleção de fornecedor quando não há aquisição) e o que \textbf{combinamos}.
 
-\end{revdelX}
-\revn{\textbf{3. “Sob medida” só aparece quando se liga característica a escolha.} Resumir o PMBOK 8 com exemplos do R3 não é adaptação.}\revo{\textbf{2. “Sob medida” só aparece quando se liga característica a escolha.} Resumir o PMBOK 8 com exemplos do R3 não é adaptação.} Decidimos estruturar o guia em torno da matriz \textit{característica do R3 \sRarr{} escolha \sRarr{} prática \sRarr{} responsável \sRarr{} evidência}, com a operação aplicada (adicionar, modificar, remover, combinar, alinhar). Ela obriga a justificar inclusive o que \textbf{removemos} (seleção de fornecedor quando não há aquisição) e o que \textbf{combinamos}.
+\textbf{4. As características do R3 vieram de documentos, não do galpão.} Tudo o que dissemos sobre autogestão, conectividade, inclusão produtiva e dados vem da P2A, da P2B e do material da disciplina. Declaramos as premissas e deixamos claro que o cenário é hipotético. Recomendação: validar a matriz com cooperativa, profissional de privacidade e gestor de projetos antes de usá-la.
 
-\revn{\textbf{4. As características do R3 vieram de documentos, não do galpão.} Tudo o que dissemos sobre autogestão, conectividade, inclusão produtiva e dados vem da P2A, da P2B e do material da disciplina.}\revo{\textbf{3. As características do R3 vieram de documentos, não do galpão.} Tudo o que dissemos sobre autogestão, conectividade, inclusão produtiva e dados vem da P2A, da P2B e do material da disciplina.} Declaramos as premissas e deixamos claro que o cenário é hipotético. Recomendação: validar a matriz com cooperativa, profissional de privacidade e gestor de projetos antes de usá-la.
+\textbf{5. A inclusão produtiva virou requisito de gestão.} A P2B já havia redesenhado o monitoramento individual de catadores em métricas por posto. No guia isso passou a ser \textbf{exclusão explícita no escopo} e \textbf{regra de decisão humana} sobre recomendações dos agentes. Tratar a privacidade como parte do escopo, não como tarefa de conformidade ao final, mudou a ordem das decisões: o RIPD virou gate antes da câmera.
 
-\revn{\textbf{5. A inclusão produtiva virou requisito de gestão.} A P2B já havia redesenhado o monitoramento individual de catadores em métricas por posto.}\revo{\textbf{4. A inclusão produtiva virou requisito de gestão.} A P2B já havia redesenhado o monitoramento individual de catadores em métricas por posto.} No guia isso passou a ser \textbf{exclusão explícita no escopo} e \textbf{regra de decisão humana} sobre recomendações dos agentes. Tratar a privacidade como parte do escopo, não como tarefa de conformidade ao final, mudou a ordem das decisões: o RIPD virou gate antes da câmera.
+\textbf{6. Gates orientaram documentos enxutos.} Uma cooperativa precisa de decisões registradas e de um termo de abertura proporcional ao incremento. Três gates (vale iniciar, pode tratar novos dados pessoais ou instalar câmera, avançar de configuração), cada um com critério e registro, orientaram o termo e o plano.
 
-\revn{\textbf{6. Gates orientaram documentos enxutos.} Uma cooperativa precisa de decisões registradas e de um termo de abertura proporcional ao incremento.}\revo{\textbf{5. Gates orientaram documentos enxutos.} Uma cooperativa precisa de decisões registradas e de um termo de abertura proporcional ao incremento.} Três gates (vale iniciar, pode tratar novos dados pessoais ou instalar câmera, avançar de configuração), cada um com critério e registro, orientaram o termo e o plano.
+\textbf{7. Papéis, não pessoas.} Sem projeto real, não há patrocinador nem gerente. Atribuímos responsáveis por papel (coordenação ou assembleia, gerente do projeto, encarregado de dados) e deixamos a nomeação para o projeto.
 
-\revn{\textbf{7. Papéis, não pessoas.} Sem projeto real, não há patrocinador nem gerente.}\revo{\textbf{6. Papéis, não pessoas.} Sem projeto real, não há patrocinador nem gerente.} Atribuímos responsáveis por papel (coordenação ou assembleia, gerente do projeto, encarregado de dados) e deixamos a nomeação para o projeto.
-
-\revn{\textbf{8. A divisão em quatro frentes e a revisão cruzada ainda precisam acontecer.} Esta versão foi consolidada de uma só vez, com apoio de IA, a partir das entregas anteriores;}\revo{\textbf{7. A divisão em quatro frentes e a revisão cruzada ainda precisam acontecer.} Esta versão foi consolidada de uma só vez, com apoio de IA, a partir das entregas anteriores;} a revisão cruzada pelos quatro integrantes, a conferência dos fatos do relatório final e a verificação da equivalência entre as versões em português e em inglês estão \textbf{pendentes}. Recomendação: fixar a versão da fonte SIPA antes de detalhar as fichas e registrar quem revisou cada parte.
+\textbf{8. A divisão em quatro frentes e a revisão cruzada ainda precisam acontecer.} Esta versão foi consolidada de uma só vez, com apoio de IA, a partir das entregas anteriores; a revisão cruzada pelos quatro integrantes, a conferência dos fatos do relatório final e a verificação da equivalência entre as versões em português e em inglês estão \textbf{pendentes}. Recomendação: fixar a versão da fonte SIPA antes de detalhar as fichas e registrar quem revisou cada parte.
 
 \subsection*{O que revisaríamos numa próxima versão}
-Testaríamos o guia em dois projetos de perfis diferentes (pouco dado pessoal; imagem na esteira), mediríamos o esforço de aplicar as fichas e reduziríamos as dez decisões se alguma se mostrasse redundante. \revn{Revisaríamos cada linha da matriz com representantes da P3C e com um profissional de privacidade.}\revo{Compararíamos cada linha da matriz com a P3C e com um profissional de privacidade.}
+Testaríamos o guia em dois projetos de perfis diferentes (pouco dado pessoal; imagem na esteira), mediríamos o esforço de aplicar as fichas e reduziríamos as dez decisões se alguma se mostrasse redundante. Revisaríamos cada linha da matriz com representantes da P3C e com um profissional de privacidade.
 
 \textbf{Limite deste trabalho:} é proposta acadêmica documental, não extensão oficial do PMI, auditoria jurídica nem validação empírica.
 

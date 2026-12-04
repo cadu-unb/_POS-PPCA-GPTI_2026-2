@@ -43,6 +43,17 @@ This report proposes a project management guide for Recycling 1 (R3) digital twi
 | 3. Tailor for the project | Adjust for size, criticality and other project factors | Ten decision cards (D1–D10) with three gates; criteria per DSQ; worked scenario; input to P4B | §5, §8 |
 | 4. Implement continuous improvement | Inspect and adapt, with diagnostics | Checklist, triggers to reopen rows of Table 4 and twelve P3C pending items; **usage recommendation: no improvement has been implemented** | §9, §10 |
 
+**Four prescriptions for preparing an extension.** P3C also revisited the four aspects requested to justify and organise a PMBOK extension: characterisation of the need (CN), development criteria (CD), publication and format (PF), and development and maintenance (DM) [4, 16]. They govern the **content and stewardship of the academic extension**; they are distinct from the four PMBOK 8 *tailoring* steps, which govern its **application** to an organisation and project. Table 1b records how these prescriptions are repeated for the R3 guide.
+
+**Table 1b — Four prescriptions for preparing a PMBOK extension, revisited from P3C [4, 16].**
+
+| Prescription | Application to the R3 guide | Evidence and limit |
+| --- | --- | --- |
+| 1. CN — characterisation of the need | Generic management does not spell out decisions on self-management, productive inclusion, DSQ evolution, and harm to data subjects in R3 | Problem and boundaries (§§1–2); documented need, without field verification |
+| 2. CD — development criteria | Use process vocabulary, owners, inputs, actions, outputs, and evidence; trace each addition to P3C and test need, sufficiency, and proportionality before creating a mechanism | Labels in Table 1; Tables 3–5; non-redundancy test (§3.2) |
+| 3. PF — publication and format | Publish a reusable academic guide with a choice matrix, D1–D10 decision sheets, three gates, and examples; distinguish [PMI], [P3C], [R3], and [ADAPT], stating version and limits | This report, poster, and lessons; group proposal without PMI endorsement |
+| 4. DM — development and maintenance | Seek review from the four SIPA domains and cooperative representatives; test projects with different profiles; record changes when P3C, rules, or evidence change | §§3.3, 9.3, and 10; validation plan, not yet carried out |
+
 **Report format.** The report follows the adapted PMBOK 6 Final Report format, item 4.7.3.3 [17], as does the P3C [16]: eight categories (summary description; scope and criteria; quality; cost; validation of the final product; schedule and benefits; motivating need; risks and issues), treated in §11, with facts, estimates and future benefits kept separate.
 
 **Limits of the method.** There was no data collection in a cooperative and no interviews; the R3 characteristics come from the group's documents. PMBOK 8 states that the inputs and outputs of chapters 4 and 5 of the *Guide* are examples, not requirements [1]; the same applies to the inputs and outputs of the cards in this guide.
@@ -65,6 +76,10 @@ R3 belongs to the solid waste system (SRS), which is part of the P3RD programme 
 | **Structure** | Cooperatives, sheds, sorting belts, presses, scales, vehicles, protective equipment, statute and assemblies, apportionment rules, contracts with the SLU, buyers, industry, generators, university. | Weighing, flow, composition, environment and market data (connected scale, sensor, *encoder*, belt camera, mobile phones); materials ontology, business rules, simulation models; four AI agents (A1–A4); APIs and data agreements with the SLU, Sinir, buyers and other twins. |
 | **Process** | Sequence C1 → T1 → T2 → C2, with flows of material, information and money. Loss of information at the handovers: what arrives is known only in aggregate; sorting output appears only in the weighing of bales; the sale is recorded without a link to the incoming composition. | Cycle of sense → understand → decide → act → learn, synchronised with the real system at the frequency each decision requires; evolution through a chain of configurations DSQ1, DSQ2, DSQ3, DSQn (configurations table below). |
 | **Context** | Waste recovery via cooperatives (C0); SRS (C1); P3RD programme (C2); AEDR portfolio (C3). PNRS, Decree 10.936/2022, Decree 11.413/2023 (certificates within reverse logistics) and Decree 11.414/2023 (Pro-Waste Pickers Programme) [9]. | Same context, with the LGPD governing personal data processing, limited connectivity and energy in the shed, and data governance by the cooperative. |
+
+**The guide itself as an FSPC system.** Table 2 characterises the two systems represented by a project. The guide is a **third, management system**: its **function** is to guide proportionate, verifiable choices for R3 digital twin projects; its **structure** comprises PMBOK 8/P3C/P2 sources, a matrix of 17 choices, ten D1–D10 sheets, G1–G3 gates, owners, and records; its **process** starts from the need and FSPC diagnosis, selects practices, makes gate decisions, produces evidence, monitors changes, and revises the guide; its **context** is the R3 cooperative and network within P3RD/AEDR, resource constraints, the LGPD, and DM–R3–D interfaces. P4B is the first documentary use of this system; operational effectiveness still requires testing with a cooperative.
+
+**Interpretive link to PISO.** The course sequence **Demand, Industrialisation, Solution and Offer** (*Procura, Industrialização, Solução e Oferta*, PISO) [4, 6, 16] helps test the guide's value: **Demand** establishes members' needs before collecting data (D1–D3); **Industrialisation** sizes resources, skills, data, and controls before deployment (D4–D7); **Solution** executes and verifies the DSQ increment (D8–D9); **Offer** hands the twin over to operations with acceptance, transparency, and a disposition for the data (D10). PISO is a lens for reading the value chain, not a new mandatory PMI process sequence or a replacement for the five focus areas.
 
 **Implementable configurations** [R3, P2B]. The twin evolves through a chain of configurations, each compatible with the state of the real system at that moment:
 
@@ -490,6 +505,7 @@ Each sheet cites rows of Table 4; each row of Table 4 cites the PMBOK 8 practice
 | PMBOK 8 [1] | Schedule, Finance, Resources | D5 |
 | PMBOK 8 [1] | Stakeholders, Risks | D2, D6, D7, D9 |
 | PMBOK 8 [1] | Tailoring (Ch. 3 of the *Guide*), with the four-step process | §4; Tables 1a and 4 |
+| P3A/P3C [4, 16] | Four prescriptions for preparing a PMBOK extension; FSPC of the guide; PISO as a value lens | Table 1b; §2.2 |
 | P3C [16] | S+, I+, P+ and A+ (23 processes); interfaces; F04 flows; non-redundancy test | §3.2; Tables 3, 5, 5a; D1, D3, D5, D9, D10 |
 | P3B-P [15] (origin: P3A [4]) | PV01–PV08; inclusions in the 13 processes | D2, D4, D6–D10; Tables 6 and 8 |
 | P2A/P2B [2, 3] | FSPC; DSQ; agents; inventory; legal context | §2; Tables 2 and 7; rows 1–17 |

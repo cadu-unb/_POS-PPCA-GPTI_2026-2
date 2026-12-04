@@ -1,31 +1,22 @@
 #!/usr/bin/env bash
-# Gera a versao de ENVIO em envio/ (dentro de TEX/). Sem grifo azul e sem marcas de revisao:
-# \revisaofalse + \revtextotrue. Nao altera os .tex, MD/ nem out/ (a versao de trabalho fica intacta).
+# Gera a versao de ENVIO em envio/ (dentro de TEX/), sem macros nem grifos de revisao.
+# Nao altera os .tex, MD/ nem out/ da versao de trabalho.
 # Nao apaga nada: so sobrescreve os arquivos de envio/.
 #
 # Saida em TEX/envio/: 6 PDFs, 6 .tex limpos, figuras/ e MD/ (6 Markdown).
 # Uso:  bash envio.sh
-# Se o Markdown mudou, regenere antes os .tex:  python3 ferramentas/gerar_tex.py
+# O gerador le diretamente os Markdown e grava os .tex limpos em envio/.
 cd "$(dirname "$0")" || exit 1
 P=$(basename "$(cd ../.. && pwd)")
 DOCS="${P}_Reciclagem1_Relatorio_PT ${P}_Reciclagem1_Report_EN ${P}_Reciclagem1_Poster_PT ${P}_Reciclagem1_Poster_EN ${P}_Reciclagem1_Licoes_PT ${P}_Reciclagem1_Lessons_EN"
 
 mkdir -p envio/MD
 cp -r figuras envio/
+REV_OFF=1 TEX_OUTPUT_DIR="$PWD/envio" python3 ferramentas/gerar_tex.py || exit 1
 for d in $DOCS; do
-  [ -f "$d.tex" ] || { echo "falta $d.tex"; exit 1; }
-  # versao limpa (grifo desligado, texto novo incluido) + remove o bloco de comentarios das chaves de revisao.
-  # [\\] casa uma barra invertida literal (evita problemas de escape).
-  sed -e 's/^[\\]revisaotrue.*$/\\revisaofalse/' \
-      -e 's/^[\\]revtextofalse.*$/\\revtextotrue/' \
-      -e 's/^[\\]revtextotrue.*$/\\revtextotrue/' \
-      -e '/^% =* CHAVES DE REVISAO/,/^% Versao para entrega/d' \
-      "$d.tex" > "envio/$d.tex"
-  # confere que a versao limpa foi mesmo aplicada; senao aborta
-  { grep -q '^[\\]revisaofalse' "envio/$d.tex" \
-    && grep -q '^[\\]revtextotrue' "envio/$d.tex" \
-    && ! grep -q '^[\\]revisaotrue' "envio/$d.tex"; } \
-    || { echo "ERRO: chaves de revisao nao foram trocadas em envio/$d.tex"; exit 1; }
+  [ -f "envio/$d.tex" ] || { echo "falta envio/$d.tex"; exit 1; }
+  ! grep -Eq '[\\]rev(n|natual|texto|isao|bloco|del|row|it|note)' "envio/$d.tex" \
+    || { echo "ERRO: marca de revisao em envio/$d.tex"; exit 1; }
   cp "../MD/$d.md" envio/MD/ || exit 1
 done
 

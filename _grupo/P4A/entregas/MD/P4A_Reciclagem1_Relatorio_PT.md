@@ -43,6 +43,17 @@ Este relatório propõe um guia de gestão de projetos para gêmeos digitais da 
 | 3. Adaptar para o projeto | Ajustar por porte, criticidade e outros fatores do projeto | Dez fichas de decisão (D1–D10) com três gates; critérios por DSQ; cenário percorrido; insumo da P4B | §5, §8 |
 | 4. Implantar a melhoria contínua | Inspecionar e adaptar, com diagnósticos | Lista de verificação, gatilhos para reabrir linhas da Tabela 4 e doze pendências da P3C; **recomendação de uso: nenhuma melhoria foi implantada** | §9, §10 |
 
+**Quatro prescrições para elaborar uma extensão.** A P3C também retomou os quatro aspectos pedidos para justificar e organizar uma extensão PMBOK: caracterização da necessidade (CN), critérios de desenvolvimento (CD), publicação e formato (PF), desenvolvimento e manutenção (DM) [4, 16]. Eles orientam o **conteúdo e a governança da extensão acadêmica**; não são os quatro passos de *tailoring* do PMBOK 8, que orientam sua **aplicação** a uma organização e a um projeto. A Tabela 1b documenta a repetição dessas prescrições para este guia R3.
+
+**Tabela 1b — Quatro prescrições de elaboração da extensão PMBOK retomadas da P3C [4, 16].**
+
+| Prescrição | Aplicação ao guia R3 | Evidência e limite |
+| --- | --- | --- |
+| 1. CN — caracterização da necessidade | A gestão genérica não explicita as decisões sobre autogestão, inclusão produtiva, evolução DSQ e danos a titulares no R3 | Problema e fronteiras (§§1–2); necessidade documentada, sem verificação em campo |
+| 2. CD — critérios de desenvolvimento | Usar vocabulário de processos, responsáveis, entradas, ações, saídas e evidências; rastrear cada inclusão à P3C e testar necessidade, suficiência e proporcionalidade antes de criar mecanismo | Rótulos da Tabela 1; Tabelas 3–5; teste de não redundância (§3.2) |
+| 3. PF — publicação e formato | Publicar como guia acadêmico reutilizável, com matriz de escolhas, fichas D1–D10, três portões e exemplos; distinguir [PMI], [P3C], [R3] e [ADAPT] e informar versão e limites | Este relatório, pôster e lições; proposta do grupo, sem endosso do PMI |
+| 4. DM — desenvolvimento e manutenção | Submeter a revisão dos quatro domínios SIPA e de representantes da cooperativa; testar em projetos de perfis distintos; registrar mudanças quando P3C, normas ou evidências mudarem | §§3.3, 9.3 e 10; plano de validação, ainda não executado |
+
 **Formato do relatório.** O relatório segue o formato adaptado de Relatório Final do PMBOK 6, item 4.7.3.3 [17], como a P3C [16]: oito categorias (descrição resumida; escopo e critérios; qualidade; custo; validação do produto final; cronograma e benefícios; necessidade motivadora; riscos e problemas), tratadas na §11, com fatos, estimativas e benefícios futuros separados.
 
 **Limites do método.** Não houve coleta de dados em cooperativa nem entrevista; as características do R3 vêm de documentos do grupo. O PMBOK 8 afirma que entradas e saídas dos capítulos 4 e 5 do *Guide* são exemplos, não exigências [1]; o mesmo vale para as entradas e saídas das fichas deste guia.
@@ -65,6 +76,10 @@ O R3 pertence ao sistema de resíduos sólidos (SRS), que compõe o programa P3R
 | **Estrutura** | Cooperativas, galpões, esteiras, prensas, balanças, veículos, equipamentos de proteção, estatuto e assembleias, regras de rateio, contratos com o SLU, compradores, indústria, geradores, universidade. | Dados de pesagem, fluxo, composição, ambiente e mercado (balança conectada, sensor, *encoder*, câmera da esteira, celulares); ontologia de materiais, regras de negócio, modelos de simulação; quatro agentes de IA (A1–A4); APIs e acordos de dados com SLU, Sinir, compradores e outros gêmeos. |
 | **Processo** | Sequência C1 → T1 → T2 → C2, com fluxos de material, informação e dinheiro. Perda de informação nas passagens: o que chega é conhecido só no agregado; a produção da triagem só aparece na pesagem de fardos; a venda é registrada sem ligação com a composição de entrada. | Ciclo perceber → compreender → decidir → agir → aprender, sincronizado com o real na frequência que cada decisão exige; evolução por cadeia de configurações DSQ1, DSQ2, DSQ3, DSQn (tabela de configurações abaixo). |
 | **Contexto** | Recuperação de resíduos via cooperativas (C0); SRS (C1); programa P3RD (C2); portfólio AEDR (C3). PNRS, Decreto 10.936/2022, Decreto 11.413/2023 (certificados no âmbito da logística reversa) e Decreto 11.414/2023 (Programa Pró-Catadoras e Pró-Catadores) [9]. | Mesmo contexto, com a LGPD condicionando o tratamento de dados pessoais, conectividade e energia limitadas no galpão, e governança dos dados pela cooperativa. |
+
+**O próprio guia como sistema F/S/P/C.** A Tabela 2 caracteriza os dois sistemas que um projeto representa. O guia é um **terceiro sistema, de gestão**: sua **função** é orientar escolhas proporcionais e verificáveis para projetos de gêmeo digital R3; sua **estrutura** reúne fontes PMBOK 8/P3C/P2, matriz de 17 escolhas, dez fichas D1–D10, portões G1–G3, responsáveis e registros; seu **processo** parte da necessidade e do diagnóstico F/S/P/C, seleciona práticas, decide nos portões, produz evidências, monitora mudanças e revisa o guia; seu **contexto** é a cooperativa e a rede R3, sob P3RD/AEDR, condições de recursos, LGPD e interfaces DM–R3–D. A P4B é o primeiro uso documental desse sistema; sua efetividade operacional ainda requer teste com uma cooperativa.
+
+**Relação interpretativa com PISO.** A sequência **Procura, Industrialização, Solução e Oferta** da disciplina [4, 6, 16] ajuda a verificar o valor do guia: **Procura** explicita a necessidade dos cooperados antes de coletar dados (D1–D3); **Industrialização** dimensiona recursos, competências, dados e controles antes da implantação (D4–D7); **Solução** executa e verifica o incremento DSQ (D8–D9); **Oferta** entrega o gêmeo à operação com aceite, transparência e destino dos dados (D10). PISO é uma lente de leitura da cadeia de valor, não uma nova sequência obrigatória de processos do PMI nem substituto das cinco áreas de foco.
 
 **Configurações implementáveis** [R3, P2B]. O gêmeo evolui por uma cadeia de configurações, cada uma compatível com o estado do real em seu instante:
 
@@ -491,6 +506,7 @@ Cada ficha cita as linhas da Tabela 4; cada linha da Tabela 4 cita a prática do
 | PMBOK 8 [1] | Cronograma, Finanças, Recursos | D5 |
 | PMBOK 8 [1] | Partes Interessadas, Riscos | D2, D6, D7, D9 |
 | PMBOK 8 [1] | Adaptação (cap. 3 do *Guide*), com o processo de quatro passos | §4; Tabelas 1a e 4 |
+| P3A/P3C [4, 16] | Quatro prescrições de elaboração da extensão PMBOK; F/S/P/C do guia; PISO como leitura de valor | Tabela 1b; §2.2 |
 | P3C [16] | S+, I+, P+ e A+ (23 processos); interfaces; fluxos F04; teste de não redundância | §3.2; Tabelas 3, 5, 5a; D1, D3, D5, D9, D10 |
 | P3B-P [15] (origem: P3A [4]) | PV01–PV08; inclusões nos 13 processos | D2, D4, D6–D10; Tabelas 6 e 8 |
 | P2A/P2B [2, 3] | FSPC; DSQ; agentes; inventário; contexto legal | §2; Tabelas 2 e 7; linhas 1–17 |

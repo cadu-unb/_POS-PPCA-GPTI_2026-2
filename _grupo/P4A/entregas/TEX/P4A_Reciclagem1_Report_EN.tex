@@ -49,9 +49,11 @@
 \usepackage{soul}
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
+\definecolor{revlaranja}{RGB}{255,220,170}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -165,6 +167,7 @@ This report proposes a project management guide for Recycling 1 (R3) digital twi
 \textbf{P3RD} & Programme of prevention, reduction, digital mobiliser, reuse, recycling and disposal\\[2pt]
 \textbf{PMBOK} & Project Management Body of Knowledge\\[2pt]
 \textbf{PMI} & Project Management Institute\\[2pt]
+\textbf{PISO} & Demand, Industrialization, Solution and Offer (Procura, Industrialização, Solução, Oferta)\\[2pt]
 \textbf{PNRS} & Brazilian National Solid Waste Policy\\[2pt]
 \textbf{R3} & Recycling 1: recycling of dry waste by cooperatives of waste pickers\\[2pt]
 \textbf{DPIA/RIPD} & Data protection impact assessment (RIPD in Brazil)\\[2pt]
@@ -256,6 +259,34 @@ This report proposes a project management guide for Recycling 1 (R3) digital twi
 \endgroup
 \end{revblocoX}
 \begin{revblocoX}
+\revnatual{\textbf{Four prescriptions for preparing an extension.} P3C also revisited the four aspects requested to justify and organise a PMBOK extension: characterisation of the need (CN), development criteria (CD), publication and format (PF), and development and maintenance (DM) [4, 16]. They govern the \textbf{content and stewardship of the academic extension}; they are distinct from the four PMBOK 8 \textit{tailoring} steps, which govern its \textbf{application} to an organisation and project. Table 1b records how these prescriptions are repeated for the R3 guide.}
+
+\end{revblocoX}
+\begin{revblocoX}
+\begingroup\renewcommand{\thetable}{1b}\SingleSpacing\small
+\setcounter{table}{0}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*557/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*264/1000\relax}@{}}
+\caption[{Four prescriptions for preparing a PMBOK extension, revisited from P3C [4, 16]}]{\revnatual{Four prescriptions for preparing a PMBOK extension, revisited from P3C [4, 16]}}\\
+\toprule
+\textbf{\revnatual{Prescription}} & \textbf{\revnatual{Application to the R3 guide}} & \textbf{\revnatual{Evidence and limit}}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\revnatual{Prescription}} & \textbf{\revnatual{Application to the R3 guide}} & \textbf{\revnatual{Evidence and limit}}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\revrow{\revnatual{1. CN — characterisation of the need} & \revnatual{Generic management does not spell out decisions on self-management, productive inclusion, DSQ evolution, and harm to data subjects in R3} & \revnatual{Problem and boundaries (§§1–2); documented need, without field verification}\\[3pt]}
+\revrow{\revnatual{2. CD — development criteria} & \revnatual{Use process vocabulary, owners, inputs, actions, outputs, and evidence; trace each addition to P3C and test need, sufficiency, and proportionality before creating a mechanism} & \revnatual{Labels in Table 1; Tables 3–5; non-redundancy test (§3.2)}\\[3pt]}
+\revrow{\revnatual{3. PF — publication and format} & \revnatual{Publish a reusable academic guide with a choice matrix, D1–D10 decision sheets, three gates, and examples; distinguish [PMI], [P3C], [R3], and [ADAPT], stating version and limits} & \revnatual{This report, poster, and lessons; group proposal without PMI endorsement}\\[3pt]}
+\revrow{\revnatual{4. DM — development and maintenance} & \revnatual{Seek review from the four SIPA domains and cooperative representatives; test projects with different profiles; record changes when P3C, rules, or evidence change} & \revnatual{§§3.3, 9.3, and 10; validation plan, not yet carried out}\\[3pt]}
+\end{longtable}
+\endgroup
+\end{revblocoX}
+\begin{revblocoX}
 \revn{\textbf{Report format.} The report follows the adapted PMBOK 6 Final Report format, item 4.7.3.3 [17], as does the P3C [16]: eight categories (summary description; scope and criteria; quality; cost; validation of the final product; schedule and benefits; motivating need; risks and issues), treated in §11, with facts, estimates and future benefits kept separate.}
 
 \end{revblocoX}
@@ -291,6 +322,14 @@ R3 belongs to the solid waste system (SRS), which is part of the P3RD programme 
 \end{longtable}
 \endgroup
 \fontetab{\textit{Source: P2A and P2B [2, 3], condensed.}}
+\begin{revblocoX}
+\revnatual{\textbf{The guide itself as an FSPC system.} Table 2 characterises the two systems represented by a project. The guide is a \textbf{third, management system}: its \textbf{function} is to guide proportionate, verifiable choices for R3 digital twin projects; its \textbf{structure} comprises PMBOK 8/P3C/P2 sources, a matrix of 17 choices, ten D1–D10 sheets, G1–G3 gates, owners, and records; its \textbf{process} starts from the need and FSPC diagnosis, selects practices, makes gate decisions, produces evidence, monitors changes, and revises the guide; its \textbf{context} is the R3 cooperative and network within P3RD/AEDR, resource constraints, the LGPD, and DM–R3–D interfaces. P4B is the first documentary use of this system; operational effectiveness still requires testing with a cooperative.}
+
+\end{revblocoX}
+\begin{revblocoX}
+\revnatual{\textbf{Interpretive link to PISO.} The course sequence \textbf{Demand, Industrialisation, Solution and Offer} (\textit{Procura, Industrialização, Solução e Oferta}, PISO) [4, 6, 16] helps test the guide's value: \textbf{Demand} establishes members' needs before collecting data (D1–D3); \textbf{Industrialisation} sizes resources, skills, data, and controls before deployment (D4–D7); \textbf{Solution} executes and verifies the DSQ increment (D8–D9); \textbf{Offer} hands the twin over to operations with acceptance, transparency, and a disposition for the data (D10). PISO is a lens for reading the value chain, not a new mandatory PMI process sequence or a replacement for the five focus areas.}
+
+\end{revblocoX}
 \textbf{Implementable configurations} [R3, P2B]. The twin evolves through a chain of configurations, each compatible with the state of the real system at that moment:
 
 \begingroup\SingleSpacing\small
@@ -1021,7 +1060,7 @@ Before applying the guide to an R3 project, check:
 Each sheet cites rows of Table 4; each row of Table 4 cites the PMBOK 8 practice or the proposed domain and the condition label. The table below closes the inverse circuit: from each source to the decision.
 
 \begingroup\SingleSpacing\small
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*188/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*540/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*272/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*185/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*552/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*263/1000\relax}@{}}
 \toprule
 \textbf{Source} & \textbf{Element} & \textbf{Where it appears in the guide}\\
 \midrule
@@ -1039,6 +1078,7 @@ PMBOK 8 [1] & Scope (requirements, define, validate) & D3, D9\\[3pt]
 PMBOK 8 [1] & Schedule, Finance, Resources & D5\\[3pt]
 PMBOK 8 [1] & Stakeholders, Risks & D2, D6, D7, D9\\[3pt]
 PMBOK 8 [1] & Tailoring (Ch. \revn{3 of the \textit{Guide}), with the four-step process}\revo{3 of the \textit{Guide})} & §4; \revn{Tables 1a and 4}\revo{Table 4}\\[3pt]
+\revrow{\revnatual{P3A/P3C [4, 16]} & \revnatual{Four prescriptions for preparing a PMBOK extension; FSPC of the guide; PISO as a value lens} & \revnatual{Table 1b; §2.2}\\[3pt]}
 \revrow{\revn{P3C [16]} & \revn{S+, I+, P+ and A+ (23 processes); interfaces; F04 flows; non-redundancy test} & \revn{§3.2; Tables 3, 5, 5a; D1, D3, D5, D9, D10}\\[3pt]}
 \revn{P3B-P [15] (origin: P3A [4])}\revo{P3A [4]} & \revn{PV01–PV08;}\revo{P1–P8;} inclusions in the 13 processes & D2, D4, D6–D10; Tables 6 and 8\\[3pt]
 P2A/P2B [2, 3] & FSPC; DSQ; agents; inventory; legal context & §2; Tables 2 and 7; rows 1–17\\[3pt]

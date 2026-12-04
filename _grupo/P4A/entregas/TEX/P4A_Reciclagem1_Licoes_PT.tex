@@ -45,9 +45,11 @@
 \usepackage{soul}
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
+\definecolor{revlaranja}{RGB}{255,220,170}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -110,7 +112,7 @@
 
 \end{revblocoX}
 \begin{revblocoX}
-\revn{\textbf{2. Seguir o processo de adaptação e o formato pedido.} Organizamos a elaboração pelos quatro passos de adaptação do PMBOK 8 (abordagem inicial; adaptar para a organização; adaptar para o projeto; melhoria contínua) e passamos o relatório final do formato do PMBOK 8 para o do PMBOK 6, item 4.7.3.3, como pediu o professor e como fez a P3C. Recomendação: conferir o formato exigido no enunciado antes de redigir esse item.}
+\revnatual{\textbf{2. Distinguir adaptação de elaboração da extensão.} Organizamos a aplicação pelos quatro passos de \textit{tailoring} do PMBOK 8 e explicitamos, em separado, as quatro prescrições de elaboração da extensão retomadas da P3C (necessidade, critérios de desenvolvimento, publicação e formato, manutenção). Caracterizamos também o próprio guia em F/S/P/C e usamos PISO como leitura do valor. Passamos o relatório final ao formato do PMBOK 6, item 4.7.3.3, como pediu o professor. Recomendação: conferir cada exigência da ementa antes de tratar listas de quatro itens como equivalentes.}
 
 \end{revblocoX}
 \begin{revdelX}

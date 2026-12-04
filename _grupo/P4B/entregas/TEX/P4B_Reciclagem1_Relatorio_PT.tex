@@ -49,9 +49,11 @@
 \usepackage{soul}
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
+\definecolor{revlaranja}{RGB}{255,220,170}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -130,7 +132,7 @@ Brasília -- DF, 2026\par}
 \setcounter{page}{2}
 
 \begin{resumo}[Resumo]
-Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da Reciclagem 1 (R3): \textbf{implantar a configuração DSQ1 — registro e visibilidade — em uma cooperativa-piloto}. Os cinco marcos formam uma cadeia coerente: \textit{necessidades e lacunas \sRarr{} business case \sRarr{} plano de gestão de benefícios \sRarr{} termo de abertura \sRarr{} plano de gestão do projeto}. A necessidade parte de uma carência descrita para o componente: na triagem manual, a cooperativa conhece em geral só o peso total do dia, o que impede reagir à variabilidade do fluxo e dificulta comprovar massas. O \textit{business case} compara cinco alternativas e recomenda uma ferramenta simples de registro, com operação desconectada e privacidade desde o desenho; \revn{a comparação é qualitativa e foi submetida a uma verificação de sensibilidade dos pesos;} define também as condições para decidir se vale iniciar. O plano de benefícios apresenta seis benefícios, com indicadores, linha de base a obter, responsável e forma de acompanhamento após a entrega. \revn{O termo de abertura e o plano de gestão aplicam as regras do guia da P4A (dez decisões e três portões de decisão, com os processos de Privacidade PV01–PV08 da consolidação P3C), numa sequência de 12 semanas em que cada portão tem pré-requisitos explícitos, e declaram, a cada ponto, o que é fato do material da disciplina, o que é hipótese do grupo e o que ainda precisa ser obtido.}\revo{O termo de abertura e o plano de gestão aplicam as regras do guia da P4A (dez decisões e três portões de decisão) e declaram, a cada ponto, o que é fato do material da disciplina, o que é hipótese do grupo e o que ainda precisa ser obtido.} Não há patrocinador, orçamento, medição nem autorização reais: o termo é uma \textbf{proposta acadêmica não assinada}, e as estimativas são hipóteses de trabalho. \revn{O relatório final (§10) segue o formato do PMBOK 6, item 4.7.3.3, aplicado ao trabalho acadêmico de preparar os marcos.}\revo{O formato segue o Relatório Final do PMBOK 8, aplicado ao trabalho acadêmico de preparar os marcos.}
+Este relatório explicita os marcos iniciais de um projeto de gêmeo digital da Reciclagem 1 (R3): \textbf{implantar a configuração DSQ1 — registro e visibilidade — em uma cooperativa-piloto}. Os cinco marcos formam uma cadeia coerente: \textit{necessidades e lacunas \sRarr{} business case \sRarr{} plano de gestão de benefícios \sRarr{} termo de abertura \sRarr{} plano de gestão do projeto}. A necessidade parte de uma carência descrita para o componente: na triagem manual, a cooperativa conhece em geral só o peso total do dia, o que impede reagir à variabilidade do fluxo e dificulta comprovar massas. \revnatual{O \textit{business case} identifica cinco alternativas, avalia A0–A3 e recomenda provisoriamente uma ferramenta simples de registro, com operação desconectada e privacidade desde o desenho; a comparação é qualitativa e foi submetida a uma verificação de sensibilidade dos pesos;}\revo{O \textit{business case} compara cinco alternativas e recomenda uma ferramenta simples de registro, com operação desconectada e privacidade desde o desenho;} define também as condições para decidir se vale iniciar. O plano de benefícios apresenta seis benefícios, com indicadores, linha de base a obter, responsável e forma de acompanhamento após a entrega. \revn{O termo de abertura e o plano de gestão aplicam as regras do guia da P4A (dez decisões e três portões de decisão, com os processos de Privacidade PV01–PV08 da consolidação P3C), numa sequência de 12 semanas em que cada portão tem pré-requisitos explícitos, e declaram, a cada ponto, o que é fato do material da disciplina, o que é hipótese do grupo e o que ainda precisa ser obtido.}\revo{O termo de abertura e o plano de gestão aplicam as regras do guia da P4A (dez decisões e três portões de decisão) e declaram, a cada ponto, o que é fato do material da disciplina, o que é hipótese do grupo e o que ainda precisa ser obtido.} Não há patrocinador, orçamento, medição nem autorização reais: o termo é uma \textbf{proposta acadêmica não assinada}, e as estimativas são hipóteses de trabalho. \revn{O relatório final (§10) segue o formato do PMBOK 6, item 4.7.3.3, aplicado ao trabalho acadêmico de preparar os marcos.}\revo{O formato segue o Relatório Final do PMBOK 8, aplicado ao trabalho acadêmico de preparar os marcos.}
 
 \vspace{\onelineskip}
 \noindent\textbf{Palavras-chave:} gêmeo digital; reciclagem via cooperativas; \textit{business case}; gestão de benefícios; termo de abertura; plano de gestão do projeto; PMBOK 8; privacidade.
@@ -331,7 +333,7 @@ O \textit{business case} é um estudo documentado de viabilidade econômica e de
 \subsection{Alternativas consideradas}
 \begingroup\SingleSpacing\small
 \setcounter{table}{2}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*77/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*192/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*542/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*188/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*69/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*172/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*485/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*275/1000\relax}@{}}
 \caption[{Alternativas para atender N1–N5}]{Alternativas para atender N1–N5}\\
 \toprule
 \textbf{ID} & \textbf{Alternativa} & \textbf{Descrição} & \textbf{Condição}\\
@@ -349,11 +351,11 @@ A0 & Não fazer & Manter pesagem e registros como estão & Linha de comparação
 A1 & Melhorar o processo manual & Padronizar planilha e caderno, com digitação semanal e conferência em assembleia; sem ferramenta nova & [HIP]\\[3pt]
 A2 & \textbf{Registro digital mínimo (DSQ1)} & Ferramenta simples, offline, de pesagem, fardos, estoque e vendas; painel agregado ao cooperado; relatório de conciliação; treinamento e transição & [GUIA] DSQ1\\[3pt]
 A3 & Ir direto à sombra instrumentada (DSQ2) & Incluir câmera na esteira e estimativa automática de composição já na primeira implantação & [DISC] DSQ2; exige RIPD antes [DISC, P2B]\\[3pt]
-A4 & Solução pronta de terceiros & Contratar sistema comercial de gestão de cooperativas & [HIP]; não pesquisada; sem custo conhecido\\[3pt]
+A4 & Solução pronta de terceiros & Contratar sistema comercial de gestão de cooperativas & \revnatual{[OBTER]; alternativa identificada, sem pesquisa de produtos, cotação ou avaliação de aderência}\revo{[HIP]; não pesquisada; sem custo conhecido}\\[3pt]
 \end{longtable}
 \endgroup
 \subsection{Critérios e comparação}
-Os critérios decorrem das necessidades (§3) e do guia: aderência a N1–N5, risco à pessoa (privacidade e renda do catador), custo e esforço, prazo até o primeiro benefício, capacidade de a cooperativa sustentar a solução, e prontidão para a próxima configuração. A tabela usa uma escala ordinal \textbf{1 (fraco) a 3 (forte)} e é \textbf{julgamento do grupo}, não medição.
+Os critérios decorrem das necessidades (§3) e do guia: aderência a N1–N5, risco à pessoa (privacidade e renda do catador), custo e esforço, prazo até o primeiro benefício, capacidade de a cooperativa sustentar a solução, e prontidão para a próxima configuração. A tabela usa uma escala ordinal \textbf{1 (fraco) a 3 (forte)} e é \textbf{julgamento do grupo}, não medição. \revnatual{A4 foi identificada, mas \textbf{não foi pesquisada}: fica sem nota e fora das somas até haver produto concreto, demonstração e cotação.}
 
 \begingroup\SingleSpacing\footnotesize
 \setcounter{table}{3}
@@ -371,18 +373,18 @@ Os critérios decorrem das necessidades (§3) e do guia: aderência a N1–N5, r
 \endfoot
 \bottomrule
 \endlastfoot
-Aderência às necessidades N1–N5 & 1 & 2 & 3 & 3 & 2\\[3pt]
-Baixo risco à pessoa & 3 & 3 & 3 & 1 & 2\\[3pt]
-Baixo custo e esforço & 3 & 3 & 2 & 1 & 1\\[3pt]
-Prazo até o primeiro benefício & 1 & 2 & 2 & 1 & 1\\[3pt]
-Sustentabilidade pela cooperativa & 3 & 2 & 2 & 1 & 1\\[3pt]
-Prontidão para a DSQ2 & 1 & 1 & 3 & 3 & 1\\[3pt]
+Aderência às necessidades N1–N5 & 1 & 2 & 3 & 3 & \revn{—}\revo{2}\\[3pt]
+Baixo risco à pessoa & 3 & 3 & 3 & 1 & \revnatual{—}\revo{2}\\[3pt]
+Baixo custo e esforço & 3 & 3 & 2 & 1 & \revnatual{—}\revo{1}\\[3pt]
+Prazo até o primeiro benefício & 1 & 2 & 2 & 1 & \revnatual{—}\revo{1}\\[3pt]
+Sustentabilidade pela cooperativa & 3 & 2 & 2 & 1 & \revnatual{—}\revo{1}\\[3pt]
+Prontidão para a DSQ2 & 1 & 1 & 3 & 3 & \revnatual{—}\revo{1}\\[3pt]
 \end{longtable}
 \endgroup
-\textit{Leitura:} A0 não atende às necessidades; A1 é barata e simples, mas mantém registros manuais dispersos e atualização semanal, insuficientes para a visibilidade diária pretendida; A3 atende mais, mas concentra maior risco à pessoa (imagens) e custo, e antecipa a configuração que o guia condiciona a RIPD; A4 é desconhecida (custo, aderência, dados). A2 equilibra aderência, risco, custo e prontidão segundo julgamento preliminar do grupo.
+\textit{Leitura:} A0 não atende às necessidades; A1 é barata e simples, mas mantém registros manuais dispersos e atualização semanal, insuficientes para a visibilidade diária pretendida; \revnatual{A3 atende mais, mas concentra maior risco à pessoa (imagens) e custo, e antecipa a configuração que o guia condiciona a RIPD. \textbf{A4 não pode ser comparada por nota}: faltam verificação de funções, operação offline, custos totais, suporte, portabilidade e tratamento de dados. A2 equilibra aderência, risco, custo e prontidão \textbf{entre A0–A3}, segundo julgamento preliminar do grupo.}\revo{A3 atende mais, mas concentra maior risco à pessoa (imagens) e custo, e antecipa a configuração que o guia condiciona a RIPD; A4 é desconhecida (custo, aderência, dados). A2 equilibra aderência, risco, custo e prontidão segundo julgamento preliminar do grupo.}
 
 \begin{revblocoX}
-\revn{\textbf{Soma e sensibilidade.} A soma simples das seis notas (pesos iguais) dá A0 = 12, A1 = 13, \textbf{A2 = 15}, A3 = 10 e A4 = 8. Como os pesos não foram calibrados com a cooperativa, repetimos a soma com pesos alterados (Tabela 4a). A2 permanece à frente quando se dobra o peso de “baixo risco à pessoa”, de “baixo custo e esforço” ou de “sustentabilidade pela cooperativa”. A1 só ultrapassa A2 quando o peso de “baixo custo e esforço” supera a soma do peso de “aderência às necessidades” com o dobro do de “prontidão para a DSQ2” (por exemplo, custo com peso 4 e os demais com peso 1, ou aderência e prontidão com peso zero), o que equivale a abandonar o objetivo do projeto de atender N1–N5 e preparar a DSQ2. A justificativa é \textbf{qualitativa}: notas ordinais de julgamento do grupo, sem valor financeiro (§4.4).}
+\revnatual{\textbf{Soma e sensibilidade.} Para as alternativas \textbf{avaliadas (A0–A3)}, a soma simples das seis notas (pesos iguais) dá A0 = 12, A1 = 13, \textbf{A2 = 15} e A3 = 10. Como os pesos não foram calibrados com a cooperativa, repetimos a soma com pesos alterados (Tabela 4a). A2 permanece à frente das alternativas avaliadas quando se dobra o peso de “baixo risco à pessoa”, de “baixo custo e esforço” ou de “sustentabilidade pela cooperativa”. A1 ultrapassa A2 quando o peso de “baixo custo e esforço” supera a soma do peso de “aderência às necessidades” com o dobro do de “prontidão para a DSQ2” (por exemplo, custo com peso 4 e os demais com peso 1). Com aderência e prontidão zeradas, A0 e A1 empatam e superam A2. A justificativa é \textbf{qualitativa}: notas ordinais de julgamento do grupo, sem valor financeiro (§4.4). \textbf{A4 não integra esta conclusão de sensibilidade.}}
 
 \end{revblocoX}
 \begin{revblocoX}
@@ -403,17 +405,17 @@ Prontidão para a DSQ2 & 1 & 1 & 3 & 3 & 1\\[3pt]
 \endfoot
 \bottomrule
 \endlastfoot
-\revrow{\revn{Pesos iguais} & \revn{12} & \revn{13} & \revn{\textbf{15}} & \revn{10} & \revn{8} & \revn{A2}\\[3pt]}
-\revrow{\revn{“Baixo risco à pessoa” \sTimes{}2} & \revn{15} & \revn{16} & \revn{\textbf{18}} & \revn{11} & \revn{10} & \revn{A2}\\[3pt]}
-\revrow{\revn{“Baixo custo e esforço” \sTimes{}2} & \revn{15} & \revn{16} & \revn{\textbf{17}} & \revn{11} & \revn{9} & \revn{A2}\\[3pt]}
-\revrow{\revn{“Sustentabilidade pela cooperativa” \sTimes{}2} & \revn{15} & \revn{15} & \revn{\textbf{17}} & \revn{11} & \revn{9} & \revn{A2}\\[3pt]}
-\revrow{\revn{“Baixo custo e esforço” \sTimes{}4 (ponto de virada)} & \revn{21} & \revn{\textbf{22}} & \revn{21} & \revn{13} & \revn{11} & \revn{A1}\\[3pt]}
-\revrow{\revn{“Aderência” e “prontidão” com peso 0} & \revn{10} & \revn{10} & \revn{9} & \revn{4} & \revn{5} & \revn{A0 = A1}\\[3pt]}
+\revrow{\revn{Pesos iguais} & \revn{12} & \revn{13} & \revn{\textbf{15}} & \revn{10} & \revnatual{—} & \revn{A2}\\[3pt]}
+\revrow{\revn{“Baixo risco à pessoa” \sTimes{}2} & \revn{15} & \revn{16} & \revn{\textbf{18}} & \revn{11} & \revnatual{—} & \revn{A2}\\[3pt]}
+\revrow{\revn{“Baixo custo e esforço” \sTimes{}2} & \revn{15} & \revn{16} & \revn{\textbf{17}} & \revn{11} & \revnatual{—} & \revn{A2}\\[3pt]}
+\revrow{\revn{“Sustentabilidade pela cooperativa” \sTimes{}2} & \revn{15} & \revn{15} & \revn{\textbf{17}} & \revn{11} & \revnatual{—} & \revn{A2}\\[3pt]}
+\revrow{\revn{“Baixo custo e esforço” \sTimes{}4 (ponto de virada)} & \revn{21} & \revn{\textbf{22}} & \revn{21} & \revn{13} & \revnatual{—} & \revn{A1}\\[3pt]}
+\revrow{\revn{“Aderência” e “prontidão” com peso 0} & \revn{10} & \revn{10} & \revn{9} & \revn{4} & \revnatual{—} & \revn{A0 = A1}\\[3pt]}
 \end{longtable}
 \endgroup
 \end{revblocoX}
 \subsection{Opção recomendada e justificativa}
-\revn{\textbf{Recomendação: A2, com A1 como alternativa de contingência.} A2 tem a maior soma com pesos iguais e nos três cenários de peso dobrado (Tabela 4a); a ordem só muda em cenários que desprezam a aderência às necessidades e a prontidão para a DSQ2. Se o portão G1 não for atendido (por exemplo, C2, sem responsável de operação, ou C3, sem recurso mínimo), a recomendação passa a A1, proposta à cooperativa como melhoria de processo, sem ferramenta nova;}\revo{\textbf{Recomendação: A2, com A1 como alternativa de contingência.} Se o portão G1 não for atendido (por exemplo, sem responsável de operação ou sem recurso mínimo), A1 pode ser proposta à cooperativa como melhoria de processo, sem ferramenta nova;} sua execução também depende de autorização da cooperativa.
+\revnatual{\textbf{Recomendação provisória: A2, com A1 como alternativa de contingência.} A2 tem a maior soma \textbf{entre A0–A3} com pesos iguais e nos três cenários de peso dobrado (Tabela 4a); a ordem muda se custo receber peso 4 ou se aderência e prontidão forem desprezadas. \textbf{A4 permanece aberta:} antes da decisão G1, pesquisar ao menos uma solução identificada, solicitar demonstração e cotação de implantação e operação, verificar funções N1–N5, uso offline, exportação/portabilidade, suporte e governança de dados; então pontuá-la pelos mesmos critérios e recalcular a comparação. Sem essa diligência, a superioridade de A2 sobre A4 \textbf{não está demonstrada}. Se G1 não for atendido (por exemplo, C2, sem responsável de operação, ou C3, sem recurso mínimo), A1 pode ser proposta à cooperativa como melhoria de processo, sem ferramenta nova; sua execução também depende de autorização.}\revo{\textbf{Recomendação: A2, com A1 como alternativa de contingência.} Se o portão G1 não for atendido (por exemplo, sem responsável de operação ou sem recurso mínimo), A1 pode ser proposta à cooperativa como melhoria de processo, sem ferramenta nova; sua execução também depende de autorização da cooperativa.}
 
 \textbf{Ligação com a necessidade.} A2 atende N1 e N2 com registro por lote, material e turno e conciliação; N3 com painel agregado; N4 com a base de dados e os critérios de avanço da DSQ1; N5 com inventário, avaliação de impacto e controles antes de iniciar o tratamento de dados pessoais do DSQ1 [GUIA, fichas D2 e D4].
 
@@ -460,7 +462,7 @@ Operação após o projeto & Manutenção, suporte, conectividade, revisão de d
 O projeto \textbf{vale iniciar} se todas as condições abaixo forem atendidas; uma resposta “não sei” leva ao incremento de aprendizado ou à alternativa A1 [GUIA, ficha D1].
 
 \begingroup\SingleSpacing\small
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*114/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*485/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*401/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*114/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*419/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*467/1000\relax}@{}}
 \toprule
 \textbf{Condição} & \textbf{Pergunta} & \textbf{Evidência}\\
 \midrule
@@ -479,6 +481,7 @@ C3 & Há recurso mínimo para equipamentos e conectividade? & \revn{Cotação do
 C4 & A necessidade N1–N2 foi \textbf{verificada} em CH-1? & Observação no galpão; linha de base iniciada\\[3pt]
 C5 & \revn{Os dados previstos não incluem imagem, biometria nem dado individual além do mínimo?}\revo{O inventário não prevê imagem, biometria nem dado individual além do mínimo?} & \revn{Lista preliminar dos dados previstos (declaração de escopo); o inventário completo (PV01) é pré-requisito de G2}\revo{Inventário P1}\\[3pt]
 C6 & \revn{O risco residual à pessoa e à renda é aceitável com os controles previstos em alto nível (detalhados e testados até G2)?}\revo{O risco residual à pessoa e à renda é aceitável com os controles previstos?} & Registro de risco aceito por responsável\\[3pt]
+\revrow{\revnatual{C7} & \revnatual{A alternativa A4 foi investigada antes de concluir a recomendação?} & \revnatual{Busca de mercado documentada; demonstração e cotação de solução comparável, com notas recalculadas, ou justificativa documentada de ausência de produto comparável}\\[3pt]}
 \end{longtable}
 \endgroup
 \vspace{4pt}
@@ -487,7 +490,7 @@ C6 & \revn{O risco residual à pessoa e à renda é aceitável com os controles 
 
 \end{revblocoX}
 \subsection{Como este marco alimenta os seguintes}
-A opção A2 e as condições C1–C6 alimentam o \textbf{termo de abertura} (propósito, escopo, critérios de aprovação, riscos iniciais) e os benefícios B1–B5 alimentam o \textbf{plano de benefícios}.
+\revnatual{A opção A2, \textbf{provisória até a diligência C7}, e as condições C1–C7 alimentam o \textbf{termo de abertura} (propósito, escopo, critérios de aprovação, riscos iniciais); os benefícios B1–B5 alimentam o \textbf{plano de benefícios}. Se A4 superar A2, revisar esses documentos antes da assinatura.}\revo{A opção A2 e as condições C1–C6 alimentam o \textbf{termo de abertura} (propósito, escopo, critérios de aprovação, riscos iniciais) e os benefícios B1–B5 alimentam o \textbf{plano de benefícios}.}
 
 \section{Marco 3 — Plano de gestão de benefícios}
 O plano de gestão de benefícios descreve como e quando os benefícios serão entregues e os mecanismos para medi-los. Elementos típicos: benefícios-alvo, alinhamento estratégico, prazo de realização, responsável pelo benefício, métricas, premissas e riscos [1]. Os dados do \textit{business case} e da avaliação de necessidades alimentam o plano, que deve permanecer alinhado ao termo de abertura e ao plano de gestão ao longo do ciclo de vida [1].
@@ -619,7 +622,7 @@ O termo de abertura é o documento emitido pelo iniciador ou patrocinador que \t
 \endgroup
 \vspace{4pt}
 \subsection{Coerência com os marcos anteriores}
-O propósito e os requisitos vêm das necessidades N1–N5; as entregas e a opção, do \textit{business case} (A2); os objetivos e os critérios de aprovação, dos benefícios B1–B5; as condições para assinar o termo são as condições C1–C6 do portão G1. Se uma condição C não for atendida, o termo \textbf{não deve ser assinado}.
+O propósito e os requisitos vêm das necessidades N1–N5; \revnatual{as entregas e a opção, do \textit{business case} (A2 provisória até C7);}\revo{as entregas e a opção, do \textit{business case} (A2);} os objetivos e os critérios de aprovação, dos benefícios B1–B5; \revnatual{as condições para assinar o termo são as condições C1–C7 do portão G1.}\revo{as condições para assinar o termo são as condições C1–C6 do portão G1.} Se uma condição C não for atendida, o termo \textbf{não deve ser assinado}.
 
 \section{Marco 5 — Plano de gestão do projeto}
 O plano descreve como o projeto será executado, monitorado, controlado e encerrado; é um documento vivo e pode ser adaptado para conter apenas os componentes mais relevantes [1]. Seguimos a abordagem do guia da P4A: \textbf{híbrida por configuração}, com planejamento preditivo do que é regulado ou de alto custo de erro (inventário, privacidade, requisitos legais, marcos) e entrega incremental do que depende de aprendizado de campo (interface, treinamento, calibração) [GUIA, §4.2 da P4A]. Como o projeto é pequeno, planos de escopo e cronograma são reunidos [GUIA, linha 17 da P4A], e cada componente abaixo aponta a regra do guia que sustenta a decisão.
@@ -658,7 +661,7 @@ Privacidade & \revn{PV01–PV08 aplicados; inventário completo (PV01) e avalia�
 \subsection{Cronograma de marcos e portões}
 \begingroup\renewcommand{\thetable}{8a}\SingleSpacing\small
 \setcounter{table}{7}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*92/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*631/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*195/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*82/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*92/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*637/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*189/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*82/1000\relax}@{}}
 \caption[{Cronograma de marcos (hipótese de 12 semanas)}]{Cronograma de marcos (hipótese de 12 semanas)}\\
 \toprule
 \textbf{Semana} & \textbf{Atividades principais} & \textbf{Marco ou portão} & \textbf{Ficha}\\
@@ -672,13 +675,13 @@ Privacidade & \revn{PV01–PV08 aplicados; inventário completo (PV01) e avalia�
 \endfoot
 \bottomrule
 \endlastfoot
-1–2 & Diligência prévia autorizada pela cooperativa: verificar H1–H5 e C1–C6; \revn{\textbf{cotação dos itens críticos} e da fonte de recurso; lista preliminar dos dados previstos (sem imagem, biometria nem dado individual);} iniciar observação agregada, sem dados pessoais, para linha de base de quatro semanas & \textbf{M1 · G1 vale iniciar} (fim da semana 2); termo só é assinado após G1 & D1\\[3pt]
+1–2 & Diligência prévia autorizada pela cooperativa: \revnatual{verificar H1–H5 e C1–C7; \textbf{cotação dos itens críticos}, fonte de recurso e pesquisa de A4 (§4.3); lista preliminar dos dados previstos (sem imagem, biometria nem dado individual);}\revo{verificar H1–H5 e C1–C6;} iniciar observação agregada, sem dados pessoais, para linha de base de quatro semanas & \textbf{M1 · G1 vale iniciar} (fim da semana 2); termo só é assinado após G1 & D1\\[3pt]
 2–4 & Partes interessadas e titulares; \revn{\textbf{inventário completo (PV01)};}\revo{inventário;} escopo e requisitos; planos integrados & \textbf{M2} plano integrado preliminar (semana 4), sujeito a G2 & D2, D3, D5–D7\\[3pt]
 4–5 & \revn{Plano de privacidade (PV02); avaliação de impacto e decisão sobre RIPD (PV03); requisitos e controles (PV04); validação de bases legais}\revo{Avaliação de impacto; validação de bases legais; decisão sobre RIPD; controles} & \revn{\textbf{M3 · G2 pode tratar dados pessoais do DSQ1} (fim da semana 5)}\revo{\textbf{M3 · G2 pode tratar dados pessoais do DSQ1} (semana 5)} & D4\\[3pt]
 \revn{5}\revo{5–6} & Modelo de dados e regras de registro validados em assembleia & \revn{\textbf{M4} (semana 5)}\revo{\textbf{M4} (semana 6)} & D3, D8\\[3pt]
 \revrow{\revn{5–7} & \revn{Ferramenta de registro, painel, conciliação, com dados fictícios até G2; treinamento no posto; pesquisa de B3 após G2} & \revn{\textbf{M5} ferramenta aceita (fim da semana 7)} & \revn{D8}\\[3pt]}
 \revrowold{6–8 & Ferramenta de registro, painel, conciliação; treinamento no posto & — & D8\\[3pt]}
-\revn{8–10}\revo{7–10} & \revn{Operação em paralelo ao processo atual por três semanas, só com a ferramenta aceita (M5) e G2 atendido;}\revo{Operação em paralelo ao processo atual por quatro semanas;} conferência de registros & \revn{—}\revo{\textbf{M5} início (semana 7)} & D8, D9\\[3pt]
+\revn{8–10}\revo{7–10} & \revn{Operação em paralelo ao processo atual por três semanas, só com a ferramenta aceita (M5) e G2 atendido;}\revo{Operação em paralelo ao processo atual por quatro semanas;} conferência de registros & \revnatual{—}\revo{\textbf{M5} início (semana 7)} & D8, D9\\[3pt]
 11 & Medição de B1–B5; avaliação de prontidão para a DSQ2 & \textbf{M6 · G3 avançar ou repetir} & D9\\[3pt]
 12 & Transição à cooperativa; destino dos dados; lições; relatório final & \textbf{M7} encerramento & D10\\[3pt]
 \end{longtable}
@@ -686,7 +689,7 @@ Privacidade & \revn{PV01–PV08 aplicados; inventário completo (PV01) e avalia�
 \begin{revblocoX}
 \begingroup\renewcommand{\thetable}{8b}\SingleSpacing\footnotesize
 \setcounter{table}{7}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*92/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*92/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*114/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*330/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*177/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*194/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*92/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*92/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*114/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*340/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*172/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*189/1000\relax}@{}}
 \caption[{Sequência e pré-requisitos dos portões}]{\revn{Sequência e pré-requisitos dos portões}}\\
 \toprule
 \textbf{\revn{Portão}} & \textbf{\revn{Semana}} & \textbf{\revn{Decide}} & \textbf{\revn{Pré-requisitos}} & \textbf{\revn{Evidência}} & \textbf{\revn{Se não for atendido}}\\
@@ -700,7 +703,7 @@ Privacidade & \revn{PV01–PV08 aplicados; inventário completo (PV01) e avalia�
 \endfoot
 \bottomrule
 \endlastfoot
-\revrow{\revn{G1} & \revn{Fim da 2} & \revn{Se vale iniciar e se o termo pode ser assinado} & \revn{Necessidades verificadas em CH-1 (marco 1); \textit{business case} com A2 recomendada (marco 2); cotação dos itens críticos e fonte; lista preliminar dos dados previstos; responsável de operação; ata} & \revn{Condições C1–C6 com as evidências da §4.7} & \revn{Termo não assinado; repetir a diligência ou propor A1 (§4.3); nenhum dado pessoal tratado}\\[3pt]}
+\revrow{\revn{G1} & \revn{Fim da 2} & \revn{Se vale iniciar e se o termo pode ser assinado} & \revnatual{Necessidades verificadas em CH-1 (marco 1); \textit{business case} com recomendação recalculada após diligência de A4 (marco 2); cotação dos itens críticos e fonte; lista preliminar dos dados previstos; responsável de operação; ata} & \revnatual{Condições C1–C7 com as evidências da §4.7} & \revn{Termo não assinado; repetir a diligência ou propor A1 (§4.3); nenhum dado pessoal tratado}\\[3pt]}
 \revrow{\revn{G2} & \revn{Fim da 5} & \revn{Se o projeto pode tratar dados pessoais do DSQ1} & \revn{G1 atendido; inventário completo (PV01, até a semana 4); plano de privacidade (PV02); avaliação de impacto e decisão sobre RIPD (PV03); requisitos e controles (PV04); bases legais a validar com o encarregado} & \revn{Registro da decisão, inventário, plano e controles com responsável} & \revn{Ferramenta só com dados fictícios; revisar escopo ou controles; operação em paralelo não começa}\\[3pt]}
 \revrow{\revn{G3} & \revn{Semana 11} & \revn{Avançar para nova DSQ ou repetir} & \revn{M5 (ferramenta aceita) e operação em paralelo (semanas 8–10) concluídas; linha de base obtida} & \revn{Medição de B1–B5 contra a linha de base; risco residual aceito; nenhuma nova finalidade sem avaliação (§7.4)} & \revn{Repetir a operação ou ajustar; encerrar sem avançar; nova finalidade volta à ficha D4 e a novo G1}\\[3pt]}
 \end{longtable}
@@ -826,7 +829,7 @@ Revisão cruzada dos quatro integrantes & Coerência e autoria & Antes do envio\
 \endgroup
 \vspace{4pt}
 \section{Limites e conclusão}
-\textbf{Limites.} (i) Projeto hipotético; CH-1 é fictícia. (ii) Estimativas de prazo, esforço e metas são hipóteses sem base empírica. (iii) Sem custos, sem patrocinador, sem autorização e sem linha de base. (iv) Fatos sobre o R3 vêm de documentos do grupo, não de campo. (v) Bases legais e necessidade de RIPD exigem análise jurídica. \revn{(vi) A P3C é proposta acadêmica e o guia da P4A a aplica com lacunas declaradas (§3.3 da P4A). (vii) A comparação de alternativas é qualitativa; a sensibilidade (Tabela 4a) testa os pesos, não as notas.}\revo{(vi) O guia da P4A não foi comparado à P3C.}
+\textbf{Limites.} (i) Projeto hipotético; CH-1 é fictícia. (ii) Estimativas de prazo, esforço e metas são hipóteses sem base empírica. (iii) Sem custos, sem patrocinador, sem autorização e sem linha de base. (iv) Fatos sobre o R3 vêm de documentos do grupo, não de campo. (v) Bases legais e necessidade de RIPD exigem análise jurídica. \revnatual{(vi) A P3C é proposta acadêmica e o guia da P4A a aplica com lacunas declaradas (§3.3 da P4A). (vii) A comparação é qualitativa: a sensibilidade (Tabela 4a) testa pesos, não notas; \textbf{A4 não foi pesquisada nem pontuada}, e a recomendação A2 só se sustenta perante A0–A3 até completar a diligência de §4.3.}\revo{(vi) O guia da P4A não foi comparado à P3C.}
 
 \textbf{Conclusão.} Os cinco marcos descrevem \textbf{o mesmo projeto}: da necessidade de registro conferível (N1–N5), passam pela escolha de uma solução mínima (A2), pelos benefícios mensuráveis com plano para obter a linha de base (B1–B5), pelo termo de abertura proposto e pelo plano de gestão que aplica o guia. O projeto só deve começar se o portão G1 for atendido; nada aqui afirma que isso aconteceu.
 

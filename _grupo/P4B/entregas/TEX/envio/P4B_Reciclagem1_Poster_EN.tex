@@ -23,34 +23,9 @@
 \definecolor{bandaProativa}{RGB}{220,233,247}
 \definecolor{bandaResp}{RGB}{200,240,236}
 \definecolor{bandaValor}{RGB}{238,242,245}
-
-\newif\ifrevisao
-\newif\ifrevtexto
-\revisaofalse
-\revtextotrue
-\usepackage{soul}
-\usepackage{comment}
-\definecolor{revcor}{RGB}{204,235,243}
-\sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
-\newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
-\newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
-\newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
-\newcommand{\revrow}[1]{\ifrevtexto#1\fi}
-\newcommand{\revrowold}[1]{\ifrevtexto\else#1\fi}
-\newcommand{\revit}[1]{\ifrevtexto#1\fi}
-\newcommand{\revitold}[1]{\ifrevtexto\else#1\fi}
-\newcommand{\revnote}[1]{\ifrevtexto\ifrevisao\par{\footnotesize\hl{#1}}\par\fi\fi}
-\ifrevtexto
-  \newenvironment{revblocoX}{}{}
-  \excludecomment{revdelX}
-\else
-  \excludecomment{revblocoX}
-  \newenvironment{revdelX}{}{}
-\fi
 
-
-\newcommand{\corpo}{\fontsize{23}{28}\selectfont}
+\newcommand{\corpo}{\fontsize{21}{26}\selectfont}
 \def\LHead#1{\noindent{\LARGE\color{DarkBlue} #1}\smallskip}
 \newcommand{\quiteHuge}{\fontsize{50}{62}\selectfont}
 \def\Title#1{\begin{center}\noindent{\quiteHuge\color{DarkGreen}#1}\end{center}}
@@ -86,7 +61,7 @@
 \end{textblock}
 
 \begin{textblock}{11}(0,2.15)
-\textbf{Central idea:} a small, well-delimited project with decision gates: \textbf{deploy the DSQ1 configuration (recording and visibility) of the digital twin in a pilot cooperative}. \revn{Five chained documents, guided by PMBOK 8 and by the P4A guide, which applies the P3C consolidation [1, 2, 5].}\revo{Five chained documents, guided by PMBOK 8 and by the P4A guide [1, 2].} \textbf{Academic proposal: there is no real sponsor, budget, measurement or authorization.}
+\textbf{Central idea:} a small, well-delimited project with decision gates: \textbf{deploy the DSQ1 configuration (recording and visibility) of the digital twin in a pilot cooperative}. Five chained documents, guided by PMBOK 8 and by the P4A guide, which applies the P3C consolidation [1, 2, 5]. \textbf{Academic proposal: there is no real sponsor, budget, measurement or authorization.}
 
 \vspace{0.3cm}
 \LHead{Figure P1 — The chain of the five milestones}
@@ -102,7 +77,7 @@
 \draw[mat](B) -- (P);
 \draw[mat](T) -- (G);
 \draw[mat](P.south) -- (T.north);
-\end{tikzpicture}\end{adjustbox}\end{center}\revnote{(figure changed in this version)}
+\end{tikzpicture}\end{adjustbox}\end{center}
 \vspace{0.3cm}
 \LHead{1. Need}
 
@@ -111,20 +86,18 @@ In manual sorting as described for R3, generally only the \textbf{total weight o
 \vspace{0.3cm}
 \LHead{2. \textit{Business case}: decision}
 
-{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.398\linewidth}>{\raggedright\arraybackslash}p{0.542\linewidth}}
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.390\linewidth}>{\raggedright\arraybackslash}p{0.550\linewidth}}
 \hline
 \textbf{Alternative} & \textbf{Assessment}\\ \hline
 A0 do nothing & Does not meet the needs\\
 A1 improve the manual process & Simple, with scattered data; \textbf{contingency subject to authorization}\\
 \textbf{A2 minimal digital record (DSQ1)} & \textbf{Recommended:} balances fit, risk, cost and readiness\\
 A3 camera on the conveyor belt (DSQ2) from the start & Higher risk to the person and higher cost; requires a DPIA (RIPD) first\\
-A4 third-party solution & Unknown; not researched\\
+A4 third-party solution & Not researched or scored; assess before G1\\
 \hline\end{tabular}\par}
-\begin{revblocoX}
-\revn{\textbf{Ordinal sum (equal weights):} A2 = 15; A1 = 13; A0 = 12; A3 = 10; A4 = 8. A2 stays ahead if the weight of risk, cost or sustainability is doubled; A1 overtakes it only if cost weighs more than adherence plus twice readiness. \textbf{Qualitative} justification, no financial value.}
+\textbf{Ordinal sum (equal weights, A0–A3 only):} A2 = 15; A1 = 13; A0 = 12; A3 = 10. A2 stays ahead if the weight of risk, cost or sustainability is doubled; A1 leads if cost has weight 4. \textbf{A4 requires research, demonstration and quotation before the decision; A2 has not been compared against it.} Qualitative justification, no financial value.
 
-\end{revblocoX}
-\textbf{Worth starting (G1)} if: \revn{the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources (quotation and source) · the need was verified at the cooperative · planned data with no images or individual data beyond the minimum for operators (preliminary list; complete inventory before G2) · residual risk accepted.}\revo{the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources · the need was verified at the cooperative · no images or individual data beyond the minimum for operators · residual risk accepted.}
+\textbf{Worth starting (G1)} if: the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources (quotation and source) · the need was verified at the cooperative · planned data with no images or individual data beyond the minimum for operators (preliminary list; complete inventory before G2) · residual risk accepted · \textbf{A4 researched or no comparable solution documented}.
 
 \vspace{0.3cm}
 \LHead{3. Benefits (illustrative targets, to be calibrated with the baseline)}
@@ -160,27 +133,26 @@ B6 income and landfill diversion & \textbf{Future benefit}; no target in DSQ1 & 
 \vspace{0.3cm}
 \LHead{5. Management plan: three gates in 12 weeks (hypothesis)}
 
-{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.132\linewidth}>{\raggedright\arraybackslash}p{0.808\linewidth}}
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.129\linewidth}>{\raggedright\arraybackslash}p{0.811\linewidth}}
 \hline
 \textbf{Week} & \textbf{Milestone}\\ \hline
-2 & \revn{\textbf{G1} worth starting (quotation and preliminary data list); the charter is signed only afterwards}\revo{\textbf{G1} worth starting}\\
-5 & \revn{\textbf{G2} may process DSQ1 personal data (complete inventory PV01, impact assessment PV03, controls PV04); data model validated in assembly}\revo{\textbf{G2} may process DSQ1 personal data (impact assessment, legal bases, controls)}\\
-\revrow{\revn{5–7} & \revn{Tool, dashboard and training; \textbf{tool accepted} at the end of week 7}\\}
-\revrowold{6 & Data model validated in assembly\\}
-\revn{8–10}\revo{7–10} & \revn{Operation in parallel with the current process (three weeks)}\revo{Operation in parallel with the current process}\\
+2 & \textbf{G1} worth starting (quotation and preliminary data list); the charter is signed only afterwards\\
+5 & \textbf{G2} may process DSQ1 personal data (complete inventory PV01, impact assessment PV03, controls PV04); data model validated in assembly\\
+5–7 & Tool, dashboard and training; \textbf{tool accepted} at the end of week 7\\
+8–10 & Operation in parallel with the current process (three weeks)\\
 11 & \textbf{G3} advance or repeat; measure B1–B5\\
 12 & Transition and fate of the data\\
 \hline\end{tabular}\par}
-\textbf{P4A guide rules:} recording by shift and material, \textbf{not by person}; human decision on changes; \revn{any request for a camera, ranking or new data goes back to privacy planning (PV02–PV04);}\revo{any request for a camera, ranking or new data goes back to privacy planning;} budget with privacy cost; lean plan.
+\textbf{P4A guide rules:} recording by shift and material, \textbf{not by person}; human decision on changes; any request for a camera, ranking or new data goes back to privacy planning (PV02–PV04); budget with privacy cost; lean plan.
 
 \textbf{Main risks:} unconfirmed cooperative · insufficient resources · perception of surveillance · punitive use of data · no one responsible after the project.
 
 \vspace{0.3cm}
 \LHead{6. Limits}
 
-Hypothetical project (fictitious cooperative CH-1); deadlines, effort and targets are hypotheses; no costs or baseline; \revn{P3C is an academic proposal, applied by the P4A guide with declared gaps;}\revo{P4A guide not compared with P3C;} legal bases to be validated with the data protection officer (encarregado).
+Hypothetical project (fictitious cooperative CH-1); deadlines, effort and targets are hypotheses; no costs or baseline; P3C is an academic proposal, applied by the P4A guide with declared gaps; legal bases to be validated with the data protection officer (encarregado).
 
-\textbf{References:} [1] PMI. \textit{PMBOK Guide}, 8th ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P4A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Brasil. Decretos 11.413 and 11.414, 2023. \revn{[5] Coordenação da consolidação P3C. GPH.SIPA, 25 Nov. 2026.}
+\textbf{References:} [1] PMI. \textit{PMBOK Guide}, 8th ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P4A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Brasil. Decretos 11.413 and 11.414, 2023. [5] Coordenação da consolidação P3C. GPH.SIPA, 25 Nov. 2026.
 
 \vspace{0.3cm}
 

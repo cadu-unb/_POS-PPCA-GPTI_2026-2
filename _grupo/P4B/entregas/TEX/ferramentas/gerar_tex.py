@@ -14,9 +14,11 @@ Regenerar SOBRESCREVE os .tex: edite o Markdown, não o .tex.
 from __future__ import annotations
 
 import difflib
+from collections import Counter
 import math
 import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -36,6 +38,8 @@ MD = ENTREGA / "MD"
 REV_GRIFO = os.environ.get("REV_GRIFO", "1") != "0"    # 1 = trechos novos/alterados com fundo azul
 REV_TEXTO = os.environ.get("REV_TEXTO", "1") != "0"    # 1 = texto novo incluído; 0 = volta ao texto anterior
 REV = os.environ.get("REV_OFF", "0") != "1" and (MD / "anterior").is_dir()
+TEX_OUTPUT = Path(os.environ.get("TEX_OUTPUT_DIR", TEX))
+REV_BASE_COMMIT = "b6cfcbac7e8b73a717ca3055e7acea8acbb2e834"  # antes desta rodada de revisão
 
 AUTORES = [
     ("Filipe Alves de Sousa", "261108383"),
@@ -44,7 +48,7 @@ AUTORES = [
     ("Carlos Eduardo da Silva Papa", "261107680"),
 ]
 
-POSTER_FONT = {"P4A": (28, 33), "P4B": (24, 29)}   # corpo/entrelinha do pôster (ajustar para caber em uma página)
+POSTER_FONT = {"P4A": (21, 26), "P4B": (21, 26)}   # corpo/entrelinha do pôster (ajustar para caber em uma página)
 
 POSTER_SPLIT = {"P4A": 6, "P4B": 5}   # nº de blocos (incl. a ideia central) na coluna esquerda; vazio = automático
 
@@ -429,9 +433,11 @@ REV_PRE = r"""
 \usepackage{soul}
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
+\definecolor{revlaranja}{RGB}{255,220,170}
 \sethlcolor{revcor}
 @SYMDEFS@
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -450,6 +456,8 @@ REV_PRE = r"""
 
 
 def rev_pre():
+    if not REV:
+        return SYM_DEFS
     return (REV_PRE.replace("@GRIFO@", r"\revisao" + ("true" if REV_GRIFO else "false") + r"    % <-- GRIFO")
             .replace("@TEXTO@", r"\revtexto" + ("true" if REV_TEXTO else "false") + r"    % <-- TEXTO")
             .replace("@SYMDEFS@", SYM_DEFS))
@@ -1357,9 +1365,9 @@ def build_poster(lang):
 \end{document}
 """
     out = tpl
-    sz, ld = ((23, 28) if PROJ == "P4B" and lang == "en"
-              else (27, 32) if PROJ == "P4A" and lang == "pt"
-              else (26, 31) if PROJ == "P4A" and lang == "en"
+    sz, ld = ((21, 26) if PROJ == "P4B" and lang == "en"
+              else (21, 26) if PROJ == "P4A" and lang == "pt"
+              else (21, 26) if PROJ == "P4A" and lang == "en"
               else POSTER_FONT[PROJ])
     for k, v in (("@REVPRE@", rev_pre()), ("@CORPO@", r"\fontsize{%d}{%d}\selectfont" % (sz, ld)), ("@PROJ@", PROJ),("@LANG@", lang.upper()), ("@BABEL@", l["babel"]), ("@TITLE@", inline(title[2])),
                  ("@IDENT@", ident_tex(ident)), ("@LEFT@", left), ("@RIGHT@", right), ("@AVISO@", aviso_txt)):
@@ -1367,7 +1375,51 @@ def build_poster(lang):
     return out
 
 
+def revision_calls(src):
+    """Extrai chamadas completas de \\revn, inclusive argumentos com chaves internas."""
+    calls = []
+    for m in re.finditer(r"\\revn\{", src):
+        depth, i = 1, m.end()
+        while i < len(src) and depth:
+            if src[i] == "\\" and i + 1 < len(src) and src[i + 1] in "{}":
+                i += 2
+                continue
+            if src[i] == "{":
+                depth += 1
+            elif src[i] == "}":
+                depth -= 1
+            i += 1
+        if depth == 0:
+            calls.append((m.start(), i, src[m.start():i]))
+    return calls
+
+
+def mark_current_revision(src, name):
+    """Mantém azul onde a chamada já existia na base fixa; novas chamadas ficam laranja."""
+    if not REV:
+        return src
+    repo = TEX.parents[3]
+    rel = (TEX / name).relative_to(repo).as_posix()
+    old = subprocess.run(["git", "-C", str(repo), "show", f"{REV_BASE_COMMIT}:{rel}"],
+                         capture_output=True, encoding="utf-8", errors="replace")
+    if old.returncode:
+        return src
+    remaining = Counter(call for _, _, call in revision_calls(old.stdout))
+    chunks, last = [], 0
+    for start, end, call in revision_calls(src):
+        chunks.append(src[last:start])
+        if remaining[call]:
+            chunks.append(call)
+            remaining[call] -= 1
+        else:
+            chunks.append(call.replace(r"\revn{", r"\revnatual{", 1))
+        last = end
+    chunks.append(src[last:])
+    return "".join(chunks)
+
+
 def main():
+    TEX_OUTPUT.mkdir(parents=True, exist_ok=True)
     for kind, lang in KINDS.items():
         name = f"{PROJ}_Reciclagem1_{kind}.tex"
         if kind.startswith("Relat") or kind.startswith("Report"):
@@ -1376,7 +1428,8 @@ def main():
             txt = build_poster(lang)
         else:
             txt = build_lessons(lang)
-        (TEX / name).write_text(txt, encoding="utf-8")
+        txt = mark_current_revision(txt, name)
+        (TEX_OUTPUT / name).write_text(txt, encoding="utf-8")
         print("ok", name, len(txt))
 
 

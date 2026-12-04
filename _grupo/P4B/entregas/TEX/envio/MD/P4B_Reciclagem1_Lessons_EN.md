@@ -20,7 +20,7 @@
 
 **7. We revised what this deliverable depended on from other deliverables.** P3C and the PV01–PV08 order of the Privacy processes came after the first version (which used P1–P8 from P3A), and the final report format moved to PMBOK 6, item 4.7.3.3, as the professor asked. Lesson: record which version of each input the work depends on, to recheck it when it changes.
 
-**8. Checking the *business case* and the gates found flaws.** The recommendation of A2 came from ordinal scores with no sum or test; we added the sum (A2 = 15) and varied the weights: A2 stays ahead, and A1 wins only if cost outweighs adherence and readiness, which contradicts the project's objective; the justification remains **qualitative**. Also, G1 asked for a quotation and an inventory that the schedule only provided later, and parallel operation started before the tool was accepted: we reordered the weeks and added a table of gate prerequisites.
+**8. Checking the *business case* and the gates found flaws.** The recommendation of A2 came from ordinal scores with no sum or test; we added the sum (A2 = 15) and varied the weights: A2 stays ahead **among A0–A3** in the central scenarios; A1 wins when cost has weight 4. We removed A4's scores because the third-party solution was not researched: it requires a product, demonstration, and quotation before G1. The justification remains **qualitative**. We also reordered the weeks and gate prerequisites.
 
 **9. Cross-review and validation still need to happen.** This version was consolidated with AI support from the previous deliverables. Checking by the four members, PT/EN equivalence and validation with the cooperative, the data protection officer (encarregado) and the project manager are **pending**.
 

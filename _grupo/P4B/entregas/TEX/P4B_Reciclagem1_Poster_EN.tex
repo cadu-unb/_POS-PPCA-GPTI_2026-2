@@ -41,9 +41,11 @@
 \usepackage{soul}
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
+\definecolor{revlaranja}{RGB}{255,220,170}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
+\newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -60,7 +62,7 @@
 \fi
 
 
-\newcommand{\corpo}{\fontsize{23}{28}\selectfont}
+\newcommand{\corpo}{\fontsize{21}{26}\selectfont}
 \def\LHead#1{\noindent{\LARGE\color{DarkBlue} #1}\smallskip}
 \newcommand{\quiteHuge}{\fontsize{50}{62}\selectfont}
 \def\Title#1{\begin{center}\noindent{\quiteHuge\color{DarkGreen}#1}\end{center}}
@@ -121,20 +123,20 @@ In manual sorting as described for R3, generally only the \textbf{total weight o
 \vspace{0.3cm}
 \LHead{2. \textit{Business case}: decision}
 
-{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.398\linewidth}>{\raggedright\arraybackslash}p{0.542\linewidth}}
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.390\linewidth}>{\raggedright\arraybackslash}p{0.550\linewidth}}
 \hline
 \textbf{Alternative} & \textbf{Assessment}\\ \hline
 A0 do nothing & Does not meet the needs\\
 A1 improve the manual process & Simple, with scattered data; \textbf{contingency subject to authorization}\\
 \textbf{A2 minimal digital record (DSQ1)} & \textbf{Recommended:} balances fit, risk, cost and readiness\\
 A3 camera on the conveyor belt (DSQ2) from the start & Higher risk to the person and higher cost; requires a DPIA (RIPD) first\\
-A4 third-party solution & Unknown; not researched\\
+A4 third-party solution & \revnatual{Not researched or scored; assess before G1}\revo{Unknown; not researched}\\
 \hline\end{tabular}\par}
 \begin{revblocoX}
-\revn{\textbf{Ordinal sum (equal weights):} A2 = 15; A1 = 13; A0 = 12; A3 = 10; A4 = 8. A2 stays ahead if the weight of risk, cost or sustainability is doubled; A1 overtakes it only if cost weighs more than adherence plus twice readiness. \textbf{Qualitative} justification, no financial value.}
+\revnatual{\textbf{Ordinal sum (equal weights, A0–A3 only):} A2 = 15; A1 = 13; A0 = 12; A3 = 10. A2 stays ahead if the weight of risk, cost or sustainability is doubled; A1 leads if cost has weight 4. \textbf{A4 requires research, demonstration and quotation before the decision; A2 has not been compared against it.} Qualitative justification, no financial value.}
 
 \end{revblocoX}
-\textbf{Worth starting (G1)} if: \revn{the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources (quotation and source) · the need was verified at the cooperative · planned data with no images or individual data beyond the minimum for operators (preliminary list; complete inventory before G2) · residual risk accepted.}\revo{the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources · the need was verified at the cooperative · no images or individual data beyond the minimum for operators · residual risk accepted.}
+\textbf{Worth starting (G1)} if: \revnatual{the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources (quotation and source) · the need was verified at the cooperative · planned data with no images or individual data beyond the minimum for operators (preliminary list; complete inventory before G2) · residual risk accepted · \textbf{A4 researched or no comparable solution documented}.}\revo{the assembly approved · someone is responsible for the operation after the project · there is a minimum of resources · the need was verified at the cooperative · no images or individual data beyond the minimum for operators · residual risk accepted.}
 
 \vspace{0.3cm}
 \LHead{3. Benefits (illustrative targets, to be calibrated with the baseline)}

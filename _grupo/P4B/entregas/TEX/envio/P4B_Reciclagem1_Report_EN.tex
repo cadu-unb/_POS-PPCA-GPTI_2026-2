@@ -31,32 +31,7 @@
 \definecolor{bandaResp}{RGB}{200,240,236}
 \definecolor{bandaValor}{RGB}{238,242,245}
 
-
-\newif\ifrevisao
-\newif\ifrevtexto
-\revisaofalse
-\revtextotrue
-\usepackage{soul}
-\usepackage{comment}
-\definecolor{revcor}{RGB}{204,235,243}
-\sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
-\newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
-\newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
-\newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
-\newcommand{\revrow}[1]{\ifrevtexto#1\fi}
-\newcommand{\revrowold}[1]{\ifrevtexto\else#1\fi}
-\newcommand{\revit}[1]{\ifrevtexto#1\fi}
-\newcommand{\revitold}[1]{\ifrevtexto\else#1\fi}
-\newcommand{\revnote}[1]{\ifrevtexto\ifrevisao\par{\footnotesize\hl{#1}}\par\fi\fi}
-\ifrevtexto
-  \newenvironment{revblocoX}{}{}
-  \excludecomment{revdelX}
-\else
-  \excludecomment{revblocoX}
-  \newenvironment{revdelX}{}{}
-\fi
-
 \newcommand{\SingleSpacing}{}
 \newcommand{\onelineskip}{\baselineskip}
 \newcommand{\fontetab}[1]{\par\vspace{3pt}{\small\noindent #1\par}}
@@ -113,14 +88,14 @@
 \textbf{Professors:} Dr. João Mello da Silva and Dr. Edison Ishikawa\\
 \textbf{Deliverable:} P4B -- SIPA Privacy 2 Group | \textbf{Code:} 3p2 / 3R31\\[6pt]
 Brasília -- DF, 2026\par}
-\ifrevtexto\ifrevisao\vspace{8pt}{\footnotesize\hl{Revision-highlight version: passages in blue are new or reworded relative to the previous version (folder MD/anterior).}\par}\fi\fi
+
 \end{center}
 \clearpage
 \pagenumbering{roman}
 \setcounter{page}{2}
 
 \begin{resumo}[Abstract]
-This report sets out the initial milestones of a digital twin project for Recycling 1 (R3): \textbf{deploying the DSQ1 configuration — registration and visibility — in a pilot cooperative}. The five milestones form a coherent chain: \textit{needs and gaps \sRarr{} business case \sRarr{} benefits management plan \sRarr{} project charter \sRarr{} project management plan}. The need stems from a shortcoming described for the component: in manual sorting, the cooperative generally knows only the total weight of the day, which prevents reacting to flow variability and makes it hard to substantiate masses. The \textit{business case} compares five alternatives and recommends a simple registration tool, with disconnected operation and privacy by design; \revn{the comparison is qualitative and was subjected to a weight-sensitivity check;} it also defines the conditions for deciding whether it is worth starting. The benefits management plan presents six benefits, with indicators, a baseline to be obtained, a responsible party, and a means of follow-up after delivery. \revn{The project charter and the management plan apply the rules of the P4A guide (ten decisions and three decision gates, with the PV01–PV08 Privacy processes of the P3C consolidation), in a 12-week sequence in which each gate has explicit prerequisites, and declare, at each point, what is fact from the course material, what is a hypothesis of the group, and what still needs to be obtained.}\revo{The project charter and the management plan apply the rules of the P4A guide (ten decisions and three decision gates) and declare, at each point, what is fact from the course material, what is a hypothesis of the group, and what still needs to be obtained.} There is no real sponsor, budget, measurement, or authorization: the charter is an \textbf{unsigned academic proposal}, and the estimates are working hypotheses. \revn{The final report (§10) follows the PMBOK 6 format, item 4.7.3.3, applied to the academic work of preparing the milestones.}\revo{The format follows the PMBOK 8 Final report, applied to the academic work of preparing the milestones.}
+This report sets out the initial milestones of a digital twin project for Recycling 1 (R3): \textbf{deploying the DSQ1 configuration — registration and visibility — in a pilot cooperative}. The five milestones form a coherent chain: \textit{needs and gaps \sRarr{} business case \sRarr{} benefits management plan \sRarr{} project charter \sRarr{} project management plan}. The need stems from a shortcoming described for the component: in manual sorting, the cooperative generally knows only the total weight of the day, which prevents reacting to flow variability and makes it hard to substantiate masses. The \textit{business case} identifies five alternatives, scores A0–A3 and provisionally recommends a simple registration tool, with disconnected operation and privacy by design; the comparison is qualitative and was subjected to a weight-sensitivity check; it also defines the conditions for deciding whether it is worth starting. The benefits management plan presents six benefits, with indicators, a baseline to be obtained, a responsible party, and a means of follow-up after delivery. The project charter and the management plan apply the rules of the P4A guide (ten decisions and three decision gates, with the PV01–PV08 Privacy processes of the P3C consolidation), in a 12-week sequence in which each gate has explicit prerequisites, and declare, at each point, what is fact from the course material, what is a hypothesis of the group, and what still needs to be obtained. There is no real sponsor, budget, measurement, or authorization: the charter is an \textbf{unsigned academic proposal}, and the estimates are working hypotheses. The final report (§10) follows the PMBOK 6 format, item 4.7.3.3, applied to the academic work of preparing the milestones.
 
 \vspace{\onelineskip}
 \noindent\textbf{Keywords:} digital twin; recycling via cooperatives; \textit{business case}; benefits management; project charter; project management plan; PMBOK 8; privacy.
@@ -170,16 +145,10 @@ This report sets out the initial milestones of a digital twin project for Recycl
 
 \textbf{What this report is and is not.} It is a set of \textbf{initiation and planning documents} for a delimited project. It does not report execution. According to PMBOK 8, the \textit{business case} and the benefits management plan are \textbf{business documents}, developed before the start of the project and consulted after its end; they can feed the development of the project charter [1]. The project charter formally authorizes the project and gives the manager the authority to apply resources [1]. The project management plan describes how the project will be executed, monitored, controlled, and closed, and can be tailored to contain only the most relevant components [1].
 
-\textbf{Sources.} (i) PMBOK 8 [1]. (ii) The P4A tailored guide for R3 digital twins [2], whose decision sheets D1–D10, gates G1–G3, and matrix of 17 tailoring choices this report applies. (iii) Component descriptions: P2A and P2B [3, 4]. \revn{(iv) The GPH.SIPA consolidation (P3C) [10], which the guide applies, and, as the origin of the Privacy processes, the P3A proposal and the PMBOK 8 synthesis of P3D [5, 6]. (v) For the format of the final report (§10), PMBOK 6, item 4.7.3.3 [11], as instructed by the professor. (vi) Standards and literature in the references.}\revo{(iv) The privacy proposal of P3A and the PMBOK 8 synthesis of P3D [5, 6]. (v) Standards and literature in the references.}
+\textbf{Sources.} (i) PMBOK 8 [1]. (ii) The P4A tailored guide for R3 digital twins [2], whose decision sheets D1–D10, gates G1–G3, and matrix of 17 tailoring choices this report applies. (iii) Component descriptions: P2A and P2B [3, 4]. (iv) The GPH.SIPA consolidation (P3C) [10], which the guide applies, and, as the origin of the Privacy processes, the P3A proposal and the PMBOK 8 synthesis of P3D [5, 6]. (v) For the format of the final report (§10), PMBOK 6, item 4.7.3.3 [11], as instructed by the professor. (vi) Standards and literature in the references.
 
-\begin{revblocoX}
-\revn{\textbf{Basis: the P4A guide with P3C.} The P4A guide applies the GPH.SIPA consolidation (P3C, 25/11/2026) [10] and uses the Privacy processes \textbf{PV01–PV08, in the consolidated order}: PV01 identify data subjects, personal data, and flows; PV02 plan privacy management; PV03 assess threats and impacts; PV04 plan privacy requirements and controls; PV05 implement controls and handle incidents; PV06 manage transparency and data subject rights; PV07 monitor risks, compliance, and practices; PV08 close or transfer the processing of personal data. P3C is an academic proposal: we do not anticipate as an approved decision what is a proposal, and the cited rules must be rechecked if P3C or the guide changes. In the four-step PMBOK 8 tailoring process (1 select the initial approach; 2 tailor for the organization; 3 tailor for the project; 4 implement continuous improvement), the guide covers steps 1 and 2 and this P4B carries out \textbf{step 3, tailor for the project} (Table 1a of P4A [2]); no continuous improvement has been implemented.}
+\textbf{Basis: the P4A guide with P3C.} The P4A guide applies the GPH.SIPA consolidation (P3C, 25/11/2026) [10] and uses the Privacy processes \textbf{PV01–PV08, in the consolidated order}: PV01 identify data subjects, personal data, and flows; PV02 plan privacy management; PV03 assess threats and impacts; PV04 plan privacy requirements and controls; PV05 implement controls and handle incidents; PV06 manage transparency and data subject rights; PV07 monitor risks, compliance, and practices; PV08 close or transfer the processing of personal data. P3C is an academic proposal: we do not anticipate as an approved decision what is a proposal, and the cited rules must be rechecked if P3C or the guide changes. In the four-step PMBOK 8 tailoring process (1 select the initial approach; 2 tailor for the organization; 3 tailor for the project; 4 implement continuous improvement), the guide covers steps 1 and 2 and this P4B carries out \textbf{step 3, tailor for the project} (Table 1a of P4A [2]); no continuous improvement has been implemented.
 
-\end{revblocoX}
-\begin{revdelX}
-\revo{\textbf{Dependence on P3C.} The P4A guide was built without access to the GPH.SIPA consolidation (P3C). The milestones below use the guide \textbf{as it stands}; when P3C is obtained and the guide revised, the cited rules must be rechecked. We do not anticipate as an approved decision what is a proposal.}
-
-\end{revdelX}
 \begingroup\SingleSpacing\small
 \setcounter{table}{0}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*121/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*570/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*310/1000\relax}@{}}
@@ -239,8 +208,8 @@ H2 & The cooperative's coordination can sponsor and the assembly authorizes & [H
 H3 & The project team is from the university, part-time, with a focal point from the cooperative & [HYP] & Collaboration agreement\\[3pt]
 H4 & There is a minimum resource (own, partner, or call for proposals) for equipment and connectivity & [TO OBTAIN] & Quotation and source of resources\\[3pt]
 H5 & The cooperative already weighs incoming material and bales on a scale, with records on paper or in a spreadsheet & [HYP] based on the shortcoming described in [COURSE] & Observation in the shed\\[3pt]
-H6 & DSQ1 will not process images, biometrics, or per-person data beyond the minimum on operators & [GUIDE] scope decision & \revn{Preliminary list at G1; complete inventory (PV01) and G2}\revo{P1 inventory and G2}\\[3pt]
-H7 & \revn{The baseline period is four weeks and the parallel operation period is three weeks}\revo{The baseline period is four weeks and the parallel operation period is four weeks} & [HYP] & Calibrate with the coordination\\[3pt]
+H6 & DSQ1 will not process images, biometrics, or per-person data beyond the minimum on operators & [GUIDE] scope decision & Preliminary list at G1; complete inventory (PV01) and G2\\[3pt]
+H7 & The baseline period is four weeks and the parallel operation period is three weeks & [HYP] & Calibrate with the coordination\\[3pt]
 H8 & If identifiable personal data of cooperative members or operators are processed, the LGPD [7] applies; flows and legal bases still need verification & [HYP] as to the flows; legal rule [7] & Inventory, legal analysis and data protection officer (encarregado)\\[3pt]
 \end{longtable}
 \endgroup
@@ -321,7 +290,7 @@ The \textit{business case} is a documented study of economic feasibility and val
 \subsection{Alternatives considered}
 \begingroup\SingleSpacing\small
 \setcounter{table}{2}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*69/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*194/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*523/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*214/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*64/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*180/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*486/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*270/1000\relax}@{}}
 \caption[{Alternatives to meet N1–N5}]{Alternatives to meet N1–N5}\\
 \toprule
 \textbf{ID} & \textbf{Alternative} & \textbf{Description} & \textbf{Condition}\\
@@ -339,11 +308,11 @@ A0 & Do nothing & Keep weighing and records as they are & Comparison baseline\\[
 A1 & Improve the manual process & Standardize spreadsheet and notebook, with weekly data entry and verification in assembly; no new tool & [HYP]\\[3pt]
 A2 & \textbf{Minimal digital registration (DSQ1)} & Simple, offline tool for weighing, bales, inventory, and sales; aggregated dashboard for the cooperative member; reconciliation report; training and transition & [GUIDE] DSQ1\\[3pt]
 A3 & Go straight to the instrumented shadow (DSQ2) & Include a camera on the conveyor belt and automatic estimation of composition already in the first deployment & [COURSE] DSQ2; requires a DPIA (RIPD) beforehand [COURSE, P2B]\\[3pt]
-A4 & Off-the-shelf third-party solution & Contract a commercial cooperative management system & [HYP]; not researched; no known cost\\[3pt]
+A4 & Off-the-shelf third-party solution & Contract a commercial cooperative management system & [TO OBTAIN]; alternative identified, without product research, quotation, or fit assessment\\[3pt]
 \end{longtable}
 \endgroup
 \subsection{Criteria and comparison}
-The criteria follow from the needs (§3) and from the guide: adherence to N1–N5, risk to the person (privacy and the waste picker's income), cost and effort, time to the first benefit, the cooperative's capacity to sustain the solution, and readiness for the next configuration. The table uses an ordinal scale from \textbf{1 (weak) to 3 (strong)} and is a \textbf{judgment of the group}, not a measurement.
+The criteria follow from the needs (§3) and from the guide: adherence to N1–N5, risk to the person (privacy and the waste picker's income), cost and effort, time to the first benefit, the cooperative's capacity to sustain the solution, and readiness for the next configuration. The table uses an ordinal scale from \textbf{1 (weak) to 3 (strong)} and is a \textbf{judgment of the group}, not a measurement. A4 was identified but \textbf{not researched}: it remains unscored and outside the sums until a concrete product, demonstration, and quotation are available.
 
 \begingroup\SingleSpacing\footnotesize
 \setcounter{table}{3}
@@ -361,49 +330,45 @@ The criteria follow from the needs (§3) and from the guide: adherence to N1–N
 \endfoot
 \bottomrule
 \endlastfoot
-Adherence to needs N1–N5 & 1 & 2 & 3 & 3 & 2\\[3pt]
-Low risk to the person & 3 & 3 & 3 & 1 & 2\\[3pt]
-Low cost and effort & 3 & 3 & 2 & 1 & 1\\[3pt]
-Time to the first benefit & 1 & 2 & 2 & 1 & 1\\[3pt]
-Sustainability by the cooperative & 3 & 2 & 2 & 1 & 1\\[3pt]
-Readiness for DSQ2 & 1 & 1 & 3 & 3 & 1\\[3pt]
+Adherence to needs N1–N5 & 1 & 2 & 3 & 3 & —\\[3pt]
+Low risk to the person & 3 & 3 & 3 & 1 & —\\[3pt]
+Low cost and effort & 3 & 3 & 2 & 1 & —\\[3pt]
+Time to the first benefit & 1 & 2 & 2 & 1 & —\\[3pt]
+Sustainability by the cooperative & 3 & 2 & 2 & 1 & —\\[3pt]
+Readiness for DSQ2 & 1 & 1 & 3 & 3 & —\\[3pt]
 \end{longtable}
 \endgroup
-\textit{Reading:} A0 does not meet the needs; A1 is cheap and simple, but keeps scattered manual records and weekly updates, insufficient for the intended daily visibility; A3 meets more, but concentrates greater risk to people (images) and cost, and anticipates the configuration that the guide conditions on a DPIA (RIPD); A4 is unknown (cost, fit, data). A2 balances fit, risk, cost and readiness in the group's preliminary judgment.
+\textit{Reading:} A0 does not meet the needs; A1 is cheap and simple, but keeps scattered manual records and weekly updates, insufficient for the intended daily visibility; A3 meets more, but concentrates greater risk to people (images) and cost, and anticipates the configuration that the guide conditions on a DPIA (RIPD). \textbf{A4 cannot be compared by score}: its functions, offline operation, total cost, support, portability, and data processing remain unverified. A2 balances fit, risk, cost and readiness \textbf{among A0–A3}, in the group's preliminary judgment.
 
-\begin{revblocoX}
-\revn{\textbf{Sum and sensitivity.} The simple sum of the six scores (equal weights) gives A0 = 12, A1 = 13, \textbf{A2 = 15}, A3 = 10 and A4 = 8. Since the weights were not calibrated with the cooperative, we repeated the sum with altered weights (Table 4a). A2 stays ahead when the weight of “low risk to the person”, of “low cost and effort” or of “sustainability by the cooperative” is doubled. A1 overtakes A2 only when the weight of “low cost and effort” exceeds the weight of “adherence to needs” plus twice the weight of “readiness for DSQ2” (for example, cost with weight 4 and the others with weight 1, or adherence and readiness with weight zero), which amounts to abandoning the project's objective of meeting N1–N5 and preparing DSQ2. The justification is \textbf{qualitative}: ordinal scores from the group's judgment, with no financial value (§4.4).}
+\textbf{Sum and sensitivity.} For the \textbf{scored alternatives (A0–A3)}, the simple sum of the six scores (equal weights) gives A0 = 12, A1 = 13, \textbf{A2 = 15}, and A3 = 10. Since the weights were not calibrated with the cooperative, we repeated the sum with altered weights (Table 4a). A2 stays ahead of the scored alternatives when the weight of “low risk to the person”, “low cost and effort”, or “sustainability by the cooperative” is doubled. A1 overtakes A2 when the weight of “low cost and effort” exceeds the weight of “adherence to needs” plus twice that of “readiness for DSQ2” (for example, cost with weight 4 and the others with weight 1). With adherence and readiness set to zero, A0 and A1 tie and exceed A2. The justification is \textbf{qualitative}: ordinal scores from the group's judgment, with no financial value (§4.4). \textbf{A4 is outside this sensitivity conclusion.}
 
-\end{revblocoX}
-\begin{revblocoX}
-\noindent \revn{\textit{Sum of the scores in Table 4 multiplied by the weights; weight 1 unless indicated.}}
+\noindent \textit{Sum of the scores in Table 4 multiplied by the weights; weight 1 unless indicated.}
 \begingroup\renewcommand{\thetable}{4a}\SingleSpacing\footnotesize
 \setcounter{table}{3}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*316/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*114/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*114/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*114/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*114/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*114/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*114/1000\relax}@{}}
-\caption[{Sum and sensitivity (judgment of the group)}]{\revn{Sum and sensitivity (judgment of the group)}}\\
+\caption[{Sum and sensitivity (judgment of the group)}]{Sum and sensitivity (judgment of the group)}\\
 \toprule
-\textbf{\revn{Weight scenario}} & \textbf{\revn{A0}} & \textbf{\revn{A1}} & \textbf{\revn{A2}} & \textbf{\revn{A3}} & \textbf{\revn{A4}} & \textbf{\revn{First}}\\
+\textbf{Weight scenario} & \textbf{A0} & \textbf{A1} & \textbf{A2} & \textbf{A3} & \textbf{A4} & \textbf{First}\\
 \midrule
 \endfirsthead
 \toprule
-\textbf{\revn{Weight scenario}} & \textbf{\revn{A0}} & \textbf{\revn{A1}} & \textbf{\revn{A2}} & \textbf{\revn{A3}} & \textbf{\revn{A4}} & \textbf{\revn{First}}\\
+\textbf{Weight scenario} & \textbf{A0} & \textbf{A1} & \textbf{A2} & \textbf{A3} & \textbf{A4} & \textbf{First}\\
 \midrule
 \endhead
 \bottomrule
 \endfoot
 \bottomrule
 \endlastfoot
-\revrow{\revn{Equal weights} & \revn{12} & \revn{13} & \revn{\textbf{15}} & \revn{10} & \revn{8} & \revn{A2}\\[3pt]}
-\revrow{\revn{“Low risk to the person” \sTimes{}2} & \revn{15} & \revn{16} & \revn{\textbf{18}} & \revn{11} & \revn{10} & \revn{A2}\\[3pt]}
-\revrow{\revn{“Low cost and effort” \sTimes{}2} & \revn{15} & \revn{16} & \revn{\textbf{17}} & \revn{11} & \revn{9} & \revn{A2}\\[3pt]}
-\revrow{\revn{“Sustainability by the cooperative” \sTimes{}2} & \revn{15} & \revn{15} & \revn{\textbf{17}} & \revn{11} & \revn{9} & \revn{A2}\\[3pt]}
-\revrow{\revn{“Low cost and effort” \sTimes{}4 (tipping point)} & \revn{21} & \revn{\textbf{22}} & \revn{21} & \revn{13} & \revn{11} & \revn{A1}\\[3pt]}
-\revrow{\revn{“Adherence” and “readiness” with weight 0} & \revn{10} & \revn{10} & \revn{9} & \revn{4} & \revn{5} & \revn{A0 = A1}\\[3pt]}
+Equal weights & 12 & 13 & \textbf{15} & 10 & — & A2\\[3pt]
+“Low risk to the person” \sTimes{}2 & 15 & 16 & \textbf{18} & 11 & — & A2\\[3pt]
+“Low cost and effort” \sTimes{}2 & 15 & 16 & \textbf{17} & 11 & — & A2\\[3pt]
+“Sustainability by the cooperative” \sTimes{}2 & 15 & 15 & \textbf{17} & 11 & — & A2\\[3pt]
+“Low cost and effort” \sTimes{}4 (tipping point) & 21 & \textbf{22} & 21 & 13 & — & A1\\[3pt]
+“Adherence” and “readiness” with weight 0 & 10 & 10 & 9 & 4 & — & A0 = A1\\[3pt]
 \end{longtable}
 \endgroup
-\end{revblocoX}
 \subsection{Recommended option and justification}
-\revn{\textbf{Recommendation: A2, with A1 as a contingency alternative.} A2 has the highest sum with equal weights and in the three doubled-weight scenarios (Table 4a); the order changes only in scenarios that disregard adherence to the needs and readiness for DSQ2. If gate G1 is not met (for example, C2, no operation owner, or C3, no minimum resource), the recommendation becomes A1, proposed to the cooperative as a process improvement without a new tool;}\revo{\textbf{Recommendation: A2, with A1 as a contingency alternative.} If gate G1 is not met (for example, no operation owner or no minimum resource), A1 may be proposed to the cooperative as a process improvement without a new tool;} its implementation also requires the cooperative's authorization.
+\textbf{Provisional recommendation: A2, with A1 as a contingency alternative.} A2 has the highest sum \textbf{among A0–A3} with equal weights and in the three doubled-weight scenarios (Table 4a); the order changes if cost has weight 4 or adherence and readiness are disregarded. \textbf{A4 remains open:} before gate G1, research at least one identified product, request a demonstration and implementation and operating cost quotations, verify N1–N5 functions, offline use, data export/portability, support, and data governance; then score it by the same criteria and recalculate the comparison. Without this diligence, A2's superiority to A4 \textbf{has not been demonstrated}. If G1 is not met (for example, C2, no operation owner, or C3, no minimum resource), A1 may be proposed to the cooperative as a process improvement without a new tool; its implementation also requires authorization.
 
 \textbf{Link to the need.} A2 meets N1 and N2 with registration by batch, material and shift and with reconciliation; N3 with the aggregated dashboard; N4 with the data basis and DSQ1 advancement criteria; N5 with inventory, impact assessment and controls before DSQ1 personal data processing begins [GUIDE, sheets D2 and D4].
 
@@ -450,7 +415,7 @@ Operation after the project & Maintenance, support, connectivity, data review & 
 The project is \textbf{worth starting} if all the conditions below are met; an answer of “I don't know” leads to the learning increment or to alternative A1 [GUIDE, sheet D1].
 
 \begingroup\SingleSpacing\small
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*498/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*377/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*426/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*449/1000\relax}@{}}
 \toprule
 \textbf{Condition} & \textbf{Question} & \textbf{Evidence}\\
 \midrule
@@ -465,19 +430,18 @@ The project is \textbf{worth starting} if all the conditions below are met; an a
 \endlastfoot
 C1 & Did the coordination or the assembly approve starting? & Minutes\\[3pt]
 C2 & Is there a person in the cooperative responsible for operating the registration after the project? & Name and acceptance\\[3pt]
-C3 & Is there a minimum resource for equipment and connectivity? & \revn{Quotation for the critical items and source (obtained in weeks 1–2)}\revo{Quotation and source}\\[3pt]
+C3 & Is there a minimum resource for equipment and connectivity? & Quotation for the critical items and source (obtained in weeks 1–2)\\[3pt]
 C4 & Was need N1–N2 \textbf{verified} in CH-1? & Observation in the shed; baseline started\\[3pt]
-C5 & \revn{Do the planned data exclude images, biometrics, and individual data beyond the minimum?}\revo{Does the inventory foresee no images, biometrics, or individual data beyond the minimum?} & \revn{Preliminary list of planned data (scope statement); the complete inventory (PV01) is a prerequisite of G2}\revo{P1 inventory}\\[3pt]
-C6 & \revn{Is the residual risk to the person and to income acceptable with the controls planned at a high level (detailed and tested by G2)?}\revo{Is the residual risk to the person and to income acceptable with the planned controls?} & Record of risk accepted by the responsible party\\[3pt]
+C5 & Do the planned data exclude images, biometrics, and individual data beyond the minimum? & Preliminary list of planned data (scope statement); the complete inventory (PV01) is a prerequisite of G2\\[3pt]
+C6 & Is the residual risk to the person and to income acceptable with the controls planned at a high level (detailed and tested by G2)? & Record of risk accepted by the responsible party\\[3pt]
+C7 & Was A4 investigated before the recommendation was concluded? & Documented market search; demonstration and quotation for a comparable product with scores recalculated, or a documented reason why no comparable product was found\\[3pt]
 \end{longtable}
 \endgroup
 \vspace{4pt}
-\begin{revblocoX}
-\revn{The full sequence of gates and their prerequisites is in Table 8b (§7.2).}
+The full sequence of gates and their prerequisites is in Table 8b (§7.2).
 
-\end{revblocoX}
 \subsection{How this milestone feeds the following ones}
-Option A2 and conditions C1–C6 feed the \textbf{project charter} (purpose, scope, approval criteria, initial risks), and benefits B1–B5 feed the \textbf{benefits management plan}.
+Option A2, \textbf{provisional until C7 diligence}, and conditions C1–C7 feed the \textbf{project charter} (purpose, scope, approval criteria, initial risks); benefits B1–B5 feed the \textbf{benefits management plan}. If A4 exceeds A2, revise these documents before signature.
 
 \section{Milestone document 3 — Benefits management plan}
 The benefits management plan describes how and when the benefits will be delivered and the mechanisms for measuring them. Typical elements: target benefits, strategic alignment, realization timeframe, benefit owner, metrics, assumptions, and risks [1]. Data from the \textit{business case} and the needs assessment feed the plan, which must remain aligned with the project charter and the management plan throughout the life cycle [1].
@@ -504,7 +468,7 @@ Baselines \textbf{do not exist}: the first activity of the plan is to obtain the
 \endfoot
 \bottomrule
 \endlastfoot
-B1 & Visibility of what comes in, is produced, and goes out & \% of batches and bales recorded on the same day; average recording delay & [TO OBTAIN] 4 weeks of observation of the current process & \sGeq{} 90\% on the same day & \revn{Measurement in week 11, after the parallel operation (weeks 8–10)}\revo{End of the parallel operation (week 11)} & Cooperative focal point (measures); coordination (sustains)\\[3pt]
+B1 & Visibility of what comes in, is produced, and goes out & \% of batches and bales recorded on the same day; average recording delay & [TO OBTAIN] 4 weeks of observation of the current process & \sGeq{} 90\% on the same day & Measurement in week 11, after the parallel operation (weeks 8–10) & Cooperative focal point (measures); coordination (sustains)\\[3pt]
 B2 & Mass traceability & \% of periods with documented reconciliation of incoming material, bales, rejects, inventory changes and sales & [TO OBTAIN] retroactive manual reconciliation of one period & Differences explained and recorded in \sGeq{} 95\% of periods & Week 11; monthly thereafter & Cooperative quality officer; project team at the start\\[3pt]
 B3 & Transparency to cooperative members & \% of cooperative members who can explain what is recorded; open versus resolved questions & [TO OBTAIN] short survey before the dashboard & \sGeq{} 80\% explain; questions resolved at the next assembly & Week 11 and every quarter & Coordination; data protection officer (encarregado) (support)\\[3pt]
 B4 & Base ready for DSQ2 & DSQ1 advancement criteria met: complete records, checked over the defined period & Not applicable & All criteria met & Gate G3 (week 11) & Project manager; assembly (decides)\\[3pt]
@@ -590,14 +554,14 @@ The project charter is the document issued by the initiator or sponsor that \tex
 \endlastfoot
 \textbf{Title} & Implementation of the DSQ1 configuration (recording and visibility) of the R3 digital twin in a pilot cooperative\\[3pt]
 \textbf{Purpose} & To give the cooperative verifiable and visible recording of inbound, production, stock, and sales, with privacy by design, forming the data foundation of the digital twin [§3, §4]\\[3pt]
-\textbf{Measurable objectives} & \revn{\textbf{O1} digital recording in parallel operation at the cooperative in weeks 8–10, with \sGeq{} 90\% of batches and bales recorded on the same day, measured in week 11 (B1);}\revo{\textbf{O1} digital recording in use by the cooperative by week 10, with \sGeq{} 90\% of batches and bales recorded on the same day (B1);} \textbf{O2} reconciliation report issued, with differences explained in \sGeq{} 95\% of periods, by week 11 (B2); \textbf{O3} aggregated dashboard understood by \sGeq{} 80\% of the surveyed cooperative members, by week 11 (B3); \textbf{O4} DSQ1 advancement criteria met and readiness for DSQ2 assessed at gate G3 (B4); \textbf{O5} no new DSQ1 personal data processing before gate G2 and 100\% of flows with validated purpose and legal basis before operation (B5); \textbf{O6} operation transferred to a named responsible person by week 12. \textbf{Illustrative} targets, to be calibrated after the baseline\\[3pt]
+\textbf{Measurable objectives} & \textbf{O1} digital recording in parallel operation at the cooperative in weeks 8–10, with \sGeq{} 90\% of batches and bales recorded on the same day, measured in week 11 (B1); \textbf{O2} reconciliation report issued, with differences explained in \sGeq{} 95\% of periods, by week 11 (B2); \textbf{O3} aggregated dashboard understood by \sGeq{} 80\% of the surveyed cooperative members, by week 11 (B3); \textbf{O4} DSQ1 advancement criteria met and readiness for DSQ2 assessed at gate G3 (B4); \textbf{O5} no new DSQ1 personal data processing before gate G2 and 100\% of flows with validated purpose and legal basis before operation (B5); \textbf{O6} operation transferred to a named responsible person by week 12. \textbf{Illustrative} targets, to be calibrated after the baseline\\[3pt]
 \textbf{High-level requirements} & Disconnected operation; simple use in the shed; recording by batch, material, and shift, \textbf{not by person}; aggregated dashboard; reconciliation; audit trail; channel for questions and rights; productive inclusion preserved\\[3pt]
 \textbf{Description and boundaries} & Section 2.1: in scope, DSQ1; out of scope, DSQ2 and DSQ3, camera, biometrics, ranking, agents A3 and A4, integration with DM\\[3pt]
-\textbf{Main deliverables} & \revn{\textbf{E1} data inventory and privacy decision (PV01–PV04);}\revo{\textbf{E1} data inventory and privacy decision (P1–P4);} \textbf{E2} data model and recording rules; \textbf{E3} offline recording tool; \textbf{E4} aggregated transparency dashboard; \textbf{E5} reconciliation report for accountability; \textbf{E6} training, user guide, and channel for questions; \textbf{E7} transition package, lessons, and DSQ2 readiness assessment\\[3pt]
+\textbf{Main deliverables} & \textbf{E1} data inventory and privacy decision (PV01–PV04); \textbf{E2} data model and recording rules; \textbf{E3} offline recording tool; \textbf{E4} aggregated transparency dashboard; \textbf{E5} reconciliation report for accountability; \textbf{E6} training, user guide, and channel for questions; \textbf{E7} transition package, lessons, and DSQ2 readiness assessment\\[3pt]
 \textbf{Assumptions} & H1 to H8 (§2.2)\\[3pt]
 \textbf{Constraints} & LGPD; assembly decision; limited resources, not yet identified; hypothetical 12-week timeframe; productive inclusion\\[3pt]
 \textbf{Initial risks} & See Table 8 (RS1 to RS10). The five most relevant: unconfirmed cooperative (RS1), insufficient resources (RS2), perception of surveillance (RS3), punitive use of data (RS4), absence of a post-project owner (RS10)\\[3pt]
-\textbf{Summary milestone schedule} & M1 G1 (week 2); M2 preliminary integrated plan (week 4); \revn{M3 G2 and privacy controls approved (end of week 5); M4 data model validated in assembly (week 5); M5 tool accepted (end of week 7), followed by parallel operation in weeks 8–10;}\revo{M3 G2 and privacy controls approved (week 5); M4 data model validated in assembly (week 6); M5 parallel operation started (week 7);} M6 G3 (week 11); M7 transition and closure (week 12). Hypothesis\\[3pt]
+\textbf{Summary milestone schedule} & M1 G1 (week 2); M2 preliminary integrated plan (week 4); M3 G2 and privacy controls approved (end of week 5); M4 data model validated in assembly (week 5); M5 tool accepted (end of week 7), followed by parallel operation in weeks 8–10; M6 G3 (week 11); M7 transition and closure (week 12). Hypothesis\\[3pt]
 \textbf{Budget} & \textbf{No pre-approved resources.} Cost structure in Table 5; values to be quoted [TO OBTAIN]\\[3pt]
 \textbf{Main stakeholders} & Cooperative members and waste pickers; coordination and assembly; focal point; SLU; buyers; data protection officer (encarregado); project team\\[3pt]
 \textbf{Proposed sponsor} & Coordination of the pilot cooperative, with authorization from the assembly (H2)\\[3pt]
@@ -609,7 +573,7 @@ The project charter is the document issued by the initiator or sponsor that \tex
 \endgroup
 \vspace{4pt}
 \subsection{Coherence with the previous milestone documents}
-The purpose and requirements come from needs N1–N5; the deliverables and the option, from the \textit{business case} (A2); the objectives and approval criteria, from benefits B1–B5; the conditions for signing the charter are conditions C1–C6 of gate G1. If a condition C is not met, the charter \textbf{must not be signed}.
+The purpose and requirements come from needs N1–N5; the deliverables and the option, from the \textit{business case} (A2 provisional until C7); the objectives and approval criteria, from benefits B1–B5; the conditions for signing the charter are conditions C1–C7 of gate G1. If a condition C is not met, the charter \textbf{must not be signed}.
 
 \section{Milestone document 5 — Project management plan}
 The plan describes how the project will be executed, monitored, controlled, and closed; it is a living document and can be adapted to contain only the most relevant components [1]. We follow the approach of the P4A guide: \textbf{hybrid by configuration}, with predictive planning of what is regulated or has a high cost of error (inventory, privacy, legal requirements, milestones) and incremental delivery of what depends on field learning (interface, training, calibration) [GUIDE, §4.2 of P4A]. Since the project is small, the scope and schedule plans are combined [GUIDE, row 17 of P4A], and each component below points to the guide rule that supports the decision.
@@ -632,8 +596,8 @@ The plan describes how the project will be executed, monitored, controlled, and 
 \bottomrule
 \endlastfoot
 Scope and requirements & Scope from §2.1 with a list of \textbf{exclusions} (no ranking, no individual surveillance, no camera); traceability and simplicity requirements & Sheet D3; rows 2 and 9 & Requirements prioritized and approved by the coordination; exclusions recorded & Manager; waste pickers; coordination & Validate requirements in a workshop in the shed\\[3pt]
-Schedule & \revn{Twelve weeks, milestones M1–M7, advancement criteria = gate conditions; prerequisites in Table 8b}\revo{Twelve weeks, milestones M1–M7, advancement criteria = gate conditions} & Sheet D5; row 7 & Milestones with verifiable criterion & Manager & Calibrate weeks with the coordination\\[3pt]
-Costs & Budget by item (Table 5), reserve, and explicit privacy cost & Sheet D5; row 5 & \revn{Quotation and funding source verified at G1 (C3); budget approved before the tool work starts (week 5)}\revo{Budget approved before G1} & Manager; treasury & Quote and fix the funding source\\[3pt]
+Schedule & Twelve weeks, milestones M1–M7, advancement criteria = gate conditions; prerequisites in Table 8b & Sheet D5; row 7 & Milestones with verifiable criterion & Manager & Calibrate weeks with the coordination\\[3pt]
+Costs & Budget by item (Table 5), reserve, and explicit privacy cost & Sheet D5; row 5 & Quotation and funding source verified at G1 (C3); budget approved before the tool work starts (week 5) & Manager; treasury & Quote and fix the funding source\\[3pt]
 Quality & Quality metrics and weighing reconciliation; discrepancy validated by a person & Sheet D8; row 9; principle 3QPD [PMI] & Completeness and discrepancy within target; quality report & Cooperative quality officer & Define targets after the baseline\\[3pt]
 Resources & Part-time university team; focal point; on-the-job training at the workstation; no resource depends on a single person & Sheets D5 and D8; rows 4 and 12 & Roles named; substitution plan & Manager; coordination & Name the people\\[3pt]
 Communications & Simple channels (assembly, dashboard in the shed, short message); transparency about what is recorded & Sheet D7; rows 4 and 6 & Cooperative members explain what is recorded & Manager; coordination & Define the assembly calendar\\[3pt]
@@ -642,13 +606,13 @@ Stakeholders & Register including data subjects (cooperative members, operators)
 Procurement & Equipment purchase with documented quotations and acceptance; formalization proportionate to applicable obligations; data clauses in any third-party service & Row 6; row 16 does not waive the process because a purchase is planned & Quotation, acceptance and any required instrument; data clause & Manager & Identify suppliers and applicable rules\\[3pt]
 Changes & Rule in §7.4 & Sheet D9; rows 1 and 8 & Change decided and recorded & Coordination; manager & —\\[3pt]
 Benefits & Milestone document 3 plan incorporated; indicators B1–B5 monitored & Sheets D9 and D10 & Measurement within deadlines & Focal point; data protection officer (encarregado) & Obtain baseline\\[3pt]
-Privacy & \revn{PV01–PV08 applied; complete inventory (PV01) and impact assessment (PV03) before DSQ1 personal data processing starts at G2}\revo{P1–P8 applied; inventory and impact assessment before DSQ1 personal data processing starts at G2} & Sheets D2, D4, D8, and D10; Tables 6 to 8 of P4A & G2 recorded; controls with evidence & Data protection officer (encarregado); manager & Decide on DPIA (RIPD) (§7.3)\\[3pt]
+Privacy & PV01–PV08 applied; complete inventory (PV01) and impact assessment (PV03) before DSQ1 personal data processing starts at G2 & Sheets D2, D4, D8, and D10; Tables 6 to 8 of P4A & G2 recorded; controls with evidence & Data protection officer (encarregado); manager & Decide on DPIA (RIPD) (§7.3)\\[3pt]
 \end{longtable}
 \endgroup
 \subsection{Milestone and gate schedule}
 \begingroup\renewcommand{\thetable}{8a}\SingleSpacing\small
 \setcounter{table}{7}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*71/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*647/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*201/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*82/1000\relax}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*71/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*652/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*195/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*82/1000\relax}@{}}
 \caption[{Milestone schedule (12-week hypothesis)}]{Milestone schedule (12-week hypothesis)}\\
 \toprule
 \textbf{Week} & \textbf{Main activities} & \textbf{Milestone or gate} & \textbf{Sheet}\\
@@ -662,41 +626,39 @@ Privacy & \revn{PV01–PV08 applied; complete inventory (PV01) and impact assess
 \endfoot
 \bottomrule
 \endlastfoot
-1–2 & Pre-project due diligence authorized by the cooperative: verify H1–H5 and C1–C6; \revn{\textbf{quotation for the critical items} and the funding source; preliminary list of planned data (no images, biometrics, or individual data);} start aggregate observation without personal data for the four-week baseline & \textbf{M1 · G1 worth starting} (end of week 2); charter signed only after G1 & D1\\[3pt]
-2–4 & Stakeholders and data subjects; \revn{\textbf{complete inventory (PV01)};}\revo{inventory;} scope and requirements; integrated plans & \textbf{M2} preliminary integrated plan (week 4), subject to G2 & D2, D3, D5–D7\\[3pt]
-4–5 & \revn{Privacy plan (PV02); impact assessment and decision on DPIA (RIPD) (PV03); requirements and controls (PV04); validation of legal bases}\revo{Impact assessment; validation of legal bases; decision on DPIA (RIPD); controls} & \revn{\textbf{M3 · G2 may process DSQ1 personal data} (end of week 5)}\revo{\textbf{M3 · G2 may process DSQ1 personal data} (week 5)} & D4\\[3pt]
-\revn{5}\revo{5–6} & Data model and recording rules validated in assembly & \revn{\textbf{M4} (week 5)}\revo{\textbf{M4} (week 6)} & D3, D8\\[3pt]
-\revn{5–7}\revo{6–8} & \revn{Recording tool, dashboard, reconciliation, with fictitious data until G2; on-the-job training at the workstation; B3 survey after G2}\revo{Recording tool, dashboard, reconciliation; on-the-job training at the workstation} & \revn{\textbf{M5} tool accepted (end of week 7)}\revo{—} & D8\\[3pt]
-\revn{8–10}\revo{7–10} & \revn{Operation in parallel with the current process for three weeks, only with the accepted tool (M5) and G2 met;}\revo{Operation in parallel with the current process for four weeks;} checking of records & \revn{—}\revo{\textbf{M5} start (week 7)} & D8, D9\\[3pt]
+1–2 & Pre-project due diligence authorized by the cooperative: verify H1–H5 and C1–C7; \textbf{quotation for the critical items}, funding source, and A4 research (§4.3); preliminary list of planned data (no images, biometrics, or individual data); start aggregate observation without personal data for the four-week baseline & \textbf{M1 · G1 worth starting} (end of week 2); charter signed only after G1 & D1\\[3pt]
+2–4 & Stakeholders and data subjects; \textbf{complete inventory (PV01)}; scope and requirements; integrated plans & \textbf{M2} preliminary integrated plan (week 4), subject to G2 & D2, D3, D5–D7\\[3pt]
+4–5 & Privacy plan (PV02); impact assessment and decision on DPIA (RIPD) (PV03); requirements and controls (PV04); validation of legal bases & \textbf{M3 · G2 may process DSQ1 personal data} (end of week 5) & D4\\[3pt]
+5 & Data model and recording rules validated in assembly & \textbf{M4} (week 5) & D3, D8\\[3pt]
+5–7 & Recording tool, dashboard, reconciliation, with fictitious data until G2; on-the-job training at the workstation; B3 survey after G2 & \textbf{M5} tool accepted (end of week 7) & D8\\[3pt]
+8–10 & Operation in parallel with the current process for three weeks, only with the accepted tool (M5) and G2 met; checking of records & — & D8, D9\\[3pt]
 11 & Measurement of B1–B5; DSQ2 readiness assessment & \textbf{M6 · G3 advance or repeat} & D9\\[3pt]
 12 & Transition to the cooperative; data destination; lessons; final report & \textbf{M7} closure & D10\\[3pt]
 \end{longtable}
 \endgroup
-\begin{revblocoX}
 \begingroup\renewcommand{\thetable}{8b}\SingleSpacing\footnotesize
 \setcounter{table}{7}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*71/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*71/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*124/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*352/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*203/1000\relax}@{}}
-\caption[{Sequence and prerequisites of the gates}]{\revn{Sequence and prerequisites of the gates}}\\
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*71/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*71/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*123/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*358/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*177/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*201/1000\relax}@{}}
+\caption[{Sequence and prerequisites of the gates}]{Sequence and prerequisites of the gates}\\
 \toprule
-\textbf{\revn{Gate}} & \textbf{\revn{Week}} & \textbf{\revn{Decides}} & \textbf{\revn{Prerequisites}} & \textbf{\revn{Evidence}} & \textbf{\revn{If not met}}\\
+\textbf{Gate} & \textbf{Week} & \textbf{Decides} & \textbf{Prerequisites} & \textbf{Evidence} & \textbf{If not met}\\
 \midrule
 \endfirsthead
 \toprule
-\textbf{\revn{Gate}} & \textbf{\revn{Week}} & \textbf{\revn{Decides}} & \textbf{\revn{Prerequisites}} & \textbf{\revn{Evidence}} & \textbf{\revn{If not met}}\\
+\textbf{Gate} & \textbf{Week} & \textbf{Decides} & \textbf{Prerequisites} & \textbf{Evidence} & \textbf{If not met}\\
 \midrule
 \endhead
 \bottomrule
 \endfoot
 \bottomrule
 \endlastfoot
-\revrow{\revn{G1} & \revn{End of 2} & \revn{Whether it is worth starting and whether the charter may be signed} & \revn{Needs verified in CH-1 (milestone 1); \textit{business case} with A2 recommended (milestone 2); quotation for the critical items and source; preliminary list of planned data; operation owner; minutes} & \revn{Conditions C1–C6 with the evidence of §4.7} & \revn{Charter not signed; repeat the due diligence or propose A1 (§4.3); no personal data processed}\\[3pt]}
-\revrow{\revn{G2} & \revn{End of 5} & \revn{Whether the project may process DSQ1 personal data} & \revn{G1 met; complete inventory (PV01, by week 4); privacy plan (PV02); impact assessment and decision on DPIA (RIPD) (PV03); requirements and controls (PV04); legal bases to be validated with the data protection officer (encarregado)} & \revn{Record of the decision, inventory, plan, and controls with an owner} & \revn{Tool only with fictitious data; revise scope or controls; parallel operation does not start}\\[3pt]}
-\revrow{\revn{G3} & \revn{Week 11} & \revn{Advance to a new DSQ or repeat} & \revn{M5 (tool accepted) and parallel operation (weeks 8–10) completed; baseline obtained} & \revn{Measurement of B1–B5 against the baseline; residual risk accepted; no new purpose without assessment (§7.4)} & \revn{Repeat the operation or adjust; close without advancing; a new purpose returns to sheet D4 and to a new G1}\\[3pt]}
+G1 & End of 2 & Whether it is worth starting and whether the charter may be signed & Needs verified in CH-1 (milestone 1); \textit{business case} with recommendation recalculated after A4 diligence (milestone 2); quotation for the critical items and source; preliminary list of planned data; operation owner; minutes & Conditions C1–C7 with the evidence of §4.7 & Charter not signed; repeat the due diligence or propose A1 (§4.3); no personal data processed\\[3pt]
+G2 & End of 5 & Whether the project may process DSQ1 personal data & G1 met; complete inventory (PV01, by week 4); privacy plan (PV02); impact assessment and decision on DPIA (RIPD) (PV03); requirements and controls (PV04); legal bases to be validated with the data protection officer (encarregado) & Record of the decision, inventory, plan, and controls with an owner & Tool only with fictitious data; revise scope or controls; parallel operation does not start\\[3pt]
+G3 & Week 11 & Advance to a new DSQ or repeat & M5 (tool accepted) and parallel operation (weeks 8–10) completed; baseline obtained & Measurement of B1–B5 against the baseline; residual risk accepted; no new purpose without assessment (§7.4) & Repeat the operation or adjust; close without advancing; a new purpose returns to sheet D4 and to a new G1\\[3pt]
 \end{longtable}
 \endgroup
-\end{revblocoX}
 \subsection{Privacy in the plan}
-The project's data inventory, as a hypothesis, includes: minimal identification data of the recording operators and the \textbf{audit trail} (which is, in itself, personal data of the operators); weighing and production records \textbf{by shift and material}, without identifying any person; sales to buyers; and contact data of the focal point. \textbf{There is no image, biometrics, or per-workstation data in DSQ1} (H6). \revn{The impact assessment (PV03) will decide whether a DPIA (RIPD) is warranted;}\revo{The impact assessment (P3) will decide whether a DPIA (RIPD) is warranted;} the guide requires a DPIA (RIPD) before DSQ2 [GUIDE, sheet D4], and the project recommends, \textbf{as a precaution, recording the assessment and the decision even without a formal DPIA (RIPD)}. The dashboard shows \textbf{aggregates}; there is no ranking or punitive use; data subject requests are forwarded to the controller (the cooperative) through a defined channel. \revn{The destination of the data at closure is decided in D10 (PV08).}\revo{The destination of the data at closure is decided in D10 (P8).} The legal bases are \textbf{hypotheses to be validated with the data protection officer (encarregado)} [COURSE, P2B].
+The project's data inventory, as a hypothesis, includes: minimal identification data of the recording operators and the \textbf{audit trail} (which is, in itself, personal data of the operators); weighing and production records \textbf{by shift and material}, without identifying any person; sales to buyers; and contact data of the focal point. \textbf{There is no image, biometrics, or per-workstation data in DSQ1} (H6). The impact assessment (PV03) will decide whether a DPIA (RIPD) is warranted; the guide requires a DPIA (RIPD) before DSQ2 [GUIDE, sheet D4], and the project recommends, \textbf{as a precaution, recording the assessment and the decision even without a formal DPIA (RIPD)}. The dashboard shows \textbf{aggregates}; there is no ranking or punitive use; data subject requests are forwarded to the controller (the cooperative) through a defined channel. The destination of the data at closure is decided in D10 (PV08). The legal bases are \textbf{hypotheses to be validated with the data protection officer (encarregado)} [COURSE, P2B].
 
 \subsection{Change management}
 \begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
@@ -731,7 +693,7 @@ RS6 & Connectivity or power failure loses records & A & M & Disconnected operati
 RS7 & Dependence on a few people; turnover & M & M & Training of more than one person; user guide & Absence of the focal point & Coordination\\[3pt]
 RS8 & Unexplained weighing discrepancy & M & M & Human checking; reconciliation; calibrate the scale & Discrepancy above target & Quality officer\\[3pt]
 RS9 & Scope growth (camera, ranking) & M & A & Change rule (§7.4); new G1 & Request for a new function & Manager\\[3pt]
-RS10 & No operation owner after the project & M & A & Condition C2 of G1; transition only with a name & \revn{No name at G1 (week 2) or name lost by week 10}\revo{No name in week 10} & Coordination\\[3pt]
+RS10 & No operation owner after the project & M & A & Condition C2 of G1; transition only with a name & No name at G1 (week 2) or name lost by week 10 & Coordination\\[3pt]
 \end{longtable}
 \endgroup
 \section{Consistency across the five milestones and traceability to the guide}
@@ -752,7 +714,7 @@ RS10 & No operation owner after the project & M & A & Condition C2 of G1; transi
 \endfoot
 \bottomrule
 \endlastfoot
-O1 registration in use & N1, N4 & A2; E2, E3, E6 & B1: \% registered on the same day & \revn{Operation in weeks 8–10; measurement in week 11}\revo{Week 10} & Development; equipment; training & Focal point & RS6, RS7\\[3pt]
+O1 registration in use & N1, N4 & A2; E2, E3, E6 & B1: \% registered on the same day & Operation in weeks 8–10; measurement in week 11 & Development; equipment; training & Focal point & RS6, RS7\\[3pt]
 O2 reconciliation & N2 & A2; E5 & B2: divergence explained & Week 11 & Development & Quality lead & RS8\\[3pt]
 O3 dashboard understood & N3 & A2; E4, E6 & B3: \% who can explain it & Week 11 & Development; training & Coordination & RS3\\[3pt]
 O4 progression criteria and DSQ2 readiness & N4 & A2; E7 & B4: criteria met & G3, week 11 & Management & Manager; assembly & RS9\\[3pt]
@@ -777,14 +739,14 @@ O6 transition & N4 & A2; E7 & B1 to B5 sustained & Week 12 & Operation after the
 \endlastfoot
 Delimit one DSQ and use a gate to start & Sheet D1; rows 1 and 15 of the matrix\\[3pt]
 Record by shift and material, not by person; exclusions in the scope & Sheet D3; row 2\\[3pt]
-Inventory and impact assessment before DSQ1 personal data processing & Sheets D2 and D4; row 3; \revn{PV01–PV04}\revo{P1–P4}\\[3pt]
+Inventory and impact assessment before DSQ1 personal data processing & Sheets D2 and D4; row 3; PV01–PV04\\[3pt]
 Budget by configuration, with privacy cost and reserve & Sheet D5; row 5\\[3pt]
 Milestones = progression criteria & Sheet D5; row 7\\[3pt]
 Single risk register, including harm to persons & Sheet D6; row 11\\[3pt]
 Simple communication and transparency & Sheet D7; row 4\\[3pt]
 Human decision on changes and recommendations & Sheets D8 and D9; row 8\\[3pt]
 Equipment acquisition formalized; no waiver of supplier selection & Rows 6 and 16 (waiver condition not met)\\[3pt]
-Data destination at transition & Sheet D10; row 10; \revn{PV08}\revo{P8}\\[3pt]
+Data destination at transition & Sheet D10; row 10; PV08\\[3pt]
 Single, lean plan & Row 17\\[3pt]
 \end{longtable}
 \endgroup
@@ -808,14 +770,14 @@ Confirm pilot cooperative, sponsor, and authorization (H1, H2) & Without this, t
 Obtain baseline (B1 to B3) & Illustrative targets cannot be fixed & Four weeks of observation\\[3pt]
 Obtain quotes for costs and funding source (H4) & Budget and G1 depend on it & Quotation\\[3pt]
 Validate legal bases and DPIA with the data protection officer (encarregado) & Controls and G2 & Legal analysis\\[3pt]
-\revn{Recheck the cited rules if P3C or the P4A guide changes (PV codes, process order)}\revo{Compare the guide with P3C} & Cited rules may change & \revn{Review when a new version exists}\revo{Review when available}\\[3pt]
-\revrow{\revn{Calibrate the 12-week sequence and the scores and weights of the \textit{business case} with the coordination} & \revn{Deadlines, gates, and the order of the alternatives are hypotheses} & \revn{Assembly and baseline}\\[3pt]}
+Recheck the cited rules if P3C or the P4A guide changes (PV codes, process order) & Cited rules may change & Review when a new version exists\\[3pt]
+Calibrate the 12-week sequence and the scores and weights of the \textit{business case} with the coordination & Deadlines, gates, and the order of the alternatives are hypotheses & Assembly and baseline\\[3pt]
 Cross-review by the four members & Coherence and authorship & Before submission\\[3pt]
 \end{longtable}
 \endgroup
 \vspace{4pt}
 \section{Limits and conclusion}
-\textbf{Limits.} (i) Hypothetical project; CH-1 is fictitious. (ii) Estimates of schedule, effort, and targets are hypotheses without an empirical basis. (iii) No costs, no sponsor, no authorization, and no baseline. (iv) Facts about R3 come from group documents, not from fieldwork. (v) Legal bases and the need for a DPIA require legal analysis. \revn{(vi) P3C is an academic proposal and the P4A guide applies it with declared gaps (§3.3 of P4A). (vii) The comparison of alternatives is qualitative; the sensitivity check (Table 4a) tests the weights, not the scores.}\revo{(vi) The P4A guide was not compared with P3C.}
+\textbf{Limits.} (i) Hypothetical project; CH-1 is fictitious. (ii) Estimates of schedule, effort, and targets are hypotheses without an empirical basis. (iii) No costs, no sponsor, no authorization, and no baseline. (iv) Facts about R3 come from group documents, not from fieldwork. (v) Legal bases and the need for a DPIA require legal analysis. (vi) P3C is an academic proposal and the P4A guide applies it with declared gaps (§3.3 of P4A). (vii) The comparison is qualitative: sensitivity (Table 4a) tests weights, not scores; \textbf{A4 has not been researched or scored}, and the A2 recommendation only holds against A0–A3 until the diligence in §4.3 is completed.
 
 \textbf{Conclusion.} The five milestones describe \textbf{the same project}: from the need for a verifiable record (N1–N5), through the choice of a minimal solution (A2), through measurable benefits with a plan to obtain the baseline (B1–B5), to the proposed project charter and the management plan that applies the guide. The project should begin only if gate G1 is met; nothing here asserts that this has happened.
 
@@ -826,53 +788,39 @@ This work used Claude Sonnet 5.5 (Claude Code) and OpenAI Codex (GPT-6) to suppo
 CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). \textit{Portaria CNPq nº 3.004, of 16 Nov. 2026}: establishes guidelines for the use of Generative Artificial Intelligence (GAI) and Predictive Artificial Intelligence (PAI) models in CNPq-supported scientific research. Diário Oficial da União, Brasília, DF, section 1, extra A, ed. 217-A, p. 1, 18 Nov. 2026. Available at: <\url{https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>}.
 
 % AVISO-IA:FIM
-\section[Final report of the work (PMBOK 6 format, item 4.7.3.3)]{\texorpdfstring{\revn{Final report of the work (PMBOK 6 format, item 4.7.3.3)}\revo{Final report of the work}}{Final report of the work (PMBOK 6 format, item 4.7.3.3)}}
-\begin{revblocoX}
-\revn{This item follows the adapted format of the PMBOK 6 Final report, item 4.7.3.3 [11], the same used in P4A [2] and in P3C [10], with the eight categories in the order of the format. It summarizes the performance of the \textbf{academic work of preparing the five milestones}, taken as the project reported, and does \textbf{not} claim that the DSQ1-Pilot project was executed, that benefits were realized, or that the real project was closed. In each category, \textbf{fact} is what appears in the documents, \textbf{estimate} is the group's judgment, and \textbf{future benefit} is a hypothesis to be tested.}
+\section{Final report of the work (PMBOK 6 format, item 4.7.3.3)}
+This item follows the adapted format of the PMBOK 6 Final report, item 4.7.3.3 [11], the same used in P4A [2] and in P3C [10], with the eight categories in the order of the format. It summarizes the performance of the \textbf{academic work of preparing the five milestones}, taken as the project reported, and does \textbf{not} claim that the DSQ1-Pilot project was executed, that benefits were realized, or that the real project was closed. In each category, \textbf{fact} is what appears in the documents, \textbf{estimate} is the group's judgment, and \textbf{future benefit} is a hypothesis to be tested.
 
-\end{revblocoX}
-\begin{revdelX}
-\revo{Following the format of the \textit{Final report}, an output of the \textit{Close Project or Phase} process [1, \textit{Guide} §2.1.6.9], this item summarizes the performance of the \textbf{academic work of preparing the milestones}. It does not claim that benefits were realized or that the real project was closed.}
-
-\end{revdelX}
 \begingroup\SingleSpacing\small
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*168/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*750/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*82/1000\relax}@{}}
 \toprule
-\textbf{\revn{Category of the format}\revo{Final report item}} & \textbf{\revn{Treatment in this report}\revo{Status of the work}} & \textbf{\revn{Where}}\\
+\textbf{Category of the format} & \textbf{Treatment in this report} & \textbf{Where}\\
 \midrule
 \endfirsthead
 \toprule
-\textbf{\revn{Category of the format}\revo{Final report item}} & \textbf{\revn{Treatment in this report}\revo{Status of the work}} & \textbf{\revn{Where}}\\
+\textbf{Category of the format} & \textbf{Treatment in this report} & \textbf{Where}\\
 \midrule
 \endhead
 \bottomrule
 \endfoot
 \bottomrule
 \endlastfoot
-\revn{\textbf{1. Summary description of the project or phase}}\revo{\textbf{Summary description}} & \revn{\textit{Fact:} preparation of five initiation and planning milestones for the R3 DSQ1-Pilot project: needs and gaps, \textit{business case} (five alternatives, recommendation, sensitivity, and gate G1), benefits management plan (six benefits), project charter (unsigned proposal), and management plan (twelve components, 12-week schedule with gate prerequisites, risks, and changes).}\revo{Preparation of five initiation and planning milestones for the R3 DSQ1-Pilot project: needs and gaps, \textit{business case} (five alternatives, recommendation, and gate G1), benefits management plan (six benefits), project charter (unsigned proposal), and management plan (twelve components, schedule, risks, and changes).} & §3 to §7\\[3pt]
-\revn{\textbf{2. Scope objectives, criteria, and completion evidence}}\revo{\textbf{Scope objectives and completion evidence}} & \revn{\textit{Scope:} a coherent chain of five milestones on a delimited project. \textit{Completion criterion:} sections 3 to 8 produced and Table 9 consistent with the schedule. \textit{Evidence (fact):} Tables 2 to 9, including Tables 4a, 8a, and 8b. \textit{Limit:} no execution, no authorization, and no field data.}\revo{Scope: a coherent chain of five milestones on a delimited project. Completion criterion: sections 3 to 8 produced and Table 9 consistent. Evidence: Tables 2 to 9. Limit: no execution, no authorization, and no field data.} & §2 to §8\\[3pt]
-\revrow{\revn{\textbf{3. Quality objectives, verification, and variances}} & \revn{\textit{Objectives:} consistency among objectives, indicators, deadlines, costs, owners, and risks; traceability to the guide; condition labels. \textit{Fact:} Table 9, §8.2, and Table 1. \textit{Variances:} the first version used the P1–P8 processes of P3A, a schedule in which the gates required evidence not yet produced, and the PMBOK 8 format; this version adopts PV01–PV08, the revised gate sequence (Table 8b), the sensitivity check (Table 4a), and the PMBOK 6 format. \textit{Pending:} the final check by the authors of numbers, references, PT/EN equivalence, and coherence among report, poster, and lessons; page count to be checked after typesetting; no external review.} & \revn{§1, §4.2, §7.2, §8}\\[3pt]}
-\revrow{\revn{\textbf{4. Cost objectives and variances}} & \revn{\textit{Fact:} no financial budget for this work; the effort of the preparation team was not measured. \textit{Estimate:} costs of the hypothetical project \textbf{not estimated in monetary terms}; project effort (13 to 16 person-weeks) as an order-of-magnitude hypothesis, which is not the cost of this work.} & \revn{§4.5}\\[3pt]}
-\revrowold{\textbf{Quality objectives and verification} & Consistency among objectives, indicators, deadlines, costs, owners, and risks (Table 9); traceability to the guide (§8.2); condition labels (Table 1). The final check of numbers, references, PT/EN equivalence, and coherence among the report, poster, and lessons \textbf{still has to be confirmed by the authors}. Page count to be checked after typesetting. No external review. & \\[3pt]}
-\revrowold{\textbf{Cost objectives and variances} & No financial budget for this work. Costs of the hypothetical project are \textbf{not estimated in monetary terms}; project effort is given as an order of magnitude, as a hypothesis. The effort of the preparation team was not measured. & \\[3pt]}
-\revn{\textbf{5. Validation of the final product}}\revo{\textbf{Validation of the final result}} & \revn{\textit{Fact:} documents produced and checked against each other through Table 9 and the gate sequence, from the revised P4A guide. \textit{Pending:} cross-review among the four members; validation with the cooperative, the data protection officer (encarregado), and a project manager; field test (not carried out).}\revo{Documents produced; cross-review among the four members and validation with the cooperative, the data protection officer (encarregado), and a project manager are \textbf{pending}.} & §8.3\\[3pt]
-\revn{\textbf{6. Schedule and benefits realization}}\revo{\textbf{Schedule and benefits realization}} & \revn{\textit{Fact:} prepared in December 2026, with revision after P3C and the professor's guidance;}\revo{Prepared in December 2026;} submission date to be confirmed in the course environment. \revn{\textit{Estimate:} 12-week schedule of the hypothetical project (Table 8a). \textit{Future benefit:} B1 to B6 are \textbf{hypotheses};}\revo{Benefits B1 to B6 of the project are \textbf{hypotheses};} none was realized or measured. & §5, §7.2\\[3pt]
-\revn{\textbf{7. Need that motivated the project}}\revo{\textbf{Business needs met}} & The need to make the initial milestones of an R3 project explicit received a structured response; R3's own need (N1 to N5) remains unmet in practice. & §3\\[3pt]
-\revn{\textbf{8. Risks and issues encountered and treatment}}\revo{\textbf{Risks and issues encountered}} & \revn{(i) First version based on the P4A guide predating P3C (P1–P8): PV01–PV08 adopted, in the consolidated order.}\revo{(i) P4A guide not compared with P3C.} (ii) Absence of sponsor, budget, measurement, and authorization: \revn{labeled hypotheses and an unsigned charter.}\revo{handled with labeled hypotheses and an unsigned charter.} (iii) Risk of treating a hypothesis as fact: \revn{labels and gate G1.}\revo{handled by the labels and by gate G1.} (iv) Targets without a baseline: \revn{illustrative, with a plan to obtain it. (v) Recommendation based on ordinal scores without a sum: sum and sensitivity (Table 4a), declared qualitative. (vi) Gate G1 requiring a quotation and an inventory that the schedule provided only later, and parallel operation before the tool was accepted: sequence corrected (Tables 8a and 8b). (vii) PMBOK 8 \textit{versus} PMBOK 6 final report format, item 4.7.3.3: the latter adopted, as the professor instructed. (viii) Possible errors in numbers or references:}\revo{treated as illustrative, with a plan to obtain it. (v) Possible errors in numbers or references:} final check proposed. & §1, §4.2, §7.2\\[3pt]
+\textbf{1. Summary description of the project or phase} & \textit{Fact:} preparation of five initiation and planning milestones for the R3 DSQ1-Pilot project: needs and gaps, \textit{business case} (five alternatives, four scored, provisional recommendation, sensitivity, and gate G1), benefits management plan (six benefits), project charter (unsigned proposal), and management plan (twelve components, 12-week schedule with gate prerequisites, risks, and changes). & §3 to §7\\[3pt]
+\textbf{2. Scope objectives, criteria, and completion evidence} & \textit{Scope:} a coherent chain of five milestones on a delimited project. \textit{Completion criterion:} sections 3 to 8 produced and Table 9 consistent with the schedule. \textit{Evidence (fact):} Tables 2 to 9, including Tables 4a, 8a, and 8b. \textit{Limit:} no execution, no authorization, and no field data. & §2 to §8\\[3pt]
+\textbf{3. Quality objectives, verification, and variances} & \textit{Objectives:} consistency among objectives, indicators, deadlines, costs, owners, and risks; traceability to the guide; condition labels. \textit{Fact:} Table 9, §8.2, and Table 1. \textit{Variances:} the first version used the P1–P8 processes of P3A, a schedule in which the gates required evidence not yet produced, and the PMBOK 8 format; this version adopts PV01–PV08, the revised gate sequence (Table 8b), the sensitivity check (Table 4a), and the PMBOK 6 format. \textit{Pending:} the final check by the authors of numbers, references, PT/EN equivalence, and coherence among report, poster, and lessons; page count to be checked after typesetting; no external review. & §1, §4.2, §7.2, §8\\[3pt]
+\textbf{4. Cost objectives and variances} & \textit{Fact:} no financial budget for this work; the effort of the preparation team was not measured. \textit{Estimate:} costs of the hypothetical project \textbf{not estimated in monetary terms}; project effort (13 to 16 person-weeks) as an order-of-magnitude hypothesis, which is not the cost of this work. & §4.5\\[3pt]
+\textbf{5. Validation of the final product} & \textit{Fact:} documents produced and checked against each other through Table 9 and the gate sequence, from the revised P4A guide. \textit{Pending:} cross-review among the four members; validation with the cooperative, the data protection officer (encarregado), and a project manager; field test (not carried out). & §8.3\\[3pt]
+\textbf{6. Schedule and benefits realization} & \textit{Fact:} prepared in December 2026, with revision after P3C and the professor's guidance; submission date to be confirmed in the course environment. \textit{Estimate:} 12-week schedule of the hypothetical project (Table 8a). \textit{Future benefit:} B1 to B6 are \textbf{hypotheses}; none was realized or measured. & §5, §7.2\\[3pt]
+\textbf{7. Need that motivated the project} & The need to make the initial milestones of an R3 project explicit received a structured response; R3's own need (N1 to N5) remains unmet in practice. & §3\\[3pt]
+\textbf{8. Risks and issues encountered and treatment} & (i) First version based on the P4A guide predating P3C (P1–P8): PV01–PV08 adopted, in the consolidated order. (ii) Absence of sponsor, budget, measurement, and authorization: labeled hypotheses and an unsigned charter. (iii) Risk of treating a hypothesis as fact: labels and gate G1. (iv) Targets without a baseline: illustrative, with a plan to obtain it. (v) Recommendation based on ordinal scores without a sum: sum and sensitivity (Table 4a), declared qualitative. (vi) Gate G1 requiring a quotation and an inventory that the schedule provided only later, and parallel operation before the tool was accepted: sequence corrected (Tables 8a and 8b). (vii) PMBOK 8 \textit{versus} PMBOK 6 final report format, item 4.7.3.3: the latter adopted, as the professor instructed. (viii) Possible errors in numbers or references: final check proposed. & §1, §4.2, §7.2\\[3pt]
 \end{longtable}
 \endgroup
 \vspace{4pt}
 \clearpage
 \section*{References}
 \addcontentsline{toc}{section}{References}
-\begin{revblocoX}
-\revn{Numbered in order of first citation; [10] and [11] were added in the revision with P3C and the PMBOK 6 format.}
+Numbered in order of first citation; [10] and [11] were added in the revision with P3C and the PMBOK 6 format.
 
-\end{revblocoX}
-\begin{revdelX}
-\revo{Numbered in order of first citation.}
-
-\end{revdelX}
 \refentry{1}{PMI — PROJECT MANAGEMENT INSTITUTE. \textit{The Standard for Project Management and A Guide to the Project Management Body of Knowledge (PMBOK Guide)}. 8th ed. Newtown Square: PMI, 2025. Restricted-access document, obtained by purchase or PMI membership.}
 \refentry{2}{GROUP RECICLAGEM 1 / PRIVACIDADE 2. \textit{Tailored project management guide for the digital twins of Reciclagem 1 (R3): GPH.SIPA extension applied to PMBOK 8} (\textit{Guia de gestão de projetos sob medida para gêmeos digitais da Reciclagem 1 (R3): extensão GPH.SIPA aplicada ao PMBOK 8}) (P4A). Brasília: PPCA/UnB, 2026. Course deliverable, GPTI.}
 \refentry{3}{GROUP RECICLAGEM 1 / PRIVACIDADE 2. \textit{Management of the recycling digital twin in cooperatives from a privacy perspective (SIPA)} (\textit{Gestão do gêmeo digital de reciclagem em cooperativas sob a ótica da privacidade (SIPA)}) (P2A). Brasília: PPCA/UnB, 2026. Course deliverable, GPTI.}
@@ -882,11 +830,7 @@ CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). \textit{
 \refentry{7}{BRASIL. \textit{Lei nº 13.709, de 14 de agosto de 2018} (Law No. 13,709 of 14 August 2018). Lei Geral de Proteção de Dados Pessoais (LGPD) (General Personal Data Protection Law). Available at: \url{https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm}.}
 \refentry{8}{GIEL, R.; D\k{A}BROWSKA, A. Digital twin concept for manual waste sorting management. \textit{Environment Protection Engineering}, v. 51, n. 1, p. 65-74, 2025. DOI: 10.37190/epe250104.}
 \refentry{9}{BRASIL. \textit{Decreto nº 11.413, de 13 de fevereiro de 2023} (Decree No. 11,413 of 13 February 2023) and \textit{Decreto nº 11.414, de 13 de fevereiro de 2023} (Decree No. 11,414 of 13 February 2023). Brasília, DF. Official texts: \url{https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11413.htm}; \url{https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11414.htm}.}
-\begin{revblocoX}
-\refentry{10}{\revn{COORDENAÇÃO DA CONSOLIDAÇÃO P3C (SADAO MIZUNO, L., coord. geral). \textit{GPH.SIPA: consolidação técnico-científica dos quatro domínios SIPA: relatório final em português} (\textit{GPH.SIPA: technical-scientific consolidation of the four SIPA domains: final report in Portuguese}) (P3C). Brasília: PPCA/UnB, 25 Nov. 2026. Course deliverable, GPTI.}}
-\end{revblocoX}
-\begin{revblocoX}
-\refentry{11}{\revn{PMI — PROJECT MANAGEMENT INSTITUTE. \textit{A Guide to the Project Management Body of Knowledge (PMBOK Guide)}. 6th ed. Newtown Square: PMI, 2017. Item 4.7.3.3, \textit{Final report}, adopted as the format of the final report as instructed by the course.}}
-\end{revblocoX}
+\refentry{10}{COORDENAÇÃO DA CONSOLIDAÇÃO P3C (SADAO MIZUNO, L., coord. geral). \textit{GPH.SIPA: consolidação técnico-científica dos quatro domínios SIPA: relatório final em português} (\textit{GPH.SIPA: technical-scientific consolidation of the four SIPA domains: final report in Portuguese}) (P3C). Brasília: PPCA/UnB, 25 Nov. 2026. Course deliverable, GPTI.}
+\refentry{11}{PMI — PROJECT MANAGEMENT INSTITUTE. \textit{A Guide to the Project Management Body of Knowledge (PMBOK Guide)}. 6th ed. Newtown Square: PMI, 2017. Item 4.7.3.3, \textit{Final report}, adopted as the format of the final report as instructed by the course.}
 
 \end{document}

@@ -13,6 +13,8 @@ Na triagem manual, a cooperativa conhece em geral só o peso total do dia; reagi
 
 PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, *tailoring*) **+** consolidação GPH.SIPA (P3C [5]: 23 processos, entre eles **PV01–PV08**). Quatro passos de adaptação do PMBOK 8: **1** abordagem inicial (híbrida por DSQ) · **2** adaptar para a organização (17 escolhas; P3C com teste de não redundância) · **3** adaptar para o projeto (dez decisões, três gates) · **4** melhoria contínua (revisão e gatilhos). Rótulos: **[PMI]** oficial · **[P3C]** proposta acadêmica consolidada · **[ADAPT]** escolha do guia.
 
+**Extensão PMBOK:** necessidade · critérios de desenvolvimento · publicação e formato · desenvolvimento e manutenção (quatro prescrições da P3C, distintas do *tailoring*). O próprio guia, em F/S/P/C: orientar decisões · matriz/fichas/gates · aplicar e revisar · cooperativas R3. PISO lê o valor: procura → industrialização → solução → oferta.
+
 ## Figura P1 — Das características do R3 às decisões
 
 <!-- Composição futura: três colunas. Esquerda: seis características do R3 (autogestão; inclusão produtiva; dados pessoais; baixa maturidade digital; rede multiorganizacional; evolução por configurações DSQ). Centro: cartão turquesa "tailoring": adicionar · modificar · remover · combinar · alinhar. Direita: faixa D1–D10 com três losangos G1, G2, G3. Azul escuro = PMBOK 8; turquesa = adaptação do guia. Texto alternativo: características do R3 filtradas por tailoring resultam em dez decisões com três gates. -->
