@@ -1,4 +1,4 @@
-# Tailored guide for Reciclagem 1 digital twin projects (waste picker cooperatives)
+# GPH.SIPA/RSRSR3-CC: tailored guide for Reciclagem 1 digital twin projects (waste picker cooperatives)
 
 **SIPA Privacy 2 Group · Component R3 (RSRSR3-CC / DSRSR3-CC) · Code 3p2 / 3R31**  
 **Members:** Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva and Carlos Eduardo da Silva Papa · **Professors:** Dr. João Mello da Silva and Dr. Edison Ishikawa · PPCA/UnB, IT Project Management
@@ -13,7 +13,7 @@ In manual sorting, the cooperative usually knows only the total weight of the da
 
 PMBOK 8 (7 domains, 40 processes, 6 principles, 5 focus areas, *tailoring*) **+** GPH.SIPA consolidation (P3C [5]: 23 processes, among them **PV01–PV08**). Four steps of the PMBOK 8 tailoring process: **1** initial approach (hybrid per DSQ) · **2** tailor for the organization (17 choices; P3C with a non-redundancy test) · **3** tailor for the project (ten decisions, three gates) · **4** continuous improvement (review and triggers). Labels: **[PMI]** official · **[P3C]** consolidated academic proposal · **[ADAPT]** guide choice.
 
-**PMBOK extension:** need · development criteria · publication and format · development and maintenance (four P3C prescriptions, distinct from *tailoring*). The guide's own FSPC: guide decisions · matrix/sheets/gates · apply and review · R3 cooperatives. PISO reads value: demand → industrialization → solution → offer.
+**PMBOK extension** (four P3A prescriptions [7], distinct from *tailoring*): need · development criteria · publication and format · development and maintenance. **The guide as a system (FSPC):** guide decisions · 4 concentrations, 11 domains, matrix, cards and gates · delimit, tailor, plan, execute, monitor, close, learn · PMBOK 8, P3C, cooperative, SRS, LGPD. **PISO** reads value: demand (D1–D2) → industrialization (D3–D7) → solution (D8–D9) → offer (D10). The cooperative is a learning and teaching organization; the guide regulates the *project* level (operation, project, programme, portfolio).
 
 ## Figure P1 — From R3 characteristics to decisions
 
@@ -67,7 +67,7 @@ The DSQ2 example shows why **DSQ1 (recording and visibility)** should be assesse
 
 **Limits:** documentary guide; not applied in the field; the P3C is an academic proposal, with Business Analysis provisional; report in the PMBOK 6 format, item 4.7.3.3; legal bases and the legal requirement for a DPIA (RIPD) depend on the case; the guide requires a DPIA (RIPD) for DSQ2 with a camera; not an official PMI extension.
 
-**References:** [1] PMI. *PMBOK Guide*, 8th ed., 2025. [2] Reciclagem 1 / Privacy 2 Group. P2A, 2026. [3] Reciclagem 1 / Privacy 2 Group. P2B, 2026. [4] College of Privacy. P3B, 2026. [5] P3C Coordination. GPH.SIPA, 2026. [6] PMI. *PMBOK Guide*, 6th ed., 2017.
+**References:** [1] PMI. *PMBOK Guide*, 8th ed., 2025. [2] Reciclagem 1 / Privacy 2 Group. P2A, 2026. [3] Reciclagem 1 / Privacy 2 Group. P2B, 2026. [4] College of Privacy. P3B, 2026. [5] P3C Coordination. GPH.SIPA, 2026. [6] PMI. *PMBOK Guide*, 6th ed., 2017. [7] Privacy 2 Group. P3A, 2026.
 
 <!-- AVISO-IA:INICIO -->
 *AI use: Claude Sonnet 5.5 and OpenAI Codex (GPT-6) supported the preparation and review of this deliverable; the group is responsible for its content (CNPq, 2026).*

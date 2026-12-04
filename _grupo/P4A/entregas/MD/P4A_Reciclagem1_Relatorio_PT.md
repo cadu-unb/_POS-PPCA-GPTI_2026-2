@@ -1,17 +1,32 @@
-# Guia de gestão de projetos sob medida para gêmeos digitais da Reciclagem 1 (R3, cooperativas de catadores): extensão GPH.SIPA aplicada ao PMBOK 8
+# GPH.SIPA/RSRSR3-CC: guia de gestão de projetos sob medida para gêmeos digitais da Reciclagem 1 (R3, cooperativas de catadores), extensão aplicada ao PMBOK 8
 
-**Grupo SIPA:** Privacidade 2 · **Componente:** Reciclagem 1 (R3) via cooperativas de catadores (RSRSR3-CC / DSRSR3-CC) · **Código:** 3p2 / 3R31  
+**Grupo SIPA:** Privacidade 2 · **Componente:** Reciclagem 1 (R3) via cooperativas de catadores (RSRSR3-CC / DSRSR3-CC) · **Guia:** GPH.SIPA/RSRSR3-CC · **Código:** 3p2 / 3R31  
 **Integrantes:** Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva e Carlos Eduardo da Silva Papa  
 **Professores:** Dr. João Mello da Silva e Dr. Edison Ishikawa  
 **Natureza:** guia reutilizável de gestão de projetos, sob medida para o componente R3, elaborado como extensão acadêmica do PMBOK 8. Não é publicação do PMI.
 
 ## Resumo
 
-Este relatório propõe um guia de gestão de projetos para gêmeos digitais da Reciclagem 1 (R3), componente do sistema de resíduos sólidos em que cooperativas de catadores fazem coleta seletiva, triagem, transformação e comercialização. O guia parte do PMBOK 8 (sete domínios, 40 processos, seis princípios, cinco áreas de foco e adaptação sob medida) e o estende com a lente SIPA — sustentabilidade, inovação, privacidade e análise de negócios com decisões ajustadas a riscos. A consolidação GPH.SIPA (P3C, de 25/11/2026) — quatro domínios SIPA, 23 processos candidatos, 31 interfaces, cinco fluxos de coerência e regra de não redundância — é aplicada ao R3, com os oito processos de Privacidade na ordem consolidada (PV01–PV08), e cada elemento é marcado pela sua condição. A elaboração segue os quatro passos do processo de adaptação do PMBOK 8 (selecionar a abordagem inicial, adaptar para a organização, adaptar para o projeto e implantar a melhoria contínua), e o relatório adota o formato de Relatório Final do PMBOK 6 (item 4.7.3.3). A contribuição central é uma matriz que liga **característica do R3 → escolha de adaptação → prática PMBOK 8/SIPA → responsável → evidência**, e dez decisões de gestão ao longo do projeto, cada uma com objetivo, condição de uso, responsável, entradas, ações, saídas, critério de decisão e motivo da adaptação. Um cenário hipotético — decidir a introdução de câmera na esteira de uma cooperativa — percorre o guia da necessidade às verificações e indica o que alimentará a entrega seguinte (marcos iniciais do projeto). O trabalho é documental: não relata implantação, medição nem validação em campo.
+Este relatório propõe um guia de gestão de projetos para gêmeos digitais da Reciclagem 1 (R3), componente do sistema de resíduos sólidos em que cooperativas de catadores fazem coleta seletiva, triagem, transformação e comercialização. O guia parte do PMBOK 8 (sete domínios, 40 processos, seis princípios, cinco áreas de foco e adaptação sob medida) e o estende com a lente SIPA — sustentabilidade, inovação, privacidade e análise de negócios com decisões ajustadas a riscos. A consolidação GPH.SIPA (P3C, de 25/11/2026) — quatro domínios SIPA, 23 processos candidatos, 31 interfaces, cinco fluxos de coerência e regra de não redundância — é aplicada ao R3, com os oito processos de Privacidade na ordem consolidada (PV01–PV08), e cada elemento é marcado pela sua condição. A elaboração distingue os quatro passos do processo de adaptação (*tailoring*) do PMBOK 8 das quatro prescrições para elaborar uma extensão PMBOK (necessidade, critérios de desenvolvimento, publicação e formato, desenvolvimento e manutenção); caracteriza o próprio guia como sistema (função, estrutura, processo e contexto), lê seu valor pelo modelo PISO e o organiza nas quatro concentrações e onze domínios de desempenho. A contribuição central é uma matriz que liga **característica do R3 → escolha de adaptação → prática PMBOK 8/SIPA → responsável → evidência**, e dez decisões de gestão ao longo do projeto, cada uma com objetivo, condição de uso, responsável, entradas, ações, saídas, critério de decisão e motivo da adaptação. Um cenário hipotético, a introdução de câmera na esteira de uma cooperativa, percorre o guia da necessidade às verificações e indica o insumo da entrega seguinte. O trabalho é documental: não relata implantação, medição nem validação em campo.
 
 **Palavras-chave:** gêmeo digital; reciclagem via cooperativas; catadores; PMBOK 8; adaptação sob medida; GPH.SIPA; privacidade; LGPD.
 
 ## 1. Objeto, fonte e método
+
+**Formato do relatório e mapa das oito categorias.** O relatório segue o formato adaptado de Relatório Final do PMBOK 6, item 4.7.3.3 [17], como a P3C [16]. A Tabela 1 mostra onde cada uma das oito categorias é tratada; **qualidade, custo e cronograma** (em negrito) são detalhados na §11, com fatos, estimativas e benefícios futuros separados. O relatório relata o trabalho acadêmico de elaboração do guia, não um projeto real de gêmeo digital.
+
+**Tabela 1 — Mapa das categorias do Relatório Final (PMBOK 6, 4.7.3.3) para as seções [16, 17].**
+
+| Categoria do formato | Onde | O que o relatório informa |
+| --- | --- | --- |
+| 1. Descrição resumida do projeto ou fase | Resumo; §1; §2 | Guia de gestão de projetos de gêmeo digital do R3, trabalho documental |
+| 2. Objetivos de escopo, critérios e evidência de conclusão | §5; §9.1; §11 | Matriz de 17 escolhas, dez fichas e três gates; critério: seções 2 a 9 produzidas |
+| 3. **Qualidade**: objetivos, verificação e variações | §3.2; §9; §11 | Rótulos de condição, teste de não redundância, rastreabilidade e conferências feitas |
+| 4. **Custo**: objetivos e variações | §11 | Sem orçamento financeiro; esforço não medido; nenhuma estimativa |
+| 5. Validação do produto final | §8; §10; §11 | Cenário hipotético e análise documental; sem validação em campo |
+| 6. **Cronograma** e realização de benefícios | §11 | Marcos documentais e datas conhecidas; benefícios futuros, não medidos |
+| 7. Necessidade que motivou o projeto | §1; §2; §8 | Guia sob medida para o R3; insumo da entrega seguinte |
+| 8. Riscos e questões encontrados | §3.3; §10; §11 | Lacunas da P3C, limites e tratamento |
 
 **Pergunta central.** Como gerir, com práticas do PMBOK 8 e da extensão SIPA, projetos de gêmeos digitais para a Reciclagem 1, considerando as características do sistema real que eles representam?
 
@@ -19,9 +34,9 @@ Este relatório propõe um guia de gestão de projetos para gêmeos digitais da 
 
 **Fontes.** (i) PMBOK 8, *Standard* e *Guide* [1] — fonte oficial; usada por seções, tabelas e figuras, sem reprodução extensa. (ii) Descrições do componente produzidas pelo grupo: o relatório da P2A (gêmeo real e digital do R3) e a consolidação da P2B, que reúne Mobilizador Digital (DM), Reciclagem (R3) e Aterro (D) [2, 3], apoiadas na abordagem sistêmica de função, estrutura, processo e contexto [12] e nas tabelas de capacidades do *Digital Twin Consortium* [13]. (iii) Consolidação GPH.SIPA da P3C [16], com o relatório do colégio de Privacidade da P3B [15] (origem dos processos PV01–PV08), a proposta de domínio Privacidade da P3A do grupo [4] e a síntese do PMBOK 8 da P3D [5]. (iv) Material da disciplina sobre os domínios SIPA (Agenda 2030, Manual de Oslo, Frascati e níveis de prontidão tecnológica, LGPD/GDPR/NIST, *Guide to Business Analysis* e ISO 31000) [6]. (v) Normas e literatura citadas nas referências. (vi) Para o formato do relatório final, o PMBOK 6, item 4.7.3.3 [17], conforme orientação do professor.
 
-**Base: a P3C consolidada.** A consolidação GPH.SIPA (P3C), entregue em 25/11/2026 [16], é a fonte que este guia aplica ao R3. Ela é **proposta acadêmica**: processos, códigos e interfaces não alteram o PMBOK 8, e a arquitetura de Análise de Negócios (H4E) é provisória. Onde a P3C admite dispensar um complemento, o guia aplica sua regra de não redundância (§3.2). A versão anterior desta entrega usava os processos P1–P8 da P3A do grupo; eles foram substituídos por **PV01–PV08, na ordem consolidada** (§7.1), e as lacunas e conflitos que restam estão na §3.3.
+**Base: a P3C consolidada.** A consolidação GPH.SIPA (P3C), entregue em 25/11/2026 [16], é a fonte que este guia aplica ao R3. Ela é **proposta acadêmica**: processos, códigos e interfaces não alteram o PMBOK 8, e a arquitetura de Análise de Negócios (H4E) é provisória. Onde a P3C admite dispensar um complemento, o guia aplica sua regra de não redundância (§3.2). Os processos de Privacidade são os **PV01–PV08** da consolidação (§7.1), e as lacunas e conflitos que restam estão na §3.3.
 
-**Tabela 1 — Rótulos de condição de cada elemento do guia.**
+**Tabela 2 — Rótulos de condição de cada elemento do guia.**
 
 | Rótulo | Significa | Pode ser apresentado como |
 | --- | --- | --- |
@@ -32,29 +47,27 @@ Este relatório propõe um guia de gestão de projetos para gêmeos digitais da 
 
 **Método.** Para cada elemento do PMBOK 8 e da base SIPA, perguntamos: (1) o que a característica do R3 exige de gestão? (2) qual prática existente responde? (3) a resposta é mantida, modificada, combinada, acrescentada ou dispensada (as cinco operações do *Guide*, cap. 3 [1])? (4) quem decide e que evidência prova que a decisão foi tomada? A resposta alimenta a matriz da §4 e as fichas da §5. Termos originais em inglês aparecem em itálico; traduções são de trabalho, não autorizadas pelo PMI.
 
-**Quatro passos.** A elaboração segue o processo de adaptação do PMBOK 8, de quatro passos [1, *Guide* §3.4], aplicados ao R3 como mostra a Tabela 1a.
+**Quatro passos de adaptação (*tailoring*) do PMBOK 8.** O processo de adaptação do PMBOK 8 tem quatro passos [1, *Guide* §3.4], aplicados ao R3 como mostra a Tabela 3.
 
-**Tabela 1a — Os quatro passos do processo de adaptação do PMBOK 8 na elaboração deste guia.**
+**Tabela 3 — Os quatro passos do processo de adaptação do PMBOK 8 na elaboração deste guia.**
 
 | Passo [1, *Guide* §3.4] | O que o PMBOK 8 pede | Como foi feito neste guia | Onde |
 | --- | --- | --- | --- |
 | 1. Selecionar a abordagem inicial | Escolher a abordagem (preditiva, adaptativa ou híbrida) com um filtro de adequação: cultura, equipe e fatores do projeto | Variáveis do *Guide* lidas para o R3; abordagem **híbrida por configuração DSQ** | §4.1, §4.2 |
-| 2. Adaptar para a organização | Adicionar, remover e reconfigurar elementos para a organização, alinhando-os a programa e portfólio | A "organização" é o R3 (cooperativas e rede): 17 escolhas pelas cinco operações; **P3C aplicada** com teste de não redundância; alinhamento ao programa P3RD e ao portfólio AEDR | §3, Tabela 4, §6, §7 |
+| 2. Adaptar para a organização | Adicionar, remover e reconfigurar elementos para a organização, alinhando-os a programa e portfólio | A "organização" é o R3 (cooperativas e rede): 17 escolhas pelas cinco operações; **P3C aplicada** com teste de não redundância; alinhamento ao programa P3RD e ao portfólio AEDR | §3, Tabela 14, §6, §7 |
 | 3. Adaptar para o projeto | Ajustar por porte, criticidade e outros fatores do projeto | Dez fichas de decisão (D1–D10) com três gates; critérios por DSQ; cenário percorrido; insumo da P4B | §5, §8 |
-| 4. Implantar a melhoria contínua | Inspecionar e adaptar, com diagnósticos | Lista de verificação, gatilhos para reabrir linhas da Tabela 4 e doze pendências da P3C; **recomendação de uso: nenhuma melhoria foi implantada** | §9, §10 |
+| 4. Implantar a melhoria contínua | Inspecionar e adaptar, com diagnósticos | Lista de verificação, gatilhos para reabrir linhas da Tabela 14 e doze pendências da P3C; **recomendação de uso: nenhuma melhoria foi implantada** | §9, §10 |
 
-**Quatro prescrições para elaborar uma extensão.** A P3C também retomou os quatro aspectos pedidos para justificar e organizar uma extensão PMBOK: caracterização da necessidade (CN), critérios de desenvolvimento (CD), publicação e formato (PF), desenvolvimento e manutenção (DM) [4, 16]. Eles orientam o **conteúdo e a governança da extensão acadêmica**; não são os quatro passos de *tailoring* do PMBOK 8, que orientam sua **aplicação** a uma organização e a um projeto. A Tabela 1b documenta a repetição dessas prescrições para este guia R3.
+**Quatro prescrições para elaborar uma extensão PMBOK.** Além do *tailoring*, o enunciado da P3A pede que a extensão seja justificada em quatro aspectos: caracterização da necessidade (CN), critérios de desenvolvimento (CD), publicação e formato (PF) e desenvolvimento e manutenção (DM); a P3A do grupo os desenvolveu para Privacidade [4, §3]. A P3C [16] mantém a natureza de exercício acadêmico de Extensão PMBOK, mas não os repete; este guia os retoma, em separado, na Tabela 4. **Relação entre as duas listas:** as prescrições dizem **o que é o guia e como ele é mantido** (uma extensão acadêmica); os passos de *tailoring* dizem **como ele é usado** em uma organização e em um projeto. CN sustenta os passos 1 e 2, CD orienta as escolhas do passo 2, PF define o formato das fichas do passo 3 e DM é o passo 4 aplicado ao próprio guia (§9.3).
 
-**Tabela 1b — Quatro prescrições de elaboração da extensão PMBOK retomadas da P3C [4, 16].**
+**Tabela 4 — Quatro prescrições para elaborar uma extensão PMBOK (P3A [4, §3]) e seu atendimento no R3.**
 
-| Prescrição | Aplicação ao guia R3 | Evidência e limite |
+| Prescrição | Como foi atendida no R3 | Seção |
 | --- | --- | --- |
-| 1. CN — caracterização da necessidade | A gestão genérica não explicita as decisões sobre autogestão, inclusão produtiva, evolução DSQ e danos a titulares no R3 | Problema e fronteiras (§§1–2); necessidade documentada, sem verificação em campo |
-| 2. CD — critérios de desenvolvimento | Usar vocabulário de processos, responsáveis, entradas, ações, saídas e evidências; rastrear cada inclusão à P3C e testar necessidade, suficiência e proporcionalidade antes de criar mecanismo | Rótulos da Tabela 1; Tabelas 3–5; teste de não redundância (§3.2) |
-| 3. PF — publicação e formato | Publicar como guia acadêmico reutilizável, com matriz de escolhas, fichas D1–D10, três portões e exemplos; distinguir [PMI], [P3C], [R3] e [ADAPT] e informar versão e limites | Este relatório, pôster e lições; proposta do grupo, sem endosso do PMI |
-| 4. DM — desenvolvimento e manutenção | Submeter a revisão dos quatro domínios SIPA e de representantes da cooperativa; testar em projetos de perfis distintos; registrar mudanças quando P3C, normas ou evidências mudarem | §§3.3, 9.3 e 10; plano de validação, ainda não executado |
-
-**Formato do relatório.** O relatório segue o formato adaptado de Relatório Final do PMBOK 6, item 4.7.3.3 [17], como a P3C [16]: oito categorias (descrição resumida; escopo e critérios; qualidade; custo; validação do produto final; cronograma e benefícios; necessidade motivadora; riscos e problemas), tratadas na §11, com fatos, estimativas e benefícios futuros separados.
+| 1. CN — caracterização da necessidade | A gestão genérica não explicita decisões sobre autogestão, inclusão produtiva, evolução por DSQ e dano a titulares no R3; a necessidade vem de documentos do grupo, sem verificação em campo | §1; §2 |
+| 2. CD — critérios de desenvolvimento | Vocabulário de processos, responsáveis, entradas, ações, saídas e evidências; rastreio de cada inclusão à P3C; teste de necessidade, suficiência e proporcionalidade antes de criar mecanismo | Tabelas 2, 12 e 14; §3.2 |
+| 3. PF — publicação e formato | Guia acadêmico reutilizável, com matriz de escolhas, fichas D1–D10, três gates e exemplos; rótulos [PMI], [P3C], [R3] e [ADAPT]; relatório no formato do PMBOK 6, item 4.7.3.3; proposta do grupo, sem endosso do PMI | Tabela 1; §5; §11 |
+| 4. DM — desenvolvimento e manutenção | Revisão pelos quatro domínios SIPA e por representantes da cooperativa; teste em projetos de perfis distintos; atualização quando P3C, normas ou evidências mudarem; plano de validação não executado | §3.3; §9.3; §10 |
 
 **Limites do método.** Não houve coleta de dados em cooperativa nem entrevista; as características do R3 vêm de documentos do grupo. O PMBOK 8 afirma que entradas e saídas dos capítulos 4 e 5 do *Guide* são exemplos, não exigências [1]; o mesmo vale para as entradas e saídas das fichas deste guia.
 
@@ -66,22 +79,63 @@ O R3 pertence ao sistema de resíduos sólidos (SRS), que compõe o programa P3R
 
 **Escala de contexto** [R3, conforme P2B]: a coleta seletiva do Distrito Federal recolheu mais de 53 mil toneladas de resíduos secos em 2023; em 2024, o governo distrital mantinha 42 contratos com 31 organizações e 1.004 catadores; os valores anuais contratados passaram de R$ 14 milhões para R$ 53 milhões entre 2019 e 2023. Esses números dão ordem de grandeza e não descrevem uma cooperativa específica.
 
-### 2.2 Função, estrutura, processo e contexto (FSPC)
+### 2.2 Fundamentos: organização que aprende e ensina, atributos de modelagem e hierarquia de valor
 
-**Tabela 2 — Quadro do componente R3: gêmeo real e gêmeo digital.** *Fonte: P2A e P2B [2, 3], condensado.*
+A premissa do material SIPA [6] é que qualquer sistema social (a "organização", segundo Jaguaribe) **com propósito, que aprende e ensina** e se caracteriza como SIPA deve ter como propósito a **formação ótima de valor** e a **apropriação equânime** do valor formado pelas partes que podem afetar ou ser afetadas por ele (*stakeholders*, internos ou externos), medida por indicadores de trajetórias de excelência (eficiência, eficácia, eminência, efetividade) e de graus de evolução organizacional (existência, experiência, emergência, evidência). A cooperativa de catadores e a rede R3 são essa organização: um sistema social aberto com propósito (§2.1), em que os catadores decidem. O guia a serve de três modos [ADAPT]: **ensina** (fichas, critérios e evidências escritas para a assembleia), **aprende** (lições por DSQ e revisão do guia, §9.3) e **distribui o valor** (inclusão e transparência como critérios de decisão). Os indicadores EX e EV não são medidos aqui.
+
+**Tabela 5 — Atributos de modelagem de sistemas (material da disciplina) e sua leitura neste guia [18, slide 2].**
+
+| Atributo | Componentes no material | Leitura neste guia [ADAPT] |
+| --- | --- | --- |
+| Informacional | conectividade; virtualidade; plataformas em nuvem | O gêmeo depende de dados, com conectividade limitada no galpão (Tabela 7): inventário de dados (D2) e operação desconectada (linha 4 da Tabela 14) |
+| Qualitativo | interatividade; subjetividade; ícones e analogias | Fichas, rótulos e painel no galpão em linguagem simples; decisão em assembleia (D7) |
+| Quantitativo | iteratividade; objetividade; linguagem matemática | Critérios de avanço, indicadores com linha de base, orçamento por DSQ e gates (D5, D9); ciclos repetidos a cada DSQ |
+
+**Tabela 6 — Hierarquia de realização de valor no R3 e nível de atuação do guia [R3, P2B; 18, slide 9].**
+
+| Nível | No R3 | Relação com o guia |
+| --- | --- | --- |
+| Operação | Escala do dia, alocação na esteira, pesagem | Fora do guia; só interfaces (§2.5) |
+| Projeto | Implantação ou evolução de cada configuração DSQ | **Nível que o guia regula** (D1–D10) |
+| Programa | P3RD (prevenção, redução, mobilizador digital, reúso, reciclagem e descarte) e a rede de cooperativas | Acordos e padrões comuns (linha 6 da Tabela 14; DSQ3) |
+| Portfólio | AEDR (água, esgoto, drenagem e resíduos) | Prioridade de investimento (DSQn) |
+
+### 2.3 Função, estrutura, processo e contexto (FSPC)
+
+**Tabela 7 — Quadro do componente R3: gêmeo real e gêmeo digital.** *Fonte: P2A e P2B [2, 3], condensado.*
 
 | Dimensão | Gêmeo real (RSRSR3-CC) | Gêmeo digital (DSRSR3-CC) |
 | --- | --- | --- |
 | **Função** | Reciclar resíduos secos via cooperativas em quatro grupos funcionais: C1 coleta seletiva, T1 triagem, T2 transformação (organizacional e material) e C2 comercialização. Resultados: desvio de aterro, trabalho e renda, retorno de materiais à cadeia, educação ambiental. | Monitorar, prever, simular, recomendar e comprovar o desempenho de C1 a C2; gerar e atualizar as configurações de referência DSQ(k). |
 | **Estrutura** | Cooperativas, galpões, esteiras, prensas, balanças, veículos, equipamentos de proteção, estatuto e assembleias, regras de rateio, contratos com o SLU, compradores, indústria, geradores, universidade. | Dados de pesagem, fluxo, composição, ambiente e mercado (balança conectada, sensor, *encoder*, câmera da esteira, celulares); ontologia de materiais, regras de negócio, modelos de simulação; quatro agentes de IA (A1–A4); APIs e acordos de dados com SLU, Sinir, compradores e outros gêmeos. |
-| **Processo** | Sequência C1 → T1 → T2 → C2, com fluxos de material, informação e dinheiro. Perda de informação nas passagens: o que chega é conhecido só no agregado; a produção da triagem só aparece na pesagem de fardos; a venda é registrada sem ligação com a composição de entrada. | Ciclo perceber → compreender → decidir → agir → aprender, sincronizado com o real na frequência que cada decisão exige; evolução por cadeia de configurações DSQ1, DSQ2, DSQ3, DSQn (tabela de configurações abaixo). |
+| **Processo** | Sequência C1 → T1 → T2 → C2, com fluxos de material, informação e dinheiro. Perda de informação nas passagens: o que chega é conhecido só no agregado; a produção da triagem só aparece na pesagem de fardos; a venda é registrada sem ligação com a composição de entrada. | Ciclo perceber → compreender → decidir → agir → aprender, sincronizado com o real na frequência que cada decisão exige; evolução por cadeia de configurações DSQ1, DSQ2, DSQ3, DSQn (Tabela 10). |
 | **Contexto** | Recuperação de resíduos via cooperativas (C0); SRS (C1); programa P3RD (C2); portfólio AEDR (C3). PNRS, Decreto 10.936/2022, Decreto 11.413/2023 (certificados no âmbito da logística reversa) e Decreto 11.414/2023 (Programa Pró-Catadoras e Pró-Catadores) [9]. | Mesmo contexto, com a LGPD condicionando o tratamento de dados pessoais, conectividade e energia limitadas no galpão, e governança dos dados pela cooperativa. |
 
-**O próprio guia como sistema F/S/P/C.** A Tabela 2 caracteriza os dois sistemas que um projeto representa. O guia é um **terceiro sistema, de gestão**: sua **função** é orientar escolhas proporcionais e verificáveis para projetos de gêmeo digital R3; sua **estrutura** reúne fontes PMBOK 8/P3C/P2, matriz de 17 escolhas, dez fichas D1–D10, portões G1–G3, responsáveis e registros; seu **processo** parte da necessidade e do diagnóstico F/S/P/C, seleciona práticas, decide nos portões, produz evidências, monitora mudanças e revisa o guia; seu **contexto** é a cooperativa e a rede R3, sob P3RD/AEDR, condições de recursos, LGPD e interfaces DM–R3–D. A P4B é o primeiro uso documental desse sistema; sua efetividade operacional ainda requer teste com uma cooperativa.
+**O próprio guia como sistema.** A Tabela 7 caracteriza os dois sistemas que um projeto representa, o real e o digital. O guia é um **terceiro sistema, de gestão**, que não substitui aquele quadro: a Tabela 8 o descreve em função, estrutura, processo e contexto. A P4B é seu primeiro uso documental; sua efetividade operacional ainda requer teste com uma cooperativa.
 
-**Relação interpretativa com PISO.** A sequência **Procura, Industrialização, Solução e Oferta** da disciplina [4, 6, 16] ajuda a verificar o valor do guia: **Procura** explicita a necessidade dos cooperados antes de coletar dados (D1–D3); **Industrialização** dimensiona recursos, competências, dados e controles antes da implantação (D4–D7); **Solução** executa e verifica o incremento DSQ (D8–D9); **Oferta** entrega o gêmeo à operação com aceite, transparência e destino dos dados (D10). PISO é uma lente de leitura da cadeia de valor, não uma nova sequência obrigatória de processos do PMI nem substituto das cinco áreas de foco.
+**Tabela 8 — Quadro F/S/P/C do guia GPH.SIPA/RSRSR3-CC (sistema de gestão).**
+
+| Dimensão | O guia |
+| --- | --- |
+| **Função** | Orientar decisões de gestão de projetos de gêmeos digitais do R3, com escolhas proporcionais, responsáveis e evidências |
+| **Estrutura** | Quatro concentrações e onze domínios (Tabela 15); matriz de 17 escolhas (Tabela 14); dez fichas D1–D10 (Tabelas 16 a 25); três gates (G1–G3); rótulos de condição (Tabela 2) |
+| **Processo** | Delimitar (D1, D2), adaptar (matriz e Tabela 3), planejar (D3–D7), executar (D8), monitorar (D9), encerrar (D10) e aprender (revisão do guia, §9.3) |
+| **Contexto** | PMBOK 8 [1]; P3C [16]; cooperativa de catadores e rede R3; SRS, programa P3RD e portfólio AEDR; LGPD [7]; PNRS e decretos [9] |
+
+**Tabela 9 — Modelo PISO como leitura do valor do guia [6, 16, §8.2].**
+
+| Etapa PISO (material da disciplina) | Leitura no guia | Fichas |
+| --- | --- | --- |
+| **P** Procura (obtenção) | Necessidade, antes de coletar dados: quem precisa de quê, quem é afetado | D1, D2 |
+| **I** Industrialização (processo, transformação) | Transformação da necessidade em plano: escopo, privacidade, prazo, custo e recursos, riscos, comunicação | D3–D7 |
+| **S** Solução (produto) | Incremento DSQ executado e verificado | D8, D9 |
+| **O** Oferta (provisão, transação) | Valor entregue à cooperativa e aos parceiros: transição, aceite, transparência e destino dos dados | D10 |
+
+O PISO é uma lente de leitura. A P3C [16, §8.2] adverte que a associação é uma síntese didática, sem equivalência normativa com áreas de foco ou códigos de Governança; o modelo não cria sequência obrigatória nem processo adicional, nem substitui as cinco áreas de foco. A correspondência com as fichas é leitura deste guia [ADAPT].
 
 **Configurações implementáveis** [R3, P2B]. O gêmeo evolui por uma cadeia de configurações, cada uma compatível com o estado do real em seu instante:
+
+**Tabela 10 — Cadeia de configurações implementáveis do gêmeo digital do R3 [R3, P2B].**
 
 | Configuração | Nível de integração | Critério para avançar | Gestão |
 | --- | --- | --- | --- |
@@ -92,7 +146,9 @@ O R3 pertence ao sistema de resíduos sólidos (SRS), que compõe o programa P3R
 
 **Agentes de IA** [R3, P2B]: A1 assistente da cooperativa (responde, não decide); A2 pesagem, estoque e prestação de contas (trilha de auditoria; divergências validadas por pessoa); A3 planejamento e otimização (recomenda, não ordena; aprovação da coordenação ou da assembleia); A4 rede de cooperativas, MAGS (aprendizado federado, sem troca de dados brutos).
 
-### 2.3 Atores e fronteiras
+### 2.4 Atores e fronteiras
+
+**Tabela 11 — Atores do R3, papel e posição no projeto [2, 3].**
 
 | Ator | Papel em relação ao R3 | Posição para o projeto |
 | --- | --- | --- |
@@ -108,7 +164,7 @@ O R3 pertence ao sistema de resíduos sólidos (SRS), que compõe o programa P3R
 
 **Fronteira do guia.** Entra: projetos que concebem, implantam, evoluem ou encerram um gêmeo digital (qualquer DSQ) para o R3. Fica fora: a operação diária do galpão (escala, alocação na esteira), que o R3 trata como *operações*, e os projetos dos outros componentes (DM, R2, DS), com os quais só se definem **interfaces**.
 
-### 2.4 Fluxos de material, de dados e interfaces
+### 2.5 Fluxos de material, de dados e interfaces
 
 **Figura 1 — Fluxos do R3 e interfaces com DM e D.** Setas contínuas: material, vindo dos geradores e encaminhado ao aterro quando rejeito. Setas tracejadas: informação, inclusive a interface com o DM. Cenário de gestão, não fluxo auditado. *Elaboração própria com base em [2, 3].*
 
@@ -129,7 +185,7 @@ flowchart LR
 
 **Dados pessoais que atravessam o R3** [R3, hipóteses do inventário da P2B; bases legais a validar com o encarregado]: cadastro de cooperados; produção por posto e turno; imagens da esteira; movimento, postura ou biometria (apenas estudos voluntários de ergonomia); endereço de moradores (tratado pelo DM, compartilhamento mínimo). Dois pontos de cruzamento merecem atenção: o retorno da qualidade por rota (quanto menor a rota, mais próxima do domicílio) e os agentes A4, que coordenam a rede.
 
-### 2.5 Premissas usadas
+### 2.6 Premissas usadas
 
 1. O guia vale para projetos cujo produto é um gêmeo digital (qualquer DSQ) de uma cooperativa ou de uma rede de cooperativas do R3.
 2. Os dados pertencem à cooperativa; a decisão final sobre mudanças de operação é humana (coordenação ou assembleia).
@@ -141,13 +197,13 @@ flowchart LR
 
 ### 3.1 O que o PMBOK 8 fornece
 
-O PMBOK 8 reúne seis princípios (1AHV visão holística; 2FOV foco em valor; 3QPD qualidade embutida; 4BAL liderança responsável; 5SPA sustentabilidade integrada; 6BEC cultura empoderada), cinco áreas de foco (iniciação, planejamento, execução, monitoramento e controle, encerramento) e sete domínios de desempenho com 40 processos: Governança (9), Escopo (6), Cronograma (3), Finanças (4), Partes Interessadas (7), Recursos (5) e Riscos (6) [1, 5]. O capítulo 3 do *Guide* trata da adaptação: o que adaptar (ciclo de vida e abordagem, processos, engajamento), cinco operações sobre processos (adicionar, modificar, remover, combinar, alinhar), um processo de quatro passos (Tabela 1a) e diagnósticos para reavaliar escolhas [1, *Guide* cap. 3].
+O PMBOK 8 reúne seis princípios (1AHV visão holística; 2FOV foco em valor; 3QPD qualidade embutida; 4BAL liderança responsável; 5SPA sustentabilidade integrada; 6BEC cultura empoderada), cinco áreas de foco (iniciação, planejamento, execução, monitoramento e controle, encerramento) e sete domínios de desempenho com 40 processos: Governança (9), Escopo (6), Cronograma (3), Finanças (4), Partes Interessadas (7), Recursos (5) e Riscos (6) [1, 5]. O capítulo 3 do *Guide* trata da adaptação: o que adaptar (ciclo de vida e abordagem, processos, engajamento), cinco operações sobre processos (adicionar, modificar, remover, combinar, alinhar), um processo de quatro passos (Tabela 3) e diagnósticos para reavaliar escolhas [1, *Guide* cap. 3].
 
 O PMBOK 8 **não menciona gêmeo digital** [5]. Ele fornece a estrutura de gestão; a especificidade do R3 e do gêmeo vem deste guia.
 
 ### 3.2 O que a P3C acrescenta
 
-**Tabela 3 — Elementos da consolidação GPH.SIPA (P3C), fonte e decisão de uso no R3.**
+**Tabela 12 — Elementos da consolidação GPH.SIPA (P3C), fonte e decisão de uso no R3.**
 
 | Elemento | Fonte e rótulo | Decisão no R3 | Motivo |
 | --- | --- | --- | --- |
@@ -155,12 +211,12 @@ O PMBOK 8 **não menciona gêmeo digital** [5]. Ele fornece a estrutura de gest�
 | Seis princípios | PMBOK 8 [PMI]; relações textuais com S, I, P e A [P3C] | **Mantidos** como critérios de decisão; 5SPA e 4BAL **reforçados** pelo contexto de catadores | Inclusão e sustentabilidade são o propósito do componente |
 | Cinco áreas de foco | PMBOK 8 [PMI] | **Mantidas**; ciclo repetido a cada configuração DSQ | Cada DSQ é um incremento com início, planejamento, execução, controle e fecho |
 | Quatro concentrações (CO, BI, ME, WH) | P3C [P3C]; agrupamento da disciplina, não taxonomia do PMI | **Mantidas** para organizar a leitura | Facilitam a integração entre os domínios SIPA |
-| Privacidade P+, concentração WH/Quem: oito processos PV01–PV08 | P3C [P3C]; origem no colégio P3B-P [15], que unificou DS1, R31 (P1–P8 da P3A do grupo) e DM1 | **Acrescentados** como processos de projeto, com gates, **na ordem consolidada**; **combinados** a Partes Interessadas e Riscos | Dados de cooperados, imagens e moradores; o RIPD precede DSQ2 [R3]; PV08 fecha o encerramento |
-| Inclusões e alterações nos 13 processos de Partes Interessadas e Riscos | P3B-P, §8 [15] [P3C] | **Modificados** conforme Tabela 8 | Titulares fora do projeto; dano à pessoa como critério de risco |
-| Sustentabilidade S+, concentração BI/Nascimento: SU01–SU07 | P3C [P3C] | **Aplicados seletivamente:** SU03 e SU04 (requisito, indicador e linha de base no escopo e no cronograma), SU06 e SU07; SU01, SU02 e SU05 só se o projeto exigir | A função do R3 é sustentável; falta torná-la mensurável no projeto sem duplicar a estrutura analítica |
-| Inovação I+, concentração ME/Meios: I01–I04 | P3C [P3C] | **Aplicados:** I01 e I02 (perfil e plano por DSQ), I03 (fundos e capacidades por estágio), I04 (portão de prontidão: recomenda, a Governança decide); execução e encerramento ficam nos processos nativos | Cada DSQ tem maturidade diferente; I+ não cria processo em execução nem em encerramento |
-| Análise de Negócios A+, concentração CO/Consolidação: A01–A04 (arquitetura H4E provisória) | P3C [P3C]; minuta V04 | **Aplicados como complemento condicional:** A01 em G1, A02 no plano, A03 em mudança material e em G3, A04 no encerramento; **dispensáveis** se o *business case*, o plano integrado e os registros nativos bastam | O guia precisa dizer quando vale iniciar e avançar; a P3C não cria nova alçada de aprovação |
-| 31 interfaces em seis pares e cinco fluxos F04-01 a F04-05 | P3C, §§13–14 [P3C] | **Aplicados** como pontos de checagem entre domínios (Tabela 5a) | Troca de informação entre S, I, P e A sem processo novo |
+| Privacidade P+, concentração WH/Quem: oito processos PV01–PV08 | P3C [P3C]; origem no colégio P3B-P [15] (grupos DS1, R31 e DM1) | **Acrescentados** como processos de projeto, com gates, **na ordem consolidada**; **combinados** a Partes Interessadas e Riscos | Dados de cooperados, imagens e moradores; o RIPD precede DSQ2 [R3]; PV08 fecha o encerramento |
+| Inclusões e alterações nos 13 processos de Partes Interessadas e Riscos | P3B-P, §8 [15] [P3C] | **Modificados** conforme Tabela 31 | Titulares fora do projeto; dano à pessoa como critério de risco |
+| Sustentabilidade S+ (BI/Nascimento): SU01–SU07 | P3C [P3C] | **Aplicados seletivamente:** SU03, SU04, SU06 e SU07; os demais só se o projeto exigir (Tabela 27) | Tornar mensurável a função sustentável do R3 sem duplicar a estrutura analítica |
+| Inovação I+ (ME/Meios): I01–I04 | P3C [P3C] | **Aplicados:** perfil e plano por DSQ (I01, I02), fundos por estágio (I03) e portão de prontidão (I04: recomenda; a Governança decide) | Cada DSQ tem maturidade diferente; I+ não cria processo em execução nem em encerramento |
+| Análise de Negócios A+ (CO/Consolidação): A01–A04 (H4E provisória) | P3C [P3C]; minuta V04 | **Complemento condicional:** A01 em G1, A02 no plano, A03 em mudança material e em G3, A04 no encerramento; **dispensáveis** se os registros nativos bastam (Tabela 27) | O guia diz quando vale iniciar e avançar; a P3C não cria nova alçada de aprovação |
+| 31 interfaces em seis pares e cinco fluxos F04-01 a F04-05 | P3C, §§13–14 [P3C] | **Aplicados** como pontos de checagem entre domínios (Tabela 28) | Troca de informação entre S, I, P e A sem processo novo |
 | Teste de não redundância e regra de veto | P3C, §15 [P3C] | **Adotados** como filtro das 17 escolhas e dos complementos | Evita burocracia numa cooperativa com pouca folga |
 | Gêmeo do sistema e gêmeo do projeto | P2B; P3A [R3] | **Acrescentada** a regra de dois níveis: o gêmeo do sistema alimenta o registro de riscos do projeto | Projeto de gêmeo gera e consome dados sobre si mesmo |
 
@@ -168,18 +224,19 @@ O PMBOK 8 **não menciona gêmeo digital** [5]. Ele fornece a estrutura de gest�
 
 ### 3.3 Lacunas e conflitos a validar
 
-1. **Proposta acadêmica.** A P3C não altera o PMBOK 8; os 23 processos e os códigos globais são propostas. Os códigos globais da P3B (por exemplo, IN03/PV01) foram reatribuídos na P3C (IN06/PV01); este guia usa os códigos de origem (SU, I, PV, A) e, na Tabela 6, o código global provisório da P3C. **Validar** se o colégio alterar a numeração.
+1. **Proposta acadêmica.** A P3C não altera o PMBOK 8; os 23 processos e os códigos globais são propostas. Os códigos globais da P3B (por exemplo, IN03/PV01) foram reatribuídos na P3C (IN06/PV01); este guia usa os códigos de origem (SU, I, PV, A) e, na Tabela 29, o código global provisório da P3C. **Validar** se o colégio alterar a numeração.
 2. **Análise de Negócios provisória.** A arquitetura H4E (A01–A04) é hipótese de redação, de uma minuta sem homologação coletiva final [16]; o guia a trata como complemento dispensável.
 3. **Pendências da P3C com efeito no R3.** Das doze questões técnicas da P3C [16, §19], afetam este guia: P04-02 (indicador de sustentabilidade, granularidade, finalidade e retenção), P04-04 (mudanças e risco residual ao titular), P04-05 (encerramento com GO09), P04-06 (aquisições e recursos) e P04-12 (verificações jurídicas de P+). O guia as registra como pontos de atenção, sem resolvê-las.
 4. **Princípios.** A P3C relaciona os seis princípios aos quatro domínios por evidência textual, sem nota agregada; este guia usa os seis princípios do PMBOK 8, sem criar novos.
-5. **Ordem dos processos de Privacidade.** PV05 (implementar controles e tratar incidentes) e PV06 (gerir transparência e direitos) trocaram de lugar em relação a P6 e P5 da P3A; o guia usa a ordem consolidada (§7.1).
-6. **Conflito potencial de nomenclatura.** O código do componente aparece como RSRSR3-CC/DSRSR3-CC (P2) e SRSR3.SIPA-CC/DSRSR3.SIPA-CC (identificação do grupo); este relatório usa o primeiro par para os sistemas e o código de grupo apenas na identificação.
+5. **Nomenclatura do componente.** O código aparece como RSRSR3-CC/DSRSR3-CC (P2), SRSR3.SIPA-CC/DSRSR3.SIPA-CC (identificação do grupo) e GPH.SIPA/RSRSR3-CC (guia, material da disciplina [18]); este relatório usa o primeiro par para os sistemas e GPH.SIPA/RSRSR3-CC para o guia.
 
 ## 4. Critérios de adaptação sob medida para o R3
 
 ### 4.1 Variáveis do PMBOK 8 lidas para o R3
 
-O *Guide* lista variáveis que influenciam a adaptação: criticidade, escala, duração, complexidade, padrões do setor, cultura, número de partes interessadas e maturidade em gestão de projetos [1, *Guide* §3.2]. A tabela as lê para o R3.
+O *Guide* lista variáveis que influenciam a adaptação: criticidade, escala, duração, complexidade, padrões do setor, cultura, número de partes interessadas e maturidade em gestão de projetos [1, *Guide* §3.2]. A Tabela 13 as lê para o R3.
+
+**Tabela 13 — Variáveis do PMBOK 8 lidas para o R3 e efeito na gestão [1, *Guide* §3.2].**
 
 | Variável | Leitura típica no R3 | Efeito na gestão |
 | --- | --- | --- |
@@ -194,15 +251,15 @@ O *Guide* lista variáveis que influenciam a adaptação: criticidade, escala, d
 
 ### 4.2 Ciclo de vida e abordagem
 
-**Escolha** [ADAPT]: abordagem **híbrida** por configuração. Dentro de cada DSQ, planejamento preditivo para o que é regulado ou de alto custo de erro (inventário de dados, RIPD, requisitos legais, cronograma de marcos), e entrega adaptativa e incremental para o que depende de aprendizado de campo (calibração, interface, treinamento). Cada DSQ é um **incremento** com os cinco focos. O PMBOK 8 apresenta a combinação preditiva/adaptativa como abordagem híbrida e aceita sua escolha por critérios do produto, da equipe e da cultura [1, *Standard* cap. 4; *Guide* §3.4]. Esta escolha cumpre o passo 1 do processo de adaptação (Tabela 1a).
+**Escolha** [ADAPT]: abordagem **híbrida** por configuração. Dentro de cada DSQ, planejamento preditivo para o que é regulado ou de alto custo de erro (inventário de dados, RIPD, requisitos legais, cronograma de marcos), e entrega adaptativa e incremental para o que depende de aprendizado de campo (calibração, interface, treinamento). Cada DSQ é um **incremento** com os cinco focos. O PMBOK 8 apresenta a combinação preditiva/adaptativa como abordagem híbrida e aceita sua escolha por critérios do produto, da equipe e da cultura [1, *Standard* cap. 4; *Guide* §3.4]. Esta escolha cumpre o passo 1 do processo de adaptação (Tabela 3).
 
-**Hierarquia de gestão** [R3, P2B]: a escala do dia e a alocação na esteira são **operações**; a implantação de cada DSQ é **projeto**; a rede de cooperativas e os contratos são o **programa** P3RD; a prioridade de investimento é o **portfólio** AEDR. O guia regula o nível *projeto* e declara suas interfaces com os outros três.
+**Hierarquia de gestão** [R3, P2B]: o guia regula o nível *projeto* e declara suas interfaces com operação, programa e portfólio (Tabela 6).
 
 ### 4.3 Matriz central: característica do R3 → adaptação → prática → responsável → evidência
 
 Esta é a matriz que mostra o que é "sob medida". A coluna *Operação* usa as cinco do *Guide*: **A**dicionar, **M**odificar, **R**emover, **C**ombinar, **L**inhar (alinhar). Responsáveis são papéis, não pessoas; a atribuição real cabe ao projeto.
 
-**Tabela 4 — Matriz de adaptação do guia R3.**
+**Tabela 14 — Matriz de adaptação do guia R3.**
 
 | # | Característica do R3 | Escolha de adaptação | Prática (PMBOK 8 / SIPA) | Op. | Responsável | Evidência |
 | ---: | --- | --- | --- | :-: | --- | --- |
@@ -226,6 +283,26 @@ Esta é a matriz que mostra o que é "sob medida". A coluna *Operação* usa as 
 
 As 17 linhas cobrem as cinco operações: adicionar (2, 3, 8, 9, 13, 14, 15), modificar (1, 4, 5, 7, 12), remover (16), combinar (11, 17) e alinhar (6, 10). Nenhuma operação dispensa exigência legal ou contratual [1, *Guide* §3.3]. Aplicado o teste de não redundância (§3.2), as linhas 13 a 15 acrescentam **critérios e gates** a processos nativos, não processos novos.
 
+### 4.4 As quatro concentrações e os onze domínios no R3
+
+A P3C reúne os sete domínios do PMBOK 8 e os quatro domínios SIPA em quatro concentrações: Nascimento (BI), Meios (ME), Quem (WH) e Consolidação (CO) [16, §8.1]. A Tabela 15 lê cada um dos onze domínios para o R3. Os domínios marcados [P3C] são os SIPA; os demais são nativos [PMI].
+
+**Tabela 15 — Quatro concentrações e onze domínios: característica do R3, adaptação e fichas.**
+
+| Concentração | Domínio | Característica própria do R3 | Adaptação | Fichas |
+| --- | --- | --- | --- | --- |
+| **Nascimento** (BI) | Escopo | Inclusão produtiva é filtro de projeto | Exclusões explícitas; conciliação de pesagem (linhas 2, 9) | D3, D9 |
+| | Cronograma | Evolução por cadeia DSQ; projeto pequeno | Marcos = critérios de avanço; planos combinados (7, 17) | D5, D9 |
+| | Sustentabilidade [P3C] | Propósito socioambiental: desvio de aterro e renda | SU03 e SU04 no escopo e no cronograma; SU06 e SU07 (13) | D3, D5, D9, D10 |
+| **Meios** (ME) | Finanças | Recursos restritos; renda variável | Orçamento por DSQ, com reserva e custo de privacidade (5) | D5 |
+| | Recursos | Baixa maturidade digital; saber tácito; conectividade limitada | Incrementos simples, treinamento e captura de conhecimento (4, 12) | D5, D8, D10 |
+| | Inovação [P3C] | Maturidade tecnológica desigual entre DSQ | Ficha de prontidão; I01–I04 (14) | D1, D5, D9 |
+| **Quem** (WH) | Partes Interessadas | Autogestão; rede multiorganizacional; titulares fora do projeto | Autoridade local; acordos de dados e de papéis (1, 3, 6) | D2, D7, D8 |
+| | Riscos | Gêmeo do sistema e do projeto; dano à pessoa | Dados do sistema alimentam o registro de riscos; escala com dano ao titular (11) | D6, D9 |
+| | Privacidade [P3C] | Dados de cooperados, imagens e moradores | PV01–PV08 com gates (3, 10) | D2, D4, D6–D10 |
+| **Consolidação** (CO) | Governança | A assembleia decide; agentes recomendam, não decidem; nem todo projeto compra | Autoridade local; decisão humana registrada; gates (1, 8, 16) | D1, D8, D9, D10 |
+| | Análise de Negócios [P3C] | Decisões sob incerteza e recursos limitados | Gate "vale iniciar ou avançar?" com critério de risco; A01–A04 dispensáveis (15) | D1, D6, D9, D10 |
+
 ## 5. O guia: dez decisões de gestão ao longo do projeto R3
 
 Cada decisão é uma **ficha**: objetivo, quando se aplica, responsável, entradas, ações, saídas e evidências, critério de decisão e motivo da adaptação. As fichas seguem a ordem do projeto e podem ser repetidas a cada configuração DSQ. Não são processos novos do PMBOK 8: agrupam processos oficiais [PMI] e, onde indicado, processos propostos [P3C]. Entradas e saídas são exemplos para adaptação, não exigências.
@@ -248,18 +325,22 @@ flowchart LR
 
 ### D1 — Delimitar o projeto e decidir se vale iniciar (G1)
 
+**Tabela 16 — Ficha D1: Delimitar o projeto e decidir se vale iniciar (G1).**
+
 | Campo | Conteúdo |
 | --- | --- |
 | **Objetivo** | Definir qual incremento do gêmeo (qual DSQ, em que cooperativa) será tratado e decidir, com critério explícito, se vale iniciar. |
 | **Quando** | Antes de qualquer planejamento detalhado; repetir a cada novo DSQ ou projeto. |
 | **Responsável** | Coordenação ou assembleia da cooperativa (decide); gerente do projeto (prepara); universidade (apoio técnico). |
-| **Entradas** | Necessidade e lacuna observadas; descrição FSPC do componente (Tabela 2); restrições legais; recursos disponíveis (ou ausência). |
+| **Entradas** | Necessidade e lacuna observadas; descrição FSPC do componente (Tabela 7); restrições legais; recursos disponíveis (ou ausência). |
 | **Ações** | Escolher uma DSQ como fronteira; levantar alternativas; estimar esforço e riscos em ordem de grandeza; avaliar prontidão tecnológica; declarar hipóteses onde não houver patrocinador, orçamento ou autorização. |
 | **Saídas / evidências** | Registro do gate G1 (decisão, critério, data, decisores); lista de hipóteses; delimitação do projeto. |
 | **Critério de decisão** | A necessidade é verificável? Há alternativa mais simples? O risco a pessoas (dados, renda) é aceitável com os controles previstos? Há responsável para sustentar os benefícios? Se qualquer resposta for "não sei", iniciar só um incremento de aprendizado. |
 | **Motivo da adaptação** | Cooperativas têm pouca folga financeira e decidem em assembleia; o gate fundamenta um termo de abertura enxuto e traz a análise de negócios ajustada a risco (A01 e I01 [P3C], dispensáveis se o *business case* e o termo de abertura já bastarem). **Operação:** modificar *Initiate Project or Phase* (linha 1) e adicionar o gate (linha 15). |
 
 ### D2 — Identificar partes interessadas e titulares de dados
+
+**Tabela 17 — Ficha D2: Identificar partes interessadas e titulares de dados.**
 
 | Campo | Conteúdo |
 | --- | --- |
@@ -274,6 +355,8 @@ flowchart LR
 
 ### D3 — Definir escopo e requisitos com filtro de inclusão
 
+**Tabela 18 — Ficha D3: Definir escopo e requisitos com filtro de inclusão.**
+
 | Campo | Conteúdo |
 | --- | --- |
 | **Objetivo** | Fixar o que o incremento entrega e o que não fará, com a inclusão produtiva como filtro. |
@@ -286,6 +369,8 @@ flowchart LR
 | **Motivo da adaptação** | O R3 elimina a vigilância individual (o artigo de referência previa luvas e câmera por trabalhador; o grupo redesenhou para métricas por posto) [2, 3]. **Operação:** adicionar exclusões (linha 2), indicadores (linha 13) e requisito de qualidade (linha 9). **P3C:** SU03 e SU04 integram indicador e linha de base ao escopo e ao cronograma, sem duplicar a estrutura analítica do projeto. |
 
 ### D4 — Planejar privacidade e avaliar impacto (G2)
+
+**Tabela 19 — Ficha D4: Planejar privacidade e avaliar impacto (G2).**
 
 | Campo | Conteúdo |
 | --- | --- |
@@ -300,6 +385,8 @@ flowchart LR
 
 ### D5 — Planejar prazo, custos e recursos por configuração
 
+**Tabela 20 — Ficha D5: Planejar prazo, custos e recursos por configuração.**
+
 | Campo | Conteúdo |
 | --- | --- |
 | **Objetivo** | Montar cronograma de marcos, orçamento e recursos por DSQ, de modo que cada avanço tenha critério e custo previsto. |
@@ -309,9 +396,11 @@ flowchart LR
 | **Ações** | *Develop Schedule* com marcos = critérios de avanço (registros completos, calibração com erro aceito, acordo de rede); *Estimate Costs* e *Develop Budget* por DSQ, com reserva e linha de custo de privacidade (RIPD, treinamento, atendimento a titulares); *Estimate Resources* com ficha de prontidão tecnológica; combinar planos de escopo e cronograma quando o projeto for pequeno. |
 | **Saídas / evidências** | Cronograma de marcos; orçamento por DSQ com reserva; plano de recursos; ficha de prontidão. |
 | **Critério de decisão** | O orçamento cobre o ciclo completo dos dados (inclusive descarte)? O recurso técnico estará disponível após a transição? |
-| **Motivo da adaptação** | A renda da cooperativa varia; custos escondidos de privacidade e manutenção inviabilizam a continuidade [P3C; origem P3A]. **Operação:** modificar *Estimate Costs*/*Develop Budget* (linha 5), modificar *Develop Schedule* (linha 7), combinar planos (linha 17), adicionar prontidão (linha 14). **P3C:** I03 liga fundos e capacidades ao estágio de prontidão; compras seguem o fluxo F04-02 (Tabela 5a). |
+| **Motivo da adaptação** | A renda da cooperativa varia; custos escondidos de privacidade e manutenção inviabilizam a continuidade [P3C; origem P3A]. **Operação:** modificar *Estimate Costs*/*Develop Budget* (linha 5), modificar *Develop Schedule* (linha 7), combinar planos (linha 17), adicionar prontidão (linha 14). **P3C:** I03 liga fundos e capacidades ao estágio de prontidão; compras seguem o fluxo F04-02 (Tabela 28). |
 
 ### D6 — Planejar riscos e respostas
+
+**Tabela 21 — Ficha D6: Planejar riscos e respostas.**
 
 | Campo | Conteúdo |
 | --- | --- |
@@ -322,9 +411,11 @@ flowchart LR
 | **Ações** | *Plan Risk Management* com escala de impacto que inclua dano ao titular e rendimento do catador; *Identify Risks* com categorias de privacidade (causa, evento, consequência para a pessoa); *Perform Risk Analysis*; *Plan Risk Responses* (incluindo aceitação de risco residual com responsável nomeado); ligar o registro de riscos do projeto aos indicadores do gêmeo do sistema. |
 | **Saídas / evidências** | Registro de riscos com gatilhos; escala de impacto; respostas e responsáveis. |
 | **Critério de decisão** | Risco residual alto à pessoa exige decisão registrada da coordenação ou assembleia. |
-| **Motivo da adaptação** | Risco ao projeto não esgota risco à pessoa [P3C]; o gêmeo do sistema produz dados que alimentam o risco do projeto (P2B). **Operação:** modificar (inclusões da Tabela 8) e combinar (linha 11). |
+| **Motivo da adaptação** | Risco ao projeto não esgota risco à pessoa [P3C]; o gêmeo do sistema produz dados que alimentam o risco do projeto (P2B). **Operação:** modificar (inclusões da Tabela 31) e combinar (linha 11). |
 
 ### D7 — Planejar comunicações e engajamento
+
+**Tabela 22 — Ficha D7: Planejar comunicações e engajamento.**
 
 | Campo | Conteúdo |
 | --- | --- |
@@ -339,6 +430,8 @@ flowchart LR
 
 ### D8 — Executar, garantir qualidade e atender direitos
 
+**Tabela 23 — Ficha D8: Executar, garantir qualidade e atender direitos.**
+
 | Campo | Conteúdo |
 | --- | --- |
 | **Objetivo** | Executar o incremento com qualidade verificável, controles de privacidade ativos e decisão humana sobre as recomendações dos agentes. |
@@ -352,6 +445,8 @@ flowchart LR
 
 ### D9 — Monitorar, mudar e decidir avançar de DSQ (G3)
 
+**Tabela 24 — Ficha D9: Monitorar, mudar e decidir avançar de DSQ (G3).**
+
 | Campo | Conteúdo |
 | --- | --- |
 | **Objetivo** | Verificar se o incremento atingiu seus critérios e decidir se avança, repete ou para. |
@@ -361,9 +456,11 @@ flowchart LR
 | **Ações** | *Monitor and Control Project Performance*; *Validate Scope* com os critérios de aceitação; *Monitor Risks* com gatilhos de privacidade; *Assess and Implement Changes* (nova finalidade, novo dado, novo fornecedor voltam a D4); PV07 revisar eficácia dos controles, incluindo efeito sobre pessoas; indicadores de efetividade do canal de titulares. |
 | **Saídas / evidências** | Registro do gate G3; solicitações de mudança decididas; atualização de planos; relatório de desempenho. |
 | **Critério de decisão** | Avançar se (i) critérios de avanço da DSQ atendidos, (ii) risco residual aceito com responsável, (iii) nenhuma nova finalidade sem avaliação. |
-| **Motivo da adaptação** | O gêmeo evolui em cadeia; cada passo precisa de prova de prontidão. **Operação:** modificar *Validate Scope* e *Assess and Implement Changes* (linhas 1, 7, 8). **P3C:** I04 recomenda e A03 examina a mudança material de premissas; decide a coordenação ou a assembleia, conforme F04-01 e F04-04 (Tabela 5a). |
+| **Motivo da adaptação** | O gêmeo evolui em cadeia; cada passo precisa de prova de prontidão. **Operação:** modificar *Validate Scope* e *Assess and Implement Changes* (linhas 1, 7, 8). **P3C:** I04 recomenda e A03 examina a mudança material de premissas; decide a coordenação ou a assembleia, conforme F04-01 e F04-04 (Tabela 28). |
 
 ### D10 — Transitar e encerrar
+
+**Tabela 25 — Ficha D10: Transitar e encerrar.**
 
 | Campo | Conteúdo |
 | --- | --- |
@@ -374,24 +471,44 @@ flowchart LR
 | **Ações** | *Close Project or Phase*; PV08 decidir conservação, transferência ou eliminação de cada conjunto de dados e dos suportes físicos (combinado com o aterro, D); transferir operação e manutenção a responsável da cooperativa; *Manage Project Knowledge* (lições, ontologia de materiais); relatório final no formato do PMBOK 6, item 4.7.3.3 (ver §11). |
 | **Saídas / evidências** | Registro de destino dos dados e responsabilidades futuras; termo de transição; lições aprendidas; relatório final. |
 | **Critério de decisão** | Encerrar apenas com responsável de operação nomeado e destino de dados decidido. |
-| **Motivo da adaptação** | Encerrar o projeto não encerra o tratamento de dados; o gêmeo continua na operação. **Operação:** adicionar PV08 (linha 10) e modificar captura de conhecimento (linha 12). **P3C:** o encerramento combina SU07, I04, PV08 e A04 sob a decisão de GO09 (F04-05, Tabela 5a). |
+| **Motivo da adaptação** | Encerrar o projeto não encerra o tratamento de dados; o gêmeo continua na operação. **Operação:** adicionar PV08 (linha 10) e modificar captura de conhecimento (linha 12). **P3C:** o encerramento combina SU07, I04, PV08 e A04 sob a decisão de GO09 (F04-05, Tabela 28). |
 
 ## 6. SIPA no contexto R3
 
-A Tabela 5 mostra como cada domínio SIPA influencia decisões do projeto, com os processos da P3C [16] efetivamente usados. Privacidade tem os oito processos PV01–PV08, apoiados no NIST Privacy Framework [11]; S, I e A entram pelos processos candidatos selecionados na Tabela 3, sob o teste de não redundância. Exemplos referem-se ao galpão e ao gêmeo, **sem alegar implementação real**.
+A Tabela 26 mostra como cada domínio SIPA influencia decisões do projeto, com os processos da P3C [16] efetivamente usados; os nomes dos processos S+, I+ e A+ estão na Tabela 27. Todos são [P3C] (S reforça 5SPA [PMI]); a evidência de cada decisão está na ficha correspondente. Privacidade tem os oito processos PV01–PV08, apoiados no NIST Privacy Framework [11]; S, I e A entram pelos processos candidatos selecionados na Tabela 12, sob o teste de não redundância. Exemplos referem-se ao galpão e ao gêmeo, **sem alegar implementação real**.
 
-**Tabela 5 — Contribuição de S, I, P e A às decisões do guia.**
+**Tabela 26 — Contribuição de S, I, P e A às decisões do guia.**
 
-| Domínio SIPA | Concentração (P3C) e processos usados | Decisões influenciadas | Exemplo no galpão/cooperativa | Exemplo no gêmeo digital | Evidência | Condição |
-| --- | --- | --- | --- | --- | --- | --- |
-| **S** Sustentabilidade | Nascimento (BI): SU03, SU04, SU06, SU07 | D3, D5, D9, D10 | Indicador de desvio de aterro e de renda por cooperado entra no critério de aceitação | Painel com massa desviada por material, conciliada com pesagem | Indicador com linha de base ou plano de obtenção | [P3C] + 5SPA [PMI] |
-| **I** Inovação | Meios (ME): I01–I04 | D1, D5, D9 | Decidir se o passo é P&D, protótipo ou implantação; não orçar piloto como produção | Ficha de prontidão por DSQ; DSQ2 (câmera) com prontidão menor que DSQ1 (registro); I04 recomenda o avanço e a coordenação decide | Ficha de prontidão; tipo de atividade | [P3C] |
-| **P** Privacidade | Quem (WH): PV01–PV08 | D2, D4, D6, D7, D8, D10 | Painel que o cooperado vê; sem ranking individual | RIPD antes da câmera; imagens processadas no local | Inventário; RIPD; registro de destino | [P3C] |
-| **A** Análise de negócios com decisões ajustadas a riscos | Consolidação (CO): A01–A04 (H4E provisória) | D1, D6, D9, D10 | Assembleia decide com critério explícito de risco e benefício | Gates G1–G3 com registro de critério e decisão; A01–A04 dispensáveis se os registros nativos bastam | Registro de gates | [P3C] |
+| Domínio SIPA | Concentração (P3C) e processos usados | Decisões influenciadas | Exemplo no galpão/cooperativa | Exemplo no gêmeo digital |
+| --- | --- | --- | --- | --- |
+| **S** Sustentabilidade | Nascimento (BI): SU03, SU04, SU06, SU07 | D3, D5, D9, D10 | Indicador de desvio de aterro e de renda por cooperado entra no critério de aceitação | Painel com massa desviada por material, conciliada com pesagem |
+| **I** Inovação | Meios (ME): I01–I04 | D1, D5, D9 | Decidir se o passo é P&D, protótipo ou implantação; não orçar piloto como produção | Ficha de prontidão por DSQ; DSQ2 (câmera) com prontidão menor que DSQ1 (registro); I04 recomenda o avanço e a coordenação decide |
+| **P** Privacidade | Quem (WH): PV01–PV08 | D2, D4, D6–D10 | Painel que o cooperado vê; sem ranking individual | RIPD antes da câmera; imagens processadas no local |
+| **A** Análise de negócios com decisões ajustadas a riscos | Consolidação (CO): A01–A04 (H4E provisória) | D1, D6, D9, D10 | Assembleia decide com critério explícito de risco e benefício | Gates G1–G3 com registro de critério e decisão; A01–A04 dispensáveis se os registros nativos bastam |
+
+**Tabela 27 — Processos S+, I+ e A+ da P3C: nome, foco e uso no R3 [16, §9].** Focos: IN iniciação, PL planejamento, EX execução, MC monitoramento e controle, CL encerramento. Os nomes são os do catálogo da P3C.
+
+| Código | Nome na P3C | Foco | Uso no R3 | Ficha |
+| --- | --- | :-: | --- | --- |
+| SU01 | Iniciar o enquadramento de sustentabilidade | IN | Só se o projeto exigir | — |
+| SU02 | Planejar o gerenciamento da sustentabilidade | PL | Só se o projeto exigir | — |
+| SU03 | Definir requisitos e linha de base de sustentabilidade | PL | Aplicado: indicador e linha de base | D3 |
+| SU04 | Integrar a sustentabilidade ao escopo e ao cronograma | PL | Aplicado | D3, D5 |
+| SU05 | Implementar práticas de sustentabilidade | EX | Só se o projeto exigir | — |
+| SU06 | Monitorar e controlar o desempenho de sustentabilidade | MC | Aplicado | D9 |
+| SU07 | Verificar e transferir os resultados de sustentabilidade | CL | Aplicado | D10 |
+| I01 | Identificar e caracterizar a inovação | IN | Aplicado: perfil por DSQ | D1 |
+| I02 | Planejar a inovação | PL | Aplicado: plano por DSQ | D5 |
+| I03 | Estruturar fundos e capacidades por estágio | PL | Aplicado | D5 |
+| I04 | Avaliar a prontidão e recomendar a continuidade | MC | Aplicado: recomenda; a Governança decide | D9, D10 |
+| A01 | Enquadrar alternativas, valor e riscos | IN | Condicional: em G1 | D1 |
+| A02 | Examinar coerência entre decisões e planos | PL | Condicional: no plano | D5 |
+| A03 | Reavaliar premissas relevantes frente a evidências | MC | Condicional: mudança material e G3 | D9 |
+| A04 | Conectar resultados, decisões e aprendizagem | CL | Condicional: encerramento | D10 |
 
 **Como se influenciam.** Sustentabilidade e privacidade podem competir: monitorar mais aumenta a rastreabilidade (certificados de crédito) mas também a identificação. O guia resolve pelo critério de **necessidade** (D3, D4): coletar o mínimo para comprovar a massa e proteger o catador. Na P3C, essa tensão é a interface SP02 (indicador *versus* minimização de dados) [16, §13]. Inovação e análise de negócios competem por recursos: o gate G1 evita iniciar um piloto sem responsável para sustentá-lo.
 
-**Tabela 5a — Fluxos de coerência da P3C aplicados às decisões do R3.**
+**Tabela 28 — Fluxos de coerência da P3C aplicados às decisões do R3.**
 
 | Fluxo da P3C [16, §14] | Sequência proposta | Onde acontece no R3 | Ficha e gate | Quem decide |
 | --- | --- | --- | --- | --- |
@@ -407,24 +524,22 @@ Vale a regra da P3C: I e A recomendam, a Governança decide; se o processo nativ
 
 ### 7.1 Os oito processos aplicados
 
-**Tabela 6 — Processos PV01–PV08 [P3C] aplicados ao R3.** Entre parênteses, o código global provisório da P3C [16, §9.4]; a coluna "Na P3A" mostra a numeração anterior do grupo. As colunas de decisão e de exemplo são ilustrativas.
+**Tabela 29 — Processos PV01–PV08 [P3C] aplicados ao R3.** Entre parênteses, o código global provisório da P3C [16, §9.4]; as colunas de decisão e de exemplo são ilustrativas.
 
-| Processo da P3C | Na P3A | Decisão | No R3 | Ficha |
-| --- | :-: | --- | --- | --- |
-| PV01 (IN06) Identificar titulares, dados pessoais e fluxos | P1 | Quais dados e de quem | Cadastro de cooperados; produção por posto; imagens; endereços do DM; direção do fluxo (retorno por rota é fluxo de gêmeo) | D2 |
-| PV02 (PL26) Planejar a gestão da privacidade | P2 | Finalidade, base legal a verificar, papéis, retenção | Papéis entre cooperativa, SLU, universidade e outros gêmeos; dados pertencem à cooperativa | D4 |
-| PV03 (PL27) Avaliar ameaças e impactos à privacidade | P3 | Cabe RIPD? Que ameaças e riscos às pessoas? | RIPD antes de DSQ2; risco de inferir comportamento e de ranquear pessoas | D4 |
-| PV04 (PL28) Planejar requisitos e controles de privacidade | P4 | Quais requisitos, controles proporcionais e testes de aceitação | Agregação por posto; processamento local; descarte após métricas; acesso restrito | D4 |
-| PV05 (EX10) Implementar controles e tratar incidentes | **P6** | Controles ativos e resposta | Evidência de processamento local; registro de incidentes | D8 |
-| PV06 (EX11) Gerir transparência e direitos dos titulares | **P5** | Como informar e atender titulares | Painel ao cooperado; canal para pedidos; encaminhamento ao controlador | D7, D8 |
-| PV07 (MC14) Monitorar riscos, conformidade e práticas | P7 | Eficácia e novas finalidades | Gatilho: agente que passa a cruzar dados antes separados | D9 |
-| PV08 (CL04) Encerrar ou transferir o tratamento de dados pessoais | P8 | Destino dos dados e suportes | Decisão de conservação, eliminação ou anonimização; combinação com o aterro | D10 |
-
-**Mudança de ordem.** Na P3A do grupo, P5 era gerir comunicação e direitos e P6 implementar controles; na consolidação [15, 16] a ordem passou a PV05 implementar controles e tratar incidentes e PV06 gerir transparência e direitos. O antigo P4 (planejar respostas e controles) tornou-se PV04 (requisitos e controles), com a matriz ameaça → requisito → controle → teste; as demais posições são mantidas. As fichas D4, D8 e D10 usam a ordem consolidada.
+| Processo da P3C | Decisão | No R3 | Ficha |
+| --- | --- | --- | --- |
+| PV01 (IN06) Identificar titulares, dados pessoais e fluxos | Quais dados e de quem | Cadastro de cooperados; produção por posto; imagens; endereços do DM; direção do fluxo (retorno por rota é fluxo de gêmeo) | D2 |
+| PV02 (PL26) Planejar a gestão da privacidade | Finalidade, base legal a verificar, papéis, retenção | Papéis entre cooperativa, SLU, universidade e outros gêmeos; dados pertencem à cooperativa | D4 |
+| PV03 (PL27) Avaliar ameaças e impactos à privacidade | Cabe RIPD? Que ameaças e riscos às pessoas? | RIPD antes de DSQ2; risco de inferir comportamento e de ranquear pessoas | D4 |
+| PV04 (PL28) Planejar requisitos e controles de privacidade | Quais requisitos, controles proporcionais e testes de aceitação | Agregação por posto; processamento local; descarte após métricas; acesso restrito | D4 |
+| PV05 (EX10) Implementar controles e tratar incidentes | Controles ativos e resposta | Evidência de processamento local; registro de incidentes | D8 |
+| PV06 (EX11) Gerir transparência e direitos dos titulares | Como informar e atender titulares | Painel ao cooperado; canal para pedidos; encaminhamento ao controlador | D7, D8 |
+| PV07 (MC14) Monitorar riscos, conformidade e práticas | Eficácia e novas finalidades | Gatilho: agente que passa a cruzar dados antes separados | D9 |
+| PV08 (CL04) Encerrar ou transferir o tratamento de dados pessoais | Destino dos dados e suportes | Decisão de conservação, eliminação ou anonimização; combinação com o aterro | D10 |
 
 ### 7.2 Inventário e gates de dados do R3
 
-**Tabela 7 — Dados do R3, hipóteses de base legal e gate.** Bases legais são **hipóteses a validar com o encarregado de dados** [3]. A LGPD é a lei brasileira de proteção de dados pessoais [7].
+**Tabela 30 — Dados do R3, hipóteses de base legal e gate.** Bases legais são **hipóteses a validar com o encarregado de dados** [3]. A LGPD é a lei brasileira de proteção de dados pessoais [7].
 
 | Dado | Finalidade | Base legal possível (LGPD) | Controle mínimo | Gate |
 | --- | --- | --- | --- | --- |
@@ -437,31 +552,25 @@ Vale a regra da P3C: I e A recomendam, a Governança decide; se o processo nativ
 
 ### 7.3 Inclusões e alterações nos processos de Partes Interessadas e Riscos, no R3
 
-**Tabela 8 — Inclusões da P3B/P3C aplicadas ao R3.** A coluna "Uso no R3" mostra a decisão deste guia; as inclusões consolidadas estão em [15, §8].
+**Tabela 31 — Inclusões da P3B/P3C aplicadas ao R3.** A coluna "Uso no R3" mostra a decisão deste guia; as inclusões consolidadas estão em [15, §8].
 
-| Processo existente [PMI] | Tipo | Uso no R3 |
+| Processos existentes [PMI] | Tipo | Uso no R3 |
 | --- | --- | --- |
 | *Identify Stakeholders* | Alteração e entrada | Registrar moradores e cooperados como titulares; usar inventário PV01 |
-| *Plan Stakeholder Engagement* | Inclusão | Estratégia para titulares passivos (moradores): informação pelo DM |
-| *Plan Communications Management* | Inclusão | Requisito de informar finalidade; restrição ao compartilhamento com SLU e compradores |
-| *Manage Stakeholder Engagement* | Inclusão | Manifestações de cooperados e moradores tratadas como questões e encaminhadas a PV06 |
-| *Manage Communications* | Alteração | Regras de acesso e retenção do painel e dos relatórios |
-| *Monitor Stakeholder Engagement* | Inclusão | Indicador do canal de titulares |
-| *Monitor Communications* | Inclusão | Verificar se o cooperado entende o painel |
-| *Plan Risk Management* | Inclusão | Impacto inclui dano ao titular e à renda do catador |
+| *Plan Stakeholder Engagement*; *Manage Stakeholder Engagement*; *Monitor Stakeholder Engagement* | Inclusão | Estratégia para titulares passivos (moradores): informação pelo DM; manifestações tratadas como questões e encaminhadas a PV06; indicador do canal de titulares |
+| *Plan Communications Management*; *Manage Communications*; *Monitor Communications* | Inclusão; alteração em *Manage Communications* | Requisito de informar finalidade; restrição ao compartilhamento com SLU e compradores; regras de acesso e retenção do painel e dos relatórios; verificar se o cooperado entende o painel |
+| *Plan Risk Management*; *Perform Risk Analysis* | Inclusão | Impacto inclui dano ao titular e à renda do catador; escala de impacto sobre titulares |
 | *Identify Risks* | Inclusão e entrada | Categorias de risco de privacidade (inferir comportamento, ranquear pessoas, reidentificar por rota e horário) |
-| *Perform Risk Analysis* | Inclusão | Escala de impacto sobre titulares |
-| *Plan Risk Responses* | Inclusão | Agregação, restrição, retenção; aceitação por responsável nomeado |
-| *Implement Risk Responses* | Inclusão | Evidência de processamento local ligada ao risco |
+| *Plan Risk Responses*; *Implement Risk Responses* | Inclusão | Agregação, restrição, retenção; aceitação por responsável nomeado; evidência de processamento local ligada ao risco |
 | *Monitor Risks* | Inclusão | Gatilhos de nova finalidade, tecnologia ou fornecedor |
 
 ## 8. Demonstração: do sistema real às práticas, aos artefatos e às verificações
 
 **Cenário hipotético.** A cooperativa **CH-1** (fictícia, no Distrito Federal) tem balança e registra apenas o peso total recebido por dia; a produtividade da triagem só aparece depois de vários dias de pesagem de fardos. Esse é o problema descrito para o R3: conhecer o agregado impede reagir à variabilidade do fluxo [3, 8]. A coordenação de CH-1 considera passar da DSQ1 (registro e visibilidade) à **DSQ2 (sombra instrumentada)**, com câmera sobre a esteira para estimar composição do fluxo. **Não há patrocinador, orçamento, medição nem autorização reais**; o cenário serve para percorrer o guia, não para afirmar implantação.
 
-**Tabela 9 — Percurso do cenário pelo guia.**
+**Tabela 32 — Percurso do cenário pelo guia.**
 
-| Etapa | Necessidade do sistema real | Linhas da matriz (Tabela 4) | Prática e ficha | Artefato produzido | Verificação |
+| Etapa | Necessidade do sistema real | Linhas da matriz (Tabela 14) | Prática e ficha | Artefato produzido | Verificação |
 | --- | --- | --- | --- | --- | --- |
 | 1. Delimitar | Saber composição do fluxo na esteira para reagir no dia | 1, 15 | D1: decidir se vale iniciar a DSQ2; alternativa: amostragem manual por turno; A01 e I01 [P3C] só se o *business case* não bastar | Registro de G1 com alternativas, risco e hipóteses | O gate registra critério e decisores? Há alternativa mais simples comparada? |
 | 2. Identificar | A câmera pode captar rostos e movimentos de cooperados | 3 | D2: PV01 inventaria imagens e dados de produção; classifica fluxo como sombra (sem retorno automático ao físico) | Inventário com titulares, finalidade, direção e frequência | Todo fluxo tem finalidade e titular? Nada coletado fora do inventário? |
@@ -474,9 +583,9 @@ Vale a regra da P3C: I e A recomendam, a Governança decide; se o processo nativ
 | 9. Avançar (G3) | Decidir se a DSQ2 serve | 1, 7, 15 | D9: validar contra critérios; monitorar gatilhos; avaliar mudanças; I04 recomenda e a coordenação decide (F04-01) | Registro de G3; relatório de desempenho | Critérios atendidos? Houve nova finalidade sem avaliação? |
 | 10. Encerrar | Dados e imagens não podem ficar sem dono | 10, 12 | D10: PV08 decide destino dos dados e suportes; lições; transição | Registro de destino; lições da DSQ2 | Há responsável pela operação? Destino de cada conjunto decidido? |
 
-**O que o cenário mostra.** (i) A necessidade do real (conhecer o fluxo) não é abandonada pelo filtro de privacidade; ela é atendida de forma proporcional (métricas agregadas). (ii) Os gates fazem a gestão decidir *antes* de coletar. (iii) Cada artefato aponta para uma linha da Tabela 4, o que torna as escolhas rastreáveis.
+**O que o cenário mostra.** (i) A necessidade do real (conhecer o fluxo) não é abandonada pelo filtro de privacidade; ela é atendida de forma proporcional (métricas agregadas). (ii) Os gates fazem a gestão decidir *antes* de coletar. (iii) Cada artefato aponta para uma linha da Tabela 14, o que torna as escolhas rastreáveis.
 
-**O que alimentará a entrega seguinte (marcos iniciais do projeto).** O cenário da DSQ2 expõe riscos e dependências que favorecem avaliar primeiro a **DSQ1 — registro e visibilidade** como projeto-candidato em uma cooperativa-piloto. A próxima entrega deverá comparar alternativas (processo manual, registro digital mínimo e câmera), explicitar necessidades e lacunas, benefícios mensuráveis, riscos iniciais (Tabela 9, etapas 2, 4 e 6), partes interessadas (§2.3) e as regras do guia que sustentarão o plano (fichas D1–D10). A escolha e autorização do projeto, do patrocinador e dos números dependem de validação; renda e desvio de aterro são benefícios futuros, sem atribuição direta à DSQ1.
+**O que alimentará a entrega seguinte (marcos iniciais do projeto).** O cenário da DSQ2 expõe riscos e dependências que favorecem avaliar primeiro a **DSQ1 — registro e visibilidade** como projeto-candidato em uma cooperativa-piloto. A próxima entrega deverá comparar alternativas (processo manual, registro digital mínimo e câmera), explicitar necessidades e lacunas, benefícios mensuráveis, riscos iniciais (Tabela 32, etapas 2, 4 e 6), partes interessadas (§2.3) e as regras do guia que sustentarão o plano (fichas D1–D10). A escolha e autorização do projeto, do patrocinador e dos números dependem de validação; renda e desvio de aterro são benefícios futuros, sem atribuição direta à DSQ1.
 
 ## 9. Verificação, rastreabilidade e uso do guia
 
@@ -484,37 +593,39 @@ Vale a regra da P3C: I e A recomendam, a Governança decide; se o processo nativ
 
 Antes de aplicar o guia a um projeto R3, conferir:
 
-1. A DSQ e a cooperativa estão delimitadas (D1)? Há registro do gate G1?
-2. O inventário de dados existe, mesmo que conclua que não há dado pessoal (D2)?
-3. O escopo declara exclusões e protege o catador como decisor (D3)?
-4. Há base legal validada, decisão sobre RIPD e controles antes de iniciar novo tratamento de dados pessoais ou instrumentar (D4, G2)?
-5. Cada marco tem critério de avanço e custo previsto (D5)?
-6. O registro de riscos inclui dano a pessoas e gatilhos do gêmeo (D6)?
-7. Cooperados e titulares conseguem saber o que é registrado (D7)?
-8. Toda recomendação de agente tem decisão humana registrada (D8)?
-9. Mudança de finalidade, dado ou fornecedor volta ao planejamento (D9)?
-10. Dados e suportes têm destino e responsável após o encerramento (D10)?
+1. DSQ e cooperativa delimitadas, com registro do gate G1 (D1).
+2. Inventário de dados feito, mesmo que conclua que não há dado pessoal (D2).
+3. Escopo com exclusões, protegendo o catador como decisor (D3).
+4. Base legal validada, decisão sobre RIPD e controles antes de novo tratamento de dados pessoais ou instrumentação (D4, G2).
+5. Critério de avanço e custo previsto em cada marco (D5).
+6. Riscos com dano a pessoas e gatilhos do gêmeo (D6).
+7. Cooperados e titulares sabem o que é registrado (D7).
+8. Decisão humana registrada para cada recomendação de agente (D8).
+9. Mudança de finalidade, dado ou fornecedor volta ao planejamento (D9).
+10. Dados e suportes com destino e responsável após o encerramento (D10).
 
 ### 9.2 Rastreabilidade das escolhas
 
-Cada ficha cita as linhas da Tabela 4; cada linha da Tabela 4 cita a prática do PMBOK 8 ou do domínio proposto e o rótulo de condição. A tabela abaixo fecha o circuito inverso: de cada fonte para a decisão.
+Cada ficha cita as linhas da Tabela 14; cada linha da Tabela 14 cita a prática do PMBOK 8 ou do domínio proposto e o rótulo de condição. A Tabela 33 fecha o circuito inverso: de cada fonte para a decisão.
+
+**Tabela 33 — Rastreabilidade: da fonte ao elemento e à decisão no guia.**
 
 | Fonte | Elemento | Onde aparece no guia |
 | --- | --- | --- |
-| PMBOK 8 [1] | Processos de Governança (iniciar, integrar, executar, qualidade, mudanças, conhecimento, encerrar) | D1, D8, D9, D10 |
-| PMBOK 8 [1] | Escopo (requisitos, definir, validar) | D3, D9 |
-| PMBOK 8 [1] | Cronograma, Finanças, Recursos | D5 |
-| PMBOK 8 [1] | Partes Interessadas, Riscos | D2, D6, D7, D9 |
-| PMBOK 8 [1] | Adaptação (cap. 3 do *Guide*), com o processo de quatro passos | §4; Tabelas 1a e 4 |
-| P3A/P3C [4, 16] | Quatro prescrições de elaboração da extensão PMBOK; F/S/P/C do guia; PISO como leitura de valor | Tabela 1b; §2.2 |
-| P3C [16] | S+, I+, P+ e A+ (23 processos); interfaces; fluxos F04; teste de não redundância | §3.2; Tabelas 3, 5, 5a; D1, D3, D5, D9, D10 |
-| P3B-P [15] (origem: P3A [4]) | PV01–PV08; inclusões nos 13 processos | D2, D4, D6–D10; Tabelas 6 e 8 |
-| P2A/P2B [2, 3] | FSPC; DSQ; agentes; inventário; contexto legal | §2; Tabelas 2 e 7; linhas 1–17 |
-| Material SIPA [6] | Contexto dos domínios S, I e A (Frascati, Oslo, *Guide to Business Analysis*, ISO 31000) | Tabela 5; linhas 13–15 |
+| PMBOK 8 [1] | Governança (iniciar, integrar, executar, qualidade, mudanças, conhecimento, encerrar); Escopo (requisitos, definir, validar) | D1, D3, D8, D9, D10 |
+| PMBOK 8 [1] | Cronograma, Finanças, Recursos; Partes Interessadas, Riscos | D2, D5, D6, D7, D9 |
+| PMBOK 8 [1] | Adaptação (cap. 3 do *Guide*), com o processo de quatro passos | §4; Tabelas 3 e 14 |
+| P3A [4] | Quatro prescrições para elaborar uma extensão PMBOK (CN, CD, PF, DM) | Tabela 4 |
+| Material da disciplina [6, 18] | Organização que aprende e ensina; atributos de modelagem; hierarquia de valor; PISO; F/S/P/C do guia | §2.2; §2.3; Tabelas 5, 6, 8 e 9 |
+| P3C [16, §8.1] | Quatro concentrações e onze domínios | Tabela 15 |
+| P3C [16] | S+, I+, P+ e A+ (23 processos); interfaces; fluxos F04; teste de não redundância | §3.2; Tabelas 12, 26, 27, 28; D1, D3, D5, D9, D10 |
+| P3B-P [15] (origem: P3A [4]) | PV01–PV08; inclusões nos 13 processos | D2, D4, D6–D10; Tabelas 29 e 31 |
+| P2A/P2B [2, 3] | FSPC; DSQ; agentes; inventário; contexto legal | §2; Tabelas 7 e 30; linhas 1–17 da Tabela 14 |
+| Material SIPA [6] | Contexto dos domínios S, I e A (Frascati, Oslo, *Guide to Business Analysis*, ISO 31000) | Tabela 26; linhas 13–15 da Tabela 14 |
 
 ### 9.3 Como o guia deve ser revisado
 
-Revisar (i) quando a P3C for revista pelo colégio ou suas doze pendências forem resolvidas (Tabela 3 e §3.3); (ii) após o primeiro uso real em um projeto R3 (retrospectiva e diagnósticos do PMBOK 8 [1, *Guide* §3.6]); (iii) quando houver mudança normativa relevante (LGPD, decretos). Os diagnósticos do PMBOK 8 (entregas de baixa qualidade, aprovações demoradas, falta de transparência, partes interessadas pouco engajadas) servem de gatilho para reabrir uma linha da Tabela 4. Esta revisão é o passo 4 (melhoria contínua) da Tabela 1a.
+Revisar (i) quando a P3C for revista pelo colégio ou suas doze pendências forem resolvidas (Tabela 12 e §3.3); (ii) após o primeiro uso real em um projeto R3 (retrospectiva e diagnósticos do PMBOK 8 [1, *Guide* §3.6]); (iii) quando houver mudança normativa relevante (LGPD, decretos). Os diagnósticos do PMBOK 8 (entregas de baixa qualidade, aprovações demoradas, falta de transparência, partes interessadas pouco engajadas) servem de gatilho para reabrir uma linha da Tabela 14. Esta revisão é o passo 4 (melhoria contínua) da Tabela 3.
 
 ## 10. Limites, validação e conclusão
 
@@ -527,29 +638,39 @@ Revisar (i) quando a P3C for revista pelo colégio ou suas doze pendências fore
 <!-- AVISO-IA:INICIO (subseção final; apagar tudo entre os marcadores a remove) -->
 ### 10.1 Uso de inteligência artificial
 
-Este trabalho usou Claude Sonnet 5.5 (Claude Code) e OpenAI Codex (GPT-6) como apoio à elaboração e à revisão desta entrega. O grupo verificou o resultado e responde pelo conteúdo, conforme a Portaria CNPq nº 3.004/2026. A IA não é autora nem fonte.
+Este trabalho usou duas ferramentas de IA generativa, conforme a Portaria CNPq nº 3.004/2026. O grupo responde pelo conteúdo; a IA não é autora nem fonte.
+
+**Tabela 34 — Declaração de uso de IA: ferramenta, versão, fase e finalidade.**
+
+| Ferramenta e versão | Fase | Finalidade |
+| --- | --- | --- |
+| Claude Sonnet 5.5, via Claude Code (Anthropic) | Elaboração e revisão; revisão final em dezembro de 2026 | Redação de texto e tabelas a partir das entregas P2A a P3D e da P3C; conferência de nomes, códigos e contagens com o relatório final da P3C; correção segundo os requisitos da entrega; geração dos arquivos LaTeX e PDF por scripts |
+| OpenAI Codex (GPT-6) | Elaboração e revisão | Apoio à redação e à revisão do texto, das tabelas e dos pôsteres |
+| Apoio de IA à tradução | Tradução português → inglês | A versão em inglês do relatório, do pôster e das lições é tradução do texto em português feita com apoio de IA; a atualização desta revisão foi feita com Claude Sonnet 5.5 (Claude Code) |
 
 CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). *Portaria CNPq nº 3.004, de 16 de novembro de 2026*: institui diretrizes para o uso de modelos de Inteligência Artificial Generativa (IAG) e Inteligência Preditiva (IAP) na pesquisa científica apoiada pelo CNPq. Diário Oficial da União, Brasília, DF, seção 1, extra A, ed. 217-A, p. 1, 18 nov. 2026. Disponível em: <https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>.
 <!-- AVISO-IA:FIM -->
 
 ## 11. Relatório final do trabalho (formato PMBOK 6, item 4.7.3.3)
 
-Este item segue o formato adaptado de Relatório Final do PMBOK 6, item 4.7.3.3 [17], o mesmo adotado na P3C [16], com as oito categorias na ordem do formato. Ele resume o desempenho do **trabalho acadêmico de elaboração do guia**, tomado como o projeto relatado, e **não** afirma que um projeto real de gêmeo digital foi executado ou encerrado. Em cada categoria, **fato** é o que consta dos documentos, **estimativa** é julgamento do grupo e **benefício futuro** é hipótese a testar.
+Este item segue o formato adaptado de Relatório Final do PMBOK 6, item 4.7.3.3 [17], o mesmo da P3C [16], na ordem das oito categorias (mapa na Tabela 1). Resume o desempenho do **trabalho acadêmico de elaboração do guia**, tomado como o projeto relatado, e **não** afirma que um projeto real de gêmeo digital foi executado ou encerrado. Em cada categoria, **fato** é o que consta dos documentos, **estimativa** é julgamento do grupo e **benefício futuro** é hipótese a testar.
+
+**Tabela 35 — Relatório final do trabalho (GPH.SIPA/RSRSR3-CC): as oito categorias do formato.**
 
 | Categoria do formato | Tratamento neste relatório | Onde |
 | --- | --- | --- |
-| **1. Descrição resumida do projeto ou fase** | *Fato:* elaboração de um guia de gestão de projetos sob medida para gêmeos digitais do R3: delimitação do componente, aplicação da consolidação GPH.SIPA (P3C), critérios de adaptação em quatro passos, matriz de 17 escolhas, dez fichas de decisão com três gates, aplicação de SIPA e cenário demonstrativo. | §1 a §9 |
-| **2. Objetivos de escopo, critérios e evidência de conclusão** | *Escopo:* guia reutilizável com práticas adotadas, ajustadas, combinadas ou acrescentadas, e justificadas. *Critério de conclusão:* seções 2 a 9 produzidas, com PV01–PV08, complementos de S+, I+ e A+ e fluxos F04. *Evidência (fato):* Tabelas 1a a 9 e fichas D1–D10. *Limite:* sem validação em campo. | §2 a §9 |
-| **3. Objetivos de qualidade, verificação e variações** | *Objetivos:* rastreabilidade de cada escolha à fonte e rótulos de condição. *Fato:* rastreabilidade em §9.2 e Tabela 1. *Variações:* a primeira versão usou os processos P1–P8 da P3A, por falta da P3C, e o formato do PMBOK 8; esta versão adota PV01–PV08, a ordem consolidada e o formato do PMBOK 6. *Pendente:* a conferência final de nomes de processos, contagens e equivalência PT/EN pelos autores; sem revisão externa. | §1, §3.3, §9.2 |
-| **4. Objetivos de custo e variações** | *Fato:* sem orçamento financeiro; esforço da equipe não medido. *Estimativa:* nenhuma. O retrabalho da revisão não foi quantificado. | — |
-| **5. Validação do produto final** | *Fato:* síntese documental produzida e aplicada à P3C por leitura do seu relatório final em português. *Pendentes:* revisão cruzada entre os quatro integrantes; validação com representantes dos domínios SIPA; teste em projeto R3 (não realizado). | §9.3, §10 |
-| **6. Cronograma e realização de benefícios** | *Fato:* elaborado em dezembro de 2026, com revisão após a P3C. *Benefício futuro:* decisões mais rápidas e rastreáveis são hipóteses; nenhum benefício foi medido. | §10 |
+| **1. Descrição resumida do projeto ou fase** | *Fato:* elaboração do guia: delimitação do R3, leitura da P3C, adaptação, matriz de 17 escolhas, dez fichas com três gates, SIPA e cenário demonstrativo. | §1 a §9 |
+| **2. Objetivos de escopo, critérios e evidência de conclusão** | *Escopo:* guia reutilizável com práticas adotadas, ajustadas, combinadas ou acrescentadas, e justificadas. *Critério de conclusão:* seções 2 a 9 produzidas, com PV01–PV08, complementos de S+, I+ e A+, fluxos F04, quatro prescrições de extensão (Tabela 4) e quadro F/S/P/C do guia (Tabela 8). *Evidência (fato):* Tabelas 3 a 33 e fichas D1–D10. *Limite:* sem validação em campo. | §2 a §9 |
+| **3. Qualidade: objetivos, verificação e variações** | *Objetivos:* rastrear cada escolha à fonte; rotular a condição de cada elemento; manter relatório, pôster, lições e versões PT/EN coerentes; relatório entre 20 e 30 páginas. *Fatos:* rótulos (Tabela 2) e rastreabilidade (Tabela 33); teste de não redundância (§3.2); códigos, nomes e contagens da P3C (23 processos: 7 SU, 4 I, 8 PV e 4 A; 31 interfaces; cinco fluxos; doze pendências) conferidos com o seu relatório final [16], com apoio de IA; relatórios PT e EN compilados em PDF sem marcas de revisão, dentro do limite de páginas. *Variações:* nenhuma além das lacunas e conflitos da §3.3. | §3.2, §3.3, §9 |
+| **4. Objetivos de custo e variações** | *Fato:* trabalho acadêmico sem orçamento financeiro; o esforço dos integrantes e o uso das ferramentas de IA não foram medidos. *Estimativa:* nenhuma. *Variação:* não calculável. | — |
+| **5. Validação do produto final** | *Fato:* síntese documental, aplicada à P3C por leitura do seu relatório final em português, e cenário hipotético percorrido (Tabela 32). *Não realizados:* validação com representantes dos domínios SIPA e teste em projeto R3. | §8, §10 |
+| **6. Cronograma e realização de benefícios** | *Fato:* a P3C foi consolidada em 25/11/2026 [16]; as versões deste guia foram elaboradas e revisadas em dezembro de 2026 (histórico de versões do repositório, de 2 a 4/12/2026); não há datas registradas por marco. *Benefício futuro (hipótese):* decisões mais rápidas e rastreáveis; nenhum benefício foi medido. | §10 |
 | **7. Necessidade que motivou o projeto** | A necessidade de um guia sob medida para gerir projetos de gêmeos digitais do R3 recebeu uma proposta estruturada; sua efetividade depende de validação. O guia alimenta a entrega seguinte (marcos iniciais do projeto), primeiro uso documental. | §1, §8 |
-| **8. Riscos e questões encontrados e tratamento** | (i) P3C indisponível na primeira versão: base de trabalho com rótulos; depois aplicada. (ii) P1–P8 da P3A *versus* PV01–PV08: adotada a ordem consolidada (PV05 e PV06 trocados). (iii) Proposta do grupo apresentada como oficial: rótulos [PMI]/[P3C]/[ADAPT]. (iv) Dados do R3 vêm de documentos, não de campo: premissas (§2.5). (v) Tradução de termos do PMBOK 8: nomes oficiais em inglês preservados. (vi) Formato do relatório final do PMBOK 8 *versus* PMBOK 6, item 4.7.3.3: adotado este último, conforme orientação do professor. (vii) Erros de referência ou de número: conferência final proposta. | §1, §3.3, §7.1 |
+| **8. Riscos e questões encontrados e tratamento** | (i) A P3C é proposta acadêmica, com Análise de Negócios provisória e doze pendências: aplicada com dispensa e rótulos (§3.2, §3.3). (ii) Proposta do grupo apresentada como oficial: rótulos [PMI], [P3C], [R3] e [ADAPT]. (iii) Dados do R3 vêm de documentos, não de campo: premissas (§2.6). (iv) Tradução de termos do PMBOK 8: nomes oficiais em inglês preservados. (v) Duas listas de quatro itens confundíveis (passos de *tailoring* e prescrições de extensão): tabelas separadas (3 e 4). (vi) Erros de referência ou de número: conferência com as fontes. | §2.6, §3.3, §9.2 |
 
 ## Referências
 
-Numeradas na ordem de inclusão; [15] a [17] foram incluídas na revisão com a P3C. No texto, a numeração aparece entre colchetes, com a seção quando pertinente.
+Numeradas na ordem de inclusão. No texto, a numeração aparece entre colchetes, com a seção quando pertinente.
 
 [1] PMI — PROJECT MANAGEMENT INSTITUTE. *The Standard for Project Management and A Guide to the Project Management Body of Knowledge (PMBOK Guide)*. 8. ed. Newtown Square: PMI, 2025. Documento de acesso restrito, obtido mediante aquisição ou associação ao PMI.
 
@@ -584,3 +705,5 @@ Numeradas na ordem de inclusão; [15] a [17] foram incluídas na revisão com a 
 [16] COORDENAÇÃO DA CONSOLIDAÇÃO P3C (SADAO MIZUNO, L., coord. geral). *GPH.SIPA: consolidação técnico-científica dos quatro domínios SIPA: relatório final em português* (P3C). Brasília: PPCA/UnB, 25 nov. 2026. Entrega da disciplina GPTI.
 
 [17] PMI — PROJECT MANAGEMENT INSTITUTE. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*. 6. ed. Newtown Square: PMI, 2017. Item 4.7.3.3, *Final report*, adotado como formato do relatório final por orientação da disciplina.
+
+[18] SILVA, J. M.; ISHIKAWA, E. *Resumo tarefas PPCA0006-GPTI/2026S*. Brasília: PPCA/UnB, out. 2026. Slides 2 e 9 (material da disciplina).

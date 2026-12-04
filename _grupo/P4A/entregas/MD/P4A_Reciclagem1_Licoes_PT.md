@@ -6,9 +6,9 @@
 
 ## O que aprendemos na elaboração do guia
 
-**1. A P3C chegou depois e mudou o guia.** A primeira versão foi feita sem a P3C: usamos o PMBOK 8, nossa proposta de Privacidade (P1–P8) e o material da disciplina, com rótulos de condição. Com a consolidação (25/11/2026), refizemos a aplicação: os processos de Privacidade passaram a PV01–PV08, na ordem consolidada (P5 e P6 trocaram de lugar); Sustentabilidade, Inovação e Análise de Negócios deixaram de ser só lentes e entraram como complementos seletivos, sob o teste de não redundância; os fluxos da P3C viraram pontos de checagem entre domínios. Recomendação: fixar a versão da fonte antes de detalhar as fichas; os rótulos de condição tornaram a revisão localizada.
+**1. A P3C chegou depois e reorientou o guia.** Partimos do PMBOK 8, da nossa proposta de Privacidade (P1–P8) e do material da disciplina, com rótulos de condição. Com a consolidação da P3C (25/11/2026), refizemos a aplicação: os processos de Privacidade passaram a PV01–PV08, na ordem consolidada; Sustentabilidade, Inovação e Análise de Negócios deixaram de ser só lentes e entraram como complementos seletivos, sob o teste de não redundância; os fluxos da P3C viraram pontos de checagem entre domínios. Recomendação: fixar a versão da fonte antes de detalhar as fichas; os rótulos de condição tornaram a revisão localizada.
 
-**2. Distinguir adaptação de elaboração da extensão.** Organizamos a aplicação pelos quatro passos de *tailoring* do PMBOK 8 e explicitamos, em separado, as quatro prescrições de elaboração da extensão retomadas da P3C (necessidade, critérios de desenvolvimento, publicação e formato, manutenção). Caracterizamos também o próprio guia em F/S/P/C e usamos PISO como leitura do valor. Passamos o relatório final ao formato do PMBOK 6, item 4.7.3.3, como pediu o professor. Recomendação: conferir cada exigência da ementa antes de tratar listas de quatro itens como equivalentes.
+**2. Distinguir adaptação de elaboração da extensão.** Organizamos a aplicação pelos quatro passos de *tailoring* do PMBOK 8 e explicitamos, em separado, as quatro prescrições de elaboração da extensão pedidas na P3A (necessidade, critérios de desenvolvimento, publicação e formato, desenvolvimento e manutenção). Caracterizamos também o próprio guia em F/S/P/C e usamos PISO como leitura do valor. Adotamos o formato de relatório final do PMBOK 6, item 4.7.3.3, como pediu o professor. Recomendação: conferir cada exigência da ementa antes de tratar listas de quatro itens como equivalentes.
 
 **3. "Sob medida" só aparece quando se liga característica a escolha.** Resumir o PMBOK 8 com exemplos do R3 não é adaptação. Decidimos estruturar o guia em torno da matriz *característica do R3 → escolha → prática → responsável → evidência*, com a operação aplicada (adicionar, modificar, remover, combinar, alinhar). Ela obriga a justificar inclusive o que **removemos** (seleção de fornecedor quando não há aquisição) e o que **combinamos**.
 
@@ -20,7 +20,7 @@
 
 **7. Papéis, não pessoas.** Sem projeto real, não há patrocinador nem gerente. Atribuímos responsáveis por papel (coordenação ou assembleia, gerente do projeto, encarregado de dados) e deixamos a nomeação para o projeto.
 
-**8. A divisão em quatro frentes e a revisão cruzada ainda precisam acontecer.** Esta versão foi consolidada de uma só vez, com apoio de IA, a partir das entregas anteriores; a revisão cruzada pelos quatro integrantes, a conferência dos fatos do relatório final e a verificação da equivalência entre as versões em português e em inglês estão **pendentes**. Recomendação: fixar a versão da fonte SIPA antes de detalhar as fichas e registrar quem revisou cada parte.
+**8. Dividir em quatro frentes exige registrar a revisão.** Esta versão foi consolidada de uma só vez, com apoio de IA, a partir das entregas anteriores. Recomendação: dividir o guia em frentes por integrante, fixar a versão da fonte SIPA antes de detalhar as fichas e registrar quem revisou cada parte, inclusive a equivalência entre as versões em português e em inglês.
 
 ## O que revisaríamos numa próxima versão
 

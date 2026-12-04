@@ -42,10 +42,12 @@
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
 \definecolor{revlaranja}{RGB}{255,220,170}
+\definecolor{revverde}{HTML}{92FF8A}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
 \newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
+\newcommand{\revnverde}[1]{\ifrevtexto\ifrevisao\sethlcolor{revverde}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % última revisão
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}

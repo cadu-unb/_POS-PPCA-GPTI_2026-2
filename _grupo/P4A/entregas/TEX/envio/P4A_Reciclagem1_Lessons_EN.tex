@@ -6,7 +6,7 @@
 \usepackage{mathptmx}
 \usepackage[scaled=.92]{helvet}
 \usepackage[brazil,english]{babel}
-\usepackage[a4paper,margin=2.5cm,top=2.6cm,bottom=2.4cm,headheight=14pt]{geometry}
+\usepackage[a4paper,margin=2.2cm,top=2.4cm,bottom=2.2cm,headheight=14pt]{geometry}
 \usepackage{amsmath}
 \usepackage{graphicx}
 \usepackage[table]{xcolor}
@@ -39,7 +39,7 @@
 \setlength{\emergencystretch}{3em}
 \setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{2}
-\renewcommand{\arraystretch}{1.2}
+\renewcommand{\arraystretch}{1.1}
 \setlength{\LTpre}{6pt}
 \setlength{\LTpost}{0pt}
 
@@ -55,6 +55,10 @@
 \renewcommand{\cftsecfont}{\bfseries}
 \renewcommand{\cftsecpagefont}{\bfseries}
 \renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{2pt}\setlength{\cftbeforesubsecskip}{0pt}\setlength{\cftbeforetabskip}{0pt}
+\renewcommand{\cftsubsecfont}{\footnotesize}\renewcommand{\cftsubsecpagefont}{\footnotesize}\renewcommand{\cftfigfont}{\footnotesize}\renewcommand{\cftfigpagefont}{\footnotesize}
+\renewcommand{\cftfigfont}{\small}\renewcommand{\cftfigpagefont}{\small}
+\renewcommand{\cfttabfont}{\footnotesize}\renewcommand{\cfttabpagefont}{\footnotesize}
 
 
 \geometry{margin=2.2cm,top=2.2cm,bottom=2.0cm}
@@ -70,9 +74,9 @@
 \textbf{SIPA Privacy 2 Group · Component R3}\\ \textbf{Members:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva and Carlos Eduardo da Silva Papa\\ \textbf{Professors:} Dr. João Mello da Silva and Dr. Edison Ishikawa
 
 \subsection*{What we learned while preparing the guide}
-\textbf{1. The P3C arrived later and changed the guide.} The first version was made without the P3C: we used PMBOK 8, our Privacy proposal (P1–P8) and the course material, with condition labels. With the consolidation (Nov. 25, 2026), we redid the application: the Privacy processes became PV01–PV08, in the consolidated order (P5 and P6 swapped places); Sustainability, Innovation and Business Analysis stopped being only lenses and entered as selective complements, under the non-redundancy test; the P3C flows became checkpoints between domains. Recommendation: fix the version of the source before detailing the sheets; the condition labels made the revision localized.
+\textbf{1. The P3C arrived later and redirected the guide.} We started from PMBOK 8, our Privacy proposal (P1–P8) and the course material, with condition labels. With the P3C consolidation (Nov. 25, 2026), we redid the application: the Privacy processes became PV01–PV08, in the consolidated order; Sustainability, Innovation and Business Analysis stopped being only lenses and entered as selective complements, under the non-redundancy test; the P3C flows became checkpoints between domains. Recommendation: fix the version of the source before detailing the sheets; the condition labels made the revision localized.
 
-\textbf{2. Distinguishing tailoring from preparing the extension.} We organized application around the four PMBOK 8 tailoring steps and separately stated the four prescriptions for preparing the extension revisited in P3C (need, development criteria, publication and format, maintenance). We also characterized the guide itself using FSPC and used PISO to read its value. We moved the final report to the PMBOK 6 format, item 4.7.3.3, as requested by the professor. Recommendation: check each assignment requirement before treating two lists of four items as equivalent.
+\textbf{2. Distinguishing tailoring from preparing the extension.} We organized application around the four PMBOK 8 tailoring steps and separately stated the four prescriptions for preparing the extension requested in the P3A (need, development criteria, publication and format, development and maintenance). We also characterized the guide itself using FSPC and used PISO to read its value. We adopted the PMBOK 6 final report format, item 4.7.3.3, as requested by the professor. Recommendation: check each assignment requirement before treating two lists of four items as equivalent.
 
 \textbf{3. “Tailoring” only appears when a characteristic is linked to a choice.} Summarizing PMBOK 8 with R3 examples is not adaptation. We decided to structure the guide around the matrix \textit{R3 characteristic \sRarr{} choice \sRarr{} practice \sRarr{} owner \sRarr{} evidence}, with the operation applied (add, modify, remove, blend, align). It forces us to justify even what we \textbf{removed} (supplier selection when there is no acquisition) and what we \textbf{blended}.
 
@@ -84,7 +88,7 @@
 
 \textbf{7. Roles, not people.} Without a real project, there is no sponsor or manager. We assigned owners by role (coordination or assembly, project manager, data protection officer (encarregado)) and left the appointment to the project.
 
-\textbf{8. The division into four workstreams and the cross-review still need to happen.} This version was consolidated in a single pass, with AI support, from the previous deliverables; the cross-review by the four members, the fact-checking of the final report and the verification of equivalence between the Portuguese and English versions are \textbf{pending}. Recommendation: fix the version of the SIPA source before detailing the sheets and record who reviewed each part.
+\textbf{8. Dividing into four workstreams requires recording the review.} This version was consolidated in a single pass, with AI support, from the previous deliverables. Recommendation: split the guide into workstreams per member, fix the version of the SIPA source before detailing the cards and record who reviewed each part, including the equivalence between the Portuguese and English versions.
 
 \subsection*{What we would revise in a next version}
 We would test the guide on two projects with different profiles (little personal data; image on the conveyor belt), measure the effort of applying the sheets and reduce the ten decisions if any proved redundant. We would review each row of the matrix with P3C representatives and with a privacy professional.

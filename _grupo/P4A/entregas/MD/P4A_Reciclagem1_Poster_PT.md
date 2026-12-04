@@ -1,4 +1,4 @@
-# Guia sob medida para projetos de gêmeos digitais da Reciclagem 1 (cooperativas de catadores)
+# GPH.SIPA/RSRSR3-CC: guia sob medida para projetos de gêmeos digitais da Reciclagem 1 (cooperativas de catadores)
 
 **Grupo SIPA Privacidade 2 · Componente R3 (RSRSR3-CC / DSRSR3-CC) · Código 3p2 / 3R31**  
 **Integrantes:** Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva e Carlos Eduardo da Silva Papa · **Professores:** Dr. João Mello da Silva e Dr. Edison Ishikawa · PPCA/UnB, Gestão de Projetos de TI
@@ -13,7 +13,7 @@ Na triagem manual, a cooperativa conhece em geral só o peso total do dia; reagi
 
 PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, *tailoring*) **+** consolidação GPH.SIPA (P3C [5]: 23 processos, entre eles **PV01–PV08**). Quatro passos de adaptação do PMBOK 8: **1** abordagem inicial (híbrida por DSQ) · **2** adaptar para a organização (17 escolhas; P3C com teste de não redundância) · **3** adaptar para o projeto (dez decisões, três gates) · **4** melhoria contínua (revisão e gatilhos). Rótulos: **[PMI]** oficial · **[P3C]** proposta acadêmica consolidada · **[ADAPT]** escolha do guia.
 
-**Extensão PMBOK:** necessidade · critérios de desenvolvimento · publicação e formato · desenvolvimento e manutenção (quatro prescrições da P3C, distintas do *tailoring*). O próprio guia, em F/S/P/C: orientar decisões · matriz/fichas/gates · aplicar e revisar · cooperativas R3. PISO lê o valor: procura → industrialização → solução → oferta.
+**Extensão PMBOK** (quatro prescrições da P3A [7], distintas do *tailoring*): necessidade · critérios de desenvolvimento · publicação e formato · desenvolvimento e manutenção. **O guia como sistema (F/S/P/C):** orientar decisões · 4 concentrações, 11 domínios, matriz, fichas e gates · delimitar, adaptar, planejar, executar, monitorar, encerrar, aprender · PMBOK 8, P3C, cooperativa, SRS, LGPD. **PISO** lê o valor: procura (D1–D2) → industrialização (D3–D7) → solução (D8–D9) → oferta (D10). A cooperativa é uma organização que aprende e ensina; o guia regula o nível *projeto* (operação, projeto, programa, portfólio).
 
 ## Figura P1 — Das características do R3 às decisões
 
@@ -67,7 +67,7 @@ O exemplo da DSQ2 indica por que avaliar primeiro a **DSQ1 (registro e visibilid
 
 **Limites:** guia documental; não aplicado em campo; a P3C é proposta acadêmica, com Análise de Negócios provisória; relatório no formato do PMBOK 6, item 4.7.3.3; bases legais e exigência legal de RIPD dependem do caso concreto; o guia exige RIPD para DSQ2 com câmera; não é extensão oficial do PMI.
 
-**Referências:** [1] PMI. *PMBOK Guide*, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P2A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Colégio de Privacidade. P3B, 2026. [5] Coordenação da P3C. GPH.SIPA, 2026. [6] PMI. *PMBOK Guide*, 6. ed., 2017.
+**Referências:** [1] PMI. *PMBOK Guide*, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P2A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. [4] Colégio de Privacidade. P3B, 2026. [5] Coordenação da P3C. GPH.SIPA, 2026. [6] PMI. *PMBOK Guide*, 6. ed., 2017. [7] Grupo Privacidade 2. P3A, 2026.
 
 <!-- AVISO-IA:INICIO -->
 *Uso de IA: Claude Sonnet 5.5 e OpenAI Codex (GPT-6) apoiaram a elaboração e a revisão desta entrega; o grupo é responsável pelo conteúdo (CNPq, 2026).*

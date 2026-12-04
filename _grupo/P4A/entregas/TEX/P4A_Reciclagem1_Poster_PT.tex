@@ -42,10 +42,12 @@
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
 \definecolor{revlaranja}{RGB}{255,220,170}
+\definecolor{revverde}{HTML}{92FF8A}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
 \newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
+\newcommand{\revnverde}[1]{\ifrevtexto\ifrevisao\sethlcolor{revverde}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % última revisão
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -82,7 +84,7 @@
 \end{textblock}
 
 \begin{textblock}{23}(0,0.45)
-\Title{\textsc{Guia sob medida para projetos de gêmeos digitais da Reciclagem 1 (cooperativas de catadores)}}
+\Title{\textsc{GPH.SIPA/RSRSR3-CC: guia sob medida para projetos de gêmeos digitais da Reciclagem 1 (cooperativas de catadores)}}
 \end{textblock}
 
 \begin{textblock}{23}(0,1.25)
@@ -100,12 +102,12 @@
 \begin{textblock}{11}(0,2.15)
 \textbf{Ideia central:} o PMBOK 8 dá a estrutura de gestão; o R3 exige escolhas próprias. Este guia mostra \textbf{o que adotar, ajustar, combinar ou acrescentar} em projetos de gêmeo digital de cooperativas, com responsável e evidência [1].
 
-\vspace{0.3cm}
+\vspace{0.55cm}
 \LHead{1. O problema}
 
 Na triagem manual, a cooperativa conhece em geral só o peso total do dia; reagir à variabilidade do fluxo é difícil. O gêmeo digital ajuda, mas traz dados de cooperados, imagens e retorno de informação por rota. Os catadores são \textbf{usuários e decisores}, não alvos de vigilância [2, 3].
 
-\vspace{0.3cm}
+\vspace{0.55cm}
 \LHead{2. Como o guia foi feito}
 
 \begin{revblocoX}
@@ -113,14 +115,14 @@ Na triagem manual, a cooperativa conhece em geral só o peso total do dia; reagi
 
 \end{revblocoX}
 \begin{revblocoX}
-\revnatual{\textbf{Extensão PMBOK:} necessidade · critérios de desenvolvimento · publicação e formato · desenvolvimento e manutenção (quatro prescrições da P3C, distintas do \textit{tailoring}). O próprio guia, em F/S/P/C: orientar decisões · matriz/fichas/gates · aplicar e revisar · cooperativas R3. PISO lê o valor: procura \sRarr{} industrialização \sRarr{} solução \sRarr{} oferta.}
+\revnverde{\textbf{Extensão PMBOK} (quatro prescrições da P3A [7], distintas do \textit{tailoring}): necessidade · critérios de desenvolvimento · publicação e formato · desenvolvimento e manutenção. \textbf{O guia como sistema (F/S/P/C):} orientar decisões · 4 concentrações, 11 domínios, matriz, fichas e gates · delimitar, adaptar, planejar, executar, monitorar, encerrar, aprender · PMBOK 8, P3C, cooperativa, SRS, LGPD. \textbf{PISO} lê o valor: procura (D1–D2) \sRarr{} industrialização (D3–D7) \sRarr{} solução (D8–D9) \sRarr{} oferta (D10). A cooperativa é uma organização que aprende e ensina; o guia regula o nível \textit{projeto} (operação, projeto, programa, portfólio).}
 
 \end{revblocoX}
 \begin{revdelX}
 \revo{PMBOK 8 (7 domínios, 40 processos, 6 princípios, 5 áreas de foco, \textit{tailoring}) \textbf{+} lente SIPA. A consolidação GPH.SIPA (P3C) \textbf{não estava disponível}: usamos base de trabalho com rótulos de condição — \textbf{[PMI]} oficial · \textbf{[P3A]} processos de Privacidade propostos pelo grupo (P1–P8) · \textbf{[LENTE]} S, I e A como critérios · \textbf{[ADAPT]} escolha do guia.}
 
 \end{revdelX}
-\vspace{0.3cm}
+\vspace{0.55cm}
 \LHead{Figura P1 — Das características do R3 às decisões}
 
 \begin{center}\begin{adjustbox}{width=\linewidth}
@@ -130,7 +132,7 @@ Na triagem manual, a cooperativa conhece em geral só o peso total do dia; reagi
 \node[box,text width=5.0cm,right=9mm of T](D){10 decisões D1–D10\\ G1 iniciar · G2 dados pessoais/câmera · G3 avançar};
 \draw[mat](C)--(T); \draw[mat](T)--(D);
 \end{tikzpicture}\end{adjustbox}\end{center}
-\vspace{0.3cm}
+\vspace{0.55cm}
 \LHead{3. Três escolhas que definem o “sob medida”}
 
 {\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.222\linewidth}>{\raggedright\arraybackslash}p{0.305\linewidth}>{\raggedright\arraybackslash}p{0.213\linewidth}>{\raggedright\arraybackslash}p{0.200\linewidth}}
@@ -140,12 +142,7 @@ Assembleia decide; dados são da cooperativa & Decisão humana em gates; agentes
 Inclusão produtiva é filtro de projeto & Escopo com exclusões: \textbf{sem ranking nem vigilância individual} & \textit{Define Scope} [PMI] & Lista de exclusões; critérios de aceitação\\
 Imagem e dados de produção são risco à pessoa & \textbf{RIPD antes da câmera} (DSQ2); agregação por posto; processamento local & \revn{PV01–PV08 [P3C]}\revo{P1–P8 [P3A]} & Inventário; RIPD; plano de controles\\
 \hline\end{tabular}\par}
-\vspace{0.3cm}
-\LHead{4. SIPA no R3}
-
-\revn{\textbf{S} indicadores de desvio de aterro e renda no critério de aceitação (SU03/SU04) · \textbf{I} prontidão tecnológica por DSQ (câmera < registro; I03/I04) · \textbf{P} processos PV01–PV08, inventário, RIPD · \textbf{A} gates com critério de risco e benefício (A01–A04, dispensáveis se os registros nativos bastam). Privacidade tem os oito processos da P3C; S, I e A entram como complementos seletivos, sob o teste de não redundância [5].}\revo{\textbf{S} indicadores de desvio de aterro e renda no critério de aceitação · \textbf{I} prontidão tecnológica por DSQ (câmera < registro) · \textbf{P} processos P1–P8, inventário, RIPD · \textbf{A} gates com critério de risco e benefício. Privacidade tem processos próprios; S, I e A entram como lentes até a P3C.}
-
-\vspace{0.3cm}
+\vspace{0.55cm}
 
 \end{textblock}
 
@@ -176,21 +173,26 @@ Imagem e dados de produção são risco à pessoa & \textbf{RIPD antes da câmer
 \end{tikzpicture}\end{adjustbox}\end{center}
 Cada decisão tem ficha: objetivo, quando, responsável, entradas, ações, saídas, critério e motivo da adaptação. Mudanças relevantes retornam ao planejamento. \textbf{17 escolhas} de adaptação cobrem as cinco operações do PMBOK 8.
 
-\vspace{0.3cm}
+\vspace{0.55cm}
+\LHead{4. SIPA no R3}
+
+\revn{\textbf{S} indicadores de desvio de aterro e renda no critério de aceitação (SU03/SU04) · \textbf{I} prontidão tecnológica por DSQ (câmera < registro; I03/I04) · \textbf{P} processos PV01–PV08, inventário, RIPD · \textbf{A} gates com critério de risco e benefício (A01–A04, dispensáveis se os registros nativos bastam). Privacidade tem os oito processos da P3C; S, I e A entram como complementos seletivos, sob o teste de não redundância [5].}\revo{\textbf{S} indicadores de desvio de aterro e renda no critério de aceitação · \textbf{I} prontidão tecnológica por DSQ (câmera < registro) · \textbf{P} processos P1–P8, inventário, RIPD · \textbf{A} gates com critério de risco e benefício. Privacidade tem processos próprios; S, I e A entram como lentes até a P3C.}
+
+\vspace{0.55cm}
 \LHead{5. Exemplo percorrido (cenário hipotético)}
 
 A cooperativa fictícia CH-1 avalia passar de registro (DSQ1) à \textbf{sombra instrumentada com câmera (DSQ2)}. O guia pede: G1 com alternativa de amostragem manual \sRarr{} inventário de imagens \sRarr{} escopo sem ranking \sRarr{} \textbf{RIPD e controles (G2)} \sRarr{} orçamento com custo de privacidade \sRarr{} riscos com gatilhos \sRarr{} painel de transparência \sRarr{} recomendação do agente só vira ordem com aprovação \sRarr{} G3 \sRarr{} destino das imagens. \textbf{Não há implantação real.}
 
-\vspace{0.3cm}
+\vspace{0.55cm}
 \LHead{6. O que vem a seguir}
 
 O exemplo da DSQ2 indica por que avaliar primeiro a \textbf{DSQ1 (registro e visibilidade)} como projeto-candidato em uma cooperativa-piloto. A próxima entrega explicita necessidade, \textit{business case}, benefícios, termo de abertura e plano de gestão.
 
 \textbf{Limites:} guia documental; não aplicado em campo; \revn{a P3C é proposta acadêmica, com Análise de Negócios provisória; relatório no formato do PMBOK 6, item 4.7.3.3;}\revo{sem a P3C;} bases legais e exigência legal de RIPD dependem do caso concreto; o guia exige RIPD para DSQ2 com câmera; não é extensão oficial do PMI.
 
-\textbf{Referências:} [1] PMI. \textit{PMBOK Guide}, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P2A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. \revn{[4] Colégio de Privacidade. P3B, 2026. [5] Coordenação da P3C. GPH.SIPA, 2026. [6] PMI. \textit{PMBOK Guide}, 6. ed., 2017.}\revo{[4] Grupo Privacidade 2. P3A, 2026.}
+\textbf{Referências:} [1] PMI. \textit{PMBOK Guide}, 8. ed., 2025. [2] Grupo Reciclagem 1 / Privacidade 2. P2A, 2026. [3] Grupo Reciclagem 1 / Privacidade 2. P2B, 2026. \revnverde{[4] Colégio de Privacidade. P3B, 2026. [5] Coordenação da P3C. GPH.SIPA, 2026. [6] PMI. \textit{PMBOK Guide}, 6. ed., 2017. [7] Grupo Privacidade 2.}\revo{[4] Grupo Privacidade 2.} P3A, 2026.
 
-\vspace{0.3cm}
+\vspace{0.55cm}
 
 \end{textblock}
 

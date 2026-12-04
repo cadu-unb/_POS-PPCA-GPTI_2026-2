@@ -6,7 +6,7 @@
 \usepackage{mathptmx}
 \usepackage[scaled=.92]{helvet}
 \usepackage[brazil,english]{babel}
-\usepackage[a4paper,margin=2.5cm,top=2.6cm,bottom=2.4cm,headheight=14pt]{geometry}
+\usepackage[a4paper,margin=2.2cm,top=2.4cm,bottom=2.2cm,headheight=14pt]{geometry}
 \usepackage{amsmath}
 \usepackage{graphicx}
 \usepackage[table]{xcolor}
@@ -46,10 +46,12 @@
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
 \definecolor{revlaranja}{RGB}{255,220,170}
+\definecolor{revverde}{HTML}{92FF8A}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
 \newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
+\newcommand{\revnverde}[1]{\ifrevtexto\ifrevisao\sethlcolor{revverde}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % última revisão
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -76,7 +78,7 @@
 \setlength{\emergencystretch}{3em}
 \setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{2}
-\renewcommand{\arraystretch}{1.2}
+\renewcommand{\arraystretch}{1.1}
 \setlength{\LTpre}{6pt}
 \setlength{\LTpost}{0pt}
 
@@ -92,6 +94,10 @@
 \renewcommand{\cftsecfont}{\bfseries}
 \renewcommand{\cftsecpagefont}{\bfseries}
 \renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{2pt}\setlength{\cftbeforesubsecskip}{0pt}\setlength{\cftbeforetabskip}{0pt}
+\renewcommand{\cftsubsecfont}{\footnotesize}\renewcommand{\cftsubsecpagefont}{\footnotesize}\renewcommand{\cftfigfont}{\footnotesize}\renewcommand{\cftfigpagefont}{\footnotesize}
+\renewcommand{\cftfigfont}{\small}\renewcommand{\cftfigpagefont}{\small}
+\renewcommand{\cfttabfont}{\footnotesize}\renewcommand{\cfttabpagefont}{\footnotesize}
 
 
 \geometry{margin=2.2cm,top=2.2cm,bottom=2.0cm}
@@ -108,11 +114,11 @@
 
 \subsection*{What we learned while preparing the guide}
 \begin{revblocoX}
-\revn{\textbf{1. The P3C arrived later and changed the guide.} The first version was made without the P3C: we used PMBOK 8, our Privacy proposal (P1–P8) and the course material, with condition labels. With the consolidation (Nov. 25, 2026), we redid the application: the Privacy processes became PV01–PV08, in the consolidated order (P5 and P6 swapped places); Sustainability, Innovation and Business Analysis stopped being only lenses and entered as selective complements, under the non-redundancy test; the P3C flows became checkpoints between domains. Recommendation: fix the version of the source before detailing the sheets; the condition labels made the revision localized.}
+\revnverde{\textbf{1. The P3C arrived later and redirected the guide.} We started from PMBOK 8, our Privacy proposal (P1–P8) and the course material, with condition labels. With the P3C consolidation (Nov. 25, 2026), we redid the application: the Privacy processes became PV01–PV08, in the consolidated order; Sustainability, Innovation and Business Analysis stopped being only lenses and entered as selective complements, under the non-redundancy test; the P3C flows became checkpoints between domains. Recommendation: fix the version of the source before detailing the sheets; the condition labels made the revision localized.}
 
 \end{revblocoX}
 \begin{revblocoX}
-\revnatual{\textbf{2. Distinguishing tailoring from preparing the extension.} We organized application around the four PMBOK 8 tailoring steps and separately stated the four prescriptions for preparing the extension revisited in P3C (need, development criteria, publication and format, maintenance). We also characterized the guide itself using FSPC and used PISO to read its value. We moved the final report to the PMBOK 6 format, item 4.7.3.3, as requested by the professor. Recommendation: check each assignment requirement before treating two lists of four items as equivalent.}
+\revnverde{\textbf{2. Distinguishing tailoring from preparing the extension.} We organized application around the four PMBOK 8 tailoring steps and separately stated the four prescriptions for preparing the extension requested in the P3A (need, development criteria, publication and format, development and maintenance). We also characterized the guide itself using FSPC and used PISO to read its value. We adopted the PMBOK 6 final report format, item 4.7.3.3, as requested by the professor. Recommendation: check each assignment requirement before treating two lists of four items as equivalent.}
 
 \end{revblocoX}
 \begin{revdelX}
@@ -129,7 +135,7 @@
 
 \revn{\textbf{7. Roles, not people.} Without a real project, there is no sponsor or manager.}\revo{\textbf{6. Roles, not people.} Without a real project, there is no sponsor or manager.} We assigned owners by role (coordination or assembly, project manager, data protection officer (encarregado)) and left the appointment to the project.
 
-\revn{\textbf{8. The division into four workstreams and the cross-review still need to happen.} This version was consolidated in a single pass, with AI support, from the previous deliverables;}\revo{\textbf{7. The division into four workstreams and the cross-review still need to happen.} This version was consolidated in a single pass, with AI support, from the previous deliverables;} the cross-review by the four members, the fact-checking of the final report and the verification of equivalence between the Portuguese and English versions are \textbf{pending}. Recommendation: fix the version of the SIPA source before detailing the sheets and record who reviewed each part.
+\revnverde{\textbf{8. Dividing into four workstreams requires recording the review.} This version was consolidated in a single pass, with AI support, from the previous deliverables.}\revo{\textbf{7. The division into four workstreams and the cross-review still need to happen.} This version was consolidated in a single pass, with AI support, from the previous deliverables; the cross-review by the four members, the fact-checking of the final report and the verification of equivalence between the Portuguese and English versions are \textbf{pending}.} Recommendation: \revnverde{split the guide into workstreams per member, fix the version of the SIPA source before detailing the cards and record who reviewed each part, including the equivalence between the Portuguese and English versions.}\revo{fix the version of the SIPA source before detailing the sheets and record who reviewed each part.}
 
 \subsection*{What we would revise in a next version}
 We would test the guide on two projects with different profiles (little personal data; image on the conveyor belt), measure the effort of applying the sheets and reduce the ten decisions if any proved redundant. \revn{We would review each row of the matrix with P3C representatives and with a privacy professional.}\revo{We would compare each row of the matrix with the P3C and with a privacy professional.}

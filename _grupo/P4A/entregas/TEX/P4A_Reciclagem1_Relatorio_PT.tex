@@ -10,7 +10,7 @@
 \usepackage{mathptmx}
 \usepackage[scaled=.92]{helvet}
 \usepackage[english,brazil]{babel}
-\usepackage[a4paper,margin=2.5cm,top=2.6cm,bottom=2.4cm,headheight=14pt]{geometry}
+\usepackage[a4paper,margin=2.2cm,top=2.4cm,bottom=2.2cm,headheight=14pt]{geometry}
 \usepackage{amsmath}
 \usepackage{graphicx}
 \usepackage[table]{xcolor}
@@ -50,10 +50,12 @@
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
 \definecolor{revlaranja}{RGB}{255,220,170}
+\definecolor{revverde}{HTML}{92FF8A}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
 \newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
+\newcommand{\revnverde}[1]{\ifrevtexto\ifrevisao\sethlcolor{revverde}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % última revisão
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -80,7 +82,7 @@
 \setlength{\emergencystretch}{3em}
 \setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{2}
-\renewcommand{\arraystretch}{1.2}
+\renewcommand{\arraystretch}{1.1}
 \setlength{\LTpre}{6pt}
 \setlength{\LTpost}{0pt}
 
@@ -96,6 +98,10 @@
 \renewcommand{\cftsecfont}{\bfseries}
 \renewcommand{\cftsecpagefont}{\bfseries}
 \renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{2pt}\setlength{\cftbeforesubsecskip}{0pt}\setlength{\cftbeforetabskip}{0pt}
+\renewcommand{\cftsubsecfont}{\footnotesize}\renewcommand{\cftsubsecpagefont}{\footnotesize}\renewcommand{\cftfigfont}{\footnotesize}\renewcommand{\cftfigpagefont}{\footnotesize}
+\renewcommand{\cftfigfont}{\small}\renewcommand{\cftfigpagefont}{\small}
+\renewcommand{\cfttabfont}{\footnotesize}\renewcommand{\cfttabpagefont}{\footnotesize}
 
 
 \pagestyle{fancy}
@@ -112,7 +118,7 @@
 \includegraphics[width=0.5\textwidth]{figuras/marca_unb.png}
 
 \vspace{1.8cm}
-{\Large\color{DarkGreen}\textsc{Guia de gestão de projetos sob medida para gêmeos digitais da Reciclagem 1 (R3, cooperativas de catadores): extensão GPH.SIPA aplicada ao PMBOK 8}\par}
+{\Large\color{DarkGreen}\textsc{GPH.SIPA/RSRSR3-CC: guia de gestão de projetos sob medida para gêmeos digitais da Reciclagem 1 (R3, cooperativas de catadores), extensão aplicada ao PMBOK 8}\par}
 \vspace{1.2cm}
 
 {\small
@@ -125,19 +131,18 @@
 \textbf{Professores:} Dr. João Mello da Silva e Dr. Edison Ishikawa\\
 \textbf{Entrega:} P4A -- Grupo SIPA Privacidade 2 | \textbf{Código:} 3p2 / 3R31\\[6pt]
 Brasília -- DF, 2026\par}
-\ifrevtexto\ifrevisao\vspace{8pt}{\footnotesize\hl{Versão com grifo de revisão: os trechos em azul são novos ou foram reformulados em relação à versão anterior (pasta MD/anterior).}\par}\fi\fi
+\ifrevtexto\ifrevisao\vspace{8pt}{\footnotesize\hl{Versão com grifo de revisão: azul = novo ou reformulado em relação à versão anterior (pasta MD/anterior); laranja = revisão seguinte; verde = última revisão.}\par}\fi\fi
 \end{center}
 \clearpage
 \pagenumbering{roman}
 \setcounter{page}{2}
 
 \begin{resumo}[Resumo]
-Este relatório propõe um guia de gestão de projetos para gêmeos digitais da Reciclagem 1 (R3), componente do sistema de resíduos sólidos em que cooperativas de catadores fazem coleta seletiva, triagem, transformação e comercialização. O guia parte do PMBOK 8 (sete domínios, 40 processos, seis princípios, cinco áreas de foco e adaptação sob medida) e o estende com a lente SIPA — sustentabilidade, inovação, privacidade e análise de negócios com decisões ajustadas a riscos. \revn{A consolidação GPH.SIPA (P3C, de 25/11/2026) — quatro domínios SIPA, 23 processos candidatos, 31 interfaces, cinco fluxos de coerência e regra de não redundância — é aplicada ao R3, com os oito processos de Privacidade na ordem consolidada (PV01–PV08), e cada elemento é marcado pela sua condição. A elaboração segue os quatro passos do processo de adaptação do PMBOK 8 (selecionar a abordagem inicial, adaptar para a organização, adaptar para o projeto e implantar a melhoria contínua), e o relatório adota o formato de Relatório Final do PMBOK 6 (item 4.7.3.3).}\revo{A versão consolidada GPH.SIPA (P3C) não estava disponível quando este trabalho foi redigido; por isso, o guia usa como base de trabalho o PMBOK 8 oficial, a proposta de domínio Privacidade (oito processos, P1–P8) desenvolvida pelo grupo e as orientações do material da disciplina para os demais domínios SIPA, e marca cada elemento pela sua condição.} A contribuição central é uma matriz que liga \textbf{característica do R3 \sRarr{} escolha de adaptação \sRarr{} prática PMBOK 8/SIPA \sRarr{} responsável \sRarr{} evidência}, e dez decisões de gestão ao longo do projeto, cada uma com objetivo, condição de uso, responsável, entradas, ações, saídas, critério de decisão e motivo da adaptação. Um cenário hipotético — decidir a introdução de câmera na esteira de uma cooperativa — percorre o guia da necessidade às verificações e indica o que alimentará a entrega seguinte (marcos iniciais do projeto). O trabalho é documental: não relata implantação, medição nem validação em campo.
+Este relatório propõe um guia de gestão de projetos para gêmeos digitais da Reciclagem 1 (R3), componente do sistema de resíduos sólidos em que cooperativas de catadores fazem coleta seletiva, triagem, transformação e comercialização. O guia parte do PMBOK 8 (sete domínios, 40 processos, seis princípios, cinco áreas de foco e adaptação sob medida) e o estende com a lente SIPA — sustentabilidade, inovação, privacidade e análise de negócios com decisões ajustadas a riscos. \revnverde{A consolidação GPH.SIPA (P3C, de 25/11/2026) — quatro domínios SIPA, 23 processos candidatos, 31 interfaces, cinco fluxos de coerência e regra de não redundância — é aplicada ao R3, com os oito processos de Privacidade na ordem consolidada (PV01–PV08), e cada elemento é marcado pela sua condição. A elaboração distingue os quatro passos do processo de adaptação (\textit{tailoring}) do PMBOK 8 das quatro prescrições para elaborar uma extensão PMBOK (necessidade, critérios de desenvolvimento, publicação e formato, desenvolvimento e manutenção); caracteriza o próprio guia como sistema (função, estrutura, processo e contexto), lê seu valor pelo modelo PISO e o organiza nas quatro concentrações e onze domínios de desempenho.}\revo{A versão consolidada GPH.SIPA (P3C) não estava disponível quando este trabalho foi redigido; por isso, o guia usa como base de trabalho o PMBOK 8 oficial, a proposta de domínio Privacidade (oito processos, P1–P8) desenvolvida pelo grupo e as orientações do material da disciplina para os demais domínios SIPA, e marca cada elemento pela sua condição.} A contribuição central é uma matriz que liga \textbf{característica do R3 \sRarr{} escolha de adaptação \sRarr{} prática PMBOK 8/SIPA \sRarr{} responsável \sRarr{} evidência}, e dez decisões de gestão ao longo do projeto, cada uma com objetivo, condição de uso, responsável, entradas, ações, saídas, critério de decisão e motivo da adaptação. \revnverde{Um cenário hipotético, a introdução de câmera na esteira de uma cooperativa, percorre o guia da necessidade às verificações e indica o insumo da entrega seguinte.}\revo{Um cenário hipotético — decidir a introdução de câmera na esteira de uma cooperativa — percorre o guia da necessidade às verificações e indica o que alimentará a entrega seguinte (marcos iniciais do projeto).} O trabalho é documental: não relata implantação, medição nem validação em campo.
 
 \vspace{\onelineskip}
 \noindent\textbf{Palavras-chave:} gêmeo digital; reciclagem via cooperativas; catadores; PMBOK 8; adaptação sob medida; GPH.SIPA; privacidade; LGPD.
 \end{resumo}
-\clearpage
 \begingroup
 \section*{Lista de abreviaturas e siglas}
 \small
@@ -159,10 +164,8 @@ Este relatório propõe um guia de gestão de projetos para gêmeos digitais da 
 \textbf{LGPD} & Lei Geral de Proteção de Dados Pessoais (Lei 13.709/2018)\\[2pt]
 \textbf{NIST} & National Institute of Standards and Technology\\[2pt]
 \textbf{P3A, P3B, P3C} & Entregas anteriores da disciplina: proposta de domínio (P3A), consolidação por domínio (P3B) e consolidação GPH.SIPA (P3C)\\[2pt]
-\textbf{PV01–PV08} & Processos do domínio Privacidade (P+) consolidados na P3C; na P3A eram P1–P8\\[2pt]
+\textbf{PV01–PV08} & Processos do domínio Privacidade (P+) consolidados na P3C\\[2pt]
 \textbf{SU01–SU07, I01–I04, A01–A04} & Processos candidatos de Sustentabilidade, Inovação e Análise de Negócios da P3C\\[2pt]
-\textbf{F04-01 a F04-05} & Fluxos de coerência entre domínios SIPA propostos na P3C\\[2pt]
-\textbf{GO, RE, ST, RI} & Domínios do PMBOK 8 (Governança, Recursos, Partes Interessadas, Riscos), usados nos códigos de processos nativos\\[2pt]
 \textbf{H4E} & Arquitetura provisória de Análise de Negócios da P3C (A01–A04)\\[2pt]
 \textbf{P3RD} & Programa de prevenção, redução, mobilizador digital, reúso, reciclagem e descarte\\[2pt]
 \textbf{PMBOK} & Project Management Body of Knowledge\\[2pt]
@@ -174,22 +177,52 @@ Este relatório propõe um guia de gestão de projetos para gêmeos digitais da 
 \textbf{SIPA} & Sustentabilidade, Inovação, Privacidade e Análise de negócios com decisões ajustadas a riscos\\[2pt]
 \textbf{SLU} & Serviço de Limpeza Urbana\\[2pt]
 \textbf{SRS} & Sistema de resíduos sólidos\\[2pt]
-\textbf{TIC} & Tecnologia da informação e comunicação\\[2pt]
 \end{longtable}
 \endgroup
-\clearpage
 \tableofcontents
-\bigskip
+\vspace{2pt}
 \listoffigures
-\bigskip
+\vspace{2pt}
 \listoftables
 \clearpage
 \pagenumbering{arabic}
 \setcounter{table}{0}
 
-\begin{flushleft}\small\noindent\textbf{Nota de natureza.} \textbf{Grupo SIPA:} Privacidade 2 · \textbf{Componente:} Reciclagem 1 (R3) via cooperativas de catadores (RSRSR3-CC / DSRSR3-CC) · \textbf{Código:} 3p2 / 3R31\\ \textbf{Integrantes:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva e Carlos Eduardo da Silva Papa\\ \textbf{Professores:} Dr. João Mello da Silva e Dr. Edison Ishikawa\\ \textbf{Natureza:} guia reutilizável de gestão de projetos, sob medida para o componente R3, elaborado como extensão acadêmica do PMBOK 8. Não é publicação do PMI.\end{flushleft}
+\begin{flushleft}\small\noindent\textbf{Nota de natureza.} \revnverde{\textbf{Grupo SIPA:} Privacidade 2 · \textbf{Componente:} Reciclagem 1 (R3) via cooperativas de catadores (RSRSR3-CC / DSRSR3-CC) · \textbf{Guia:} GPH.SIPA/RSRSR3-CC · \textbf{Código:} 3p2 / 3R31}\\ \revnverde{\textbf{Integrantes:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva e Carlos Eduardo da Silva Papa}\\ \revnverde{\textbf{Professores:} Dr.}\revo{\textbf{Grupo SIPA:} Privacidade 2 · \textbf{Componente:} Reciclagem 1 (R3) via cooperativas de catadores (RSRSR3-CC / DSRSR3-CC) · \textbf{Código:} 3p2 / 3R31\\ \textbf{Integrantes:} Filipe Alves de Sousa, Emanuel Brandão de Galvão Correia, Ruben Isaac Dias da Silva e Carlos Eduardo da Silva Papa\\ \textbf{Professores:} Dr.} João Mello da Silva e Dr. Edison Ishikawa\\ \textbf{Natureza:} guia reutilizável de gestão de projetos, sob medida para o componente R3, elaborado como extensão acadêmica do PMBOK 8. Não é publicação do PMI.\end{flushleft}
 \vspace{\onelineskip}
 \section{Objeto, fonte e método}
+\begin{revblocoX}
+\revnverde{\textbf{Formato do relatório e mapa das oito categorias.} O relatório segue o formato adaptado de Relatório Final do PMBOK 6, item 4.7.3.3 [17], como a P3C [16]. A Tabela 1 mostra onde cada uma das oito categorias é tratada; \textbf{qualidade, custo e cronograma} (em negrito) são detalhados na §11, com fatos, estimativas e benefícios futuros separados. O relatório relata o trabalho acadêmico de elaboração do guia, não um projeto real de gêmeo digital.}
+
+\end{revblocoX}
+\begin{revblocoX}
+\begingroup\SingleSpacing\small
+\setcounter{table}{0}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*362/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*112/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*526/1000\relax}@{}}
+\caption[{Mapa das categorias do Relatório Final (PMBOK 6, 4.7.3.3) para as seções [16, 17]}]{\revnverde{Mapa das categorias do Relatório Final (PMBOK 6, 4.7.3.3) para as seções [16, 17]}}\\
+\toprule
+\textbf{\revn{Categoria do formato}} & \textbf{\revn{Onde}} & \textbf{\revnverde{O que o relatório informa}}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\revn{Categoria do formato}} & \textbf{\revn{Onde}} & \textbf{\revnverde{O que o relatório informa}}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\revrow{\revnverde{1. Descrição resumida do projeto ou fase} & \revnverde{Resumo; §1; §2} & \revnverde{Guia de gestão de projetos de gêmeo digital do R3, trabalho documental}\\[3pt]}
+\revrow{\revnverde{2. Objetivos de escopo, critérios e evidência de conclusão} & \revnverde{§5; §9.1; §11} & \revnverde{Matriz de 17 escolhas, dez fichas e três gates; critério: seções 2 a 9 produzidas}\\[3pt]}
+\revrow{\revnverde{3. \textbf{Qualidade}: objetivos, verificação e variações} & \revnverde{§3.2; §9; §11} & \revnverde{Rótulos de condição, teste de não redundância, rastreabilidade e conferências feitas}\\[3pt]}
+\revrow{\revnverde{4. \textbf{Custo}: objetivos e variações} & \revnverde{§11} & \revnverde{Sem orçamento financeiro; esforço não medido; nenhuma estimativa}\\[3pt]}
+\revrow{\revnverde{5. Validação do produto final} & \revnverde{§8; §10; §11} & \revnverde{Cenário hipotético e análise documental; sem validação em campo}\\[3pt]}
+\revrow{\revnverde{6. \textbf{Cronograma} e realização de benefícios} & \revnverde{§11} & \revnverde{Marcos documentais e datas conhecidas; benefícios futuros, não medidos}\\[3pt]}
+\revrow{\revnverde{7. Necessidade que motivou o projeto} & \revnverde{§1; §2; §8} & \revnverde{Guia sob medida para o R3; insumo da entrega seguinte}\\[3pt]}
+\revrow{\revnverde{8. Riscos e questões encontrados} & \revnverde{§3.3; §10; §11} & \revnverde{Lacunas da P3C, limites e tratamento}\\[3pt]}
+\end{longtable}
+\endgroup
+\end{revblocoX}
 \textbf{Pergunta central.} Como gerir, com práticas do PMBOK 8 e da extensão SIPA, projetos de gêmeos digitais para a Reciclagem 1, considerando as características do sistema real que eles representam?
 
 \textbf{Objeto.} Um guia \textbf{reutilizável por projetos do componente R3}: diz quais práticas adotar, ajustar, combinar ou acrescentar, em que condições e com quais evidências. Um projeto específico e seus marcos iniciais são assunto de entrega posterior; aqui, o projeto aparece apenas como cenário demonstrativo (§8).
@@ -197,7 +230,7 @@ Este relatório propõe um guia de gestão de projetos para gêmeos digitais da 
 \textbf{Fontes.} (i) PMBOK 8, \textit{Standard} e \textit{Guide} [1] — fonte oficial; usada por seções, tabelas e figuras, sem reprodução extensa. (ii) Descrições do componente produzidas pelo grupo: o relatório da P2A (gêmeo real e digital do R3) e a consolidação da P2B, que reúne Mobilizador Digital (DM), Reciclagem (R3) e Aterro (D) [2, 3], apoiadas na abordagem sistêmica de função, estrutura, processo e contexto [12] e nas tabelas de capacidades do \textit{Digital Twin Consortium} [13]. \revn{(iii) Consolidação GPH.SIPA da P3C [16], com o relatório do colégio de Privacidade da P3B [15] (origem dos processos PV01–PV08), a proposta de domínio Privacidade da P3A do grupo [4] e a síntese do PMBOK 8 da P3D [5].}\revo{(iii) Proposta de domínio Privacidade da P3A [4] e síntese do PMBOK 8 da P3D [5].} (iv) Material da disciplina sobre os domínios SIPA (Agenda 2030, Manual de Oslo, Frascati e níveis de prontidão tecnológica, LGPD/GDPR/NIST, \textit{Guide to Business Analysis} e ISO 31000) [6]. (v) Normas e literatura citadas nas referências. \revn{(vi) Para o formato do relatório final, o PMBOK 6, item 4.7.3.3 [17], conforme orientação do professor.}
 
 \begin{revblocoX}
-\revn{\textbf{Base: a P3C consolidada.} A consolidação GPH.SIPA (P3C), entregue em 25/11/2026 [16], é a fonte que este guia aplica ao R3. Ela é \textbf{proposta acadêmica}: processos, códigos e interfaces não alteram o PMBOK 8, e a arquitetura de Análise de Negócios (H4E) é provisória. Onde a P3C admite dispensar um complemento, o guia aplica sua regra de não redundância (§3.2). A versão anterior desta entrega usava os processos P1–P8 da P3A do grupo; eles foram substituídos por \textbf{PV01–PV08, na ordem consolidada} (§7.1), e as lacunas e conflitos que restam estão na §3.3.}
+\revnverde{\textbf{Base: a P3C consolidada.} A consolidação GPH.SIPA (P3C), entregue em 25/11/2026 [16], é a fonte que este guia aplica ao R3. Ela é \textbf{proposta acadêmica}: processos, códigos e interfaces não alteram o PMBOK 8, e a arquitetura de Análise de Negócios (H4E) é provisória. Onde a P3C admite dispensar um complemento, o guia aplica sua regra de não redundância (§3.2). Os processos de Privacidade são os \textbf{PV01–PV08} da consolidação (§7.1), e as lacunas e conflitos que restam estão na §3.3.}
 
 \end{revblocoX}
 \begin{revdelX}
@@ -205,7 +238,7 @@ Este relatório propõe um guia de gestão de projetos para gêmeos digitais da 
 
 \end{revdelX}
 \begingroup\SingleSpacing\small
-\setcounter{table}{0}
+\setcounter{table}{1}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*103/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*668/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*229/1000\relax}@{}}
 \caption[{Rótulos de condição de cada elemento do guia}]{Rótulos de condição de cada elemento do guia}\\
 \toprule
@@ -231,12 +264,12 @@ Este relatório propõe um guia de gestão de projetos para gêmeos digitais da 
 \textbf{Método.} Para cada elemento do PMBOK 8 e da base SIPA, perguntamos: (1) o que a característica do R3 exige de gestão? (2) qual prática existente responde? (3) a resposta é mantida, modificada, combinada, acrescentada ou dispensada (as cinco operações do \textit{Guide}, cap. 3 [1])? (4) quem decide e que evidência prova que a decisão foi tomada? A resposta alimenta a matriz da §4 e as fichas da §5. Termos originais em inglês aparecem em itálico; traduções são de trabalho, não autorizadas pelo PMI.
 
 \begin{revblocoX}
-\revn{\textbf{Quatro passos.} A elaboração segue o processo de adaptação do PMBOK 8, de quatro passos [1, \textit{Guide} §3.4], aplicados ao R3 como mostra a Tabela 1a.}
+\revnverde{\textbf{Quatro passos de adaptação (\textit{tailoring}) do PMBOK 8.} O processo de adaptação do PMBOK 8 tem quatro passos [1, \textit{Guide} §3.4], aplicados ao R3 como mostra a Tabela 3.}
 
 \end{revblocoX}
 \begin{revblocoX}
-\begingroup\renewcommand{\thetable}{1a}\SingleSpacing\small
-\setcounter{table}{0}
+\begingroup\SingleSpacing\footnotesize
+\setcounter{table}{2}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*318/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*443/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*92/1000\relax}@{}}
 \caption[{Os quatro passos do processo de adaptação do PMBOK 8 na elaboração deste guia}]{\revn{Os quatro passos do processo de adaptação do PMBOK 8 na elaboração deste guia}}\\
 \toprule
@@ -252,43 +285,39 @@ Este relatório propõe um guia de gestão de projetos para gêmeos digitais da 
 \bottomrule
 \endlastfoot
 \revrow{\revn{1. Selecionar a abordagem inicial} & \revn{Escolher a abordagem (preditiva, adaptativa ou híbrida) com um filtro de adequação: cultura, equipe e fatores do projeto} & \revn{Variáveis do \textit{Guide} lidas para o R3; abordagem \textbf{híbrida por configuração DSQ}} & \revn{§4.1, §4.2}\\[3pt]}
-\revrow{\revn{2. Adaptar para a organização} & \revn{Adicionar, remover e reconfigurar elementos para a organização, alinhando-os a programa e portfólio} & \revn{A “organização” é o R3 (cooperativas e rede): 17 escolhas pelas cinco operações; \textbf{P3C aplicada} com teste de não redundância; alinhamento ao programa P3RD e ao portfólio AEDR} & \revn{§3, Tabela 4, §6, §7}\\[3pt]}
+\revrow{\revn{2. Adaptar para a organização} & \revn{Adicionar, remover e reconfigurar elementos para a organização, alinhando-os a programa e portfólio} & \revn{A “organização” é o R3 (cooperativas e rede): 17 escolhas pelas cinco operações; \textbf{P3C aplicada} com teste de não redundância; alinhamento ao programa P3RD e ao portfólio AEDR} & \revnverde{§3, Tabela 14, §6, §7}\\[3pt]}
 \revrow{\revn{3. Adaptar para o projeto} & \revn{Ajustar por porte, criticidade e outros fatores do projeto} & \revn{Dez fichas de decisão (D1–D10) com três gates; critérios por DSQ; cenário percorrido; insumo da P4B} & \revn{§5, §8}\\[3pt]}
-\revrow{\revn{4. Implantar a melhoria contínua} & \revn{Inspecionar e adaptar, com diagnósticos} & \revn{Lista de verificação, gatilhos para reabrir linhas da Tabela 4 e doze pendências da P3C; \textbf{recomendação de uso: nenhuma melhoria foi implantada}} & \revn{§9, §10}\\[3pt]}
+\revrow{\revn{4. Implantar a melhoria contínua} & \revn{Inspecionar e adaptar, com diagnósticos} & \revnverde{Lista de verificação, gatilhos para reabrir linhas da Tabela 14 e doze pendências da P3C; \textbf{recomendação de uso: nenhuma melhoria foi implantada}} & \revn{§9, §10}\\[3pt]}
 \end{longtable}
 \endgroup
 \end{revblocoX}
 \begin{revblocoX}
-\revnatual{\textbf{Quatro prescrições para elaborar uma extensão.} A P3C também retomou os quatro aspectos pedidos para justificar e organizar uma extensão PMBOK: caracterização da necessidade (CN), critérios de desenvolvimento (CD), publicação e formato (PF), desenvolvimento e manutenção (DM) [4, 16]. Eles orientam o \textbf{conteúdo e a governança da extensão acadêmica}; não são os quatro passos de \textit{tailoring} do PMBOK 8, que orientam sua \textbf{aplicação} a uma organização e a um projeto. A Tabela 1b documenta a repetição dessas prescrições para este guia R3.}
+\revnverde{\textbf{Quatro prescrições para elaborar uma extensão PMBOK.} Além do \textit{tailoring}, o enunciado da P3A pede que a extensão seja justificada em quatro aspectos: caracterização da necessidade (CN), critérios de desenvolvimento (CD), publicação e formato (PF) e desenvolvimento e manutenção (DM); a P3A do grupo os desenvolveu para Privacidade [4, §3]. A P3C [16] mantém a natureza de exercício acadêmico de Extensão PMBOK, mas não os repete; este guia os retoma, em separado, na Tabela 4. \textbf{Relação entre as duas listas:} as prescrições dizem \textbf{o que é o guia e como ele é mantido} (uma extensão acadêmica); os passos de \textit{tailoring} dizem \textbf{como ele é usado} em uma organização e em um projeto. CN sustenta os passos 1 e 2, CD orienta as escolhas do passo 2, PF define o formato das fichas do passo 3 e DM é o passo 4 aplicado ao próprio guia (§9.3).}
 
 \end{revblocoX}
 \begin{revblocoX}
-\begingroup\renewcommand{\thetable}{1b}\SingleSpacing\small
-\setcounter{table}{0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*554/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*266/1000\relax}@{}}
-\caption[{Quatro prescrições de elaboração da extensão PMBOK retomadas da P3C [4, 16]}]{\revnatual{Quatro prescrições de elaboração da extensão PMBOK retomadas da P3C [4, 16]}}\\
+\begingroup\SingleSpacing\small
+\setcounter{table}{3}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*717/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*103/1000\relax}@{}}
+\caption[{Quatro prescrições para elaborar uma extensão PMBOK (P3A [4, §3]) e seu atendimento no R3}]{\revnverde{Quatro prescrições para elaborar uma extensão PMBOK (P3A [4, §3]) e seu atendimento no R3}}\\
 \toprule
-\textbf{\revnatual{Prescrição}} & \textbf{\revnatual{Aplicação ao guia R3}} & \textbf{\revnatual{Evidência e limite}}\\
+\textbf{\revnatual{Prescrição}} & \textbf{\revnverde{Como foi atendida no R3}} & \textbf{\revnverde{Seção}}\\
 \midrule
 \endfirsthead
 \toprule
-\textbf{\revnatual{Prescrição}} & \textbf{\revnatual{Aplicação ao guia R3}} & \textbf{\revnatual{Evidência e limite}}\\
+\textbf{\revnatual{Prescrição}} & \textbf{\revnverde{Como foi atendida no R3}} & \textbf{\revnverde{Seção}}\\
 \midrule
 \endhead
 \bottomrule
 \endfoot
 \bottomrule
 \endlastfoot
-\revrow{\revnatual{1. CN — caracterização da necessidade} & \revnatual{A gestão genérica não explicita as decisões sobre autogestão, inclusão produtiva, evolução DSQ e danos a titulares no R3} & \revnatual{Problema e fronteiras (§§1–2); necessidade documentada, sem verificação em campo}\\[3pt]}
-\revrow{\revnatual{2. CD — critérios de desenvolvimento} & \revnatual{Usar vocabulário de processos, responsáveis, entradas, ações, saídas e evidências; rastrear cada inclusão à P3C e testar necessidade, suficiência e proporcionalidade antes de criar mecanismo} & \revnatual{Rótulos da Tabela 1; Tabelas 3–5; teste de não redundância (§3.2)}\\[3pt]}
-\revrow{\revnatual{3. PF — publicação e formato} & \revnatual{Publicar como guia acadêmico reutilizável, com matriz de escolhas, fichas D1–D10, três portões e exemplos; distinguir [PMI], [P3C], [R3] e [ADAPT] e informar versão e limites} & \revnatual{Este relatório, pôster e lições; proposta do grupo, sem endosso do PMI}\\[3pt]}
-\revrow{\revnatual{4. DM — desenvolvimento e manutenção} & \revnatual{Submeter a revisão dos quatro domínios SIPA e de representantes da cooperativa; testar em projetos de perfis distintos; registrar mudanças quando P3C, normas ou evidências mudarem} & \revnatual{§§3.3, 9.3 e 10; plano de validação, ainda não executado}\\[3pt]}
+\revrow{\revnatual{1. CN — caracterização da necessidade} & \revnverde{A gestão genérica não explicita decisões sobre autogestão, inclusão produtiva, evolução por DSQ e dano a titulares no R3; a necessidade vem de documentos do grupo, sem verificação em campo} & \revnverde{§1; §2}\\[3pt]}
+\revrow{\revnatual{2. CD — critérios de desenvolvimento} & \revnverde{Vocabulário de processos, responsáveis, entradas, ações, saídas e evidências; rastreio de cada inclusão à P3C; teste de necessidade, suficiência e proporcionalidade antes de criar mecanismo} & \revnverde{Tabelas 2, 12 e 14; §3.2}\\[3pt]}
+\revrow{\revnatual{3. PF — publicação e formato} & \revnverde{Guia acadêmico reutilizável, com matriz de escolhas, fichas D1–D10, três gates e exemplos; rótulos [PMI], [P3C], [R3] e [ADAPT]; relatório no formato do PMBOK 6, item 4.7.3.3; proposta do grupo, sem endosso do PMI} & \revnverde{Tabela 1; §5; §11}\\[3pt]}
+\revrow{\revnatual{4. DM — desenvolvimento e manutenção} & \revnverde{Revisão pelos quatro domínios SIPA e por representantes da cooperativa; teste em projetos de perfis distintos; atualização quando P3C, normas ou evidências mudarem; plano de validação não executado} & \revnverde{§3.3; §9.3; §10}\\[3pt]}
 \end{longtable}
 \endgroup
-\end{revblocoX}
-\begin{revblocoX}
-\revn{\textbf{Formato do relatório.} O relatório segue o formato adaptado de Relatório Final do PMBOK 6, item 4.7.3.3 [17], como a P3C [16]: oito categorias (descrição resumida; escopo e critérios; qualidade; custo; validação do produto final; cronograma e benefícios; necessidade motivadora; riscos e problemas), tratadas na §11, com fatos, estimativas e benefícios futuros separados.}
-
 \end{revblocoX}
 \textbf{Limites do método.} Não houve coleta de dados em cooperativa nem entrevista; as características do R3 vêm de documentos do grupo. O PMBOK 8 afirma que entradas e saídas dos capítulos 4 e 5 do \textit{Guide} são exemplos, não exigências [1]; o mesmo vale para as entradas e saídas das fichas deste guia.
 
@@ -298,10 +327,64 @@ O R3 pertence ao sistema de resíduos sólidos (SRS), que compõe o programa P3R
 
 \textbf{Escala de contexto} [R3, conforme P2B]: a coleta seletiva do Distrito Federal recolheu mais de 53 mil toneladas de resíduos secos em 2023; em 2024, o governo distrital mantinha 42 contratos com 31 organizações e 1.004 catadores; os valores anuais contratados passaram de R\$ 14 milhões para R\$ 53 milhões entre 2019 e 2023. Esses números dão ordem de grandeza e não descrevem uma cooperativa específica.
 
+\begin{revblocoX}
+\subsection[Fundamentos: organização que aprende e ensina, atributos de modelagem e hierarquia de valor]{\texorpdfstring{\revnverde{Fundamentos: organização que aprende e ensina, atributos de modelagem e hierarquia de valor}}{Fundamentos: organização que aprende e ensina, atributos de modelagem e hierarquia de valor}}
+\end{revblocoX}
+\begin{revblocoX}
+\revnverde{A premissa do material SIPA [6] é que qualquer sistema social (a “organização”, segundo Jaguaribe) \textbf{com propósito, que aprende e ensina} e se caracteriza como SIPA deve ter como propósito a \textbf{formação ótima de valor} e a \textbf{apropriação equânime} do valor formado pelas partes que podem afetar ou ser afetadas por ele (\textit{stakeholders}, internos ou externos), medida por indicadores de trajetórias de excelência (eficiência, eficácia, eminência, efetividade) e de graus de evolução organizacional (existência, experiência, emergência, evidência). A cooperativa de catadores e a rede R3 são essa organização: um sistema social aberto com propósito (§2.1), em que os catadores decidem. O guia a serve de três modos [ADAPT]: \textbf{ensina} (fichas, critérios e evidências escritas para a assembleia), \textbf{aprende} (lições por DSQ e revisão do guia, §9.3) e \textbf{distribui o valor} (inclusão e transparência como critérios de decisão). Os indicadores EX e EV não são medidos aqui.}
+
+\end{revblocoX}
+\begin{revblocoX}
+\begingroup\SingleSpacing\small
+\setcounter{table}{4}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*168/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*263/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*569/1000\relax}@{}}
+\caption[{Atributos de modelagem de sistemas (material da disciplina) e sua leitura neste guia [18, slide 2]}]{\revnverde{Atributos de modelagem de sistemas (material da disciplina) e sua leitura neste guia [18, slide 2]}}\\
+\toprule
+\textbf{\revnverde{Atributo}} & \textbf{\revnverde{Componentes no material}} & \textbf{\revnverde{Leitura neste guia [ADAPT]}}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\revnverde{Atributo}} & \textbf{\revnverde{Componentes no material}} & \textbf{\revnverde{Leitura neste guia [ADAPT]}}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\revrow{\revnverde{Informacional} & \revnverde{conectividade; virtualidade; plataformas em nuvem} & \revnverde{O gêmeo depende de dados, com conectividade limitada no galpão (Tabela 7): inventário de dados (D2) e operação desconectada (linha 4 da Tabela 14)}\\[3pt]}
+\revrow{\revnverde{Qualitativo} & \revnverde{interatividade; subjetividade; ícones e analogias} & \revnverde{Fichas, rótulos e painel no galpão em linguagem simples; decisão em assembleia (D7)}\\[3pt]}
+\revrow{\revnverde{Quantitativo} & \revnverde{iteratividade; objetividade; linguagem matemática} & \revnverde{Critérios de avanço, indicadores com linha de base, orçamento por DSQ e gates (D5, D9); ciclos repetidos a cada DSQ}\\[3pt]}
+\end{longtable}
+\endgroup
+\end{revblocoX}
+\begin{revblocoX}
+\begingroup\SingleSpacing\small
+\setcounter{table}{5}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*527/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*348/1000\relax}@{}}
+\caption[{Hierarquia de realização de valor no R3 e nível de atuação do guia [R3, P2B; 18, slide 9]}]{\revnverde{Hierarquia de realização de valor no R3 e nível de atuação do guia [R3, P2B; 18, slide 9]}}\\
+\toprule
+\textbf{\revnverde{Nível}} & \textbf{\revn{No R3}} & \textbf{\revnverde{Relação com o guia}}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\revnverde{Nível}} & \textbf{\revn{No R3}} & \textbf{\revnverde{Relação com o guia}}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\revrow{\revnverde{Operação} & \revnverde{Escala do dia, alocação na esteira, pesagem} & \revnverde{Fora do guia; só interfaces (§2.5)}\\[3pt]}
+\revrow{\revnverde{Projeto} & \revnverde{Implantação ou evolução de cada configuração DSQ} & \revnverde{\textbf{Nível que o guia regula} (D1–D10)}\\[3pt]}
+\revrow{\revnverde{Programa} & \revnverde{P3RD (prevenção, redução, mobilizador digital, reúso, reciclagem e descarte) e a rede de cooperativas} & \revnverde{Acordos e padrões comuns (linha 6 da Tabela 14; DSQ3)}\\[3pt]}
+\revrow{\revnverde{Portfólio} & \revnverde{AEDR (água, esgoto, drenagem e resíduos)} & \revnverde{Prioridade de investimento (DSQn)}\\[3pt]}
+\end{longtable}
+\endgroup
+\end{revblocoX}
 \subsection{Função, estrutura, processo e contexto (FSPC)}
 \begingroup\SingleSpacing\small
-\setcounter{table}{1}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*454/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*421/1000\relax}@{}}
+\setcounter{table}{6}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*456/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*419/1000\relax}@{}}
 \caption[{Quadro do componente R3: gêmeo real e gêmeo digital}]{Quadro do componente R3: gêmeo real e gêmeo digital}\\
 \toprule
 \textbf{Dimensão} & \textbf{Gêmeo real (RSRSR3-CC)} & \textbf{Gêmeo digital (DSRSR3-CC)}\\
@@ -317,23 +400,74 @@ O R3 pertence ao sistema de resíduos sólidos (SRS), que compõe o programa P3R
 \endlastfoot
 \textbf{Função} & Reciclar resíduos secos via cooperativas em quatro grupos funcionais: C1 coleta seletiva, T1 triagem, T2 transformação (organizacional e material) e C2 comercialização. Resultados: desvio de aterro, trabalho e renda, retorno de materiais à cadeia, educação ambiental. & Monitorar, prever, simular, recomendar e comprovar o desempenho de C1 a C2; gerar e atualizar as configurações de referência DSQ(k).\\[3pt]
 \textbf{Estrutura} & Cooperativas, galpões, esteiras, prensas, balanças, veículos, equipamentos de proteção, estatuto e assembleias, regras de rateio, contratos com o SLU, compradores, indústria, geradores, universidade. & Dados de pesagem, fluxo, composição, ambiente e mercado (balança conectada, sensor, \textit{encoder}, câmera da esteira, celulares); ontologia de materiais, regras de negócio, modelos de simulação; quatro agentes de IA (A1–A4); APIs e acordos de dados com SLU, Sinir, compradores e outros gêmeos.\\[3pt]
-\textbf{Processo} & Sequência C1 \sRarr{} T1 \sRarr{} T2 \sRarr{} C2, com fluxos de material, informação e dinheiro. Perda de informação nas passagens: o que chega é conhecido só no agregado; a produção da triagem só aparece na pesagem de fardos; a venda é registrada sem ligação com a composição de entrada. & Ciclo perceber \sRarr{} compreender \sRarr{} decidir \sRarr{} agir \sRarr{} aprender, sincronizado com o real na frequência que cada decisão exige; evolução por cadeia de configurações DSQ1, DSQ2, DSQ3, DSQn (tabela de configurações abaixo).\\[3pt]
+\textbf{Processo} & Sequência C1 \sRarr{} T1 \sRarr{} T2 \sRarr{} C2, com fluxos de material, informação e dinheiro. Perda de informação nas passagens: o que chega é conhecido só no agregado; a produção da triagem só aparece na pesagem de fardos; a venda é registrada sem ligação com a composição de entrada. & Ciclo perceber \sRarr{} compreender \sRarr{} decidir \sRarr{} agir \sRarr{} aprender, sincronizado com o real na frequência que cada decisão exige; \revnverde{evolução por cadeia de configurações DSQ1, DSQ2, DSQ3, DSQn (Tabela 10).}\revo{evolução por cadeia de configurações DSQ1, DSQ2, DSQ3, DSQn (tabela de configurações abaixo).}\\[3pt]
 \textbf{Contexto} & Recuperação de resíduos via cooperativas (C0); SRS (C1); programa P3RD (C2); portfólio AEDR (C3). PNRS, Decreto 10.936/2022, Decreto 11.413/2023 (certificados no âmbito da logística reversa) e Decreto 11.414/2023 (Programa Pró-Catadoras e Pró-Catadores) [9]. & Mesmo contexto, com a LGPD condicionando o tratamento de dados pessoais, conectividade e energia limitadas no galpão, e governança dos dados pela cooperativa.\\[3pt]
 \end{longtable}
 \endgroup
 \fontetab{\textit{Fonte: P2A e P2B [2, 3], condensado.}}
 \begin{revblocoX}
-\revnatual{\textbf{O próprio guia como sistema F/S/P/C.} A Tabela 2 caracteriza os dois sistemas que um projeto representa. O guia é um \textbf{terceiro sistema, de gestão}: sua \textbf{função} é orientar escolhas proporcionais e verificáveis para projetos de gêmeo digital R3; sua \textbf{estrutura} reúne fontes PMBOK 8/P3C/P2, matriz de 17 escolhas, dez fichas D1–D10, portões G1–G3, responsáveis e registros; seu \textbf{processo} parte da necessidade e do diagnóstico F/S/P/C, seleciona práticas, decide nos portões, produz evidências, monitora mudanças e revisa o guia; seu \textbf{contexto} é a cooperativa e a rede R3, sob P3RD/AEDR, condições de recursos, LGPD e interfaces DM–R3–D. A P4B é o primeiro uso documental desse sistema; sua efetividade operacional ainda requer teste com uma cooperativa.}
+\revnverde{\textbf{O próprio guia como sistema.} A Tabela 7 caracteriza os dois sistemas que um projeto representa, o real e o digital. O guia é um \textbf{terceiro sistema, de gestão}, que não substitui aquele quadro: a Tabela 8 o descreve em função, estrutura, processo e contexto. A P4B é seu primeiro uso documental; sua efetividade operacional ainda requer teste com uma cooperativa.}
 
 \end{revblocoX}
 \begin{revblocoX}
-\revnatual{\textbf{Relação interpretativa com PISO.} A sequência \textbf{Procura, Industrialização, Solução e Oferta} da disciplina [4, 6, 16] ajuda a verificar o valor do guia: \textbf{Procura} explicita a necessidade dos cooperados antes de coletar dados (D1–D3); \textbf{Industrialização} dimensiona recursos, competências, dados e controles antes da implantação (D4–D7); \textbf{Solução} executa e verifica o incremento DSQ (D8–D9); \textbf{Oferta} entrega o gêmeo à operação com aceite, transparência e destino dos dados (D10). PISO é uma lente de leitura da cadeia de valor, não uma nova sequência obrigatória de processos do PMI nem substituto das cinco áreas de foco.}
+\begingroup\SingleSpacing\small
+\setcounter{table}{7}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*875/1000\relax}@{}}
+\caption[{Quadro F/S/P/C do guia GPH.SIPA/RSRSR3-CC (sistema de gestão)}]{\revnverde{Quadro F/S/P/C do guia GPH.SIPA/RSRSR3-CC (sistema de gestão)}}\\
+\toprule
+\textbf{\revnverde{Dimensão}} & \textbf{\revnverde{O guia}}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\revnverde{Dimensão}} & \textbf{\revnverde{O guia}}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\revrow{\revnverde{\textbf{Função}} & \revnverde{Orientar decisões de gestão de projetos de gêmeos digitais do R3, com escolhas proporcionais, responsáveis e evidências}\\[3pt]}
+\revrow{\revnverde{\textbf{Estrutura}} & \revnverde{Quatro concentrações e onze domínios (Tabela 15); matriz de 17 escolhas (Tabela 14); dez fichas D1–D10 (Tabelas 16 a 25); três gates (G1–G3); rótulos de condição (Tabela 2)}\\[3pt]}
+\revrow{\revnverde{\textbf{Processo}} & \revnverde{Delimitar (D1, D2), adaptar (matriz e Tabela 3), planejar (D3–D7), executar (D8), monitorar (D9), encerrar (D10) e aprender (revisão do guia, §9.3)}\\[3pt]}
+\revrow{\revnverde{\textbf{Contexto}} & \revnverde{PMBOK 8 [1]; P3C [16]; cooperativa de catadores e rede R3; SRS, programa P3RD e portfólio AEDR; LGPD [7]; PNRS e decretos [9]}\\[3pt]}
+\end{longtable}
+\endgroup
+\end{revblocoX}
+\begin{revblocoX}
+\begingroup\SingleSpacing\small
+\setcounter{table}{8}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*298/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*599/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*103/1000\relax}@{}}
+\caption[{Modelo PISO como leitura do valor do guia [6, 16, §8.2]}]{\revnverde{Modelo PISO como leitura do valor do guia [6, 16, §8.2]}}\\
+\toprule
+\textbf{\revnverde{Etapa PISO (material da disciplina)}} & \textbf{\revnverde{Leitura no guia}} & \textbf{\revnverde{Fichas}}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\revnverde{Etapa PISO (material da disciplina)}} & \textbf{\revnverde{Leitura no guia}} & \textbf{\revnverde{Fichas}}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\revrow{\revnverde{\textbf{P} Procura (obtenção)} & \revnverde{Necessidade, antes de coletar dados: quem precisa de quê, quem é afetado} & \revnverde{D1, D2}\\[3pt]}
+\revrow{\revnverde{\textbf{I} Industrialização (processo, transformação)} & \revnverde{Transformação da necessidade em plano: escopo, privacidade, prazo, custo e recursos, riscos, comunicação} & \revnverde{D3–D7}\\[3pt]}
+\revrow{\revnverde{\textbf{S} Solução (produto)} & \revnverde{Incremento DSQ executado e verificado} & \revnverde{D8, D9}\\[3pt]}
+\revrow{\revnverde{\textbf{O} Oferta (provisão, transação)} & \revnverde{Valor entregue à cooperativa e aos parceiros: transição, aceite, transparência e destino dos dados} & \revn{D10}\\[3pt]}
+\end{longtable}
+\endgroup
+\end{revblocoX}
+\begin{revblocoX}
+\revnverde{O PISO é uma lente de leitura. A P3C [16, §8.2] adverte que a associação é uma síntese didática, sem equivalência normativa com áreas de foco ou códigos de Governança; o modelo não cria sequência obrigatória nem processo adicional, nem substitui as cinco áreas de foco. A correspondência com as fichas é leitura deste guia [ADAPT].}
 
 \end{revblocoX}
 \textbf{Configurações implementáveis} [R3, P2B]. O gêmeo evolui por uma cadeia de configurações, cada uma compatível com o estado do real em seu instante:
 
-\begingroup\SingleSpacing\small
+\begin{revblocoX}
+\begingroup\SingleSpacing\footnotesize
+\setcounter{table}{9}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*264/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*136/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*399/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*202/1000\relax}@{}}
+\caption[{Cadeia de configurações implementáveis do gêmeo digital do R3 [R3, P2B]}]{\revnverde{Cadeia de configurações implementáveis do gêmeo digital do R3 [R3, P2B]}}\\
 \toprule
 \textbf{Configuração} & \textbf{Nível de integração} & \textbf{Critério para avançar} & \textbf{Gestão}\\
 \midrule
@@ -352,12 +486,15 @@ DSQ3 — gêmeo em rede & Gêmeo & Acordo entre cooperativas e com o SLU & Progr
 DSQn — referência do futuro desejado & Gêmeo & Revisão contínua das metas com as cooperativas & Portfólio AEDR\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \textbf{Agentes de IA} [R3, P2B]: A1 assistente da cooperativa (responde, não decide); A2 pesagem, estoque e prestação de contas (trilha de auditoria; divergências validadas por pessoa); A3 planejamento e otimização (recomenda, não ordena; aprovação da coordenação ou da assembleia); A4 rede de cooperativas, MAGS (aprendizado federado, sem troca de dados brutos).
 
 \subsection{Atores e fronteiras}
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{10}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*256/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*439/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*305/1000\relax}@{}}
+\caption[{Atores do R3, papel e posição no projeto [2, 3]}]{\revnverde{Atores do R3, papel e posição no projeto [2, 3]}}\\
 \toprule
 \textbf{Ator} & \textbf{Papel em relação ao R3} & \textbf{Posição para o projeto}\\
 \midrule
@@ -381,7 +518,7 @@ Universidade e equipe do projeto & Desenvolve e implanta o gêmeo & Equipe e for
 ANPD e encarregado de dados & Autoridade e função de privacidade & Parte interessada de conformidade\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \textbf{Fronteira do guia.} Entra: projetos que concebem, implantam, evoluem ou encerram um gêmeo digital (qualquer DSQ) para o R3. Fica fora: a operação diária do galpão (escala, alocação na esteira), que o R3 trata como \textit{operações}, e os projetos dos outros componentes (DM, R2, DS), com os quais só se definem \textbf{interfaces}.
 
 \subsection{Fluxos de material, de dados e interfaces}
@@ -425,14 +562,14 @@ ANPD e encarregado de dados & Autoridade e função de privacidade & Parte inter
 \end{enumerate}
 \section[Leitura da consolidação GPH.SIPA (P3C)]{\texorpdfstring{\revn{Leitura da consolidação GPH.SIPA (P3C)}\revo{Leitura da base GPH.SIPA-P4A}}{Leitura da consolidação GPH.SIPA (P3C)}}
 \subsection{O que o PMBOK 8 fornece}
-O PMBOK 8 reúne seis princípios (1AHV visão holística; 2FOV foco em valor; 3QPD qualidade embutida; 4BAL liderança responsável; 5SPA sustentabilidade integrada; 6BEC cultura empoderada), cinco áreas de foco (iniciação, planejamento, execução, monitoramento e controle, encerramento) e sete domínios de desempenho com 40 processos: Governança (9), Escopo (6), Cronograma (3), Finanças (4), Partes Interessadas (7), Recursos (5) e Riscos (6) [1, 5]. O capítulo 3 do \textit{Guide} trata da adaptação: \revn{o que adaptar (ciclo de vida e abordagem, processos, engajamento), cinco operações sobre processos (adicionar, modificar, remover, combinar, alinhar), um processo de quatro passos (Tabela 1a) e diagnósticos para reavaliar escolhas [1, \textit{Guide} cap.}\revo{o que adaptar (ciclo de vida e abordagem, processos, engajamento), cinco operações sobre processos (adicionar, modificar, remover, combinar, alinhar), um processo de quatro passos e diagnósticos para reavaliar escolhas [1, \textit{Guide} cap.} 3].
+O PMBOK 8 reúne seis princípios (1AHV visão holística; 2FOV foco em valor; 3QPD qualidade embutida; 4BAL liderança responsável; 5SPA sustentabilidade integrada; 6BEC cultura empoderada), cinco áreas de foco (iniciação, planejamento, execução, monitoramento e controle, encerramento) e sete domínios de desempenho com 40 processos: Governança (9), Escopo (6), Cronograma (3), Finanças (4), Partes Interessadas (7), Recursos (5) e Riscos (6) [1, 5]. O capítulo 3 do \textit{Guide} trata da adaptação: \revnverde{o que adaptar (ciclo de vida e abordagem, processos, engajamento), cinco operações sobre processos (adicionar, modificar, remover, combinar, alinhar), um processo de quatro passos (Tabela 3) e diagnósticos para reavaliar escolhas [1, \textit{Guide} cap.}\revo{o que adaptar (ciclo de vida e abordagem, processos, engajamento), cinco operações sobre processos (adicionar, modificar, remover, combinar, alinhar), um processo de quatro passos e diagnósticos para reavaliar escolhas [1, \textit{Guide} cap.} 3].
 
 O PMBOK 8 \textbf{não menciona gêmeo digital} [5]. Ele fornece a estrutura de gestão; a especificidade do R3 e do gêmeo vem deste guia.
 
 \subsection[O que a P3C acrescenta]{\texorpdfstring{\revn{O que a P3C acrescenta}\revo{O que a base SIPA acrescenta}}{O que a P3C acrescenta}}
-\begingroup\SingleSpacing\small
-\setcounter{table}{2}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*215/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*154/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*382/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*250/1000\relax}@{}}
+\begingroup\SingleSpacing\footnotesize
+\setcounter{table}{11}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*229/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*149/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*360/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*261/1000\relax}@{}}
 \caption[{Elementos da consolidação GPH.SIPA (P3C), fonte e decisão de uso no R3}]{\revn{Elementos da consolidação GPH.SIPA (P3C), fonte e decisão de uso no R3}\revo{Elementos da base GPH.SIPA-P4A, fonte e decisão de uso no R3}}\\
 \toprule
 \textbf{Elemento} & \textbf{Fonte e rótulo} & \textbf{Decisão no R3} & \textbf{Motivo}\\
@@ -455,12 +592,12 @@ Cinco áreas de foco & PMBOK 8 [PMI] & \textbf{Mantidas}; ciclo repetido a cada 
 \revrowold{Inovação (concentração Meios: finanças e recursos) & Material SIPA [LENTE] & \textbf{Acrescentada como critério} em Finanças e Recursos (prontidão tecnológica por configuração, P\&D versus implantação) & Cada DSQ tem maturidade diferente\\[3pt]}
 \revrowold{Análise de negócios com decisões ajustadas a riscos (concentração Consolidação: governança) & Material SIPA [LENTE] & \textbf{Acrescentada como critério} em Governança (decisão de iniciar, de avançar e de mudar) & O guia precisa dizer quando vale iniciar e avançar\\[3pt]}
 \revn{Quatro concentrações (CO, BI, ME, WH)}\revo{Quatro concentrações (Consolidação, Nascimento, Meios, Quem)} & \revn{P3C [P3C]; agrupamento da disciplina, não taxonomia do PMI}\revo{Disciplina; agrupamento analítico, não do PMI [5]} & \textbf{Mantidas} para organizar a leitura & \revn{Facilitam a integração entre os domínios SIPA}\revo{Facilitam a integração entre grupos SIPA}\\[3pt]
-\revrow{\revn{Privacidade P+, concentração WH/Quem: oito processos PV01–PV08} & \revn{P3C [P3C]; origem no colégio P3B-P [15], que unificou DS1, R31 (P1–P8 da P3A do grupo) e DM1} & \revn{\textbf{Acrescentados} como processos de projeto, com gates, \textbf{na ordem consolidada}; \textbf{combinados} a Partes Interessadas e Riscos} & \revn{Dados de cooperados, imagens e moradores; o RIPD precede DSQ2 [R3]; PV08 fecha o encerramento}\\[3pt]}
-\revrow{\revn{Inclusões e alterações nos 13 processos de Partes Interessadas e Riscos} & \revn{P3B-P, §8 [15] [P3C]} & \revn{\textbf{Modificados} conforme Tabela 8} & \revn{Titulares fora do projeto; dano à pessoa como critério de risco}\\[3pt]}
-\revrow{\revn{Sustentabilidade S+, concentração BI/Nascimento: SU01–SU07} & \revn{P3C [P3C]} & \revn{\textbf{Aplicados seletivamente:} SU03 e SU04 (requisito, indicador e linha de base no escopo e no cronograma), SU06 e SU07; SU01, SU02 e SU05 só se o projeto exigir} & \revn{A função do R3 é sustentável; falta torná-la mensurável no projeto sem duplicar a estrutura analítica}\\[3pt]}
-\revrow{\revn{Inovação I+, concentração ME/Meios: I01–I04} & \revn{P3C [P3C]} & \revn{\textbf{Aplicados:} I01 e I02 (perfil e plano por DSQ), I03 (fundos e capacidades por estágio), I04 (portão de prontidão: recomenda, a Governança decide); execução e encerramento ficam nos processos nativos} & \revn{Cada DSQ tem maturidade diferente; I+ não cria processo em execução nem em encerramento}\\[3pt]}
-\revrow{\revn{Análise de Negócios A+, concentração CO/Consolidação: A01–A04 (arquitetura H4E provisória)} & \revn{P3C [P3C]; minuta V04} & \revn{\textbf{Aplicados como complemento condicional:} A01 em G1, A02 no plano, A03 em mudança material e em G3, A04 no encerramento; \textbf{dispensáveis} se o \textit{business case}, o plano integrado e os registros nativos bastam} & \revn{O guia precisa dizer quando vale iniciar e avançar; a P3C não cria nova alçada de aprovação}\\[3pt]}
-\revrow{\revn{31 interfaces em seis pares e cinco fluxos F04-01 a F04-05} & \revn{P3C, §§13–14 [P3C]} & \revn{\textbf{Aplicados} como pontos de checagem entre domínios (Tabela 5a)} & \revn{Troca de informação entre S, I, P e A sem processo novo}\\[3pt]}
+\revrow{\revn{Privacidade P+, concentração WH/Quem: oito processos PV01–PV08} & \revnverde{P3C [P3C]; origem no colégio P3B-P [15] (grupos DS1, R31 e DM1)} & \revn{\textbf{Acrescentados} como processos de projeto, com gates, \textbf{na ordem consolidada}; \textbf{combinados} a Partes Interessadas e Riscos} & \revn{Dados de cooperados, imagens e moradores; o RIPD precede DSQ2 [R3]; PV08 fecha o encerramento}\\[3pt]}
+\revrow{\revn{Inclusões e alterações nos 13 processos de Partes Interessadas e Riscos} & \revn{P3B-P, §8 [15] [P3C]} & \revnverde{\textbf{Modificados} conforme Tabela 31} & \revn{Titulares fora do projeto; dano à pessoa como critério de risco}\\[3pt]}
+\revrow{\revnverde{Sustentabilidade S+ (BI/Nascimento): SU01–SU07} & \revn{P3C [P3C]} & \revnverde{\textbf{Aplicados seletivamente:} SU03, SU04, SU06 e SU07; os demais só se o projeto exigir (Tabela 27)} & \revnverde{Tornar mensurável a função sustentável do R3 sem duplicar a estrutura analítica}\\[3pt]}
+\revrow{\revnverde{Inovação I+ (ME/Meios): I01–I04} & \revn{P3C [P3C]} & \revnverde{\textbf{Aplicados:} perfil e plano por DSQ (I01, I02), fundos por estágio (I03) e portão de prontidão (I04: recomenda; a Governança decide)} & \revn{Cada DSQ tem maturidade diferente; I+ não cria processo em execução nem em encerramento}\\[3pt]}
+\revrow{\revnverde{Análise de Negócios A+ (CO/Consolidação): A01–A04 (H4E provisória)} & \revn{P3C [P3C]; minuta V04} & \revnverde{\textbf{Complemento condicional:} A01 em G1, A02 no plano, A03 em mudança material e em G3, A04 no encerramento; \textbf{dispensáveis} se os registros nativos bastam (Tabela 27)} & \revnverde{O guia diz quando vale iniciar e avançar; a P3C não cria nova alçada de aprovação}\\[3pt]}
+\revrow{\revn{31 interfaces em seis pares e cinco fluxos F04-01 a F04-05} & \revn{P3C, §§13–14 [P3C]} & \revnverde{\textbf{Aplicados} como pontos de checagem entre domínios (Tabela 28)} & \revn{Troca de informação entre S, I, P e A sem processo novo}\\[3pt]}
 \revrow{\revn{Teste de não redundância e regra de veto} & \revn{P3C, §15 [P3C]} & \revn{\textbf{Adotados} como filtro das 17 escolhas e dos complementos} & \revn{Evita burocracia numa cooperativa com pouca folga}\\[3pt]}
 Gêmeo do sistema e gêmeo do projeto & P2B; P3A [R3] & \textbf{Acrescentada} a regra de dois níveis: o gêmeo do sistema alimenta o registro de riscos do projeto & Projeto de gêmeo gera e consome dados sobre si mesmo\\[3pt]
 \end{longtable}
@@ -472,20 +609,22 @@ Gêmeo do sistema e gêmeo do projeto & P2B; P3A [R3] & \textbf{Acrescentada} a 
 \subsection{Lacunas e conflitos a validar}
 \begin{revblocoX}
 \begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
-\revit{\item \revn{\textbf{Proposta acadêmica.} A P3C não altera o PMBOK 8; os 23 processos e os códigos globais são propostas. Os códigos globais da P3B (por exemplo, IN03/PV01) foram reatribuídos na P3C (IN06/PV01); este guia usa os códigos de origem (SU, I, PV, A) e, na Tabela 6, o código global provisório da P3C. \textbf{Validar} se o colégio alterar a numeração.}}
+\revit{\item \revnverde{\textbf{Proposta acadêmica.} A P3C não altera o PMBOK 8; os 23 processos e os códigos globais são propostas. Os códigos globais da P3B (por exemplo, IN03/PV01) foram reatribuídos na P3C (IN06/PV01); este guia usa os códigos de origem (SU, I, PV, A) e, na Tabela 29, o código global provisório da P3C. \textbf{Validar} se o colégio alterar a numeração.}}
 \revit{\item \revn{\textbf{Análise de Negócios provisória.} A arquitetura H4E (A01–A04) é hipótese de redação, de uma minuta sem homologação coletiva final [16]; o guia a trata como complemento dispensável.}}
 \revit{\item \revn{\textbf{Pendências da P3C com efeito no R3.} Das doze questões técnicas da P3C [16, §19], afetam este guia: P04-02 (indicador de sustentabilidade, granularidade, finalidade e retenção), P04-04 (mudanças e risco residual ao titular), P04-05 (encerramento com GO09), P04-06 (aquisições e recursos) e P04-12 (verificações jurídicas de P+). O guia as registra como pontos de atenção, sem resolvê-las.}}
 \revit{\item \revn{\textbf{Princípios.} A P3C relaciona os seis princípios aos quatro domínios por evidência textual, sem nota agregada; este guia usa os seis princípios do PMBOK 8, sem criar novos.}}
-\revit{\item \revn{\textbf{Ordem dos processos de Privacidade.} PV05 (implementar controles e tratar incidentes) e PV06 (gerir transparência e direitos) trocaram de lugar em relação a P6 e P5 da P3A; o guia usa a ordem consolidada (§7.1).}}
-\revit{\item \revn{\textbf{Conflito potencial de nomenclatura.} O código do componente aparece como RSRSR3-CC/DSRSR3-CC (P2) e SRSR3.SIPA-CC/DSRSR3.SIPA-CC (identificação do grupo); este relatório usa o primeiro par para os sistemas e o código de grupo apenas na identificação.}}
+\revit{\item \revnverde{\textbf{Nomenclatura do componente.} O código aparece como RSRSR3-CC/DSRSR3-CC (P2), SRSR3.SIPA-CC/DSRSR3.SIPA-CC (identificação do grupo) e GPH.SIPA/RSRSR3-CC (guia, material da disciplina [18]); este relatório usa o primeiro par para os sistemas e GPH.SIPA/RSRSR3-CC para o guia.}}
 \end{enumerate}
 \end{revblocoX}
 \section{Critérios de adaptação sob medida para o R3}
 \subsection{Variáveis do PMBOK 8 lidas para o R3}
-O \textit{Guide} lista variáveis que influenciam a adaptação: criticidade, escala, duração, complexidade, padrões do setor, cultura, número de partes interessadas e maturidade em gestão de projetos [1, \textit{Guide} §3.2]. A tabela as lê para o R3.
+O \textit{Guide} lista variáveis que influenciam a adaptação: criticidade, escala, duração, complexidade, padrões do setor, cultura, número de partes interessadas e maturidade em gestão de projetos [1, \textit{Guide} §3.2]. \revnverde{A Tabela 13 as lê para o R3.}\revo{A tabela as lê para o R3.}
 
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{12}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*158/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*472/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*370/1000\relax}@{}}
+\caption[{Variáveis do PMBOK 8 lidas para o R3 e efeito na gestão [1, Guide §3.2]}]{\revnverde{Variáveis do PMBOK 8 lidas para o R3 e efeito na gestão [1, \textit{Guide} §3.2]}}\\
 \toprule
 \textbf{Variável} & \textbf{Leitura típica no R3} & \textbf{Efeito na gestão}\\
 \midrule
@@ -508,17 +647,17 @@ Partes interessadas & Muitas e heterogêneas (catadores, SLU, compradores, morad
 Maturidade & Baixa a média em gestão de projetos e em dados & Modelos prontos, treinamento, apoio da universidade\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \subsection{Ciclo de vida e abordagem}
-\textbf{Escolha} [ADAPT]: abordagem \textbf{híbrida} por configuração. Dentro de cada DSQ, planejamento preditivo para o que é regulado ou de alto custo de erro (inventário de dados, RIPD, requisitos legais, cronograma de marcos), e entrega adaptativa e incremental para o que depende de aprendizado de campo (calibração, interface, treinamento). Cada DSQ é um \textbf{incremento} com os cinco focos. O PMBOK 8 apresenta a combinação preditiva/adaptativa como abordagem híbrida e aceita sua escolha por critérios do produto, da equipe e da cultura [1, \textit{Standard} cap. 4; \textit{Guide} §3.4]. \revn{Esta escolha cumpre o passo 1 do processo de adaptação (Tabela 1a).}
+\textbf{Escolha} [ADAPT]: abordagem \textbf{híbrida} por configuração. Dentro de cada DSQ, planejamento preditivo para o que é regulado ou de alto custo de erro (inventário de dados, RIPD, requisitos legais, cronograma de marcos), e entrega adaptativa e incremental para o que depende de aprendizado de campo (calibração, interface, treinamento). Cada DSQ é um \textbf{incremento} com os cinco focos. O PMBOK 8 apresenta a combinação preditiva/adaptativa como abordagem híbrida e aceita sua escolha por critérios do produto, da equipe e da cultura [1, \textit{Standard} cap. 4; \textit{Guide} §3.4]. \revnverde{Esta escolha cumpre o passo 1 do processo de adaptação (Tabela 3).}
 
-\textbf{Hierarquia de gestão} [R3, P2B]: a escala do dia e a alocação na esteira são \textbf{operações}; a implantação de cada DSQ é \textbf{projeto}; a rede de cooperativas e os contratos são o \textbf{programa} P3RD; a prioridade de investimento é o \textbf{portfólio} AEDR. O guia regula o nível \textit{projeto} e declara suas interfaces com os outros três.
+\textbf{Hierarquia de gestão} [R3, P2B]: \revnverde{o guia regula o nível \textit{projeto} e declara suas interfaces com operação, programa e portfólio (Tabela 6).}\revo{a escala do dia e a alocação na esteira são \textbf{operações}; a implantação de cada DSQ é \textbf{projeto}; a rede de cooperativas e os contratos são o \textbf{programa} P3RD; a prioridade de investimento é o \textbf{portfólio} AEDR. O guia regula o nível \textit{projeto} e declara suas interfaces com os outros três.}
 
 \subsection{Matriz central: característica do R3 \sRarr{} adaptação \sRarr{} prática \sRarr{} responsável \sRarr{} evidência}
 Esta é a matriz que mostra o que é “sob medida”. A coluna \textit{Operação} usa as cinco do \textit{Guide}: \textbf{A}dicionar, \textbf{M}odificar, \textbf{R}emover, \textbf{C}ombinar, \textbf{L}inhar (alinhar). Responsáveis são papéis, não pessoas; a atribuição real cabe ao projeto.
 
 \begingroup\SingleSpacing\footnotesize
-\setcounter{table}{3}
+\setcounter{table}{13}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*48/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*176/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*184/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*59/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*176/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*176/1000\relax}@{}}
 \caption[{Matriz de adaptação do guia R3}]{Matriz de adaptação do guia R3}\\
 \toprule
@@ -554,6 +693,44 @@ Esta é a matriz que mostra o que é “sob medida”. A coluna \textit{Operaç�
 \endgroup
 As 17 linhas cobrem as cinco operações: adicionar (2, 3, 8, 9, 13, 14, 15), modificar (1, 4, 5, 7, 12), remover (16), combinar (11, 17) e alinhar (6, 10). Nenhuma operação dispensa exigência legal ou contratual [1, \textit{Guide} §3.3]. \revn{Aplicado o teste de não redundância (§3.2), as linhas 13 a 15 acrescentam \textbf{critérios e gates} a processos nativos, não processos novos.}
 
+\begin{revblocoX}
+\subsection[As quatro concentrações e os onze domínios no R3]{\texorpdfstring{\revnverde{As quatro concentrações e os onze domínios no R3}}{As quatro concentrações e os onze domínios no R3}}
+\end{revblocoX}
+\begin{revblocoX}
+\revnverde{A P3C reúne os sete domínios do PMBOK 8 e os quatro domínios SIPA em quatro concentrações: Nascimento (BI), Meios (ME), Quem (WH) e Consolidação (CO) [16, §8.1]. A Tabela 15 lê cada um dos onze domínios para o R3. Os domínios marcados [P3C] são os SIPA; os demais são nativos [PMI].}
+
+\end{revblocoX}
+\begin{revblocoX}
+\begingroup\SingleSpacing\footnotesize
+\setcounter{table}{14}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*158/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*275/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*296/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*92/1000\relax}@{}}
+\caption[{Quatro concentrações e onze domínios: característica do R3, adaptação e fichas}]{\revnverde{Quatro concentrações e onze domínios: característica do R3, adaptação e fichas}}\\
+\toprule
+\textbf{\revnverde{Concentração}} & \textbf{\revnverde{Domínio}} & \textbf{\revnverde{Característica própria do R3}} & \textbf{\revnverde{Adaptação}} & \textbf{\revnverde{Fichas}}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\revnverde{Concentração}} & \textbf{\revnverde{Domínio}} & \textbf{\revnverde{Característica própria do R3}} & \textbf{\revnverde{Adaptação}} & \textbf{\revnverde{Fichas}}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\revrow{\revnverde{\textbf{Nascimento} (BI)} & \revnverde{Escopo} & \revnverde{Inclusão produtiva é filtro de projeto} & \revnverde{Exclusões explícitas; conciliação de pesagem (linhas 2, 9)} & \revnverde{D3, D9}\\[3pt]}
+\revrow{ & \revnverde{Cronograma} & \revnverde{Evolução por cadeia DSQ; projeto pequeno} & \revnverde{Marcos = critérios de avanço; planos combinados (7, 17)} & \revnverde{D5, D9}\\[3pt]}
+\revrow{ & \revnverde{Sustentabilidade [P3C]} & \revnverde{Propósito socioambiental: desvio de aterro e renda} & \revnverde{SU03 e SU04 no escopo e no cronograma; SU06 e SU07 (13)} & \revn{D3, D5, D9, D10}\\[3pt]}
+\revrow{\revnverde{\textbf{Meios} (ME)} & \revnverde{Finanças} & \revnverde{Recursos restritos; renda variável} & \revnverde{Orçamento por DSQ, com reserva e custo de privacidade (5)} & \revnverde{D5}\\[3pt]}
+\revrow{ & \revnverde{Recursos} & \revnverde{Baixa maturidade digital; saber tácito; conectividade limitada} & \revnverde{Incrementos simples, treinamento e captura de conhecimento (4, 12)} & \revnverde{D5, D8, D10}\\[3pt]}
+\revrow{ & \revnverde{Inovação [P3C]} & \revnverde{Maturidade tecnológica desigual entre DSQ} & \revnverde{Ficha de prontidão; I01–I04 (14)} & \revn{D1, D5, D9}\\[3pt]}
+\revrow{\revnverde{\textbf{Quem} (WH)} & \revnverde{Partes Interessadas} & \revnverde{Autogestão; rede multiorganizacional; titulares fora do projeto} & \revnverde{Autoridade local; acordos de dados e de papéis (1, 3, 6)} & \revnverde{D2, D7, D8}\\[3pt]}
+\revrow{ & \revnverde{Riscos} & \revnverde{Gêmeo do sistema e do projeto; dano à pessoa} & \revnverde{Dados do sistema alimentam o registro de riscos; escala com dano ao titular (11)} & \revnverde{D6, D9}\\[3pt]}
+\revrow{ & \revnverde{Privacidade [P3C]} & \revnverde{Dados de cooperados, imagens e moradores} & \revnverde{PV01–PV08 com gates (3, 10)} & \revnverde{D2, D4, D6–D10}\\[3pt]}
+\revrow{\revnverde{\textbf{Consolidação} (CO)} & \revnverde{Governança} & \revnverde{A assembleia decide; agentes recomendam, não decidem; nem todo projeto compra} & \revnverde{Autoridade local; decisão humana registrada; gates (1, 8, 16)} & \revnverde{D1, D8, D9, D10}\\[3pt]}
+\revrow{ & \revnverde{Análise de Negócios [P3C]} & \revnverde{Decisões sob incerteza e recursos limitados} & \revnverde{Gate “vale iniciar ou avançar?” com critério de risco; A01–A04 dispensáveis (15)} & \revn{D1, D6, D9, D10}\\[3pt]}
+\end{longtable}
+\endgroup
+\end{revblocoX}
 \section{O guia: dez decisões de gestão ao longo do projeto R3}
 Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, entradas, ações, saídas e evidências, critério de decisão e motivo da adaptação. As fichas seguem a ordem do projeto e podem ser repetidas a cada configuração DSQ. Não são processos novos do PMBOK 8: \revn{agrupam processos oficiais [PMI] e, onde indicado, processos propostos [P3C].}\revo{agrupam processos oficiais [PMI] e, onde indicado, processos propostos [P3A].} Entradas e saídas são exemplos para adaptação, não exigências.
 
@@ -588,8 +765,11 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \end{figure}
 \subsection*{D1 — Delimitar o projeto e decidir se vale iniciar (G1)}
 \addcontentsline{toc}{subsection}{D1 — Delimitar o projeto e decidir se vale iniciar (G1)}
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{15}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*853/1000\relax}@{}}
+\caption[{Ficha D1: Delimitar o projeto e decidir se vale iniciar (G1)}]{\revnverde{Ficha D1: Delimitar o projeto e decidir se vale iniciar (G1)}}\\
 \toprule
 \textbf{Campo} & \textbf{Conteúdo}\\
 \midrule
@@ -605,18 +785,21 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \textbf{Objetivo} & Definir qual incremento do gêmeo (qual DSQ, em que cooperativa) será tratado e decidir, com critério explícito, se vale iniciar.\\[3pt]
 \textbf{Quando} & Antes de qualquer planejamento detalhado; repetir a cada novo DSQ ou projeto.\\[3pt]
 \textbf{Responsável} & Coordenação ou assembleia da cooperativa (decide); gerente do projeto (prepara); universidade (apoio técnico).\\[3pt]
-\textbf{Entradas} & Necessidade e lacuna observadas; descrição FSPC do componente (Tabela 2); restrições legais; recursos disponíveis (ou ausência).\\[3pt]
+\textbf{Entradas} & Necessidade e lacuna observadas; \revnverde{descrição FSPC do componente (Tabela 7);}\revo{descrição FSPC do componente (Tabela 2);} restrições legais; recursos disponíveis (ou ausência).\\[3pt]
 \textbf{Ações} & Escolher uma DSQ como fronteira; levantar alternativas; estimar esforço e riscos em ordem de grandeza; avaliar prontidão tecnológica; declarar hipóteses onde não houver patrocinador, orçamento ou autorização.\\[3pt]
 \textbf{Saídas / evidências} & Registro do gate G1 (decisão, critério, data, decisores); lista de hipóteses; delimitação do projeto.\\[3pt]
 \textbf{Critério de decisão} & A necessidade é verificável? Há alternativa mais simples? O risco a pessoas (dados, renda) é aceitável com os controles previstos? Há responsável para sustentar os benefícios? Se qualquer resposta for “não sei”, iniciar só um incremento de aprendizado.\\[3pt]
 \textbf{Motivo da adaptação} & Cooperativas têm pouca folga financeira e decidem em assembleia; \revn{o gate fundamenta um termo de abertura enxuto e traz a análise de negócios ajustada a risco (A01 e I01 [P3C], dispensáveis se o \textit{business case} e o termo de abertura já bastarem).}\revo{o gate fundamenta um termo de abertura enxuto e traz a análise de negócios ajustada a risco [LENTE].} \textbf{Operação:} modificar \textit{Initiate Project or Phase} (linha 1) e adicionar o gate (linha 15).\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \subsection*{D2 — Identificar partes interessadas e titulares de dados}
 \addcontentsline{toc}{subsection}{D2 — Identificar partes interessadas e titulares de dados}
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{16}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*853/1000\relax}@{}}
+\caption[{Ficha D2: Identificar partes interessadas e titulares de dados}]{\revnverde{Ficha D2: Identificar partes interessadas e titulares de dados}}\\
 \toprule
 \textbf{Campo} & \textbf{Conteúdo}\\
 \midrule
@@ -639,11 +822,14 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \textbf{Motivo da adaptação} & O R3 trata dado de cooperado, imagem e, por retorno de rota, informação ligada a domicílios; \revn{a distinção entre parte interessada e titular é essencial [P3C]. \textbf{Operação:} adicionar PV01 e alterar \textit{Identify Stakeholders} (linha 3).}\revo{a distinção entre parte interessada e titular é essencial [P3A]. \textbf{Operação:} adicionar P1 e alterar \textit{Identify Stakeholders} (linha 3).}\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \subsection*{D3 — Definir escopo e requisitos com filtro de inclusão}
 \addcontentsline{toc}{subsection}{D3 — Definir escopo e requisitos com filtro de inclusão}
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{17}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*853/1000\relax}@{}}
+\caption[{Ficha D3: Definir escopo e requisitos com filtro de inclusão}]{\revnverde{Ficha D3: Definir escopo e requisitos com filtro de inclusão}}\\
 \toprule
 \textbf{Campo} & \textbf{Conteúdo}\\
 \midrule
@@ -666,11 +852,14 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \textbf{Motivo da adaptação} & O R3 elimina a vigilância individual (o artigo de referência previa luvas e câmera por trabalhador; o grupo redesenhou para métricas por posto) [2, 3]. \textbf{Operação:} adicionar exclusões (linha 2), indicadores (linha 13) e requisito de qualidade (linha 9). \revn{\textbf{P3C:} SU03 e SU04 integram indicador e linha de base ao escopo e ao cronograma, sem duplicar a estrutura analítica do projeto.}\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \subsection*{D4 — Planejar privacidade e avaliar impacto (G2)}
 \addcontentsline{toc}{subsection}{D4 — Planejar privacidade e avaliar impacto (G2)}
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{18}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*853/1000\relax}@{}}
+\caption[{Ficha D4: Planejar privacidade e avaliar impacto (G2)}]{\revnverde{Ficha D4: Planejar privacidade e avaliar impacto (G2)}}\\
 \toprule
 \textbf{Campo} & \textbf{Conteúdo}\\
 \midrule
@@ -693,11 +882,14 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \textbf{Motivo da adaptação} & Imagens da esteira e dados de produção por posto podem reidentificar pessoas ou virar instrumento de pressão. \revn{\textbf{Operação:} adicionar PV02–PV04 como gate (linha 3).}\revo{\textbf{Operação:} adicionar P2–P4 como gate (linha 3).}\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \subsection*{D5 — Planejar prazo, custos e recursos por configuração}
 \addcontentsline{toc}{subsection}{D5 — Planejar prazo, custos e recursos por configuração}
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{19}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*853/1000\relax}@{}}
+\caption[{Ficha D5: Planejar prazo, custos e recursos por configuração}]{\revnverde{Ficha D5: Planejar prazo, custos e recursos por configuração}}\\
 \toprule
 \textbf{Campo} & \textbf{Conteúdo}\\
 \midrule
@@ -717,14 +909,17 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \textbf{Ações} & \textit{Develop Schedule} com marcos = critérios de avanço (registros completos, calibração com erro aceito, acordo de rede); \textit{Estimate Costs} e \textit{Develop Budget} por DSQ, com reserva e linha de custo de privacidade (RIPD, treinamento, atendimento a titulares); \textit{Estimate Resources} com ficha de prontidão tecnológica; combinar planos de escopo e cronograma quando o projeto for pequeno.\\[3pt]
 \textbf{Saídas / evidências} & Cronograma de marcos; orçamento por DSQ com reserva; plano de recursos; ficha de prontidão.\\[3pt]
 \textbf{Critério de decisão} & O orçamento cobre o ciclo completo dos dados (inclusive descarte)? O recurso técnico estará disponível após a transição?\\[3pt]
-\textbf{Motivo da adaptação} & A renda da cooperativa varia; \revn{custos escondidos de privacidade e manutenção inviabilizam a continuidade [P3C; origem P3A].}\revo{custos escondidos de privacidade e manutenção inviabilizam a continuidade [P3A §7.2].} \textbf{Operação:} modificar \textit{Estimate Costs}/\textit{Develop Budget} (linha 5), modificar \textit{Develop Schedule} (linha 7), combinar planos (linha 17), adicionar prontidão (linha 14). \revn{\textbf{P3C:} I03 liga fundos e capacidades ao estágio de prontidão; compras seguem o fluxo F04-02 (Tabela 5a).}\\[3pt]
+\textbf{Motivo da adaptação} & A renda da cooperativa varia; \revn{custos escondidos de privacidade e manutenção inviabilizam a continuidade [P3C; origem P3A].}\revo{custos escondidos de privacidade e manutenção inviabilizam a continuidade [P3A §7.2].} \textbf{Operação:} modificar \textit{Estimate Costs}/\textit{Develop Budget} (linha 5), modificar \textit{Develop Schedule} (linha 7), combinar planos (linha 17), adicionar prontidão (linha 14). \revnverde{\textbf{P3C:} I03 liga fundos e capacidades ao estágio de prontidão; compras seguem o fluxo F04-02 (Tabela 28).}\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \subsection*{D6 — Planejar riscos e respostas}
 \addcontentsline{toc}{subsection}{D6 — Planejar riscos e respostas}
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{20}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*853/1000\relax}@{}}
+\caption[{Ficha D6: Planejar riscos e respostas}]{\revnverde{Ficha D6: Planejar riscos e respostas}}\\
 \toprule
 \textbf{Campo} & \textbf{Conteúdo}\\
 \midrule
@@ -744,14 +939,17 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \textbf{Ações} & \textit{Plan Risk Management} com escala de impacto que inclua dano ao titular e rendimento do catador; \textit{Identify Risks} com categorias de privacidade (causa, evento, consequência para a pessoa); \textit{Perform Risk Analysis}; \textit{Plan Risk Responses} (incluindo aceitação de risco residual com responsável nomeado); ligar o registro de riscos do projeto aos indicadores do gêmeo do sistema.\\[3pt]
 \textbf{Saídas / evidências} & Registro de riscos com gatilhos; escala de impacto; respostas e responsáveis.\\[3pt]
 \textbf{Critério de decisão} & Risco residual alto à pessoa exige decisão registrada da coordenação ou assembleia.\\[3pt]
-\textbf{Motivo da adaptação} & \revn{Risco ao projeto não esgota risco à pessoa [P3C];}\revo{Risco ao projeto não esgota risco à pessoa [P3A];} o gêmeo do sistema produz dados que alimentam o risco do projeto (P2B). \textbf{Operação:} modificar (inclusões da Tabela 8) e combinar (linha 11).\\[3pt]
+\textbf{Motivo da adaptação} & \revn{Risco ao projeto não esgota risco à pessoa [P3C];}\revo{Risco ao projeto não esgota risco à pessoa [P3A];} o gêmeo do sistema produz dados que alimentam o risco do projeto (P2B). \revnverde{\textbf{Operação:} modificar (inclusões da Tabela 31) e combinar (linha 11).}\revo{\textbf{Operação:} modificar (inclusões da Tabela 8) e combinar (linha 11).}\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \subsection*{D7 — Planejar comunicações e engajamento}
 \addcontentsline{toc}{subsection}{D7 — Planejar comunicações e engajamento}
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{21}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*853/1000\relax}@{}}
+\caption[{Ficha D7: Planejar comunicações e engajamento}]{\revnverde{Ficha D7: Planejar comunicações e engajamento}}\\
 \toprule
 \textbf{Campo} & \textbf{Conteúdo}\\
 \midrule
@@ -774,11 +972,14 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \textbf{Motivo da adaptação} & A cultura é de assembleia; a conectividade é limitada; titulares passivos existem fora do projeto. \textbf{Operação:} modificar (linha 4) e alinhar (linha 6).\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \subsection*{D8 — Executar, garantir qualidade e atender direitos}
 \addcontentsline{toc}{subsection}{D8 — Executar, garantir qualidade e atender direitos}
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{22}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*853/1000\relax}@{}}
+\caption[{Ficha D8: Executar, garantir qualidade e atender direitos}]{\revnverde{Ficha D8: Executar, garantir qualidade e atender direitos}}\\
 \toprule
 \textbf{Campo} & \textbf{Conteúdo}\\
 \midrule
@@ -801,11 +1002,14 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \textbf{Motivo da adaptação} & Os agentes recomendam e a cooperativa decide [R3]; a qualidade depende da rastreabilidade da massa. \textbf{Operação:} adicionar regra de decisão humana (linha 8) e qualidade (linha 9).\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \subsection*{D9 — Monitorar, mudar e decidir avançar de DSQ (G3)}
 \addcontentsline{toc}{subsection}{D9 — Monitorar, mudar e decidir avançar de DSQ (G3)}
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{23}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*853/1000\relax}@{}}
+\caption[{Ficha D9: Monitorar, mudar e decidir avançar de DSQ (G3)}]{\revnverde{Ficha D9: Monitorar, mudar e decidir avançar de DSQ (G3)}}\\
 \toprule
 \textbf{Campo} & \textbf{Conteúdo}\\
 \midrule
@@ -825,14 +1029,17 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \textbf{Ações} & \textit{Monitor and Control Project Performance}; \textit{Validate Scope} com os critérios de aceitação; \textit{Monitor Risks} com gatilhos de privacidade; \textit{Assess and Implement Changes} (nova finalidade, novo dado, novo fornecedor voltam a D4); \revn{PV07 revisar eficácia dos controles, incluindo efeito sobre pessoas;}\revo{P7 revisar eficácia dos controles, incluindo efeito sobre pessoas;} indicadores de efetividade do canal de titulares.\\[3pt]
 \textbf{Saídas / evidências} & Registro do gate G3; solicitações de mudança decididas; atualização de planos; relatório de desempenho.\\[3pt]
 \textbf{Critério de decisão} & Avançar se (i) critérios de avanço da DSQ atendidos, (ii) risco residual aceito com responsável, (iii) nenhuma nova finalidade sem avaliação.\\[3pt]
-\textbf{Motivo da adaptação} & O gêmeo evolui em cadeia; cada passo precisa de prova de prontidão. \textbf{Operação:} modificar \textit{Validate Scope} e \textit{Assess and Implement Changes} (linhas 1, 7, 8). \revn{\textbf{P3C:} I04 recomenda e A03 examina a mudança material de premissas; decide a coordenação ou a assembleia, conforme F04-01 e F04-04 (Tabela 5a).}\\[3pt]
+\textbf{Motivo da adaptação} & O gêmeo evolui em cadeia; cada passo precisa de prova de prontidão. \textbf{Operação:} modificar \textit{Validate Scope} e \textit{Assess and Implement Changes} (linhas 1, 7, 8). \revnverde{\textbf{P3C:} I04 recomenda e A03 examina a mudança material de premissas; decide a coordenação ou a assembleia, conforme F04-01 e F04-04 (Tabela 28).}\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \subsection*{D10 — Transitar e encerrar}
 \addcontentsline{toc}{subsection}{D10 — Transitar e encerrar}
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
+\setcounter{table}{24}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-4\tabcolsep)*853/1000\relax}@{}}
+\caption[{Ficha D10: Transitar e encerrar}]{\revnverde{Ficha D10: Transitar e encerrar}}\\
 \toprule
 \textbf{Campo} & \textbf{Conteúdo}\\
 \midrule
@@ -852,40 +1059,76 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \textbf{Ações} & \textit{Close Project or Phase}; \revn{PV08 decidir conservação, transferência ou eliminação de cada conjunto de dados e dos suportes físicos (combinado com o aterro, D);}\revo{P8 decidir conservação, transferência ou eliminação de cada conjunto de dados e dos suportes físicos (combinado com o aterro, D);} transferir operação e manutenção a responsável da cooperativa; \textit{Manage Project Knowledge} (lições, ontologia de materiais); \revn{relatório final no formato do PMBOK 6, item 4.7.3.3 (ver §11).}\revo{relatório final no formato do PMBOK 8 (§2.1.6.9, ver §11).}\\[3pt]
 \textbf{Saídas / evidências} & Registro de destino dos dados e responsabilidades futuras; termo de transição; lições aprendidas; relatório final.\\[3pt]
 \textbf{Critério de decisão} & Encerrar apenas com responsável de operação nomeado e destino de dados decidido.\\[3pt]
-\textbf{Motivo da adaptação} & Encerrar o projeto não encerra o tratamento de dados; o gêmeo continua na operação. \revn{\textbf{Operação:} adicionar PV08 (linha 10) e modificar captura de conhecimento (linha 12). \textbf{P3C:} o encerramento combina SU07, I04, PV08 e A04 sob a decisão de GO09 (F04-05, Tabela 5a).}\revo{\textbf{Operação:} adicionar P8 (linha 10) e modificar captura de conhecimento (linha 12).}\\[3pt]
+\textbf{Motivo da adaptação} & Encerrar o projeto não encerra o tratamento de dados; o gêmeo continua na operação. \revnverde{\textbf{Operação:} adicionar PV08 (linha 10) e modificar captura de conhecimento (linha 12). \textbf{P3C:} o encerramento combina SU07, I04, PV08 e A04 sob a decisão de GO09 (F04-05, Tabela 28).}\revo{\textbf{Operação:} adicionar P8 (linha 10) e modificar captura de conhecimento (linha 12).}\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \section{SIPA no contexto R3}
-\revn{A Tabela 5 mostra como cada domínio SIPA influencia decisões do projeto, com os processos da P3C [16] efetivamente usados. Privacidade tem os oito processos PV01–PV08, apoiados no NIST Privacy Framework [11]; S, I e A entram pelos processos candidatos selecionados na Tabela 3, sob o teste de não redundância.}\revo{A Tabela 5 mostra como cada letra do SIPA influencia decisões do projeto. Privacidade tem processos próprios [P3A], apoiados no NIST Privacy Framework [11]; as demais entram como \textbf{lentes} [LENTE] até confirmação na P3C.} Exemplos referem-se ao galpão e ao gêmeo, \textbf{sem alegar implementação real}.
+\revnverde{A Tabela 26 mostra como cada domínio SIPA influencia decisões do projeto, com os processos da P3C [16] efetivamente usados; os nomes dos processos S+, I+ e A+ estão na Tabela 27. Todos são [P3C] (S reforça 5SPA [PMI]); a evidência de cada decisão está na ficha correspondente. Privacidade tem os oito processos PV01–PV08, apoiados no NIST Privacy Framework [11]; S, I e A entram pelos processos candidatos selecionados na Tabela 12, sob o teste de não redundância.}\revo{A Tabela 5 mostra como cada letra do SIPA influencia decisões do projeto. Privacidade tem processos próprios [P3A], apoiados no NIST Privacy Framework [11]; as demais entram como \textbf{lentes} [LENTE] até confirmação na P3C.} Exemplos referem-se ao galpão e ao gêmeo, \textbf{sem alegar implementação real}.
 
 \begingroup\SingleSpacing\footnotesize
-\setcounter{table}{4}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*155/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*136/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*146/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*158/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*127/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-14\tabcolsep)*99/1000\relax}@{}}
+\setcounter{table}{25}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*158/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*168/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*218/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*277/1000\relax}@{}}
 \caption[{Contribuição de S, I, P e A às decisões do guia}]{Contribuição de S, I, P e A às decisões do guia}\\
 \toprule
-\textbf{Domínio SIPA} & \textbf{\revn{Concentração (P3C) e processos usados}\revo{Concentração (disciplina)}} & \textbf{Decisões influenciadas} & \textbf{Exemplo no galpão/cooperativa} & \textbf{Exemplo no gêmeo digital} & \textbf{Evidência} & \textbf{Condição}\\
+\textbf{Domínio SIPA} & \textbf{\revn{Concentração (P3C) e processos usados}\revo{Concentração (disciplina)}} & \textbf{Decisões influenciadas} & \textbf{Exemplo no galpão/cooperativa} & \textbf{Exemplo no gêmeo digital}\\
 \midrule
 \endfirsthead
 \toprule
-\textbf{Domínio SIPA} & \textbf{\revn{Concentração (P3C) e processos usados}\revo{Concentração (disciplina)}} & \textbf{Decisões influenciadas} & \textbf{Exemplo no galpão/cooperativa} & \textbf{Exemplo no gêmeo digital} & \textbf{Evidência} & \textbf{Condição}\\
+\textbf{Domínio SIPA} & \textbf{\revn{Concentração (P3C) e processos usados}\revo{Concentração (disciplina)}} & \textbf{Decisões influenciadas} & \textbf{Exemplo no galpão/cooperativa} & \textbf{Exemplo no gêmeo digital}\\
 \midrule
 \endhead
 \bottomrule
 \endfoot
 \bottomrule
 \endlastfoot
-\textbf{S} Sustentabilidade & \revn{Nascimento (BI): SU03, SU04, SU06, SU07}\revo{Nascimento (escopo, cronograma)} & \revn{D3, D5, D9, D10}\revo{D3, D5, D9} & Indicador de desvio de aterro e de renda por cooperado entra no critério de aceitação & Painel com massa desviada por material, conciliada com pesagem & Indicador com linha de base ou plano de obtenção & \revn{[P3C] + 5SPA [PMI]}\revo{[LENTE] + 5SPA [PMI]}\\[3pt]
-\textbf{I} Inovação & \revn{Meios (ME): I01–I04}\revo{Meios (finanças, recursos)} & \revn{D1, D5, D9}\revo{D1, D5} & Decidir se o passo é P\&D, protótipo ou implantação; não orçar piloto como produção & Ficha de prontidão por DSQ; \revn{DSQ2 (câmera) com prontidão menor que DSQ1 (registro); I04 recomenda o avanço e a coordenação decide}\revo{DSQ2 (câmera) com prontidão menor que DSQ1 (registro)} & Ficha de prontidão; tipo de atividade & \revn{[P3C]}\revo{[LENTE]}\\[3pt]
-\textbf{P} Privacidade & \revn{Quem (WH): PV01–PV08}\revo{Quem (partes interessadas, riscos)} & D2, D4, D6, D7, D8, D10 & Painel que o cooperado vê; sem ranking individual & RIPD antes da câmera; imagens processadas no local & Inventário; RIPD; registro de destino & \revn{[P3C]}\revo{[P3A]}\\[3pt]
-\textbf{A} Análise de negócios com decisões ajustadas a riscos & \revn{Consolidação (CO): A01–A04 (H4E provisória)}\revo{Consolidação (governança)} & \revn{D1, D6, D9, D10}\revo{D1, D6, D9} & Assembleia decide com critério explícito de risco e benefício & \revn{Gates G1–G3 com registro de critério e decisão; A01–A04 dispensáveis se os registros nativos bastam}\revo{Gates G1–G3 com registro de critério e decisão} & Registro de gates & \revn{[P3C]}\revo{[LENTE]}\\[3pt]
+\textbf{S} Sustentabilidade & \revn{Nascimento (BI): SU03, SU04, SU06, SU07}\revo{Nascimento (escopo, cronograma)} & \revnverde{D3, D5, D9, D10}\revo{D3, D5, D9} & Indicador de desvio de aterro e de renda por cooperado entra no critério de aceitação & Painel com massa desviada por material, conciliada com pesagem\\[3pt]
+\textbf{I} Inovação & \revn{Meios (ME): I01–I04}\revo{Meios (finanças, recursos)} & \revnverde{D1, D5, D9}\revo{D1, D5} & Decidir se o passo é P\&D, protótipo ou implantação; não orçar piloto como produção & Ficha de prontidão por DSQ; \revn{DSQ2 (câmera) com prontidão menor que DSQ1 (registro); I04 recomenda o avanço e a coordenação decide}\revo{DSQ2 (câmera) com prontidão menor que DSQ1 (registro)}\\[3pt]
+\textbf{P} Privacidade & \revn{Quem (WH): PV01–PV08}\revo{Quem (partes interessadas, riscos)} & \revnverde{D2, D4, D6–D10}\revo{D2, D4, D6, D7, D8, D10} & Painel que o cooperado vê; sem ranking individual & RIPD antes da câmera; imagens processadas no local\\[3pt]
+\textbf{A} Análise de negócios com decisões ajustadas a riscos & \revn{Consolidação (CO): A01–A04 (H4E provisória)}\revo{Consolidação (governança)} & \revnverde{D1, D6, D9, D10}\revo{D1, D6, D9} & Assembleia decide com critério explícito de risco e benefício & \revn{Gates G1–G3 com registro de critério e decisão; A01–A04 dispensáveis se os registros nativos bastam}\revo{Gates G1–G3 com registro de critério e decisão}\\[3pt]
 \end{longtable}
 \endgroup
+\begin{revblocoX}
+\noindent \revnverde{Focos: IN iniciação, PL planejamento, EX execução, MC monitoramento e controle, CL encerramento. Os nomes são os do catálogo da P3C.}
+\begingroup\SingleSpacing\footnotesize
+\setcounter{table}{26}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*109/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*412/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*109/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*260/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*109/1000\relax}@{}}
+\caption[{Processos S+, I+ e A+ da P3C: nome, foco e uso no R3 [16, §9]}]{\revnverde{Processos S+, I+ e A+ da P3C: nome, foco e uso no R3 [16, §9]}}\\
+\toprule
+\textbf{\revnverde{Código}} & \textbf{\revnverde{Nome na P3C}} & \textbf{\revnverde{Foco}} & \textbf{\revnverde{Uso no R3}} & \textbf{\revn{Ficha}}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\revnverde{Código}} & \textbf{\revnverde{Nome na P3C}} & \textbf{\revnverde{Foco}} & \textbf{\revnverde{Uso no R3}} & \textbf{\revn{Ficha}}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\revrow{\revnverde{SU01} & \revnverde{Iniciar o enquadramento de sustentabilidade} & \revnverde{IN} & \revnverde{Só se o projeto exigir} & \revnverde{—}\\[3pt]}
+\revrow{\revnverde{SU02} & \revnverde{Planejar o gerenciamento da sustentabilidade} & \revnverde{PL} & \revnverde{Só se o projeto exigir} & \revnverde{—}\\[3pt]}
+\revrow{\revnverde{SU03} & \revnverde{Definir requisitos e linha de base de sustentabilidade} & \revnverde{PL} & \revnverde{Aplicado: indicador e linha de base} & \revnverde{D3}\\[3pt]}
+\revrow{\revnverde{SU04} & \revnverde{Integrar a sustentabilidade ao escopo e ao cronograma} & \revnverde{PL} & \revnverde{Aplicado} & \revnverde{D3, D5}\\[3pt]}
+\revrow{\revnverde{SU05} & \revnverde{Implementar práticas de sustentabilidade} & \revnverde{EX} & \revnverde{Só se o projeto exigir} & \revnverde{—}\\[3pt]}
+\revrow{\revnverde{SU06} & \revnverde{Monitorar e controlar o desempenho de sustentabilidade} & \revnverde{MC} & \revnverde{Aplicado} & \revnverde{D9}\\[3pt]}
+\revrow{\revnverde{SU07} & \revnverde{Verificar e transferir os resultados de sustentabilidade} & \revnverde{CL} & \revnverde{Aplicado} & \revnverde{D10}\\[3pt]}
+\revrow{\revnverde{I01} & \revnverde{Identificar e caracterizar a inovação} & \revnverde{IN} & \revnverde{Aplicado: perfil por DSQ} & \revnverde{D1}\\[3pt]}
+\revrow{\revnverde{I02} & \revnverde{Planejar a inovação} & \revnverde{PL} & \revnverde{Aplicado: plano por DSQ} & \revnverde{D5}\\[3pt]}
+\revrow{\revnverde{I03} & \revnverde{Estruturar fundos e capacidades por estágio} & \revnverde{PL} & \revnverde{Aplicado} & \revnverde{D5}\\[3pt]}
+\revrow{\revnverde{I04} & \revnverde{Avaliar a prontidão e recomendar a continuidade} & \revnverde{MC} & \revnverde{Aplicado: recomenda; a Governança decide} & \revnverde{D9, D10}\\[3pt]}
+\revrow{\revnverde{A01} & \revnverde{Enquadrar alternativas, valor e riscos} & \revnverde{IN} & \revnverde{Condicional: em G1} & \revnverde{D1}\\[3pt]}
+\revrow{\revnverde{A02} & \revnverde{Examinar coerência entre decisões e planos} & \revnverde{PL} & \revnverde{Condicional: no plano} & \revnverde{D5}\\[3pt]}
+\revrow{\revnverde{A03} & \revnverde{Reavaliar premissas relevantes frente a evidências} & \revnverde{MC} & \revnverde{Condicional: mudança material e G3} & \revnverde{D9}\\[3pt]}
+\revrow{\revnverde{A04} & \revnverde{Conectar resultados, decisões e aprendizagem} & \revnverde{CL} & \revnverde{Condicional: encerramento} & \revnverde{D10}\\[3pt]}
+\end{longtable}
+\endgroup
+\end{revblocoX}
 \textbf{Como se influenciam.} Sustentabilidade e privacidade podem competir: monitorar mais aumenta a rastreabilidade (certificados de crédito) mas também a identificação. O guia resolve pelo critério de \textbf{necessidade} (D3, D4): coletar o mínimo para comprovar a massa e proteger o catador. \revn{Na P3C, essa tensão é a interface SP02 (indicador \textit{versus} minimização de dados) [16, §13].} Inovação e análise de negócios competem por recursos: o gate G1 evita iniciar um piloto sem responsável para sustentá-lo.
 
 \begin{revblocoX}
-\begingroup\renewcommand{\thetable}{5a}\SingleSpacing\footnotesize
-\setcounter{table}{4}
+\begingroup\SingleSpacing\footnotesize
+\setcounter{table}{27}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*178/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*242/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*310/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*103/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*167/1000\relax}@{}}
 \caption[{Fluxos de coerência da P3C aplicados às decisões do R3}]{\revn{Fluxos de coerência da P3C aplicados às decisões do R3}}\\
 \toprule
@@ -904,7 +1147,7 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \revrow{\revn{F04-02 Aquisição e contrato} & \revn{SU04 + I03 + PV04 + A02 (se necessário) \sRarr{} GO03/RE03} & \revn{Compra de câmera, balança ou serviço em nuvem, com cláusulas de dados} & \revn{D5, D4} & \revn{Coordenação; gerente do projeto}\\[3pt]}
 \revrow{\revn{F04-03 Publicação de indicador} & \revn{SU03 \sRarr{} SU06 + PV04/PV07 \sRarr{} comunicação (ST)} & \revn{Painel ao cooperado e relatório à SLU e a compradores, sem granularidade por pessoa} & \revn{D7, D8} & \revn{Coordenação; encarregado de dados}\\[3pt]}
 \revrow{\revn{F04-04 Mudança de sensor ou de modelo de IA} & \revn{I01/I02 \sRarr{} PV01/PV07 \sRarr{} A03 (se material) \sRarr{} GO08} & \revn{Novo sensor ou agente A3 que passa a cruzar dados antes separados} & \revn{D9, com retorno a D4} & \revn{Coordenação ou assembleia}\\[3pt]}
-\revrow{\revn{F04-05 Encerramento e transição} & \revn{SU07 + I04 + PV08 + A04 \sRarr{} GO09} & \revn{Transição da DSQ à operação da cooperativa; destino dos dados e dos suportes} & \revn{D10} & \revn{Coordenação}\\[3pt]}
+\revrow{\revn{F04-05 Encerramento e transição} & \revn{SU07 + I04 + PV08 + A04 \sRarr{} GO09} & \revn{Transição da DSQ à operação da cooperativa; destino dos dados e dos suportes} & \revnverde{D10} & \revn{Coordenação}\\[3pt]}
 \end{longtable}
 \endgroup
 \end{revblocoX}
@@ -914,42 +1157,38 @@ Cada decisão é uma \textbf{ficha}: objetivo, quando se aplica, responsável, e
 \end{revblocoX}
 \section[Privacidade aplicada ao R3: PV01–PV08, gates e inclusões]{\texorpdfstring{Privacidade aplicada ao R3: \revn{PV01–PV08, gates e inclusões}\revo{P1–P8, gates e inclusões}}{Privacidade aplicada ao R3: PV01–PV08, gates e inclusões}}
 \subsection{Os oito processos aplicados}
-\noindent \revn{Entre parênteses, o código global provisório da P3C [16, §9.4]; a coluna “Na P3A” mostra a numeração anterior do grupo. As colunas de decisão e de exemplo são ilustrativas.}\revo{As colunas de entrada e saída são exemplos.}
+\noindent \revnverde{Entre parênteses, o código global provisório da P3C [16, §9.4]; as colunas de decisão e de exemplo são ilustrativas.}\revo{As colunas de entrada e saída são exemplos.}
 \begingroup\SingleSpacing\footnotesize
-\setcounter{table}{5}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*236/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*125/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*215/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*342/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*82/1000\relax}@{}}
+\setcounter{table}{28}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*275/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*229/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*414/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-8\tabcolsep)*82/1000\relax}@{}}
 \caption[{Processos PV01–PV08 [P3C] aplicados ao R3}]{\revn{Processos PV01–PV08 [P3C] aplicados ao R3}\revo{Processos P1–P8 [P3A] aplicados ao R3}}\\
 \toprule
-\textbf{\revn{Processo da P3C}\revo{Processo}} & \textbf{\revn{Na P3A}\revo{Decisão}} & \textbf{\revn{Decisão}\revo{No R3}} & \textbf{\revn{No R3}\revo{Ficha}} & \textbf{\revn{Ficha}}\\
+\textbf{\revn{Processo da P3C}\revo{Processo}} & \textbf{Decisão} & \textbf{No R3} & \textbf{Ficha}\\
 \midrule
 \endfirsthead
 \toprule
-\textbf{\revn{Processo da P3C}\revo{Processo}} & \textbf{\revn{Na P3A}\revo{Decisão}} & \textbf{\revn{Decisão}\revo{No R3}} & \textbf{\revn{No R3}\revo{Ficha}} & \textbf{\revn{Ficha}}\\
+\textbf{\revn{Processo da P3C}\revo{Processo}} & \textbf{Decisão} & \textbf{No R3} & \textbf{Ficha}\\
 \midrule
 \endhead
 \bottomrule
 \endfoot
 \bottomrule
 \endlastfoot
-\revn{PV01 (IN06) Identificar titulares, dados pessoais e fluxos}\revo{P1 Identificar titulares e dados} & \revn{P1}\revo{Quais dados e de quem} & \revn{Quais dados e de quem}\revo{Cadastro de cooperados; produção por posto; imagens; endereços do DM; direção do fluxo (retorno por rota é fluxo de gêmeo)} & \revn{Cadastro de cooperados; produção por posto; imagens; endereços do DM; direção do fluxo (retorno por rota é fluxo de gêmeo)}\revo{D2} & D2\\[3pt]
-\revn{PV02 (PL26) Planejar a gestão da privacidade}\revo{P2 Planejar a gestão de privacidade} & \revn{P2}\revo{Finalidade, base legal a verificar, papéis, retenção} & \revn{Finalidade, base legal a verificar, papéis, retenção}\revo{Papéis entre cooperativa, SLU, universidade e outros gêmeos; dados pertencem à cooperativa} & \revn{Papéis entre cooperativa, SLU, universidade e outros gêmeos; dados pertencem à cooperativa}\revo{D4} & D4\\[3pt]
-\revn{PV03 (PL27) Avaliar ameaças e impactos à privacidade}\revo{P3 Avaliar impactos} & \revn{P3}\revo{Cabe RIPD? Que riscos às pessoas?} & \revn{Cabe RIPD? Que ameaças e riscos às pessoas?}\revo{RIPD antes de DSQ2; risco de inferir comportamento e de ranquear pessoas} & \revn{RIPD antes de DSQ2; risco de inferir comportamento e de ranquear pessoas}\revo{D4} & D4\\[3pt]
-\revn{PV04 (PL28) Planejar requisitos e controles de privacidade}\revo{P4 Planejar respostas e controles} & \revn{P4}\revo{Quais controles proporcionais} & \revn{Quais requisitos, controles proporcionais e testes de aceitação}\revo{Agregação por posto; processamento local; descarte após métricas; acesso restrito} & \revn{Agregação por posto; processamento local; descarte após métricas; acesso restrito}\revo{D4} & D4\\[3pt]
-\revrowold{P5 Gerir comunicação e direitos & Como informar e atender titulares & Painel ao cooperado; canal para pedidos; encaminhamento ao controlador & D7, D8 & \\[3pt]}
-\revn{PV05 (EX10) Implementar controles e tratar incidentes}\revo{P6 Implementar controles e tratar incidentes} & \revn{\textbf{P6}}\revo{Controles ativos e resposta} & \revn{Controles ativos e resposta}\revo{Evidência de processamento local; registro de incidentes} & \revn{Evidência de processamento local; registro de incidentes}\revo{D8} & D8\\[3pt]
-\revrow{\revn{PV06 (EX11) Gerir transparência e direitos dos titulares} & \revn{\textbf{P5}} & \revn{Como informar e atender titulares} & \revn{Painel ao cooperado; canal para pedidos; encaminhamento ao controlador} & \revn{D7, D8}\\[3pt]}
-\revn{PV07 (MC14) Monitorar riscos, conformidade e práticas}\revo{P7 Monitorar riscos e práticas} & \revn{P7}\revo{Eficácia e novas finalidades} & \revn{Eficácia e novas finalidades}\revo{Gatilho: agente que passa a cruzar dados antes separados} & \revn{Gatilho: agente que passa a cruzar dados antes separados}\revo{D9} & D9\\[3pt]
-\revn{PV08 (CL04) Encerrar ou transferir o tratamento de dados pessoais}\revo{P8 Encerrar ou transferir tratamento} & \revn{P8}\revo{Destino dos dados e suportes} & \revn{Destino dos dados e suportes}\revo{Decisão de conservação ou descarte; combinação com o aterro} & \revn{Decisão de conservação, eliminação ou anonimização; combinação com o aterro}\revo{D10} & D10\\[3pt]
+\revn{PV01 (IN06) Identificar titulares, dados pessoais e fluxos}\revo{P1 Identificar titulares e dados} & Quais dados e de quem & Cadastro de cooperados; produção por posto; imagens; endereços do DM; direção do fluxo (retorno por rota é fluxo de gêmeo) & D2\\[3pt]
+\revn{PV02 (PL26) Planejar a gestão da privacidade}\revo{P2 Planejar a gestão de privacidade} & Finalidade, base legal a verificar, papéis, retenção & Papéis entre cooperativa, SLU, universidade e outros gêmeos; dados pertencem à cooperativa & D4\\[3pt]
+\revn{PV03 (PL27) Avaliar ameaças e impactos à privacidade}\revo{P3 Avaliar impactos} & Cabe RIPD? \revnverde{Que ameaças e riscos às pessoas?}\revo{Que riscos às pessoas?} & RIPD antes de DSQ2; risco de inferir comportamento e de ranquear pessoas & D4\\[3pt]
+\revn{PV04 (PL28) Planejar requisitos e controles de privacidade}\revo{P4 Planejar respostas e controles} & \revn{Quais requisitos, controles proporcionais e testes de aceitação}\revo{Quais controles proporcionais} & Agregação por posto; processamento local; descarte após métricas; acesso restrito & D4\\[3pt]
+\revrowold{P5 Gerir comunicação e direitos & Como informar e atender titulares & Painel ao cooperado; canal para pedidos; encaminhamento ao controlador & D7, D8\\[3pt]}
+\revn{PV05 (EX10) Implementar controles e tratar incidentes}\revo{P6 Implementar controles e tratar incidentes} & Controles ativos e resposta & Evidência de processamento local; registro de incidentes & D8\\[3pt]
+\revrow{\revn{PV06 (EX11) Gerir transparência e direitos dos titulares} & \revn{Como informar e atender titulares} & \revn{Painel ao cooperado; canal para pedidos; encaminhamento ao controlador} & \revn{D7, D8}\\[3pt]}
+\revn{PV07 (MC14) Monitorar riscos, conformidade e práticas}\revo{P7 Monitorar riscos e práticas} & Eficácia e novas finalidades & Gatilho: agente que passa a cruzar dados antes separados & D9\\[3pt]
+\revn{PV08 (CL04) Encerrar ou transferir o tratamento de dados pessoais}\revo{P8 Encerrar ou transferir tratamento} & Destino dos dados e suportes & \revnverde{Decisão de conservação, eliminação ou anonimização;}\revo{Decisão de conservação ou descarte;} combinação com o aterro & D10\\[3pt]
 \end{longtable}
 \endgroup
-\begin{revblocoX}
-\revn{\textbf{Mudança de ordem.} Na P3A do grupo, P5 era gerir comunicação e direitos e P6 implementar controles; na consolidação [15, 16] a ordem passou a PV05 implementar controles e tratar incidentes e PV06 gerir transparência e direitos. O antigo P4 (planejar respostas e controles) tornou-se PV04 (requisitos e controles), com a matriz ameaça \sRarr{} requisito \sRarr{} controle \sRarr{} teste; as demais posições são mantidas. As fichas D4, D8 e D10 usam a ordem consolidada.}
-
-\end{revblocoX}
 \subsection{Inventário e gates de dados do R3}
 \noindent Bases legais são \textbf{hipóteses a validar com o encarregado de dados} [3]. A LGPD é a lei brasileira de proteção de dados pessoais [7].
 \begingroup\SingleSpacing\footnotesize
-\setcounter{table}{6}
+\setcounter{table}{29}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*157/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*349/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-10\tabcolsep)*136/1000\relax}@{}}
 \caption[{Dados do R3, hipóteses de base legal e gate}]{Dados do R3, hipóteses de base legal e gate}\\
 \toprule
@@ -975,15 +1214,15 @@ Endereço de moradores & Agendamento de coleta & Tratado pelo gêmeo do DM & Com
 \subsection{Inclusões e alterações nos processos de Partes Interessadas e Riscos, no R3}
 \noindent A coluna “Uso no R3” mostra a decisão deste guia; \revn{as inclusões consolidadas estão em [15, §8].}\revo{as inclusões originais estão em [4, §7.1].}
 \begingroup\SingleSpacing\small
-\setcounter{table}{7}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*243/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*136/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*621/1000\relax}@{}}
+\setcounter{table}{30}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*284/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*537/1000\relax}@{}}
 \caption[{Inclusões da P3B/P3C aplicadas ao R3}]{\revn{Inclusões da P3B/P3C aplicadas ao R3}\revo{Inclusões da P3A aplicadas ao R3}}\\
 \toprule
-\textbf{Processo existente [PMI]} & \textbf{Tipo} & \textbf{Uso no R3}\\
+\textbf{\revnverde{Processos existentes [PMI]}\revo{Processo existente [PMI]}} & \textbf{Tipo} & \textbf{Uso no R3}\\
 \midrule
 \endfirsthead
 \toprule
-\textbf{Processo existente [PMI]} & \textbf{Tipo} & \textbf{Uso no R3}\\
+\textbf{\revnverde{Processos existentes [PMI]}\revo{Processo existente [PMI]}} & \textbf{Tipo} & \textbf{Uso no R3}\\
 \midrule
 \endhead
 \bottomrule
@@ -991,17 +1230,17 @@ Endereço de moradores & Agendamento de coleta & Tratado pelo gêmeo do DM & Com
 \bottomrule
 \endlastfoot
 \textit{Identify Stakeholders} & Alteração e entrada & Registrar moradores e cooperados como titulares; \revn{usar inventário PV01}\revo{usar inventário P1}\\[3pt]
-\textit{Plan Stakeholder Engagement} & Inclusão & Estratégia para titulares passivos (moradores): informação pelo DM\\[3pt]
-\textit{Plan Communications Management} & Inclusão & Requisito de informar finalidade; restrição ao compartilhamento com SLU e compradores\\[3pt]
-\textit{Manage Stakeholder Engagement} & Inclusão & \revn{Manifestações de cooperados e moradores tratadas como questões e encaminhadas a PV06}\revo{Manifestações de cooperados e moradores tratadas como questões (P5)}\\[3pt]
-\textit{Manage Communications} & Alteração & Regras de acesso e retenção do painel e dos relatórios\\[3pt]
-\textit{Monitor Stakeholder Engagement} & Inclusão & Indicador do canal de titulares\\[3pt]
-\textit{Monitor Communications} & Inclusão & Verificar se o cooperado entende o painel\\[3pt]
-\textit{Plan Risk Management} & Inclusão & Impacto inclui dano ao titular e à renda do catador\\[3pt]
+\revnverde{\textit{Plan Stakeholder Engagement}; \textit{Manage Stakeholder Engagement}; \textit{Monitor Stakeholder Engagement}}\revo{\textit{Plan Stakeholder Engagement}} & Inclusão & Estratégia para titulares passivos (moradores): \revnverde{informação pelo DM; manifestações tratadas como questões e encaminhadas a PV06; indicador do canal de titulares}\revo{informação pelo DM}\\[3pt]
+\revnverde{\textit{Plan Communications Management}; \textit{Manage Communications}; \textit{Monitor Communications}}\revo{\textit{Plan Communications Management}} & \revnverde{Inclusão; alteração em \textit{Manage Communications}}\revo{Inclusão} & Requisito de informar finalidade; \revnverde{restrição ao compartilhamento com SLU e compradores; regras de acesso e retenção do painel e dos relatórios; verificar se o cooperado entende o painel}\revo{restrição ao compartilhamento com SLU e compradores}\\[3pt]
+\revrowold{\textit{Manage Stakeholder Engagement} & Inclusão & Manifestações de cooperados e moradores tratadas como questões (P5)\\[3pt]}
+\revrowold{\textit{Manage Communications} & Alteração & Regras de acesso e retenção do painel e dos relatórios\\[3pt]}
+\revrowold{\textit{Monitor Stakeholder Engagement} & Inclusão & Indicador do canal de titulares\\[3pt]}
+\revrowold{\textit{Monitor Communications} & Inclusão & Verificar se o cooperado entende o painel\\[3pt]}
+\revnverde{\textit{Plan Risk Management}; \textit{Perform Risk Analysis}}\revo{\textit{Plan Risk Management}} & Inclusão & \revnverde{Impacto inclui dano ao titular e à renda do catador; escala de impacto sobre titulares}\revo{Impacto inclui dano ao titular e à renda do catador}\\[3pt]
 \textit{Identify Risks} & Inclusão e entrada & Categorias de risco de privacidade (inferir comportamento, ranquear pessoas, reidentificar por rota e horário)\\[3pt]
-\textit{Perform Risk Analysis} & Inclusão & Escala de impacto sobre titulares\\[3pt]
-\textit{Plan Risk Responses} & Inclusão & Agregação, restrição, retenção; aceitação por responsável nomeado\\[3pt]
-\textit{Implement Risk Responses} & Inclusão & Evidência de processamento local ligada ao risco\\[3pt]
+\revrowold{\textit{Perform Risk Analysis} & Inclusão & Escala de impacto sobre titulares\\[3pt]}
+\revnverde{\textit{Plan Risk Responses}; \textit{Implement Risk Responses}}\revo{\textit{Plan Risk Responses}} & Inclusão & Agregação, restrição, retenção; \revnverde{aceitação por responsável nomeado; evidência de processamento local ligada ao risco}\revo{aceitação por responsável nomeado}\\[3pt]
+\revrowold{\textit{Implement Risk Responses} & Inclusão & Evidência de processamento local ligada ao risco\\[3pt]}
 \textit{Monitor Risks} & Inclusão & Gatilhos de nova finalidade, tecnologia ou fornecedor\\[3pt]
 \end{longtable}
 \endgroup
@@ -1009,15 +1248,15 @@ Endereço de moradores & Agendamento de coleta & Tratado pelo gêmeo do DM & Com
 \textbf{Cenário hipotético.} A cooperativa \textbf{CH-1} (fictícia, no Distrito Federal) tem balança e registra apenas o peso total recebido por dia; a produtividade da triagem só aparece depois de vários dias de pesagem de fardos. Esse é o problema descrito para o R3: conhecer o agregado impede reagir à variabilidade do fluxo [3, 8]. A coordenação de CH-1 considera passar da DSQ1 (registro e visibilidade) à \textbf{DSQ2 (sombra instrumentada)}, com câmera sobre a esteira para estimar composição do fluxo. \textbf{Não há patrocinador, orçamento, medição nem autorização reais}; o cenário serve para percorrer o guia, não para afirmar implantação.
 
 \begingroup\SingleSpacing\footnotesize
-\setcounter{table}{8}
+\setcounter{table}{31}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*145/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*178/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*102/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*248/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*168/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-12\tabcolsep)*158/1000\relax}@{}}
 \caption[{Percurso do cenário pelo guia}]{Percurso do cenário pelo guia}\\
 \toprule
-\textbf{Etapa} & \textbf{Necessidade do sistema real} & \textbf{Linhas da matriz (Tabela 4)} & \textbf{Prática e ficha} & \textbf{Artefato produzido} & \textbf{Verificação}\\
+\textbf{Etapa} & \textbf{Necessidade do sistema real} & \textbf{\revnverde{Linhas da matriz (Tabela 14)}\revo{Linhas da matriz (Tabela 4)}} & \textbf{Prática e ficha} & \textbf{Artefato produzido} & \textbf{Verificação}\\
 \midrule
 \endfirsthead
 \toprule
-\textbf{Etapa} & \textbf{Necessidade do sistema real} & \textbf{Linhas da matriz (Tabela 4)} & \textbf{Prática e ficha} & \textbf{Artefato produzido} & \textbf{Verificação}\\
+\textbf{Etapa} & \textbf{Necessidade do sistema real} & \textbf{\revnverde{Linhas da matriz (Tabela 14)}\revo{Linhas da matriz (Tabela 4)}} & \textbf{Prática e ficha} & \textbf{Artefato produzido} & \textbf{Verificação}\\
 \midrule
 \endhead
 \bottomrule
@@ -1036,31 +1275,35 @@ Endereço de moradores & Agendamento de coleta & Tratado pelo gêmeo do DM & Com
 10. Encerrar & Dados e imagens não podem ficar sem dono & 10, 12 & D10: \revn{PV08 decide destino dos dados e suportes;}\revo{P8 decide destino dos dados e suportes;} lições; transição & Registro de destino; lições da DSQ2 & Há responsável pela operação? Destino de cada conjunto decidido?\\[3pt]
 \end{longtable}
 \endgroup
-\textbf{O que o cenário mostra.} (i) A necessidade do real (conhecer o fluxo) não é abandonada pelo filtro de privacidade; ela é atendida de forma proporcional (métricas agregadas). (ii) Os gates fazem a gestão decidir \textit{antes} de coletar. (iii) Cada artefato aponta para uma linha da Tabela 4, o que torna as escolhas rastreáveis.
+\textbf{O que o cenário mostra.} (i) A necessidade do real (conhecer o fluxo) não é abandonada pelo filtro de privacidade; ela é atendida de forma proporcional (métricas agregadas). (ii) Os gates fazem a gestão decidir \textit{antes} de coletar. \revnverde{(iii) Cada artefato aponta para uma linha da Tabela 14, o que torna as escolhas rastreáveis.}\revo{(iii) Cada artefato aponta para uma linha da Tabela 4, o que torna as escolhas rastreáveis.}
 
-\textbf{O que alimentará a entrega seguinte (marcos iniciais do projeto).} O cenário da DSQ2 expõe riscos e dependências que favorecem avaliar primeiro a \textbf{DSQ1 — registro e visibilidade} como projeto-candidato em uma cooperativa-piloto. A próxima entrega deverá comparar alternativas (processo manual, registro digital mínimo e câmera), explicitar necessidades e lacunas, benefícios mensuráveis, riscos iniciais (Tabela 9, etapas 2, 4 e 6), partes interessadas (§2.3) e as regras do guia que sustentarão o plano (fichas D1–D10). A escolha e autorização do projeto, do patrocinador e dos números dependem de validação; renda e desvio de aterro são benefícios futuros, sem atribuição direta à DSQ1.
+\textbf{O que alimentará a entrega seguinte (marcos iniciais do projeto).} O cenário da DSQ2 expõe riscos e dependências que favorecem avaliar primeiro a \textbf{DSQ1 — registro e visibilidade} como projeto-candidato em uma cooperativa-piloto. \revnverde{A próxima entrega deverá comparar alternativas (processo manual, registro digital mínimo e câmera), explicitar necessidades e lacunas, benefícios mensuráveis, riscos iniciais (Tabela 32, etapas 2, 4 e 6), partes interessadas (§2.3) e as regras do guia que sustentarão o plano (fichas D1–D10).}\revo{A próxima entrega deverá comparar alternativas (processo manual, registro digital mínimo e câmera), explicitar necessidades e lacunas, benefícios mensuráveis, riscos iniciais (Tabela 9, etapas 2, 4 e 6), partes interessadas (§2.3) e as regras do guia que sustentarão o plano (fichas D1–D10).} A escolha e autorização do projeto, do patrocinador e dos números dependem de validação; renda e desvio de aterro são benefícios futuros, sem atribuição direta à DSQ1.
 
 \section{Verificação, rastreabilidade e uso do guia}
 \subsection{Lista de verificação de uso}
 Antes de aplicar o guia a um projeto R3, conferir:
 
 \begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
-\item A DSQ e a cooperativa estão delimitadas (D1)? Há registro do gate G1?
-\item O inventário de dados existe, mesmo que conclua que não há dado pessoal (D2)?
-\item O escopo declara exclusões e protege o catador como decisor (D3)?
-\item Há base legal validada, decisão sobre RIPD e controles antes de iniciar novo tratamento de dados pessoais ou instrumentar (D4, G2)?
-\item Cada marco tem critério de avanço e custo previsto (D5)?
-\item O registro de riscos inclui dano a pessoas e gatilhos do gêmeo (D6)?
-\item Cooperados e titulares conseguem saber o que é registrado (D7)?
-\item Toda recomendação de agente tem decisão humana registrada (D8)?
-\item Mudança de finalidade, dado ou fornecedor volta ao planejamento (D9)?
-\item Dados e suportes têm destino e responsável após o encerramento (D10)?
+\item \revnverde{DSQ e cooperativa delimitadas, com registro do gate G1 (D1).}\revo{A DSQ e a cooperativa estão delimitadas (D1)? Há registro do gate G1?}
+\item \revnverde{Inventário de dados feito, mesmo que conclua que não há dado pessoal (D2).}\revo{O inventário de dados existe, mesmo que conclua que não há dado pessoal (D2)?}
+\item \revnverde{Escopo com exclusões, protegendo o catador como decisor (D3).}\revo{O escopo declara exclusões e protege o catador como decisor (D3)?}
+\item \revnverde{Base legal validada, decisão sobre RIPD e controles antes de novo tratamento de dados pessoais ou instrumentação (D4, G2).}\revo{Há base legal validada, decisão sobre RIPD e controles antes de iniciar novo tratamento de dados pessoais ou instrumentar (D4, G2)?}
+\item \revnverde{Critério de avanço e custo previsto em cada marco (D5).}\revo{Cada marco tem critério de avanço e custo previsto (D5)?}
+\item \revnverde{Riscos com dano a pessoas e gatilhos do gêmeo (D6).}\revo{O registro de riscos inclui dano a pessoas e gatilhos do gêmeo (D6)?}
+\item \revnverde{Cooperados e titulares sabem o que é registrado (D7).}\revo{Cooperados e titulares conseguem saber o que é registrado (D7)?}
+\revit{\item \revnverde{Decisão humana registrada para cada recomendação de agente (D8).}}
+\revitold{\item Toda recomendação de agente tem decisão humana registrada (D8)?}
+\item \revnverde{Mudança de finalidade, dado ou fornecedor volta ao planejamento (D9).}\revo{Mudança de finalidade, dado ou fornecedor volta ao planejamento (D9)?}
+\item \revnverde{Dados e suportes com destino e responsável após o encerramento (D10).}\revo{Dados e suportes têm destino e responsável após o encerramento (D10)?}
 \end{enumerate}
 \subsection{Rastreabilidade das escolhas}
-Cada ficha cita as linhas da Tabela 4; cada linha da Tabela 4 cita a prática do PMBOK 8 ou do domínio proposto e o rótulo de condição. A tabela abaixo fecha o circuito inverso: de cada fonte para a decisão.
+\revnverde{Cada ficha cita as linhas da Tabela 14; cada linha da Tabela 14 cita a prática do PMBOK 8 ou do domínio proposto e o rótulo de condição. A Tabela 33 fecha o circuito inverso:}\revo{Cada ficha cita as linhas da Tabela 4; cada linha da Tabela 4 cita a prática do PMBOK 8 ou do domínio proposto e o rótulo de condição. A tabela abaixo fecha o circuito inverso:} de cada fonte para a decisão.
 
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*179/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*564/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*257/1000\relax}@{}}
+\setcounter{table}{32}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*169/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*575/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*256/1000\relax}@{}}
+\caption[{Rastreabilidade: da fonte ao elemento e à decisão no guia}]{\revnverde{Rastreabilidade: da fonte ao elemento e à decisão no guia}}\\
 \toprule
 \textbf{Fonte} & \textbf{Elemento} & \textbf{Onde aparece no guia}\\
 \midrule
@@ -1073,21 +1316,23 @@ Cada ficha cita as linhas da Tabela 4; cada linha da Tabela 4 cita a prática do
 \endfoot
 \bottomrule
 \endlastfoot
-PMBOK 8 [1] & Processos de Governança (iniciar, integrar, executar, qualidade, mudanças, conhecimento, encerrar) & D1, D8, D9, D10\\[3pt]
-PMBOK 8 [1] & Escopo (requisitos, definir, validar) & D3, D9\\[3pt]
-PMBOK 8 [1] & Cronograma, Finanças, Recursos & D5\\[3pt]
-PMBOK 8 [1] & Partes Interessadas, Riscos & D2, D6, D7, D9\\[3pt]
-PMBOK 8 [1] & Adaptação (cap. \revn{3 do \textit{Guide}), com o processo de quatro passos}\revo{3 do \textit{Guide})} & §4; \revn{Tabelas 1a e 4}\revo{Tabela 4}\\[3pt]
-\revrow{\revnatual{P3A/P3C [4, 16]} & \revnatual{Quatro prescrições de elaboração da extensão PMBOK; F/S/P/C do guia; PISO como leitura de valor} & \revnatual{Tabela 1b; §2.2}\\[3pt]}
-\revrow{\revn{P3C [16]} & \revn{S+, I+, P+ e A+ (23 processos); interfaces; fluxos F04; teste de não redundância} & \revn{§3.2; Tabelas 3, 5, 5a; D1, D3, D5, D9, D10}\\[3pt]}
-\revn{P3B-P [15] (origem: P3A [4])}\revo{P3A [4]} & \revn{PV01–PV08;}\revo{P1–P8;} inclusões nos 13 processos & D2, D4, D6–D10; Tabelas 6 e 8\\[3pt]
-P2A/P2B [2, 3] & FSPC; DSQ; agentes; inventário; contexto legal & §2; Tabelas 2 e 7; linhas 1–17\\[3pt]
-Material SIPA [6] & \revn{Contexto dos domínios S, I e A (Frascati, Oslo, \textit{Guide to Business Analysis}, ISO 31000)}\revo{S, I, A como lentes} & Tabela 5; linhas 13–15\\[3pt]
+PMBOK 8 [1] & \revnverde{Governança (iniciar, integrar, executar, qualidade, mudanças, conhecimento, encerrar); Escopo (requisitos, definir, validar)}\revo{Processos de Governança (iniciar, integrar, executar, qualidade, mudanças, conhecimento, encerrar)} & \revnverde{D1, D3, D8, D9, D10}\revo{D1, D8, D9, D10}\\[3pt]
+\revrowold{PMBOK 8 [1] & Escopo (requisitos, definir, validar) & D3, D9\\[3pt]}
+\revrowold{PMBOK 8 [1] & Cronograma, Finanças, Recursos & D5\\[3pt]}
+PMBOK 8 [1] & \revnverde{Cronograma, Finanças, Recursos;} Partes Interessadas, Riscos & \revnverde{D2, D5, D6, D7, D9}\revo{D2, D6, D7, D9}\\[3pt]
+PMBOK 8 [1] & Adaptação (cap. \revn{3 do \textit{Guide}), com o processo de quatro passos}\revo{3 do \textit{Guide})} & §4; \revnverde{Tabelas 3 e 14}\revo{Tabela 4}\\[3pt]
+\revrow{\revnverde{P3A [4]} & \revnverde{Quatro prescrições para elaborar uma extensão PMBOK (CN, CD, PF, DM)} & \revnverde{Tabela 4}\\[3pt]}
+\revrow{\revnverde{Material da disciplina [6, 18]} & \revnverde{Organização que aprende e ensina; atributos de modelagem; hierarquia de valor; PISO; F/S/P/C do guia} & \revnverde{§2.2; §2.3; Tabelas 5, 6, 8 e 9}\\[3pt]}
+\revrow{\revnverde{P3C [16, §8.1]} & \revnverde{Quatro concentrações e onze domínios} & \revnverde{Tabela 15}\\[3pt]}
+\revrow{\revn{P3C [16]} & \revn{S+, I+, P+ e A+ (23 processos); interfaces; fluxos F04; teste de não redundância} & \revnverde{§3.2; Tabelas 12, 26, 27, 28; D1, D3, D5, D9, D10}\\[3pt]}
+\revn{P3B-P [15] (origem: P3A [4])}\revo{P3A [4]} & \revn{PV01–PV08;}\revo{P1–P8;} inclusões nos 13 processos & D2, D4, D6–D10; \revnverde{Tabelas 29 e 31}\revo{Tabelas 6 e 8}\\[3pt]
+P2A/P2B [2, 3] & FSPC; DSQ; agentes; inventário; contexto legal & §2; \revnverde{Tabelas 7 e 30; linhas 1–17 da Tabela 14}\revo{Tabelas 2 e 7; linhas 1–17}\\[3pt]
+Material SIPA [6] & \revn{Contexto dos domínios S, I e A (Frascati, Oslo, \textit{Guide to Business Analysis}, ISO 31000)}\revo{S, I, A como lentes} & \revnverde{Tabela 26; linhas 13–15 da Tabela 14}\revo{Tabela 5; linhas 13–15}\\[3pt]
 \end{longtable}
 \endgroup
-\vspace{4pt}
+\end{revblocoX}
 \subsection{Como o guia deve ser revisado}
-\revn{Revisar (i) quando a P3C for revista pelo colégio ou suas doze pendências forem resolvidas (Tabela 3 e §3.3);}\revo{Revisar (i) quando a P3C for obtida (Tabela 3 e §3.3);} (ii) após o primeiro uso real em um projeto R3 (retrospectiva e diagnósticos do PMBOK 8 [1, \textit{Guide} §3.6]); (iii) quando houver mudança normativa relevante (LGPD, decretos). Os diagnósticos do PMBOK 8 (entregas de baixa qualidade, aprovações demoradas, falta de transparência, partes interessadas pouco engajadas) servem de gatilho para reabrir uma linha da Tabela 4. \revn{Esta revisão é o passo 4 (melhoria contínua) da Tabela 1a.}
+\revnverde{Revisar (i) quando a P3C for revista pelo colégio ou suas doze pendências forem resolvidas (Tabela 12 e §3.3);}\revo{Revisar (i) quando a P3C for obtida (Tabela 3 e §3.3);} (ii) após o primeiro uso real em um projeto R3 (retrospectiva e diagnósticos do PMBOK 8 [1, \textit{Guide} §3.6]); (iii) quando houver mudança normativa relevante (LGPD, decretos). \revnverde{Os diagnósticos do PMBOK 8 (entregas de baixa qualidade, aprovações demoradas, falta de transparência, partes interessadas pouco engajadas) servem de gatilho para reabrir uma linha da Tabela 14. Esta revisão é o passo 4 (melhoria contínua) da Tabela 3.}\revo{Os diagnósticos do PMBOK 8 (entregas de baixa qualidade, aprovações demoradas, falta de transparência, partes interessadas pouco engajadas) servem de gatilho para reabrir uma linha da Tabela 4.}
 
 \section{Limites, validação e conclusão}
 \revn{\textbf{Limites.} (i) A P3C é proposta acadêmica, com arquitetura de Análise de Negócios provisória e pendências abertas (§3.3); Sustentabilidade, Inovação e Análise de Negócios foram aplicadas de forma seletiva e dispensável, e a Privacidade, na ordem consolidada.}\revo{\textbf{Limites.} (i) A P3C não estava disponível: Sustentabilidade, Inovação e Análise de Negócios entram como lentes, e a Privacidade, como proposta do grupo.} (ii) O guia é documental: não foi aplicado em cooperativa, e as bases legais e a necessidade de RIPD dependem de análise jurídica no caso concreto. (iii) As características do R3 vêm da P2A e da P2B, que usam literatura e protocolos do grupo e inventários preliminares; não foram verificadas em campo. (iv) A atribuição de responsáveis é por papel. (v) A tradução para o português de nomes de processos do PMBOK 8 é de trabalho.
@@ -1098,45 +1343,68 @@ Material SIPA [6] & \revn{Contexto dos domínios S, I e A (Frascati, Oslo, \text
 
 % AVISO-IA:INICIO
 \subsection{Uso de inteligência artificial}
-Este trabalho usou Claude Sonnet 5.5 (Claude Code) e OpenAI Codex (GPT-6) como apoio à elaboração e à revisão desta entrega. O grupo verificou o resultado e responde pelo conteúdo, conforme a Portaria CNPq nº 3.004/2026. A IA não é autora nem fonte.
+\revnverde{Este trabalho usou duas ferramentas de IA generativa, conforme a Portaria CNPq nº 3.004/2026. O grupo responde pelo conteúdo; a IA não é autora nem fonte.}\revo{Este trabalho usou Claude Sonnet 5.5 (Claude Code) e OpenAI Codex (GPT-6) como apoio à elaboração e à revisão desta entrega. O grupo verificou o resultado e responde pelo conteúdo, conforme a Portaria CNPq nº 3.004/2026. A IA não é autora nem fonte.}
 
-CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). \textit{Portaria CNPq nº 3.004, de 16 de novembro de 2026}: institui diretrizes para o uso de modelos de Inteligência Artificial Generativa (IAG) e Inteligência Preditiva (IAP) na pesquisa científica apoiada pelo CNPq. Diário Oficial da União, Brasília, DF, seção 1, extra A, ed. 217-A, p. 1, 18 nov. 2026. Disponível em: <\url{https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>}.
-
-% AVISO-IA:FIM
-\section[Relatório final do trabalho (formato PMBOK 6, item 4.7.3.3)]{\texorpdfstring{\revn{Relatório final do trabalho (formato PMBOK 6, item 4.7.3.3)}\revo{Relatório final do trabalho}}{Relatório final do trabalho (formato PMBOK 6, item 4.7.3.3)}}
-\revn{Este item segue o formato adaptado de Relatório Final do PMBOK 6, item 4.7.3.3 [17], o mesmo adotado na P3C [16], com as oito categorias na ordem do formato. Ele resume o desempenho do \textbf{trabalho acadêmico de elaboração do guia}, tomado como o projeto relatado, e \textbf{não} afirma que um projeto real de gêmeo digital foi executado ou encerrado. Em cada categoria, \textbf{fato} é o que consta dos documentos, \textbf{estimativa} é julgamento do grupo e \textbf{benefício futuro} é hipótese a testar.}\revo{Seguindo o formato do \textit{Final report}, saída do processo \textit{Close Project or Phase} [1, \textit{Guide} §2.1.6.9], este item resume o desempenho do \textbf{trabalho acadêmico de elaboração do guia}, tomado como o projeto relatado. Não afirma que um projeto real de gêmeo digital foi executado ou encerrado.}
-
+\begin{revblocoX}
 \begingroup\SingleSpacing\small
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*772/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*82/1000\relax}@{}}
+\setcounter{table}{33}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*171/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*184/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*644/1000\relax}@{}}
+\caption[{Declaração de uso de IA: ferramenta, versão, fase e finalidade}]{\revnverde{Declaração de uso de IA: ferramenta, versão, fase e finalidade}}\\
 \toprule
-\textbf{\revn{Categoria do formato}\revo{Item do relatório final}} & \textbf{\revn{Tratamento neste relatório}\revo{Situação do trabalho}} & \textbf{\revn{Onde}}\\
+\textbf{\revnverde{Ferramenta e versão}} & \textbf{\revnverde{Fase}} & \textbf{\revnverde{Finalidade}}\\
 \midrule
 \endfirsthead
 \toprule
-\textbf{\revn{Categoria do formato}\revo{Item do relatório final}} & \textbf{\revn{Tratamento neste relatório}\revo{Situação do trabalho}} & \textbf{\revn{Onde}}\\
+\textbf{\revnverde{Ferramenta e versão}} & \textbf{\revnverde{Fase}} & \textbf{\revnverde{Finalidade}}\\
 \midrule
 \endhead
 \bottomrule
 \endfoot
 \bottomrule
 \endlastfoot
-\revn{\textbf{1. Descrição resumida do projeto ou fase}}\revo{\textbf{Descrição resumida}} & \revn{\textit{Fato:} elaboração de um guia de gestão de projetos sob medida para gêmeos digitais do R3: delimitação do componente, aplicação da consolidação GPH.SIPA (P3C), critérios de adaptação em quatro passos, matriz de 17 escolhas, dez fichas de decisão com três gates, aplicação de SIPA e cenário demonstrativo.}\revo{Elaboração de um guia de gestão de projetos sob medida para gêmeos digitais do R3: delimitação do componente, leitura da base GPH.SIPA-P4A, critérios de adaptação, matriz de 17 escolhas, dez fichas de decisão com três gates, aplicação de SIPA e cenário demonstrativo.} & §1 a §9\\[3pt]
-\revn{\textbf{2. Objetivos de escopo, critérios e evidência de conclusão}}\revo{\textbf{Objetivos de escopo e evidência de conclusão}} & \revn{\textit{Escopo:} guia reutilizável com práticas adotadas, ajustadas, combinadas ou acrescentadas, e justificadas. \textit{Critério de conclusão:} seções 2 a 9 produzidas, com PV01–PV08, complementos de S+, I+ e A+ e fluxos F04. \textit{Evidência (fato):} Tabelas 1a a 9 e fichas D1–D10. \textit{Limite:} sem validação em campo.}\revo{Escopo: guia reutilizável com práticas adotadas, ajustadas, combinadas ou acrescentadas, e justificadas. Critério de conclusão: seções 2 a 9 produzidas. Evidência: Tabelas 2, 3, 4, 5, 6, 7, 8 e 9 e fichas D1–D10. Limite: sem validação em campo e sem a P3C.} & §2 a §9\\[3pt]
-\revrow{\revn{\textbf{3. Objetivos de qualidade, verificação e variações}} & \revn{\textit{Objetivos:} rastreabilidade de cada escolha à fonte e rótulos de condição. \textit{Fato:} rastreabilidade em §9.2 e Tabela 1. \textit{Variações:} a primeira versão usou os processos P1–P8 da P3A, por falta da P3C, e o formato do PMBOK 8; esta versão adota PV01–PV08, a ordem consolidada e o formato do PMBOK 6. \textit{Pendente:} a conferência final de nomes de processos, contagens e equivalência PT/EN pelos autores; sem revisão externa.} & \revn{§1, §3.3, §9.2}\\[3pt]}
-\revrowold{\textbf{Objetivos de qualidade e verificação} & Rastreabilidade de cada escolha à fonte (§9.2) e rótulos de condição (Tabela 1). A conferência final dos nomes de processos, das contagens, da equivalência PT/EN e da coerência entre relatório, pôster e lições \textbf{ainda deve ser confirmada pelos autores}. Número de páginas dos arquivos finais a conferir após a composição. Sem revisão externa. & \\[3pt]}
-\revn{\textbf{4. Objetivos de custo e variações}}\revo{\textbf{Objetivos de custo e variações}} & \revn{\textit{Fato:} sem orçamento financeiro; esforço da equipe não medido. \textit{Estimativa:} nenhuma. O retrabalho da revisão não foi quantificado.}\revo{Sem orçamento financeiro. Esforço da equipe não medido neste relatório.} & —\\[3pt]
-\revrow{\revn{\textbf{5. Validação do produto final}} & \revn{\textit{Fato:} síntese documental produzida e aplicada à P3C por leitura do seu relatório final em português. \textit{Pendentes:} revisão cruzada entre os quatro integrantes; validação com representantes dos domínios SIPA; teste em projeto R3 (não realizado).} & \revn{§9.3, §10}\\[3pt]}
-\revrowold{\textbf{Validação do resultado final} & Síntese documental produzida; revisão cruzada entre os quatro integrantes e comparação com a P3C pendentes. Validação por especialistas e teste em projeto R3 não realizados. & \\[3pt]}
-\revn{\textbf{6. Cronograma e realização de benefícios}}\revo{\textbf{Cronograma e realização de benefícios}} & \revn{\textit{Fato:} elaborado em dezembro de 2026, com revisão após a P3C. \textit{Benefício futuro:} decisões mais rápidas e rastreáveis são hipóteses;}\revo{Elaborado em dezembro de 2026; data de entrega a confirmar no ambiente da disciplina. Benefícios de uso do guia (decisões mais rápidas e rastreáveis) são \textbf{hipóteses a testar};} nenhum benefício foi medido. & §10\\[3pt]
-\revn{\textbf{7. Necessidade que motivou o projeto}}\revo{\textbf{Necessidades de negócio atendidas}} & A necessidade de um guia sob medida para gerir projetos de gêmeos digitais do R3 recebeu uma proposta estruturada; sua efetividade depende de validação. \revn{O guia alimenta a entrega seguinte (marcos iniciais do projeto), primeiro uso documental.} & §1, §8\\[3pt]
-\revn{\textbf{8. Riscos e questões encontrados e tratamento}}\revo{\textbf{Riscos e questões encontrados}} & \revn{(i) P3C indisponível na primeira versão: base de trabalho com rótulos; depois aplicada. (ii) P1–P8 da P3A \textit{versus} PV01–PV08: adotada a ordem consolidada (PV05 e PV06 trocados). (iii) Proposta do grupo apresentada como oficial: rótulos [PMI]/[P3C]/[ADAPT]. (iv) Dados do R3 vêm de documentos, não de campo: premissas (§2.5).}\revo{(i) P3C indisponível: tratado com base de trabalho e rótulos de condição (§1, §3.3). (ii) Ambiguidade sobre quantos domínios SIPA cabem a cada grupo: um domínio com processos e três como lentes. (iii) Risco de apresentar proposta do grupo como oficial: rótulos [PMI]/[P3A]/[LENTE]. (iv) Dados do R3 vêm de documentos e não de campo: premissas declaradas (§2.5).} (v) Tradução de termos do PMBOK 8: nomes oficiais em inglês preservados. \revn{(vi) Formato do relatório final do PMBOK 8 \textit{versus} PMBOK 6, item 4.7.3.3: adotado este último, conforme orientação do professor. (vii) Erros de referência ou de número:}\revo{(vi) Risco de erros de referência ou número:} conferência final proposta. & §1, §3.3, §7.1\\[3pt]
+\revrow{\revnverde{Claude Sonnet 5.5, via Claude Code (Anthropic)} & \revnverde{Elaboração e revisão; revisão final em dezembro de 2026} & \revnverde{Redação de texto e tabelas a partir das entregas P2A a P3D e da P3C; conferência de nomes, códigos e contagens com o relatório final da P3C; correção segundo os requisitos da entrega; geração dos arquivos LaTeX e PDF por scripts}\\[3pt]}
+\revrow{\revnverde{OpenAI Codex (GPT-6)} & \revnverde{Elaboração e revisão} & \revnverde{Apoio à redação e à revisão do texto, das tabelas e dos pôsteres}\\[3pt]}
+\revrow{\revnverde{Apoio de IA à tradução} & \revnverde{Tradução português \sRarr{} inglês} & \revnverde{A versão em inglês do relatório, do pôster e das lições é tradução do texto em português feita com apoio de IA; a atualização desta revisão foi feita com Claude Sonnet 5.5 (Claude Code)}\\[3pt]}
 \end{longtable}
 \endgroup
-\vspace{4pt}
-\clearpage
+\end{revblocoX}
+CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). \textit{Portaria CNPq nº 3.004, de 16 de novembro de 2026}: institui diretrizes para o uso de modelos de Inteligência Artificial Generativa (IAG) e Inteligência Preditiva (IAP) na pesquisa científica apoiada pelo CNPq. Diário Oficial da União, Brasília, DF, seção 1, extra A, ed. 217-A, p. 1, 18 nov. 2026. Disponível em: <\url{https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401>}.
+
+% AVISO-IA:FIM
+\section[Relatório final do trabalho (formato PMBOK 6, item 4.7.3.3)]{\texorpdfstring{\revn{Relatório final do trabalho (formato PMBOK 6, item 4.7.3.3)}\revo{Relatório final do trabalho}}{Relatório final do trabalho (formato PMBOK 6, item 4.7.3.3)}}
+\revnverde{Este item segue o formato adaptado de Relatório Final do PMBOK 6, item 4.7.3.3 [17], o mesmo da P3C [16], na ordem das oito categorias (mapa na Tabela 1). Resume o desempenho do \textbf{trabalho acadêmico de elaboração do guia}, tomado como o projeto relatado, e \textbf{não} afirma que um projeto real de gêmeo digital foi executado ou encerrado. Em cada categoria, \textbf{fato} é o que consta dos documentos, \textbf{estimativa} é julgamento do grupo e \textbf{benefício futuro} é hipótese a testar.}\revo{Seguindo o formato do \textit{Final report}, saída do processo \textit{Close Project or Phase} [1, \textit{Guide} §2.1.6.9], este item resume o desempenho do \textbf{trabalho acadêmico de elaboração do guia}, tomado como o projeto relatado. Não afirma que um projeto real de gêmeo digital foi executado ou encerrado.}
+
+\begin{revblocoX}
+\begingroup\SingleSpacing\small
+\setcounter{table}{34}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*147/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*772/1000\relax}>{\raggedright\arraybackslash}p{\dimexpr(\linewidth-6\tabcolsep)*82/1000\relax}@{}}
+\caption[{Relatório final do trabalho (GPH.SIPA/RSRSR3-CC): as oito categorias do formato}]{\revnverde{Relatório final do trabalho (GPH.SIPA/RSRSR3-CC): as oito categorias do formato}}\\
+\toprule
+\textbf{\revnverde{Categoria do formato}} & \textbf{\revn{Tratamento neste relatório}} & \textbf{\revnverde{Onde}}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\revnverde{Categoria do formato}} & \textbf{\revn{Tratamento neste relatório}} & \textbf{\revnverde{Onde}}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\revrow{\revn{\textbf{1. Descrição resumida do projeto ou fase}} & \revnverde{\textit{Fato:} elaboração do guia: delimitação do R3, leitura da P3C, adaptação, matriz de 17 escolhas, dez fichas com três gates, SIPA e cenário demonstrativo.} & \revnverde{§1 a §9}\\[3pt]}
+\revrow{\revn{\textbf{2. Objetivos de escopo, critérios e evidência de conclusão}} & \revnverde{\textit{Escopo:} guia reutilizável com práticas adotadas, ajustadas, combinadas ou acrescentadas, e justificadas. \textit{Critério de conclusão:} seções 2 a 9 produzidas, com PV01–PV08, complementos de S+, I+ e A+, fluxos F04, quatro prescrições de extensão (Tabela 4) e quadro F/S/P/C do guia (Tabela 8). \textit{Evidência (fato):} Tabelas 3 a 33 e fichas D1–D10. \textit{Limite:} sem validação em campo.} & \revnverde{§2 a §9}\\[3pt]}
+\revrow{\revnverde{\textbf{3. Qualidade: objetivos, verificação e variações}} & \revnverde{\textit{Objetivos:} rastrear cada escolha à fonte; rotular a condição de cada elemento; manter relatório, pôster, lições e versões PT/EN coerentes; relatório entre 20 e 30 páginas. \textit{Fatos:} rótulos (Tabela 2) e rastreabilidade (Tabela 33); teste de não redundância (§3.2); códigos, nomes e contagens da P3C (23 processos: 7 SU, 4 I, 8 PV e 4 A; 31 interfaces; cinco fluxos; doze pendências) conferidos com o seu relatório final [16], com apoio de IA; relatórios PT e EN compilados em PDF sem marcas de revisão, dentro do limite de páginas. \textit{Variações:} nenhuma além das lacunas e conflitos da §3.3.} & \revnverde{§3.2, §3.3, §9}\\[3pt]}
+\revrow{\revn{\textbf{4. Objetivos de custo e variações}} & \revnverde{\textit{Fato:} trabalho acadêmico sem orçamento financeiro; o esforço dos integrantes e o uso das ferramentas de IA não foram medidos. \textit{Estimativa:} nenhuma. \textit{Variação:} não calculável.} & \revnverde{—}\\[3pt]}
+\revrow{\revn{\textbf{5. Validação do produto final}} & \revnverde{\textit{Fato:} síntese documental, aplicada à P3C por leitura do seu relatório final em português, e cenário hipotético percorrido (Tabela 32). \textit{Não realizados:} validação com representantes dos domínios SIPA e teste em projeto R3.} & \revnverde{§8, §10}\\[3pt]}
+\revrow{\revn{\textbf{6. Cronograma e realização de benefícios}} & \revnverde{\textit{Fato:} a P3C foi consolidada em 25/11/2026 [16]; as versões deste guia foram elaboradas e revisadas em dezembro de 2026 (histórico de versões do repositório, de 2 a 4/12/2026); não há datas registradas por marco. \textit{Benefício futuro (hipótese):} decisões mais rápidas e rastreáveis; nenhum benefício foi medido.} & \revnverde{§10}\\[3pt]}
+\revrow{\revn{\textbf{7. Necessidade que motivou o projeto}} & \revnverde{A necessidade de um guia sob medida para gerir projetos de gêmeos digitais do R3 recebeu uma proposta estruturada; sua efetividade depende de validação. O guia alimenta a entrega seguinte (marcos iniciais do projeto), primeiro uso documental.} & \revnverde{§1, §8}\\[3pt]}
+\revrow{\revn{\textbf{8. Riscos e questões encontrados e tratamento}} & \revnverde{(i) A P3C é proposta acadêmica, com Análise de Negócios provisória e doze pendências: aplicada com dispensa e rótulos (§3.2, §3.3). (ii) Proposta do grupo apresentada como oficial: rótulos [PMI], [P3C], [R3] e [ADAPT]. (iii) Dados do R3 vêm de documentos, não de campo: premissas (§2.6). (iv) Tradução de termos do PMBOK 8: nomes oficiais em inglês preservados. (v) Duas listas de quatro itens confundíveis (passos de \textit{tailoring} e prescrições de extensão): tabelas separadas (3 e 4). (vi) Erros de referência ou de número: conferência com as fontes.} & \revnverde{§2.6, §3.3, §9.2}\\[3pt]}
+\end{longtable}
+\endgroup
+\end{revblocoX}
 \section*{Referências}
 \addcontentsline{toc}{section}{Referências}
-\revn{Numeradas na ordem de inclusão; [15] a [17] foram incluídas na revisão com a P3C.}\revo{Numeradas na ordem de primeira citação.} No texto, a numeração aparece entre colchetes, com a seção quando pertinente.
+\revnverde{Numeradas na ordem de inclusão.}\revo{Numeradas na ordem de primeira citação.} No texto, a numeração aparece entre colchetes, com a seção quando pertinente.
 
 \refentry{1}{PMI — PROJECT MANAGEMENT INSTITUTE. \textit{The Standard for Project Management and A Guide to the Project Management Body of Knowledge (PMBOK Guide)}. 8. ed. Newtown Square: PMI, 2025. Documento de acesso restrito, obtido mediante aquisição ou associação ao PMI.}
 \refentry{2}{GRUPO RECICLAGEM 1 / PRIVACIDADE 2. \textit{Gestão do gêmeo digital de reciclagem em cooperativas sob a ótica da privacidade (SIPA)} (P2A). Brasília: PPCA/UnB, 2026. Entrega da disciplina GPTI.}
@@ -1160,6 +1428,9 @@ CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO (CNPq). \textit{
 \end{revblocoX}
 \begin{revblocoX}
 \refentry{17}{\revn{PMI — PROJECT MANAGEMENT INSTITUTE. \textit{A Guide to the Project Management Body of Knowledge (PMBOK Guide)}. 6. ed. Newtown Square: PMI, 2017. Item 4.7.3.3, \textit{Final report}, adotado como formato do relatório final por orientação da disciplina.}}
+\end{revblocoX}
+\begin{revblocoX}
+\refentry{18}{\revnverde{SILVA, J. M.; ISHIKAWA, E. \textit{Resumo tarefas PPCA0006-GPTI/2026S}. Brasília: PPCA/UnB, out. 2026. Slides 2 e 9 (material da disciplina).}}
 \end{revblocoX}
 
 \end{document}

@@ -39,7 +39,8 @@ REV_GRIFO = os.environ.get("REV_GRIFO", "1") != "0"    # 1 = trechos novos/alter
 REV_TEXTO = os.environ.get("REV_TEXTO", "1") != "0"    # 1 = texto novo incluído; 0 = volta ao texto anterior
 REV = os.environ.get("REV_OFF", "0") != "1" and (MD / "anterior").is_dir()
 TEX_OUTPUT = Path(os.environ.get("TEX_OUTPUT_DIR", TEX))
-REV_BASE_COMMIT = "b6cfcbac7e8b73a717ca3055e7acea8acbb2e834"  # antes desta rodada de revisão
+REV_BASE_COMMIT = "b6cfcbac7e8b73a717ca3055e7acea8acbb2e834"  # antes da rodada laranja
+REV_GREEN_COMMIT = "81dd4b5bdbcc27683e4ceada1f638215b5af0ed4"  # antes da última rodada (verde, #92ff8a)
 
 AUTORES = [
     ("Filipe Alves de Sousa", "261108383"),
@@ -50,7 +51,7 @@ AUTORES = [
 
 POSTER_FONT = {"P4A": (21, 26), "P4B": (21, 26)}   # corpo/entrelinha do pôster (ajustar para caber em uma página)
 
-POSTER_SPLIT = {"P4A": 6, "P4B": 5}   # nº de blocos (incl. a ideia central) na coluna esquerda; vazio = automático
+POSTER_SPLIT = {"P4A": 5, "P4B": 5}   # nº de blocos (incl. a ideia central) na coluna esquerda; vazio = automático
 
 KINDS = {  # tipo -> (arquivo MD, idioma)
     "Relatorio_PT": "pt", "Report_EN": "en",
@@ -69,7 +70,7 @@ L = {
         "hl": f"GPTI/PPCA/UnB • Entrega {PROJ} • Grupo SIPA Privacidade 2",
         "natureza": "Nota de natureza", "codigo": "Código", "tab": "Tabela", "fig": "Figura",
         "caps": "brazil",
-        "rev": "Versão com grifo de revisão: os trechos em azul são novos ou foram reformulados em relação à versão anterior (pasta MD/anterior).",
+        "rev": "Versão com grifo de revisão: azul = novo ou reformulado em relação à versão anterior (pasta MD/anterior); laranja = revisão seguinte; verde = última revisão.",
         "figalt": "(figura alterada nesta versão)",
     },
     "en": {
@@ -82,7 +83,7 @@ L = {
         "hl": f"GPTI/PPCA/UnB • Deliverable {PROJ} • SIPA Privacy 2 Group",
         "natureza": "Nature of the document", "codigo": "Code", "tab": "Table", "fig": "Figure",
         "caps": "english",
-        "rev": "Revision-highlight version: passages in blue are new or reworded relative to the previous version (folder MD/anterior).",
+        "rev": "Revision-highlight version: blue = new or reworded relative to the previous version (folder MD/anterior); orange = following revision; green = latest revision.",
         "figalt": "(figure changed in this version)",
     },
 }
@@ -114,10 +115,8 @@ SIGLAS = {
             ("LGPD", "Lei Geral de Proteção de Dados Pessoais (Lei 13.709/2018)"),
             ("NIST", "National Institute of Standards and Technology"),
             ("P3A, P3B, P3C", "Entregas anteriores da disciplina: proposta de domínio (P3A), consolidação por domínio (P3B) e consolidação GPH.SIPA (P3C)"),
-            ("PV01–PV08", "Processos do domínio Privacidade (P+) consolidados na P3C; na P3A eram P1–P8"),
+            ("PV01–PV08", "Processos do domínio Privacidade (P+) consolidados na P3C"),
             ("SU01–SU07, I01–I04, A01–A04", "Processos candidatos de Sustentabilidade, Inovação e Análise de Negócios da P3C"),
-            ("F04-01 a F04-05", "Fluxos de coerência entre domínios SIPA propostos na P3C"),
-            ("GO, RE, ST, RI", "Domínios do PMBOK 8 (Governança, Recursos, Partes Interessadas, Riscos), usados nos códigos de processos nativos"),
             ("H4E", "Arquitetura provisória de Análise de Negócios da P3C (A01–A04)"),
             ("P3RD", "Programa de prevenção, redução, mobilizador digital, reúso, reciclagem e descarte"),
             ("PMBOK", "Project Management Body of Knowledge"),
@@ -129,7 +128,6 @@ SIGLAS = {
             ("SIPA", "Sustentabilidade, Inovação, Privacidade e Análise de negócios com decisões ajustadas a riscos"),
             ("SLU", "Serviço de Limpeza Urbana"),
             ("SRS", "Sistema de resíduos sólidos"),
-            ("TIC", "Tecnologia da informação e comunicação"),
         ],
         "en": [
             ("A1–A4", "Digital twin AI agents (they recommend; the decision is human)"),
@@ -149,10 +147,8 @@ SIGLAS = {
             ("LGPD", "Brazilian General Personal Data Protection Law (Law 13,709/2018)"),
             ("NIST", "National Institute of Standards and Technology"),
             ("P3A, P3B, P3C", "Earlier course deliverables: domain proposal (P3A), per-domain consolidation (P3B) and GPH.SIPA consolidation (P3C)"),
-            ("PV01–PV08", "Processes of the Privacy domain (P+) consolidated in P3C; they were P1–P8 in P3A"),
+            ("PV01–PV08", "Processes of the Privacy domain (P+) consolidated in P3C"),
             ("SU01–SU07, I01–I04, A01–A04", "Candidate processes of Sustainability, Innovation and Business Analysis in P3C"),
-            ("F04-01 to F04-05", "Cross-domain coherence flows proposed in P3C"),
-            ("GO, RE, ST, RI", "PMBOK 8 domains (Governance, Resources, Stakeholders, Risk) used in native process codes"),
             ("H4E", "Provisional Business Analysis architecture of P3C (A01–A04)"),
             ("P3RD", "Programme of prevention, reduction, digital mobiliser, reuse, recycling and disposal"),
             ("PMBOK", "Project Management Body of Knowledge"),
@@ -189,7 +185,6 @@ SIGLAS = {
             ("RS1–RS10", "Riscos do registro inicial de riscos do projeto"),
             ("SIPA", "Sustentabilidade, Inovação, Privacidade e Análise de negócios com decisões ajustadas a riscos"),
             ("SRS", "Sistema de resíduos sólidos"),
-            ("TIC", "Tecnologia da informação e comunicação"),
         ],
         "en": [
             ("A0–A4", "Alternatives compared in the business case"),
@@ -436,10 +431,12 @@ REV_PRE = r"""
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
 \definecolor{revlaranja}{RGB}{255,220,170}
+\definecolor{revverde}{HTML}{92FF8A}
 \sethlcolor{revcor}
 @SYMDEFS@
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
 \newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
+\newcommand{\revnverde}[1]{\ifrevtexto\ifrevisao\sethlcolor{revverde}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % última revisão
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -917,7 +914,7 @@ def preamble_article(lang, extra=""):
 \usepackage{mathptmx}
 \usepackage[scaled=.92]{helvet}
 \usepackage[%s]{babel}
-\usepackage[a4paper,margin=2.5cm,top=2.6cm,bottom=2.4cm,headheight=14pt]{geometry}
+\usepackage[a4paper,margin=2.2cm,top=2.4cm,bottom=2.2cm,headheight=14pt]{geometry}
 \usepackage{amsmath}
 \usepackage{graphicx}
 \usepackage[table]{xcolor}
@@ -950,7 +947,7 @@ def preamble_article(lang, extra=""):
 \setlength{\emergencystretch}{3em}
 \setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{2}
-\renewcommand{\arraystretch}{1.2}
+\renewcommand{\arraystretch}{1.1}
 \setlength{\LTpre}{6pt}
 \setlength{\LTpost}{0pt}
 
@@ -966,6 +963,10 @@ def preamble_article(lang, extra=""):
 \renewcommand{\cftsecfont}{\bfseries}
 \renewcommand{\cftsecpagefont}{\bfseries}
 \renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{2pt}\setlength{\cftbeforesubsecskip}{0pt}\setlength{\cftbeforetabskip}{0pt}
+\renewcommand{\cftsubsecfont}{\footnotesize}\renewcommand{\cftsubsecpagefont}{\footnotesize}\renewcommand{\cftfigfont}{\footnotesize}\renewcommand{\cftfigpagefont}{\footnotesize}
+\renewcommand{\cftfigfont}{\small}\renewcommand{\cftfigpagefont}{\small}
+\renewcommand{\cfttabfont}{\footnotesize}\renewcommand{\cfttabpagefont}{\footnotesize}
 %s
 """ % (l["babel"], rev_pre(), extra)
 
@@ -1039,14 +1040,14 @@ def build_report(lang):
         t.append(inline(p) + "\n")
     for p in kw:
         t.append(r"\vspace{\onelineskip}" "\n" r"\noindent" + inline(p))
-    t.append(r"\end{resumo}" "\n" r"\clearpage")
+    t.append(r"\end{resumo}")
     # siglas
     t.append(r"\begingroup" "\n" r"\section*{%s}" "\n" r"\small" % l["siglas"])
     t.append(r"\begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{\dimexpr\linewidth-3.4cm-2\tabcolsep\relax}@{}}")
     for a, b in SIGLAS[PROJ][lang]:
         t.append(r"\textbf{%s} & %s\\[2pt]" % (esc(a), esc(b)))
-    t.append(r"\end{longtable}" "\n" r"\endgroup" "\n" r"\clearpage")
-    t.append(r"\tableofcontents" "\n" r"\bigskip" "\n" r"\listoffigures" "\n" r"\bigskip" "\n" r"\listoftables" "\n"
+    t.append(r"\end{longtable}" "\n" r"\endgroup")
+    t.append(r"\tableofcontents" "\n" r"\vspace{2pt}" "\n" r"\listoffigures" "\n" r"\vspace{2pt}" "\n" r"\listoftables" "\n"
              r"\clearpage" "\n" r"\pagenumbering{arabic}" "\n" r"\setcounter{table}{0}" "\n")
     t.append(r"\begin{flushleft}\small\noindent\textbf{%s.} %s\end{flushleft}" % (l["natureza"], inline(meta).replace("\x01", "\\\\ ")))
     t.append(r"\vspace{\onelineskip}")
@@ -1064,7 +1065,7 @@ def build_report(lang):
             lv, txt = b[1], b[2]
             m = re.match(r"^(\d+(?:\.\d+)*)\.?\s+(.*)$", txt)
             if lv == 2 and re.match(r"^(Referências|References)$", plain(txt)):
-                t.append(r"\clearpage" "\n" r"\section*{%s}" "\n" r"\addcontentsline{toc}{section}{%s}" % (inline(txt), esc(plain(txt))))
+                t.append(r"\section*{%s}" "\n" r"\addcontentsline{toc}{section}{%s}" % (inline(txt), esc(plain(txt))))
                 in_refs = True
                 continue
             cmd = {2: "section", 3: "subsection", 4: "subsubsection"}[lv]
@@ -1121,7 +1122,7 @@ def build_report(lang):
                         else:
                             before = "\\noindent " + inline(cap_r) + "\n"
                     ncol = max(len(r) for r in nxt[1])
-                    small = "footnotesize" if ncol >= 5 else "small"
+                    small = "footnotesize" if ncol >= 4 else "small"
                     t.append(revwrap(before + table_tex(nxt[1], cap_t, None, small, counter) + ("\n" + after if after else ""), cst))
                     continue
             mr = re.match(r"^\[(\d+)\]\s+(.*)$", txt) if in_refs else None
@@ -1132,7 +1133,7 @@ def build_report(lang):
             continue
         if kind == "table":
             ncol = max(len(r) for r in b[1])
-            small = "footnotesize" if ncol >= 5 else "small"
+            small = "footnotesize" if ncol >= 4 else "small"
             t.append(revwrap(table_tex(b[1], None, None, small) + "\n" + r"\vspace{4pt}", st_of(b)))
             continue
         if kind == "list":
@@ -1237,9 +1238,6 @@ def build_poster(lang):
                 cur = {"head": None, "items": []}
                 secs.append(cur)
             cur["items"].append(b)
-    # P4A: a seção 4 sobe para a coluna esquerda (antes da Figura P2), equilibrando as colunas
-    if PROJ == "P4A" and len(secs) > 6:
-        secs[5], secs[6] = secs[6], secs[5]
     def sec_height(s):
         return (3 if s["head"] else 0) + sum(est_height(b) for b in s["items"])
     hs = [sec_height(s) for s in secs]
@@ -1270,7 +1268,7 @@ def build_poster(lang):
                                  "\n".join(item_tex(x) for x in b[2]) + r"\end{%s}" % env, st_of(b)))
             elif b[0] == "quote":
                 o.append(revwrap(r"\par ".join(inline(p) for p in b[1]), st_of(b)))
-        return "\n".join(o) + "\n\\vspace{0.3cm}\n"
+        return "\n".join(o) + ("\n\\vspace{0.55cm}\n" if PROJ == "P4A" else "\n\\vspace{0.3cm}\n")
 
     def poster_table(rows):
         ncol = max(len(r) for r in rows)
@@ -1407,9 +1405,20 @@ def mark_current_revision(src, name):
     if old.returncode:
         return src
     remaining = Counter(call for _, _, call in revision_calls(old.stdout))
+    head = subprocess.run(["git", "-C", str(repo), "show", f"{REV_GREEN_COMMIT}:{rel}"],
+                          capture_output=True, encoding="utf-8", errors="replace")
+    in_head = None
+    if not head.returncode:
+        in_head = Counter(call for _, _, call in revision_calls(head.stdout.replace(r"\revnatual{", r"\revn{")))
     chunks, last = [], 0
     for start, end, call in revision_calls(src):
         chunks.append(src[last:start])
+        if in_head is not None and not in_head[call]:
+            chunks.append(call.replace(r"\revn{", r"\revnverde{", 1))
+            last = end
+            continue
+        if in_head is not None:
+            in_head[call] -= 1
         if remaining[call]:
             chunks.append(call)
             remaining[call] -= 1

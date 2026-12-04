@@ -6,9 +6,9 @@
 
 ## What we learned while preparing the guide
 
-**1. The P3C arrived later and changed the guide.** The first version was made without the P3C: we used PMBOK 8, our Privacy proposal (P1–P8) and the course material, with condition labels. With the consolidation (Nov. 25, 2026), we redid the application: the Privacy processes became PV01–PV08, in the consolidated order (P5 and P6 swapped places); Sustainability, Innovation and Business Analysis stopped being only lenses and entered as selective complements, under the non-redundancy test; the P3C flows became checkpoints between domains. Recommendation: fix the version of the source before detailing the sheets; the condition labels made the revision localized.
+**1. The P3C arrived later and redirected the guide.** We started from PMBOK 8, our Privacy proposal (P1–P8) and the course material, with condition labels. With the P3C consolidation (Nov. 25, 2026), we redid the application: the Privacy processes became PV01–PV08, in the consolidated order; Sustainability, Innovation and Business Analysis stopped being only lenses and entered as selective complements, under the non-redundancy test; the P3C flows became checkpoints between domains. Recommendation: fix the version of the source before detailing the sheets; the condition labels made the revision localized.
 
-**2. Distinguishing tailoring from preparing the extension.** We organized application around the four PMBOK 8 tailoring steps and separately stated the four prescriptions for preparing the extension revisited in P3C (need, development criteria, publication and format, maintenance). We also characterized the guide itself using FSPC and used PISO to read its value. We moved the final report to the PMBOK 6 format, item 4.7.3.3, as requested by the professor. Recommendation: check each assignment requirement before treating two lists of four items as equivalent.
+**2. Distinguishing tailoring from preparing the extension.** We organized application around the four PMBOK 8 tailoring steps and separately stated the four prescriptions for preparing the extension requested in the P3A (need, development criteria, publication and format, development and maintenance). We also characterized the guide itself using FSPC and used PISO to read its value. We adopted the PMBOK 6 final report format, item 4.7.3.3, as requested by the professor. Recommendation: check each assignment requirement before treating two lists of four items as equivalent.
 
 **3. "Tailoring" only appears when a characteristic is linked to a choice.** Summarizing PMBOK 8 with R3 examples is not adaptation. We decided to structure the guide around the matrix *R3 characteristic → choice → practice → owner → evidence*, with the operation applied (add, modify, remove, blend, align). It forces us to justify even what we **removed** (supplier selection when there is no acquisition) and what we **blended**.
 
@@ -20,7 +20,7 @@
 
 **7. Roles, not people.** Without a real project, there is no sponsor or manager. We assigned owners by role (coordination or assembly, project manager, data protection officer (encarregado)) and left the appointment to the project.
 
-**8. The division into four workstreams and the cross-review still need to happen.** This version was consolidated in a single pass, with AI support, from the previous deliverables; the cross-review by the four members, the fact-checking of the final report and the verification of equivalence between the Portuguese and English versions are **pending**. Recommendation: fix the version of the SIPA source before detailing the sheets and record who reviewed each part.
+**8. Dividing into four workstreams requires recording the review.** This version was consolidated in a single pass, with AI support, from the previous deliverables. Recommendation: split the guide into workstreams per member, fix the version of the SIPA source before detailing the cards and record who reviewed each part, including the equivalence between the Portuguese and English versions.
 
 ## What we would revise in a next version
 

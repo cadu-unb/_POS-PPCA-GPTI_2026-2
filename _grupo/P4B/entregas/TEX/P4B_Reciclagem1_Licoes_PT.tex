@@ -6,7 +6,7 @@
 \usepackage{mathptmx}
 \usepackage[scaled=.92]{helvet}
 \usepackage[english,brazil]{babel}
-\usepackage[a4paper,margin=2.5cm,top=2.6cm,bottom=2.4cm,headheight=14pt]{geometry}
+\usepackage[a4paper,margin=2.2cm,top=2.4cm,bottom=2.2cm,headheight=14pt]{geometry}
 \usepackage{amsmath}
 \usepackage{graphicx}
 \usepackage[table]{xcolor}
@@ -46,10 +46,12 @@
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
 \definecolor{revlaranja}{RGB}{255,220,170}
+\definecolor{revverde}{HTML}{92FF8A}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
 \newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
+\newcommand{\revnverde}[1]{\ifrevtexto\ifrevisao\sethlcolor{revverde}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % última revisão
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -76,7 +78,7 @@
 \setlength{\emergencystretch}{3em}
 \setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{2}
-\renewcommand{\arraystretch}{1.2}
+\renewcommand{\arraystretch}{1.1}
 \setlength{\LTpre}{6pt}
 \setlength{\LTpost}{0pt}
 
@@ -92,6 +94,10 @@
 \renewcommand{\cftsecfont}{\bfseries}
 \renewcommand{\cftsecpagefont}{\bfseries}
 \renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{2pt}\setlength{\cftbeforesubsecskip}{0pt}\setlength{\cftbeforetabskip}{0pt}
+\renewcommand{\cftsubsecfont}{\footnotesize}\renewcommand{\cftsubsecpagefont}{\footnotesize}\renewcommand{\cftfigfont}{\footnotesize}\renewcommand{\cftfigpagefont}{\footnotesize}
+\renewcommand{\cftfigfont}{\small}\renewcommand{\cftfigpagefont}{\small}
+\renewcommand{\cfttabfont}{\footnotesize}\renewcommand{\cfttabpagefont}{\footnotesize}
 
 
 \geometry{margin=2.2cm,top=2.2cm,bottom=2.0cm}
@@ -120,11 +126,11 @@
 \textbf{6. Uma tabela de consistência é o instrumento de revisão.} Cruzar objetivo, indicador, prazo, custo, responsável e risco nos cinco marcos obriga a que cada benefício tenha quem o meça e um prazo coerente com o cronograma. Montamos a tabela como parte da elaboração, mas ela ainda \textbf{não foi revisada por outra pessoa}; fica a recomendação de mantê-la como ferramenta de revisão em todo projeto.
 
 \begin{revblocoX}
-\revn{\textbf{7. Revisamos o que a entrega dependia de outras entregas.} A P3C e a ordem PV01–PV08 dos processos de Privacidade entraram depois da primeira versão (que usava P1–P8 da P3A), e o formato do relatório final passou ao PMBOK 6, item 4.7.3.3, como pediu o professor. Lição: registrar de que versão de cada insumo o trabalho depende, para reconferir quando ele mudar.}
+\revnverde{\textbf{7. Registrar a versão dos insumos.} O trabalho depende da P3C (ordem PV01–PV08 dos processos de Privacidade) e do formato do relatório final do PMBOK 6, item 4.7.3.3, como pediu o professor. Lição: registrar de que versão de cada insumo o trabalho depende, para reconferir quando ele mudar.}
 
 \end{revblocoX}
 \begin{revblocoX}
-\revnatual{\textbf{8. Verificar o \textit{business case} e os portões achou falhas.} A recomendação de A2 vinha de notas ordinais sem soma nem teste; somamos (A2 = 15) e variamos os pesos: A2 segue à frente \textbf{entre A0–A3} nos cenários centrais; A1 ganha com custo de peso 4. Retiramos as notas de A4 porque a solução de terceiros não foi pesquisada: sua avaliação exige produto, demonstração e cotação antes de G1. A justificativa continua \textbf{qualitativa}. Também reordenamos as semanas e os pré-requisitos dos portões.}
+\revnverde{\textbf{8. Testar o \textit{business case} e os portões.} A recomendação de A2 vem de notas ordinais; somamos (A2 = 15) e variamos os pesos: A2 segue à frente \textbf{entre A0–A3} nos cenários centrais; A1 ganha com custo de peso 4. A4 ficou sem notas porque a solução de terceiros não foi pesquisada: sua avaliação exige produto, demonstração e cotação antes de G1. A justificativa continua \textbf{qualitativa}. Os pré-requisitos de cada portão seguem a ordem das semanas.}
 
 \end{revblocoX}
 \revn{\textbf{9. A revisão cruzada e a validação ainda precisam acontecer.} Esta versão foi consolidada com apoio de IA a partir das entregas anteriores. A conferência pelos quatro integrantes, a equivalência PT/EN e a validação com cooperativa, encarregado de dados e gestor de projetos estão \textbf{pendentes}.}\revo{\textbf{7. A revisão cruzada e a validação ainda precisam acontecer.} Esta versão foi consolidada de uma só vez, com apoio de IA, a partir das entregas anteriores. A conferência pelos quatro integrantes, a verificação da equivalência PT/EN e a validação com cooperativa, encarregado de dados e gestor de projetos estão \textbf{pendentes}.}

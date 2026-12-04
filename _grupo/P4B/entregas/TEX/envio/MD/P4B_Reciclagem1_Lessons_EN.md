@@ -18,9 +18,9 @@
 
 **6. A consistency table is the review instrument.** Cross-checking objective, indicator, deadline, cost, owner and risk across the five milestones requires that each benefit have someone to measure it and a deadline consistent with the schedule. We built the table as part of the preparation, but it has **not yet been reviewed by another person**; we recommend keeping it as a review tool in every project.
 
-**7. We revised what this deliverable depended on from other deliverables.** P3C and the PV01–PV08 order of the Privacy processes came after the first version (which used P1–P8 from P3A), and the final report format moved to PMBOK 6, item 4.7.3.3, as the professor asked. Lesson: record which version of each input the work depends on, to recheck it when it changes.
+**7. Record the version of the inputs.** The work depends on P3C (the PV01–PV08 order of the Privacy processes) and on the PMBOK 6 final report format, item 4.7.3.3, as the professor asked. Lesson: record which version of each input the work depends on, to recheck it when it changes.
 
-**8. Checking the *business case* and the gates found flaws.** The recommendation of A2 came from ordinal scores with no sum or test; we added the sum (A2 = 15) and varied the weights: A2 stays ahead **among A0–A3** in the central scenarios; A1 wins when cost has weight 4. We removed A4's scores because the third-party solution was not researched: it requires a product, demonstration, and quotation before G1. The justification remains **qualitative**. We also reordered the weeks and gate prerequisites.
+**8. Test the *business case* and the gates.** The recommendation of A2 comes from ordinal scores; we added the sum (A2 = 15) and varied the weights: A2 stays ahead **among A0–A3** in the central scenarios; A1 wins when cost has weight 4. A4 has no scores because the third-party solution was not researched: it requires a product, demonstration, and quotation before G1. The justification remains **qualitative**. The prerequisites of each gate follow the order of the weeks.
 
 **9. Cross-review and validation still need to happen.** This version was consolidated with AI support from the previous deliverables. Checking by the four members, PT/EN equivalence and validation with the cooperative, the data protection officer (encarregado) and the project manager are **pending**.
 

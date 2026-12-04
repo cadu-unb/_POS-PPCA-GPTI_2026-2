@@ -42,10 +42,12 @@
 \usepackage{comment}
 \definecolor{revcor}{RGB}{204,235,243}
 \definecolor{revlaranja}{RGB}{255,220,170}
+\definecolor{revverde}{HTML}{92FF8A}
 \sethlcolor{revcor}
 \newcommand{\sRarr}{\ensuremath{\rightarrow}}\newcommand{\sGeq}{\ensuremath{\geq}}\newcommand{\sLeq}{\ensuremath{\leq}}\newcommand{\sTimes}{\ensuremath{\times}}
 \newcommand{\revn}[1]{\ifrevtexto\ifrevisao\hl{#1}\else#1\fi\fi}   % trecho novo (grifado)
 \newcommand{\revnatual}[1]{\ifrevtexto\ifrevisao\sethlcolor{revlaranja}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % revisao atual
+\newcommand{\revnverde}[1]{\ifrevtexto\ifrevisao\sethlcolor{revverde}\hl{#1}\sethlcolor{revcor}\else#1\fi\fi} % última revisão
 \newcommand{\revnu}[1]{\ifrevtexto#1\fi}                          % URL dentro de trecho novo (sem grifo)
 \newcommand{\revo}[1]{\ifrevtexto\else#1\fi}                      % redacao anterior
 \newcommand{\revrow}[1]{\ifrevtexto#1\fi}
@@ -82,7 +84,7 @@
 \end{textblock}
 
 \begin{textblock}{23}(0,0.45)
-\Title{\textsc{Tailored guide for Reciclagem 1 digital twin projects (waste picker cooperatives)}}
+\Title{\textsc{GPH.SIPA/RSRSR3-CC: tailored guide for Reciclagem 1 digital twin projects (waste picker cooperatives)}}
 \end{textblock}
 
 \begin{textblock}{23}(0,1.25)
@@ -100,12 +102,12 @@
 \begin{textblock}{11}(0,2.15)
 \textbf{Central idea:} PMBOK 8 provides the management structure; R3 demands choices of its own. This guide shows \textbf{what to adopt, adjust, blend or add} in cooperative digital twin projects, with an owner and evidence [1].
 
-\vspace{0.3cm}
+\vspace{0.55cm}
 \LHead{1. The problem}
 
 In manual sorting, the cooperative usually knows only the total weight of the day; reacting to flow variability is difficult. The digital twin helps, but it brings data on cooperative members, images and information feedback per route. The waste pickers are \textbf{users and decision-makers}, not targets of surveillance [2, 3].
 
-\vspace{0.3cm}
+\vspace{0.55cm}
 \LHead{2. How the guide was built}
 
 \begin{revblocoX}
@@ -113,14 +115,14 @@ In manual sorting, the cooperative usually knows only the total weight of the da
 
 \end{revblocoX}
 \begin{revblocoX}
-\revnatual{\textbf{PMBOK extension:} need · development criteria · publication and format · development and maintenance (four P3C prescriptions, distinct from \textit{tailoring}). The guide's own FSPC: guide decisions · matrix/sheets/gates · apply and review · R3 cooperatives. PISO reads value: demand \sRarr{} industrialization \sRarr{} solution \sRarr{} offer.}
+\revnverde{\textbf{PMBOK extension} (four P3A prescriptions [7], distinct from \textit{tailoring}): need · development criteria · publication and format · development and maintenance. \textbf{The guide as a system (FSPC):} guide decisions · 4 concentrations, 11 domains, matrix, cards and gates · delimit, tailor, plan, execute, monitor, close, learn · PMBOK 8, P3C, cooperative, SRS, LGPD. \textbf{PISO} reads value: demand (D1–D2) \sRarr{} industrialization (D3–D7) \sRarr{} solution (D8–D9) \sRarr{} offer (D10). The cooperative is a learning and teaching organization; the guide regulates the \textit{project} level (operation, project, programme, portfolio).}
 
 \end{revblocoX}
 \begin{revdelX}
 \revo{PMBOK 8 (7 domains, 40 processes, 6 principles, 5 focus areas, \textit{tailoring}) \textbf{+} SIPA lens. The GPH.SIPA consolidation (P3C) was \textbf{not available}: we used a working base with condition labels: \textbf{[PMI]} official · \textbf{[P3A]} Privacy processes proposed by the group (P1–P8) · \textbf{[LENS]} S, I and A as criteria · \textbf{[ADAPT]} guide choice.}
 
 \end{revdelX}
-\vspace{0.3cm}
+\vspace{0.55cm}
 \LHead{Figure P1 — From R3 characteristics to decisions}
 
 \begin{center}\begin{adjustbox}{width=\linewidth}
@@ -130,7 +132,7 @@ In manual sorting, the cooperative usually knows only the total weight of the da
 \node[box,text width=5.0cm,right=9mm of T](D){10 decisions D1–D10\\ G1 start · G2 personal data/camera · G3 advance};
 \draw[mat](C)--(T); \draw[mat](T)--(D);
 \end{tikzpicture}\end{adjustbox}\end{center}
-\vspace{0.3cm}
+\vspace{0.55cm}
 \LHead{3. Three choices that define the “tailoring”}
 
 {\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}\noindent\begin{tabular}{>{\raggedright\arraybackslash}p{0.244\linewidth}>{\raggedright\arraybackslash}p{0.322\linewidth}>{\raggedright\arraybackslash}p{0.206\linewidth}>{\raggedright\arraybackslash}p{0.169\linewidth}}
@@ -140,12 +142,7 @@ The assembly decides; the data belong to the cooperative & Human decision at gat
 Productive inclusion is a project filter & Scope with exclusions: \textbf{no ranking and no individual surveillance} & \textit{Define Scope} [PMI] & List of exclusions; acceptance criteria\\
 Images and production data are a risk to the person & \textbf{DPIA (RIPD) before the camera} (DSQ2); aggregation per workstation; local processing & \revn{PV01–PV08 [P3C]}\revo{P1–P8 [P3A]} & Inventory; DPIA; controls plan\\
 \hline\end{tabular}\par}
-\vspace{0.3cm}
-\LHead{4. SIPA in R3}
-
-\revn{\textbf{S} landfill diversion and income indicators in the acceptance criterion (SU03/SU04) · \textbf{I} technological readiness per DSQ (camera < record; I03/I04) · \textbf{P} processes PV01–PV08, inventory, DPIA · \textbf{A} gates with risk and benefit criterion (A01–A04, dispensable if the native records suffice). Privacy has the eight P3C processes; S, I and A enter as selective complements, under the non-redundancy test [5].}\revo{\textbf{S} landfill diversion and income indicators in the acceptance criterion · \textbf{I} technological readiness per DSQ (camera < record) · \textbf{P} processes P1–P8, inventory, DPIA · \textbf{A} gates with risk and benefit criterion. Privacy has its own processes; S, I and A enter as lenses until the P3C.}
-
-\vspace{0.3cm}
+\vspace{0.55cm}
 
 \end{textblock}
 
@@ -176,21 +173,26 @@ Images and production data are a risk to the person & \textbf{DPIA (RIPD) before
 \end{tikzpicture}\end{adjustbox}\end{center}
 Each decision has a sheet: objective, when, owner, inputs, actions, outputs, criterion and reason for the adaptation. Relevant changes return to planning. \textbf{17 adaptation choices} cover the five PMBOK 8 operations.
 
-\vspace{0.3cm}
+\vspace{0.55cm}
+\LHead{4. SIPA in R3}
+
+\revn{\textbf{S} landfill diversion and income indicators in the acceptance criterion (SU03/SU04) · \textbf{I} technological readiness per DSQ (camera < record; I03/I04) · \textbf{P} processes PV01–PV08, inventory, DPIA · \textbf{A} gates with risk and benefit criterion (A01–A04, dispensable if the native records suffice). Privacy has the eight P3C processes; S, I and A enter as selective complements, under the non-redundancy test [5].}\revo{\textbf{S} landfill diversion and income indicators in the acceptance criterion · \textbf{I} technological readiness per DSQ (camera < record) · \textbf{P} processes P1–P8, inventory, DPIA · \textbf{A} gates with risk and benefit criterion. Privacy has its own processes; S, I and A enter as lenses until the P3C.}
+
+\vspace{0.55cm}
 \LHead{5. Worked example (hypothetical scenario)}
 
 The fictitious cooperative CH-1 assesses moving from record (DSQ1) to \textbf{instrumented shadow mode with camera (DSQ2)}. The guide asks for: G1 with a manual sampling alternative \sRarr{} image inventory \sRarr{} scope without ranking \sRarr{} \textbf{DPIA and controls (G2)} \sRarr{} budget with privacy cost \sRarr{} risks with triggers \sRarr{} transparency dashboard \sRarr{} the agent's recommendation becomes an order only with approval \sRarr{} G3 \sRarr{} fate of the images. \textbf{There is no real deployment.}
 
-\vspace{0.3cm}
+\vspace{0.55cm}
 \LHead{6. What comes next}
 
 The DSQ2 example shows why \textbf{DSQ1 (recording and visibility)} should be assessed first as a candidate project in a pilot cooperative. The next deliverable sets out the need, \textit{business case}, benefits, project charter and management plan.
 
 \textbf{Limits:} documentary guide; not applied in the field; \revn{the P3C is an academic proposal, with Business Analysis provisional; report in the PMBOK 6 format, item 4.7.3.3;}\revo{without the P3C;} legal bases and the legal requirement for a DPIA (RIPD) depend on the case; the guide requires a DPIA (RIPD) for DSQ2 with a camera; not an official PMI extension.
 
-\textbf{References:} [1] PMI. \textit{PMBOK Guide}, 8th ed., 2025. [2] Reciclagem 1 / Privacy 2 Group. P2A, 2026. [3] Reciclagem 1 / Privacy 2 Group. P2B, 2026. \revn{[4] College of Privacy. P3B, 2026. [5] P3C Coordination. GPH.SIPA, 2026. [6] PMI. \textit{PMBOK Guide}, 6th ed., 2017.}\revo{[4] Privacy 2 Group. P3A, 2026.}
+\textbf{References:} [1] PMI. \textit{PMBOK Guide}, 8th ed., 2025. [2] Reciclagem 1 / Privacy 2 Group. P2A, 2026. [3] Reciclagem 1 / Privacy 2 Group. P2B, 2026. \revnverde{[4] College of Privacy. P3B, 2026. [5] P3C Coordination. GPH.SIPA, 2026. [6] PMI. \textit{PMBOK Guide}, 6th ed., 2017. [7] Privacy 2 Group.}\revo{[4] Privacy 2 Group.} P3A, 2026.
 
-\vspace{0.3cm}
+\vspace{0.55cm}
 
 \end{textblock}
 
